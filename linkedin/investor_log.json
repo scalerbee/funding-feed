@@ -152,5 +152,34 @@
       "Alteria Capital",
       "InnoVen Capital"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "Women-founder-focused funds & programmes",
+    "investors": [
+      "NSRCEL Women Startup Program",
+      "WE Hub",
+      "Rebalance",
+      "Kalaari Capital - CXXO",
+      "She Capital",
+      "Cartier Women's Initiative",
+      "Colossa WomenFirst Fund",
+      "Goldman Sachs 10,000 Women"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "Global healthcare & life-sciences investors",
+    "investors": [
+      "Pfizer INDovation",
+      "Gates Foundation / GCI",
+      "Wellcome / Wellcome Leap",
+      "CEPI",
+      "HealthQuad",
+      "Eight Roads Ventures India",
+      "OrbiMed",
+      "Quadria Capital",
+      "Novo Holdings"
+    ]
   }
 ]
