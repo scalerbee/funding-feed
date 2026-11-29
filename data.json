@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -6632,6 +6632,683 @@
       "link": "https://cie.iiit.ac.in/tide-2-0/",
       "note": "The official page shows a live 'Apply now' form for both tracks but no closing date or cohort timeline. Treat it as a rolling intake and confirm the current window with CIE outreach (cieoutreach@iiit.ac.in) before you prepare a full proposal. Equity and repayment terms are not stated on the page.",
       "added": "2026-11-28"
+    },
+    {
+      "id": "qnx-global-hackathon-2026",
+      "title": "QNX Global Hackathon 2026 ($50,000 in Cash Prizes)",
+      "org": "QNX, a division of BlackBerry Limited (run on Devpost)",
+      "type": "Challenge",
+      "amount": "US$10,000 grand prize; about US$50,000 total",
+      "amountMax": 880000,
+      "deadline": "2026-12-15",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Embedded Systems",
+        "Robotics",
+        "Automotive",
+        "MedTech",
+        "Developer Tools",
+        "Open Source"
+      ],
+      "equity": "No equity",
+      "summary": "A six-week online hackathon in which developers build or port software for the QNX 8.0 real-time operating system, which runs in cars, robots and medical devices. Cash prizes are paid across five technical categories plus bonus awards, and Indian individuals, teams and companies can enter.",
+      "eligibility": [
+        "Individuals aged 18 or over, teams, and registered organisations can enter. Companies enter through an authorised representative.",
+        "India is not on the excluded list. Residents of Brazil, Russia, Crimea, Cuba, Iran and North Korea are excluded.",
+        "Staff of BlackBerry or Devpost, judges, and their families are not eligible.",
+        "The project must be new or significantly updated during the hackathon. It must target QNX SDP 8.0 (QEMU emulator allowed) or be a host tool for QNX development.",
+        "The project must not have been funded or commercially licensed by BlackBerry or Devpost."
+      ],
+      "benefits": [
+        "Grand Prize of US$10,000 (about ₹8.8 lakh), plus a podcast feature and a chat with the QNX CEO",
+        "Five category winners get US$4,000 each, and five runners-up get US$2,000 each",
+        "Two US$3,500 bonus prizes (best codelab or tutorial, best use of QNX-specific technologies) and three US$1,000 honourable mentions",
+        "Free QNX SDP 8.0 licence for participants"
+      ],
+      "link": "https://qnx.devpost.com/",
+      "note": "Submissions close at 2:00 PM US Eastern Time on 15 December 2026, which is 12:30 AM IST on 16 December. Judging runs 15–29 January 2027, with winners around 4 February 2027. Required: a public open-source repository with build instructions, a demo video under three minutes on YouTube, and a written description on Devpost. Your code must be public, so leave out anything proprietary. Prize forms must be returned within 10 business days, and payment follows within 60 days. This is a prize competition, not investment funding.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "punjab-startup-interest-subsidy",
+      "title": "Startup Punjab Interest Subsidy — 8% a Year, up to ₹5 Lakh",
+      "org": "Department of Industries & Commerce, Government of Punjab (Startup Punjab)",
+      "type": "Grant",
+      "amount": "8% p.a. interest subsidy, max ₹5 lakh/year for 5 years",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Punjab-based startups that borrow from a scheduled bank or financial institution can get 8% of the yearly interest paid back by the state for five years, capped at ₹5 lakh per year. It sits under the startup chapter of the Punjab Industrial & Business Development Policy 2022.",
+      "eligibility": [
+        "Startup unit located in Punjab",
+        "Certified/registered by Startup Punjab (Punjab Start-up Coordination Committee)",
+        "Loan taken from a scheduled bank or recognised financial institution",
+        "Startups get this instead of, not on top of, the regular MSME interest subsidy"
+      ],
+      "benefits": [
+        "8% per annum of loan interest reimbursed",
+        "Ceiling of ₹5 lakh per year",
+        "Available for up to 5 years",
+        "Claimed yearly after the financial year closes"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Punjab-state-policy.html",
+      "note": "Register on the Startup Punjab portal (pbindustries.gov.in/startup), then file the yearly interest-subsidy claim (Form IS) within three months of incentive approval or of the financial year's end, whichever is later. Policy runs five years from 17 Oct 2022 (to about Oct 2027) unless extended. Terms per IBDP 2022 clause 12.7 (indiacode.nic.in copy).",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "punjab-startup-lease-rental-subsidy",
+      "title": "Startup Punjab Lease Rental Subsidy — 25% up to ₹3 Lakh",
+      "org": "Department of Industries & Commerce, Government of Punjab (Startup Punjab)",
+      "type": "Grant",
+      "amount": "25% of rent, max ₹3 lakh (1 year)",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Startups renting space in a Punjab incubator, IT park, industrial cluster or notified industrial park can claim back a quarter of their lease rent for one year, up to ₹3 lakh. Paid on proof of rent actually paid.",
+      "eligibility": [
+        "Startup located in Punjab and certified by Startup Punjab",
+        "Operating from an incubator, IT park, industrial cluster or notified industrial park",
+        "Rent must be paid and documented (reimbursement on actuals)"
+      ],
+      "benefits": [
+        "25% of lease rental reimbursed",
+        "Ceiling of ₹3 lakh per year",
+        "Support for one year"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Punjab-state-policy.html",
+      "note": "Apply through the Startup Punjab portal using the lease-rental claim form, with rent agreement and payment proof. One year of support only. IBDP 2022 is valid to about Oct 2027.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "himachal-startup-patent-filing-reimbursement",
+      "title": "Himachal Startup Patent Filing Cost Support — up to ₹10 Lakh (Foreign)",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹2 lakh per Indian patent; ₹10 lakh per foreign patent",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Innovators and startups backed under Himachal's CM Startup/Innovation Projects/New Industries Scheme can have patent filing costs covered, up to ₹2 lakh for an Indian patent and ₹10 lakh for a foreign one.",
+      "eligibility": [
+        "Startup/innovator registered under the HP CM Startup/Innovation scheme",
+        "Work routed through a state-notified incubation centre",
+        "Patent arising from the supported innovation"
+      ],
+      "benefits": [
+        "Up to ₹2 lakh per Indian patent",
+        "Up to ₹10 lakh per international patent"
+      ],
+      "link": "https://emerginghimachal.hp.gov.in/startup/about/incentive-procedure/",
+      "note": "Apply on the Emerging Himachal startup portal; applications are scrutinised and moved forward via the incubation centre and state committee. The scheme (2016) has no stated end date; it is still listed on the official portal and in the 2026 Startup India state ranking report.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "himachal-startup-interest-subvention",
+      "title": "Himachal Startup Interest Subvention — 5% on Loans up to ₹25 Lakh",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Debt",
+      "amount": "5% interest subvention on loans up to ₹25 lakh, 3 years",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "New micro-sector startups in Himachal that set up with a bank loan get 5 percentage points of interest borne by the state for three years on loans of up to ₹25 lakh.",
+      "eligibility": [
+        "New micro-sector startup/unit in Himachal Pradesh with investment up to ₹25 lakh",
+        "Employs at least 5 persons",
+        "Loan from a scheduled/nationalised or state cooperative bank",
+        "Applies after commercialisation, under the CM Startup scheme"
+      ],
+      "benefits": [
+        "5% interest subvention",
+        "On loans up to ₹25 lakh",
+        "For three years"
+      ],
+      "link": "https://emerginghimachal.hp.gov.in/startup/about/incentive-procedure/",
+      "note": "Apply online through the Emerging Himachal single-window portal once the unit is commercial. Startups may also claim incentives under the HP Industrial Investment Policy 2019.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "haryana-startup-acceleration-program-reimbursement",
+      "title": "Haryana Startup Acceleration Programme Fee Reimbursement — up to ₹2.5 Lakh/Year",
+      "org": "Department of Industries & Commerce, Government of Haryana (Startup Haryana)",
+      "type": "Grant",
+      "amount": "Up to ₹2.5 lakh per financial year",
+      "amountMax": 250000,
+      "deadline": "2027-07-06",
+      "region": "Haryana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Haryana reimburses the programme fee that founders pay to join national acceleration programmes, up to ₹2.5 lakh a year across one or more programmes. Travel and stay are not covered.",
+      "eligibility": [
+        "Category 1 Startup Haryana registration (DPIIT-recognised, registered office in Haryana)",
+        "Holds a Haryana Udyam Memorandum (HUM)",
+        "Programme of at least 3 months by an eligible incubator, VC/angel network, academic body or experienced private accelerator",
+        "Max 2 founders/directors can claim; prior in-principle approval required"
+      ],
+      "benefits": [
+        "Programme fee reimbursed up to ₹2.5 lakh per financial year",
+        "Multiple programmes allowed within the cap"
+      ],
+      "link": "https://haryanaindustries.gov.in/themes/backend/uploads/Startup%20Acceleration%20Programs%20Scheme.pdf",
+      "note": "Seek in-principle approval on the Industries & Commerce portal before the programme starts (scheme text says 30 days ahead), then claim within 3 months of finishing with fee receipt, bank proof and completion certificate. In-principle applications must be in before 6 Jul 2027 (policy end).",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "haryana-startup-cloud-storage-reimbursement",
+      "title": "Haryana Startup Cloud Storage Reimbursement — 75% up to ₹2.5 Lakh/Year",
+      "org": "Department of Industries & Commerce, Government of Haryana (Startup Haryana)",
+      "type": "Grant",
+      "amount": "75% of cloud bills, max ₹2.5 lakh/year for up to 5 years",
+      "amountMax": 1250000,
+      "deadline": null,
+      "region": "Haryana",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "IT/SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "Startups hosting on a data centre located in Haryana can recover three-quarters of their cloud compute/storage spend, up to ₹2.5 lakh a year for as many as five years.",
+      "eligibility": [
+        "DPIIT-recognised startup with registered office in Haryana and a HUM",
+        "Uses a Haryana-based data centre certified Tier II or above",
+        "Bills in the startup's name and paid from its bank account",
+        "Pre-revenue startups get at most 2 years of benefit"
+      ],
+      "benefits": [
+        "75% of cloud computing/storage cost reimbursed",
+        "Cap of ₹2.5 lakh per startup per year",
+        "Up to 5 years"
+      ],
+      "link": "https://haryanaindustries.gov.in/themes/backend/uploads/Startup%20Cloud%20Storage%20Scheme.pdf",
+      "note": "Claim annually on the Industries & Commerce portal within 6 months after the financial year ends, with invoices, payment proof, data-centre tier certificate and CA statement. Covers hosting used up to 6 Jul 2027 (policy end). Only Haryana data centres count — big public-cloud regions elsewhere don't qualify.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "haryana-startup-net-sgst-reimbursement",
+      "title": "Haryana Startup Net SGST Reimbursement — 50% for 7 Years",
+      "org": "Department of Industries & Commerce, Government of Haryana (Startup Haryana)",
+      "type": "Grant",
+      "amount": "50% of net SGST for 7 years (capped at 100% of fixed capital investment)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Haryana",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Revenue-stage Haryana startups get half of the net SGST they pay in cash refunded each year for seven years, with total benefit limited to their fixed capital investment.",
+      "eligibility": [
+        "Category 1 Startup Haryana registration (DPIIT-recognised, Haryana registered office) and HUM",
+        "In commercial operation when applying and claiming",
+        "Not on the HEEP 2020 restricted list; no similar incentive from another scheme",
+        "Must use input tax credit before paying SGST in cash"
+      ],
+      "benefits": [
+        "50% net SGST reimbursed",
+        "For 7 years",
+        "Total capped at 100% of fixed capital investment (building, plant, software/IT)"
+      ],
+      "link": "https://haryanaindustries.gov.in/themes/backend/uploads/Startup%20SGST%20Scheme.pdf",
+      "note": "File yearly on the Industries & Commerce portal within 6 months of year-end, with CA certificate of FCI, SGST payment certificate from the excise department and GST returns. Scheme period 7 Jul 2022 – 6 Jul 2027. Benefit is limited by how much you have invested in fixed assets.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "rajasthan-rips-2024-startup-ip-reimbursement",
+      "title": "Rajasthan RIPS 2024 Startup Patent Reimbursement — 75% up to ₹5 Lakh",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (RIPS 2024)",
+      "type": "Grant",
+      "amount": "75% of patent costs, max ₹5 lakh; GI/trademark matched to GoI aid",
+      "amountMax": 500000,
+      "deadline": "2029-03-03",
+      "region": "Rajasthan",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Rajasthan Investment Promotion Scheme 2024, qualifying startups can get back three-quarters of what they spend to obtain a patent, up to ₹5 lakh, and matching state support for GI and trademark registration.",
+      "eligibility": [
+        "Startup meeting at least the Bronze level of iStart Rajasthan's QRate assessment",
+        "Operating in Rajasthan",
+        "Patent/GI/trademark filed and costs paid before claiming",
+        "All RIPS startup incentives together capped at ₹5 crore a year"
+      ],
+      "benefits": [
+        "75% of patent acquisition cost reimbursed, up to ₹5 lakh",
+        "State matches Government of India assistance for GI and trademark registration",
+        "Separate RIPS training-cost support also available to startups"
+      ],
+      "link": "https://www.epch.in/sites/default/files/policies/RIPS-2024-Notified-on-8-10-2024.pdf",
+      "note": "Reimbursement, not upfront: file the IP, then claim via Rajasthan's Rajnivesh single-window portal with cost proofs. Get iStart registration and a QRate score first. RIPS 2024 (notified 8 Oct 2024) runs to March 2029 or until replaced. Link is a copy of the official notification.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "chandigarh-startup-idea-grant-competition",
+      "title": "Chandigarh Startup Idea Grant Competition — ₹2 Lakh + 1 Year Incubation",
+      "org": "Startup Cell, Department of Industries, Chandigarh Administration",
+      "type": "Challenge",
+      "amount": "₹2 lakh (top 20) / ₹1 lakh (next 50) + incubation",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Chandigarh",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "An annual grand competition under the Chandigarh Start-up Policy 2025 picks 20 winners for ₹2 lakh each and 50 runners-up for ₹1 lakh each, all with a year of incubation at a recognised incubator of their choice.",
+      "eligibility": [
+        "Aspiring founders or early startups taking part in the annual competition",
+        "Must register with a recognised incubator in Chandigarh",
+        "DPIIT recognition needed before the second tranche",
+        "Startup to be registered/incorporated in UT Chandigarh"
+      ],
+      "benefits": [
+        "₹2 lakh grant for each of top 20; ₹1 lakh for each of next 50",
+        "One year of incubation at a chosen recognised incubator",
+        "Paid in two tranches tied to incubation and milestones"
+      ],
+      "link": "https://static.investindia.gov.in/s3fs-public/2025-09/chandigarh-start-up-policy-2025-april302025.pdf",
+      "note": "Register on the Start-In-Chandigarh portal and watch for the yearly competition call (no dated call found as of Nov 2026). Operational guidelines were notified 1 Jan 2026; local press reported slow rollout in 2025. Policy valid five years from notification.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "chandigarh-startup-reimbursements",
+      "title": "Chandigarh Startup Reimbursements — Rent, Patent, Certification, Events & Accelerators",
+      "org": "Startup Cell, Department of Industries, Chandigarh Administration",
+      "type": "Grant",
+      "amount": "Rent ₹5,000/month; events up to ₹2.5 lakh; accelerators up to ₹3 lakh; certification up to ₹1 lakh",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Chandigarh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Chandigarh's 2025 startup policy pays back a set of operating costs: ₹5,000 a month of office rent for a year, 80% of IT/quality certification (up to ₹1 lakh) and patent fees (up to ₹10,000), conference trips and acceleration programme fees.",
+      "eligibility": [
+        "Pvt Ltd, LLP or registered partnership incorporated in UT Chandigarh (or Chandigarh GST-registered)",
+        "DPIIT-recognised and empanelled with a recognised incubator (parent incubator)",
+        "Under 10 years old and turnover below ₹100 crore",
+        "Rent support only for Startup Cell-identified government co-working/office spaces"
+      ],
+      "benefits": [
+        "Office rent: ₹5,000/month for up to 12 months",
+        "IT/quality certification: 80% up to ₹1 lakh",
+        "Patent filing fees: 80% up to ₹10,000",
+        "Conferences: up to ₹50,000 national / ₹2.5 lakh international",
+        "Acceleration programmes: up to ₹2 lakh national / ₹3 lakh international"
+      ],
+      "link": "https://static.investindia.gov.in/s3fs-public/2025-09/chandigarh-start-up-policy-2025-april302025.pdf",
+      "note": "Apply on the Start-In-Chandigarh portal within 3 months of the expense; the PMIC reviews quarterly and money flows through your parent incubator. Fix any deficiency within 15 days or the claim lapses. Patent cap is small (₹10,000).",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "assam-asip-patent-reimbursement",
+      "title": "Assam Startup & Incubation Policy 2025-30 – Patent Cost Reimbursement",
+      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
+      "type": "Grant",
+      "amount": "Domestic: 100% up to ₹1 lakh; International: 50% up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Assam",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Deep tech"
+      ],
+      "equity": "No equity",
+      "summary": "Assam's 2025-30 startup policy pays back patent costs once a patent is granted. It covers the full cost of an Indian patent up to ₹1 lakh, and half the cost of a foreign patent up to ₹5 lakh.",
+      "eligibility": [
+        "Private limited company (incl. OPC), LLP or registered partnership, no more than 10 years old, with turnover under ₹100 crore in every year",
+        "Registered in Assam, or at least 25% of qualified staff from Assam",
+        "Must hold a MASI (My Assam Startup ID) from the Assam Startup Portal",
+        "Patent must have been granted before claiming"
+      ],
+      "benefits": [
+        "Up to 100% of domestic patent costs, capped at ₹1 lakh",
+        "50% of international patent costs, capped at ₹5 lakh",
+        "DIIS may approve full coverage in exceptional cases"
+      ],
+      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
+      "note": "First register on the Assam Startup Portal (startup.assam.gov.in) to get a MASI, then claim after the patent is granted. DIIS is issuing the detailed operating guidelines and claim forms separately, so confirm the claim procedure with DIIS / team@assamstartup.org.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "assam-asip-overseas-trade-fair-support",
+      "title": "Assam Startup & Incubation Policy 2025-30 – Overseas Trade Fair Support (30%, up to ₹5 Lakh/yr)",
+      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
+      "type": "Grant",
+      "amount": "30% of eligible costs, up to ₹5 lakh per financial year",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Assam",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Assam reimburses 30% of what a recognised startup spends exhibiting at approved overseas trade fairs. Lodging, logistics, booth rent and display material all count, up to ₹5 lakh per financial year.",
+      "eligibility": [
+        "Startup meeting the Assam policy definition (entity no more than 10 years old, turnover under ₹100 crore)",
+        "Registered in Assam, or employing at least 25% of its qualified workforce from Assam",
+        "Registered on the Assam Startup Portal (MASI)",
+        "Trade fair must be on the department's approved list"
+      ],
+      "benefits": [
+        "30% reimbursement of booth rent, boarding and lodging, logistics, literature and display costs",
+        "Up to ₹5,00,000 per entity per financial year"
+      ],
+      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
+      "note": "Get the event approved before you travel, and keep invoices and proof of participation. Claims go through DIIS once its operating guidelines are notified, so check claim forms on the Assam Startup dashboard.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "manipur-startup-patent-reimbursement",
+      "title": "Startup Manipur Scheme 2.0 – Patent Filing Reimbursement (₹2 Lakh India / ₹5 Lakh Foreign)",
+      "org": "Planning Department, Government of Manipur (Startup Manipur)",
+      "type": "Grant",
+      "amount": "Up to ₹2 lakh (domestic) / ₹5 lakh (international)",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Manipur",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under its 2022 startup policy, Manipur reimburses the full actual cost of filing a patent: filing, attorney, search and maintenance fees. The cap is ₹2 lakh for an Indian patent and ₹5 lakh for an international one.",
+      "eligibility": [
+        "Startup recognised under DPIIT or the Manipur Startup scheme",
+        "Operating in Manipur and meeting the policy's startup definition",
+        "Patent application filed by the startup",
+        "Claim made while the 5-year policy is in force"
+      ],
+      "benefits": [
+        "100% of actual patent costs (filing, attorney, search, maintenance)",
+        "Cap of ₹2 lakh for domestic and ₹5 lakh for international patents",
+        "75% paid after filing, the remaining 25% after the patent is granted"
+      ],
+      "link": "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/state_startup_policies/Manipur%20State%20Policy%202022%20-%20Incentives.pdf",
+      "note": "Claims are made to the Startup Manipur cell, Planning Department, through startupmanipur.in. Keep the filing receipts, attorney invoices and patent office acknowledgement. The policy is from 2022 and runs 5 years, so confirm with the Planning Department that claims are still being processed.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "indian-railways-rail-tech-portal",
+      "title": "Indian Railways Rail Tech Policy & Innovation Portal",
+      "org": "Ministry of Railways (Indian Railways)",
+      "type": "Grant",
+      "amount": "Up to 50% of development cost, plus possible long-term orders",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Railways",
+        "Mobility",
+        "AI",
+        "Hardware",
+        "Safety",
+        "IoT"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Rail Tech Policy launched in February 2026, Indian Railways posts operational problems on an online portal and co-funds up to half the development cost of solutions it finds feasible. Solutions that work in trials can lead to large, long-term orders across the network. Example problems include AI fire detection in coaches, detecting elephants on the track, and monitoring rail stress.",
+      "eligibility": [
+        "Startups, MSMEs, innovators, industry and research institutions",
+        "The solution must address a railway problem statement or proposed use case and pass a feasibility review",
+        "Proposals go in as one detailed online submission; there is no multi-stage vendor selection",
+        "Funding depends on project approval and comes from the railway budget heads linked to each problem"
+      ],
+      "benefits": [
+        "Railways co-funds up to 50% of development cost for approved projects",
+        "Reported caps are about double the earlier ₹1.5 crore prototype grant, and more than triple for scale-up, but no official rupee figures are published",
+        "Possible long-term procurement orders once a solution is proven",
+        "Trials on the railway network"
+      ],
+      "link": "https://innovation.indianrailways.gov.in/",
+      "note": "The Railway Minister said there is no time limit for applying on the portal. Browse the open problem statements on the portal and submit one detailed proposal with your technical approach, cost and plan. Rupee caps and IP terms under the 2026 policy were not in any public source we found, so check them on the portal before you apply. Expect a feasibility screening before any money is committed.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "stand-up-india-2031",
+      "title": "Stand-Up India — Bank Loans of ₹10 Lakh to ₹1 Crore for Women, SC & ST Founders (Extended to 2031)",
+      "org": "Department of Financial Services, Ministry of Finance (through scheduled commercial banks; SIDBI runs the Stand-Up Mitra portal)",
+      "type": "Debt",
+      "amount": "₹10 lakh – ₹1 crore loan",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading",
+        "Agri-allied",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Bank loans of ₹10 lakh to ₹1 crore that cover up to 85% of project cost for new businesses started by women, SC or ST entrepreneurs. In November 2026 the Union Cabinet extended the scheme to 31 March 2031 and added a ₹4,111 crore credit guarantee corpus.",
+      "eligibility": [
+        "The borrower is a woman, SC or ST entrepreneur aged 18 or over",
+        "The project must be greenfield (a first-time venture) in manufacturing, services, trading or agri-allied activity",
+        "In a company or firm that is not a sole proprietorship, the SC/ST or woman entrepreneur must hold at least 51% and have control",
+        "The borrower puts in at least 10% of project cost and must not be a defaulter with any bank"
+      ],
+      "benefits": [
+        "Composite loan (term loan plus working capital) of ₹10 lakh to ₹1 crore",
+        "Repayment over up to 7 years, including an 18-month moratorium",
+        "Credit guarantee covers 85% of the loan, with a standard 0.50% fee",
+        "Margin money of up to 15% can come from eligible central or state schemes",
+        "Help through the Stand-Up Mitra portal, from training up to the loan application"
+      ],
+      "link": "https://www.standupmitra.in/",
+      "note": "Register on the Stand-Up Mitra portal for help, then apply for the loan online at jansamarth.in or at any scheduled commercial bank branch. Have a project report, KYC, proof of caste or ownership, and quotations ready. The final terms are up to the bank. The Cabinet extended the scheme on 11 Nov 2026, so the operational guidelines for the extension may still be in progress.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "cgtmse-collateral-free-msme-loans",
+      "title": "CGTMSE — Collateral-Free Loan Guarantees up to ₹10 Crore for Micro & Small Enterprises",
+      "org": "Credit Guarantee Fund Trust for Micro and Small Enterprises (Ministry of MSME & SIDBI)",
+      "type": "Debt",
+      "amount": "Guarantee on loans up to ₹10 crore",
+      "amountMax": 100000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "CGTMSE guarantees bank loans to micro and small enterprises so lenders can lend without collateral or a third-party guarantee. It covers term loans and working capital up to ₹10 crore. This route suits Udyam-registered startups that need debt without pledging assets.",
+      "eligibility": [
+        "New or existing micro or small enterprises as the Ministry of MSME defines them, including trading units",
+        "Udyam Registration is required",
+        "The loan must come from a CGTMSE member lender (banks, NBFCs, SFBs) and cannot be backed by collateral or a third-party guarantee (hybrid security is allowed for part of the loan)",
+        "The facility cannot already be covered by another guarantee or insurance scheme"
+      ],
+      "benefits": [
+        "Collateral-free loans up to ₹10 crore",
+        "Hybrid model: the unsecured part of a partly secured loan can also be guaranteed",
+        "Annual guarantee fee from 0.37% (loans up to ₹10 lakh) to 1.20% (loans of ₹8–10 crore), paid by the lender and usually passed on to the borrower",
+        "Lower fees for some borrower categories and for ZED-certified units"
+      ],
+      "link": "https://www.cgtmse.in/",
+      "note": "You do not apply to CGTMSE yourself. Ask your bank or NBFC for a loan under the CGTMSE guarantee; the lender checks the loan and registers it for cover. Have your Udyam certificate, business plan or financials and KYC ready. The guarantee fee is charged every year, and the lender still decides whether to lend.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "mcgs-msme-equipment-loan-guarantee",
+      "title": "Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME) — Equipment Loans up to ₹100 Crore",
+      "org": "Ministry of Finance / NCGTC (National Credit Guarantee Trustee Company), through banks and financial institutions",
+      "type": "Debt",
+      "amount": "60% guarantee on loans up to ₹100 crore (75% for exporters)",
+      "amountMax": 1000000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Exports",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "NCGTC guarantees 60% of term loans of up to ₹100 crore that MSMEs take to buy plant, machinery and equipment, or 75% for exporters. A March 2026 revision opened the scheme to service-sector MSMEs and cut the required equipment share of project cost to 60%.",
+      "eligibility": [
+        "An MSME with a valid Udyam Registration (manufacturing, service or exporter)",
+        "The borrower must not be an NPA with any lender",
+        "Equipment and machinery must make up at least 60% of project cost (after the March 2026 revision; some bank pages still say 75%)",
+        "Applies to loans sanctioned within 4 years of 27 Jan 2025, or until guarantees reach ₹7 lakh crore"
+      ],
+      "benefits": [
+        "Guarantee of 60% of the loan amount in default (75% for MSME exporters)",
+        "Term loans of up to ₹100 crore are covered, and the project itself can be larger",
+        "No guarantee fee in year 1, then 1.5% a year for three years and 1% after that (0.5% for exporters)",
+        "The 5% upfront contribution is refundable at 1% a year from year 4 if the loan performs (2% for exporters, capped at ₹40 lakh)"
+      ],
+      "link": "https://indianbank.bank.in/en/mutual-credit-guarantee-scheme-for-msmes-mcgs-msme",
+      "note": "Apply through any participating bank or financial institution for an equipment or machinery term loan under MCGS-MSME. The lender seeks the NCGTC cover. You pay the 5% upfront contribution when you apply. This fits asset-heavy hardware or manufacturing startups with revenue, not early-stage teams. The link is a participating bank's scheme page, since NCGTC does not take applications directly.",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "pm-mudra-yojana-tarun-plus",
+      "title": "PM Mudra Yojana — Collateral-Free Micro Loans up to ₹20 Lakh (Shishu, Kishore, Tarun, Tarun Plus)",
+      "org": "MUDRA / Department of Financial Services, Ministry of Finance (through banks, RRBs, SFBs, NBFCs and MFIs)",
+      "type": "Debt",
+      "amount": "Up to ₹20 lakh, collateral-free",
+      "amountMax": 2000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading",
+        "Agri-allied",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Collateral-free loans for small non-corporate businesses in four tiers: Shishu up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh, and Tarun Plus from ₹10 to ₹20 lakh for borrowers who have repaid a Tarun loan. The Credit Guarantee Fund for Micro Units backs the loans and was extended for five more years in 2026.",
+      "eligibility": [
+        "Non-corporate, non-farm micro or small businesses such as proprietorships and partnerships (companies do not qualify)",
+        "The loan must fund an income-generating activity in manufacturing, trading, services or agri-allied work",
+        "Tarun Plus (₹10–20 lakh) is only for borrowers who took and fully repaid an earlier Tarun loan",
+        "The borrower must not be a defaulter with any bank or financial institution"
+      ],
+      "benefits": [
+        "No collateral; the loans are guaranteed by the Credit Guarantee Fund for Micro Units",
+        "Can be a term loan, working capital or an overdraft",
+        "Available from banks, RRBs, small finance banks, NBFCs and MFIs nationwide",
+        "Help with the application through the Udyamimitra portal"
+      ],
+      "link": "https://www.mudra.org.in/",
+      "note": "Apply online through the Udyamimitra portal, through the PSB Loans in 59 Minutes site, or at any bank branch. Have KYC, a business plan or quotations, and proof of address and business identity ready. Interest rates depend on the lender. This is for sole-proprietor or partnership-stage founders, not incorporated startups raising equity.",
+      "added": "2026-11-29"
     }
   ],
   "archive": [
