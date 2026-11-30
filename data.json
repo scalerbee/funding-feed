@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -63,39 +63,6 @@
       ],
       "link": "https://www2.fundsforngos.org/innovation/grassroot-innovation-programme-2026-grant-opportunity-for-innovators-in/",
       "note": "Deadline 23 Nov 2026, 5 PM. Link is a listing page — confirm on the KITS portal.",
-      "added": "2026-10-30"
-    },
-    {
-      "id": "yeco-2026-27",
-      "title": "Ye! Youth Ecopreneurs Programme (YECO) 2026/27",
-      "org": "ITC & UNCCD-G20 Global Land Initiative",
-      "type": "Challenge",
-      "amount": "USD 100,000 prize pool + conference trip",
-      "amountMax": 0,
-      "deadline": "2026-11-22",
-      "region": "Global",
-      "stages": [
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Climate",
-        "Agritech",
-        "Land restoration"
-      ],
-      "equity": "No equity",
-      "summary": "Global programme for young green entrepreneurs building land-restoration and environmental businesses.",
-      "eligibility": [
-        "Founder / co-founder / CEO under 35 at the deadline",
-        "Green business with a scalable solution"
-      ],
-      "benefits": [
-        "Share of USD 100K prizes",
-        "All-expenses-paid trip to an international conference",
-        "Acceleration support"
-      ],
-      "link": "https://www.opportunitiesforafricans.com/the-ye-youth-ecopreneurs-programme-yeco-2026-2027/",
-      "note": "Deadline 22 Nov 2026. Link is a listing page — confirm on ITC's Ye! site.",
       "added": "2026-10-30"
     },
     {
@@ -1938,47 +1905,6 @@
       "link": "https://entrepreneurshipworldcup.com/",
       "note": "Registration has been extended to 31 May 2027; there is no entry fee. After registration come venture refinement, global selection and a virtual bootcamp before the top 100 are named. Finalists must attend in person in Riyadh (Nov 2027), must submit supporting documents within five business days when asked, and pay their own local taxes and bank charges on prize money. Organisers may move you to a different track if your traction does not match the one you picked.",
       "added": "2026-11-13"
-    },
-    {
-      "id": "tih-iitb-aarohan-7",
-      "title": "Aarohan 7.0 — TIH IIT Bombay Seed Support Programme",
-      "org": "TIH Foundation for IoT & IoE, IIT Bombay (under DST's NM-ICPS mission)",
-      "type": "Equity",
-      "amount": "Up to ₹1 crore seed investment",
-      "amountMax": 10000000,
-      "deadline": "2026-11-22",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "IoT",
-        "Robotics & Autonomous Systems",
-        "Manufacturing & Logistics",
-        "Agritech",
-        "Healthtech",
-        "Dairy & Livestock"
-      ],
-      "equity": "Takes equity",
-      "summary": "IIT Bombay's IoT Technology Innovation Hub is investing up to ₹1 crore in startups whose IoT or AI-powered autonomous products are already proven in the field (TRL 6+). This edition targets four areas: autonomous systems for factories, warehouses and logistics; field and inspection systems for farms and infrastructure; assistive and autonomous systems for hospitals; and tech for dairy, livestock and animal husbandry.",
-      "eligibility": [
-        "DPIIT-recognised startup, or able to give an undertaking that it qualifies for DPIIT recognition",
-        "Indian promoters must hold at least 51% of shares on the date of application",
-        "Technology must be core to the product or business model and sit within the IoT domain",
-        "Product at Technology Readiness Level 6 or higher, i.e. demonstrated in a real environment and moving to deployment or sales — idea-stage teams are not eligible",
-        "Must not have taken investment from any other NM-ICPS Technology Innovation Hub (earlier grants from a TIH are fine)"
-      ],
-      "benefits": [
-        "Up to ₹1 crore invested as equity or CCPS, released in tranches against milestones you propose",
-        "Business and technical mentoring from TIH IIT Bombay",
-        "Access to the hub's labs, facilities and technical resources as per hub policy",
-        "Visibility through TIH events and connections across the national NM-ICPS hub network"
-      ],
-      "link": "https://tihiitb.org/programs/innovation-entrepreneurship-development/aarohan-7/",
-      "note": "Apply online by 22 November 2026 (no closing time is published, so don't leave it to the last evening). Keep ready: certificate of incorporation, MoA/AoA, company PAN, DPIIT certificate or eligibility undertaking, up to three years of financial statements, a fully diluted cap table on letterhead, and the budget/milestone sheet and pitch deck in TIH's own templates (downloadable from the programme page). This is an investment, not a grant — expect equity or CCPS terms and an investment committee review after a possible pitch round. Queries: entredevelopment@tihiitb.org.",
-      "added": "2026-11-14"
     },
     {
       "id": "inc42-devx-reframe-proptech-2027",
@@ -7309,6 +7235,217 @@
       "link": "https://www.mudra.org.in/",
       "note": "Apply online through the Udyamimitra portal, through the PSB Loans in 59 Minutes site, or at any bank branch. Have KYC, a business plan or quotations, and proof of address and business identity ready. Interest rates depend on the lender. This is for sole-proprietor or partnership-stage founders, not incorporated startups raising equity.",
       "added": "2026-11-29"
+    },
+    {
+      "id": "seeding-the-future-global-food-system-challenge-2027",
+      "title": "Seeding The Future Global Food System Challenge 2027",
+      "org": "Welthungerhilfe with the Seeding The Future Foundation",
+      "type": "Challenge",
+      "amount": "US$25K Seed Grants, US$100K Growth Grants, US$250K Grand Prizes (up to US$1M a year)",
+      "amountMax": 22000000,
+      "deadline": "2027-02-15",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agritech",
+        "Food",
+        "Nutrition",
+        "Climate",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "An annual grant-and-prize competition for innovations that make food systems more nutritious, regenerative and fair. Early-stage companies, social enterprises, NGOs and research groups from almost any country, India included, choose one of three award tiers.",
+      "eligibility": [
+        "Must apply as an organisation: an early-stage for-profit company, a social enterprise, an NGO or non-profit, a university or a research institution (individuals cannot apply)",
+        "Open to applicants from any country except those under comprehensive US or German sanctions (such as Iran, Russia and Myanmar). India is not on the excluded list",
+        "For-profits that have raised beyond Series A or hold significant financial assets are not funded",
+        "Seed Grant entries need at least a prototype or proof of concept; Growth Grant and Grand Prize entries need proven feasibility and a credible path to scale",
+        "The innovation must benefit at least one of the challenge's focus domains (two or more for the larger tiers) without harming the others"
+      ],
+      "benefits": [
+        "Up to 8 Seed Grants of US$25,000 each",
+        "Up to 3 Growth Grants of US$100,000 each",
+        "Up to 2 Grand Prizes of US$250,000 each",
+        "Grants are non-dilutive, and up to US$2,500 of an award can go towards conference travel"
+      ],
+      "link": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application",
+      "note": "Applications open 1 January 2027 and close 15 February 2027; late or incomplete entries are rejected. You can apply to only one award tier. You will need a project plan with scope, timeline and budget, proof of registration (a company's incorporation papers and certificate of good standing), financial standing documents and a bank account in the organisation's name. Indirect costs are capped at 6% of the award. Seed Grant winners are expected in June 2027 and larger awards in July 2027.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "developerweek-2027-hackathon",
+      "title": "DeveloperWeek 2027 Hackathon (Online + Santa Clara)",
+      "org": "DeveloperWeek (DevNetwork)",
+      "type": "Challenge",
+      "amount": "US$12,500+ in prizes",
+      "amountMax": 1100000,
+      "deadline": "2027-02-11",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "AI",
+        "Developer Tools",
+        "APIs",
+        "Cloud",
+        "Software"
+      ],
+      "equity": "No equity",
+      "summary": "A hybrid hackathon tied to DeveloperWeek 2027, where developers from any country build projects for sponsor challenges and prizes. Most of it runs online, with in-person finals in Santa Clara, California.",
+      "eligibility": [
+        "Open to everyone, including international developers; Indian participants can take part online",
+        "You must pre-register on Devpost",
+        "You need to build and submit a project during the hackathon window",
+        "Teams or individuals can enter sponsor-specific challenges"
+      ],
+      "benefits": [
+        "About US$12,500 in listed prize value across challenges",
+        "A separate US$4,000 sponsor challenge listed on top",
+        "Exposure to DeveloperWeek attendees and sponsor companies"
+      ],
+      "link": "https://www.developerweek.com/NYC/hackathon/",
+      "note": "The hackathon runs online from 25 January to 11 February 2027, and final submissions are due 11 February 2027 at 10:00 AM PT (11:30 PM IST). In-person activities on 10–11 February are at the Santa Clara Convention Center, and attending them is optional, at your own cost. The prize pool is small, so this suits developer-founders building prototypes more than funded startups.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "goa-startup-lease-rental-operating-cost-reimbursement",
+      "title": "Goa Startup Lease Rental & Operating Cost Reimbursement",
+      "org": "Startup & IT Promotion Cell (SITPC), Dept. of IT, Electronics & Communications, Government of Goa",
+      "type": "Grant",
+      "amount": "Up to ₹1 lakh/quarter (cloud, internet, software) or ₹3 lakh/yr lease subsidy",
+      "amountMax": 600000,
+      "deadline": null,
+      "region": "Goa",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Goa pays back part of the running costs of certified startups working out of their own or rented offices, either covering cloud, internet and software bills or, for Goan-owned startups, subsidising rent per square foot.",
+      "eligibility": [
+        "Startup must hold a valid SITPC (Startup Goa) certificate",
+        "Must not be sitting in a government-built co-working space, incubator or accelerator",
+        "Rent subsidy only for 'local' startups: at least 50% equity held by Goans since inception",
+        "Directors' bank accounts must be Aadhaar-linked; expenses should be paid digitally"
+      ],
+      "benefits": [
+        "Option A: up to ₹1 lakh per quarter for cloud, internet and software licence costs, for 1 year (20 slots each for owned and rented premises)",
+        "Option B (local startups in rented space): up to ₹20 per sq ft per month, paid quarterly for up to 2 years, capped at ₹3 lakh a year (25 slots a year)",
+        "Non-dilutive reimbursement"
+      ],
+      "link": "https://msme.goa.gov.in/home/Scheme-Details/Reimbursement-of-Expenses-for-Startups-Operating-from-Leased-or-Privately-Owned-Premises-Scheme",
+      "note": "Rolling under the Goa Start-up Policy 2025; no closing date published. You can take only one of the two options at a time, and approval is at SITPC's discretion (not an entitlement). Apply via the Schemes tab of the Goa UDP portal, which redirects to Goa Online. Keep a registered lease deed, vendor invoices, digital payment proof, software licence details, Goan domicile certificate and director Aadhaar ready. Annual slot limits apply.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "goa-startup-salary-reimbursement",
+      "title": "Goa Startup Salary Reimbursement (Freshers & Local Hires)",
+      "org": "Startup & IT Promotion Cell (SITPC), Government of Goa",
+      "type": "Grant",
+      "amount": "50% of fresher pay (to ₹15,000/month each) or 25% of local staff pay (to ₹25 lakh/yr)",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Goa",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Certified Goa startups can claw back part of their payroll for three years when they hire recent graduates or Goan residents on year-long contracts.",
+      "eligibility": [
+        "SITPC-certified startup operating in Goa",
+        "Hires must be employed for at least 12 months; fresher clause covers graduates/postgraduates who finished in the last 2 years",
+        "Local-workforce clause covers employees born in Goa, domiciled 10+ years, or married to a Goan (marriage registered in Goa)",
+        "Employee and director bank accounts must be Aadhaar-linked"
+      ],
+      "benefits": [
+        "Fresher clause: half of each fresher's salary, up to ₹15,000 a month per person, for up to 25 people, for 3 years",
+        "Local clause: up to a quarter of local employees' salaries, capped at ₹25 lakh a year, for up to 25 people, for 3 years",
+        "Up to 100 startups per year under each clause"
+      ],
+      "link": "https://www.startup.goa.gov.in/StartupIncentives",
+      "note": "Rolling; no closing date on the official page. Benefits are discretionary and capped by annual quotas. Documents: Goa office address proof, cancelled cheque, salary debit statements, salary slips, employment contracts, degree certificates, employee/director Aadhaar, Goan birth/domicile proof and an HR letter.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "goa-startup-rd-expense-reimbursement",
+      "title": "Goa Startup R&D Expense Reimbursement",
+      "org": "Startup & IT Promotion Cell (SITPC), Government of Goa",
+      "type": "Grant",
+      "amount": "50% of R&D spend, up to ₹5 lakh/yr for 2 years",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Goa",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Goan-owned startups with a working prototype can recover half their research spending, including pay for PhD and Master's-qualified researchers, for two years.",
+      "eligibility": [
+        "Local (Goan-owned, 50%+ equity) SITPC-certified startups only",
+        "Must already have a working prototype; startups with patents filed or granted get preference",
+        "Research staff must hold a PhD or Master's (or equivalent) and be on contracts of 12 months or more"
+      ],
+      "benefits": [
+        "Reimbursement of 50% of R&D expenses for 2 years",
+        "Cap of ₹5 lakh a year, of which salaries can make up at most ₹2 lakh",
+        "Up to 100 startups supported a year"
+      ],
+      "link": "https://www.startup.goa.gov.in/StartupIncentives",
+      "note": "Rolling; no deadline published. Submit the research proposal and a copy of the research work, staff contracts, salary slips and debit statements, HR letter, director Aadhaar and proof of R&D payments. Approval is discretionary.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "goa-startup-coworking-incubator-seat-subsidy",
+      "title": "Goa Co-working / Incubator / Accelerator Seat Subsidy",
+      "org": "Startup & IT Promotion Cell (SITPC), Government of Goa",
+      "type": "Grant",
+      "amount": "50% of seat cost, up to ₹3,000–₹6,000 per seat/month, 8 seats",
+      "amountMax": 576000,
+      "deadline": null,
+      "region": "Goa",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Goa halves the per-seat fee that certified startups pay to a co-working space, incubator or accelerator, for up to eight team members.",
+      "eligibility": [
+        "SITPC-certified startup",
+        "Seat must be in a co-working space, incubator or accelerator (agreement required)",
+        "Payments made digitally; Aadhaar-linked bank accounts"
+      ],
+      "benefits": [
+        "Co-working: 50% of seat cost up to ₹3,000/seat/month for up to 2 years",
+        "Incubator: up to ₹5,000/seat/month for 1 year; accelerator: up to ₹6,000/seat/month for 3 months",
+        "Up to 8 seats; SITPC may cover 100% for exceptional startups"
+      ],
+      "link": "https://www.startup.goa.gov.in/StartupIncentives",
+      "note": "Rolling. Annual quota: 100 co-working, 50 incubator and 50 accelerator seats. Documents: Goa address proof, space agreement, cancelled cheque from a Goa bank account. Discretionary, not an entitlement.",
+      "added": "2026-11-30"
     }
   ],
   "archive": [
@@ -7854,6 +7991,80 @@
       "link": "https://gsc.cars24.com/",
       "note": "Applications close 20 Nov 2026 at 11:59 PM IST (already extended once). The form takes about 30 minutes and needs a pitch deck PDF (max 50 MB) plus a 2–5 minute founder video link (YouTube, Drive or Loom). Two reviewers score track fit, product evidence, team and traction equally. Per-winner prize split and any equity terms are not published.",
       "added": "2026-11-19"
+    },
+    {
+      "id": "yeco-2026-27",
+      "title": "Ye! Youth Ecopreneurs Programme (YECO) 2026/27",
+      "org": "ITC & UNCCD-G20 Global Land Initiative",
+      "type": "Challenge",
+      "amount": "USD 100,000 prize pool + conference trip",
+      "amountMax": 0,
+      "deadline": "2026-11-22",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Climate",
+        "Agritech",
+        "Land restoration"
+      ],
+      "equity": "No equity",
+      "summary": "Global programme for young green entrepreneurs building land-restoration and environmental businesses.",
+      "eligibility": [
+        "Founder / co-founder / CEO under 35 at the deadline",
+        "Green business with a scalable solution"
+      ],
+      "benefits": [
+        "Share of USD 100K prizes",
+        "All-expenses-paid trip to an international conference",
+        "Acceleration support"
+      ],
+      "link": "https://www.opportunitiesforafricans.com/the-ye-youth-ecopreneurs-programme-yeco-2026-2027/",
+      "note": "Deadline 22 Nov 2026. Link is a listing page — confirm on ITC's Ye! site.",
+      "added": "2026-10-30"
+    },
+    {
+      "id": "tih-iitb-aarohan-7",
+      "title": "Aarohan 7.0 — TIH IIT Bombay Seed Support Programme",
+      "org": "TIH Foundation for IoT & IoE, IIT Bombay (under DST's NM-ICPS mission)",
+      "type": "Equity",
+      "amount": "Up to ₹1 crore seed investment",
+      "amountMax": 10000000,
+      "deadline": "2026-11-22",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "IoT",
+        "Robotics & Autonomous Systems",
+        "Manufacturing & Logistics",
+        "Agritech",
+        "Healthtech",
+        "Dairy & Livestock"
+      ],
+      "equity": "Takes equity",
+      "summary": "IIT Bombay's IoT Technology Innovation Hub is investing up to ₹1 crore in startups whose IoT or AI-powered autonomous products are already proven in the field (TRL 6+). This edition targets four areas: autonomous systems for factories, warehouses and logistics; field and inspection systems for farms and infrastructure; assistive and autonomous systems for hospitals; and tech for dairy, livestock and animal husbandry.",
+      "eligibility": [
+        "DPIIT-recognised startup, or able to give an undertaking that it qualifies for DPIIT recognition",
+        "Indian promoters must hold at least 51% of shares on the date of application",
+        "Technology must be core to the product or business model and sit within the IoT domain",
+        "Product at Technology Readiness Level 6 or higher, i.e. demonstrated in a real environment and moving to deployment or sales — idea-stage teams are not eligible",
+        "Must not have taken investment from any other NM-ICPS Technology Innovation Hub (earlier grants from a TIH are fine)"
+      ],
+      "benefits": [
+        "Up to ₹1 crore invested as equity or CCPS, released in tranches against milestones you propose",
+        "Business and technical mentoring from TIH IIT Bombay",
+        "Access to the hub's labs, facilities and technical resources as per hub policy",
+        "Visibility through TIH events and connections across the national NM-ICPS hub network"
+      ],
+      "link": "https://tihiitb.org/programs/innovation-entrepreneurship-development/aarohan-7/",
+      "note": "Apply online by 22 November 2026 (no closing time is published, so don't leave it to the last evening). Keep ready: certificate of incorporation, MoA/AoA, company PAN, DPIIT certificate or eligibility undertaking, up to three years of financial statements, a fully diluted cap table on letterhead, and the budget/milestone sheet and pitch deck in TIH's own templates (downloadable from the programme page). This is an investment, not a grant — expect equity or CCPS terms and an investment committee review after a possible pitch round. Queries: entredevelopment@tihiitb.org.",
+      "added": "2026-11-14"
     }
   ]
 }
