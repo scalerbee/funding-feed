@@ -181,5 +181,34 @@
       "Quadria Capital",
       "Novo Holdings"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "Global AI & deep-tech investors",
+    "investors": [
+      "Rocketship.vc",
+      "Celesta Capital",
+      "Dallas Venture Capital",
+      "Intel Capital",
+      "TDK Ventures",
+      "Radical Ventures",
+      "Applied Ventures",
+      "KRAFTON"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "Development finance institutions (DFIs)",
+    "investors": [
+      "ADB Ventures",
+      "US DFC",
+      "Proparco (AFD Group)",
+      "IFC (World Bank Group)",
+      "DEG (KfW Group)",
+      "FMO",
+      "European Investment Bank",
+      "IFU (Denmark)",
+      "Finnfund"
+    ]
   }
 ]

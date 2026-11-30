@@ -1,366 +1,353 @@
 [
   {
-    "post_after": "2026-11-29T05:00:00Z",
-    "id": "2026-11-29-investors-women-founders",
+    "post_after": "2026-11-30T05:00:00Z",
+    "id": "2026-11-30-investors-global-ai-deeptech",
     "preview": false,
-    "text": "For every ₹100 raised by founders in India's top startup networks, only ₹4 goes to women, says Kalaari Capital's CXXO report \"The Rs 4 Problem\" (2026).\n\nThe good news: a growing set of funds and programmes now exists only for women founders. In this carousel: 8 of them, from equity-free grants at NSRCEL and WE Hub, to angel cheques from Rebalance, to Kalaari CXXO, She Capital, Colossa's WomenFirst Fund, the Cartier Women's Initiative and Goldman Sachs 10,000 Women. You get stage, cheque size where public, sectors and Indian companies they have backed.\n\nQuick tip: match the programme to your stage. Grants and incubators suit idea and MVP stage; CXXO and Rebalance want an MVP with early traction; Colossa looks at pre-Series A and Series A. Check the eligibility rule too, as some need a woman CEO and others just one active woman co-founder.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #WomenFounders",
-    "document_title": "8 women-first funds & programmes for Indian founders",
+    "text": "Pixxel's first big cheque came from Toronto, not Bengaluru. Canada's Radical Ventures led its Series A in 2022, and was still on board when Pixxel raised a $100M Series C in September 2026, reported as India's biggest spacetech round.\n\nIndian chip, space and AI startups are now pulling in serious global money. In this carousel: 8 investors from the US, Canada and Korea backing Indian deep tech, from Rocketship.vc and Celesta Capital at seed, to Dallas Venture Capital, Intel Capital, TDK Ventures, Radical Ventures, Applied Ventures and KRAFTON. For each: stage, cheque size where public, sectors and Indian companies they have backed.\n\nQuick tip: corporate VCs like Intel, TDK and Applied invest where your tech strengthens their own products. Before the pitch, map exactly how you fit their roadmap, and bring proof of IP, not just a demo.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #DeepTech",
+    "document_title": "8 global AI & deep-tech investors that back Indian founders",
     "carousel": {
-      "kicker": "Investor list · Women founders",
-      "title": "8 women-first funds & programmes for Indian founders",
-      "subtitle": "Grants, accelerators and VCs built for women founders: stage, cheque, sectors and who they backed",
+      "kicker": "Investor list · Global AI & deep tech",
+      "title": "8 global AI & deep-tech investors that back Indian founders",
+      "subtitle": "US, Canadian and Korean funds backing Indian chips, space and AI: stage, cheque, sectors, India deals",
       "investors": [
         {
-          "name": "NSRCEL Women Startup Program",
-          "hq": "Bengaluru (IIM Bangalore)",
-          "type": "Incubator + grant",
-          "stage": "Idea / MVP to early revenue",
-          "cheque": "₹10 lakh grant (selected ventures)",
-          "sectors": [
-            "Sector-agnostic",
-            "Healthcare",
-            "Edtech",
-            "Green tech"
-          ],
-          "india_portfolio": [
-            "Raatai Handloom",
-            "Gen-E",
-            "Edubuk"
-          ],
-          "reach": "nsrcel.org/women-startup-program",
-          "note": "No equity taken. Backed by Kotak's CSR; attendance in the cohort is mandatory."
-        },
-        {
-          "name": "WE Hub",
-          "hq": "Hyderabad",
-          "type": "State incubator for women",
-          "stage": "Ideation to early scale",
-          "cheque": "Seed tranches ₹10-50 lakh (2022 round)",
-          "sectors": [
-            "SaaS",
-            "Healthtech",
-            "Consumer tech",
-            "Deeptech"
-          ],
-          "india_portfolio": [
-            "Sortizy"
-          ],
-          "reach": "wehub.telangana.gov.in",
-          "note": "Telangana govt incubator. Ask what seed money is open now before applying."
-        },
-        {
-          "name": "Rebalance",
-          "hq": "Gurugram",
-          "type": "Accelerator + angel network",
-          "stage": "Pre-seed / early, MVP stage",
-          "cheque": "Angel cheques up to $200K",
-          "sectors": [
-            "Deeptech",
-            "AI",
-            "Climate",
-            "Healthcare"
-          ],
-          "india_portfolio": [
-            "BrainSight AI",
-            "Pinky Promise",
-            "BioCompute"
-          ],
-          "reach": "therebalance.com",
-          "note": "Needs at least one active woman founder. 15-week cohorts run twice a year."
-        },
-        {
-          "name": "Kalaari Capital - CXXO",
-          "hq": "Bengaluru",
-          "type": "VC (women-CEO pool)",
-          "stage": "Pre-seed and seed",
-          "cheque": "$500K-$1.5M",
-          "sectors": [
-            "Deeptech / AI",
-            "Fintech",
-            "Healthtech",
-            "Consumer"
-          ],
-          "india_portfolio": [
-            "SuperBryn",
-            "LXME",
-            "Herkey",
-            "Kindlife"
-          ],
-          "reach": "cxxo.kalaari.com/seek-funding",
-          "note": "A deck is enough to start. Term sheet in about 4-6 weeks, says the site."
-        },
-        {
-          "name": "She Capital",
-          "hq": "New Delhi",
-          "type": "Early-stage VC",
-          "stage": "Seed and early stage",
+          "name": "Rocketship.vc",
+          "hq": "Silicon Valley, USA",
+          "type": "Independent VC",
+          "stage": "Seed to Series B",
           "cheque": "Not disclosed",
           "sectors": [
+            "Spacetech",
+            "Semiconductors",
             "Consumer",
-            "Lifestyle",
-            "Health AI",
-            "Edtech"
+            "Fintech"
           ],
           "india_portfolio": [
-            "BrainSight AI",
-            "Ellementry",
-            "Clovia (exited)"
+            "Agnikul",
+            "Mindgrove Technologies"
           ],
-          "reach": "shecapital.vc",
-          "note": "Backs women-led and co-led startups. Early backer of Clovia, sold to Reliance."
+          "reach": "rocketship.vc",
+          "note": "Data-driven fund that hunts growth outliers. Lead with your growth metrics, not the story."
         },
         {
-          "name": "Cartier Women's Initiative",
-          "hq": "Geneva, Switzerland",
-          "type": "Global grant + fellowship",
-          "stage": "Early-stage impact businesses",
-          "cheque": "Grants of $30K-$100K",
+          "name": "Celesta Capital",
+          "hq": "San Mateo, USA + Bengaluru",
+          "type": "Deep-tech VC",
+          "stage": "Seed to Series C",
+          "cheque": "$3-7M avg, India fund (Inc42, est.)",
           "sectors": [
-            "Social impact",
-            "Climate",
-            "Health",
-            "Any sector"
+            "Semiconductors",
+            "Edge AI & robotics",
+            "Bio-convergence",
+            "Infra software"
           ],
           "india_portfolio": [
-            "Pinky Promise",
-            "DigitalPaani",
-            "Trestle Labs",
-            "Asan"
+            "Agnikul",
+            "OneCell Diagnostics"
           ],
-          "reach": "cartierwomensinitiative.com",
-          "note": "Has a South & Central Asia award. 2027 call closed; watch for the next window."
+          "reach": "celesta.vc/contact",
+          "note": "Raising a dedicated India deep-tech fund. Best fit for IP-heavy hardware and chip startups."
         },
         {
-          "name": "Colossa WomenFirst Fund",
-          "hq": "India",
-          "type": "SEBI-registered AIF",
-          "stage": "Pre-Series A to Series A",
+          "name": "Dallas Venture Capital",
+          "hq": "Dallas, USA + Hyderabad",
+          "type": "Cross-border B2B VC",
+          "stage": "Series A to Series B",
           "cheque": "Not disclosed",
           "sectors": [
-            "Healthtech",
-            "Fintech",
-            "Climate",
-            "Consumer"
+            "AI/ML",
+            "B2B SaaS",
+            "Data",
+            "Cloud"
           ],
           "india_portfolio": [
-            "FS Life",
-            "Exposome",
-            "Lissun"
+            "Simplismart",
+            "iTuring.ai",
+            "Mojro"
           ],
-          "reach": "colossaventures.com",
-          "note": "Backs women-founded, co-founded or women-benefiting startups. SIDBI is an LP."
+          "reach": "dallasvc.com",
+          "note": "Wants post-PMF B2B. US customers or a clear US go-to-market plan make your pitch much stronger."
         },
         {
-          "name": "Goldman Sachs 10,000 Women",
-          "hq": "New York (India via IIMs)",
-          "type": "Business education program",
-          "stage": "1+ yr old, ₹30 lakh+ turnover",
-          "cheque": "No cheque; tuition fully covered",
+          "name": "Intel Capital",
+          "hq": "Santa Clara, USA",
+          "type": "Corporate VC",
+          "stage": "Series A onwards",
+          "cheque": "Not disclosed",
           "sectors": [
-            "Any sector",
-            "Small businesses"
+            "AI infrastructure",
+            "Semiconductors",
+            "Cloud",
+            "Devices"
           ],
           "india_portfolio": [
-            "Tender Skin International",
-            "Ancient Living"
+            "TrueFoundry"
           ],
-          "reach": "goldmansachs.com/worldwide/india/10000-women",
-          "note": "Run with IIM Ahmedabad, IIM Bangalore and IIM Lucknow. Best for revenue-stage founders."
+          "reach": "intelcapital.com",
+          "note": "Led TrueFoundry's $19M Series A in 2025. Show how your AI-infra product fits Intel's ecosystem."
+        },
+        {
+          "name": "TDK Ventures",
+          "hq": "Silicon Valley, USA + Bengaluru",
+          "type": "Corporate VC",
+          "stage": "Series A onwards",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Energy storage",
+            "Mobility",
+            "Space",
+            "Semiconductors"
+          ],
+          "india_portfolio": [
+            "EtherealX",
+            "Exponent Energy",
+            "C2i Semiconductors"
+          ],
+          "reach": "tdk-ventures.com",
+          "note": "India is its 2nd-largest market by deal count. Hardware that could use TDK tech fits best."
+        },
+        {
+          "name": "Radical Ventures",
+          "hq": "Toronto, Canada",
+          "type": "AI-focused VC",
+          "stage": "Series A onwards",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "AI",
+            "Earth observation",
+            "Deep tech"
+          ],
+          "india_portfolio": [
+            "Pixxel"
+          ],
+          "reach": "radical.vc",
+          "note": "Led Pixxel's Series A and kept backing it for 4 years. Pitch AI-native deep tech, not services."
+        },
+        {
+          "name": "Applied Ventures",
+          "hq": "Santa Clara, USA",
+          "type": "Corporate VC (Applied Mat.)",
+          "stage": "Accelerator to growth",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Semiconductors",
+            "AI hardware",
+            "Materials",
+            "Photonics"
+          ],
+          "india_portfolio": [
+            "VVDN Technologies"
+          ],
+          "reach": "appliedmaterials.com/company/applied-ventures",
+          "note": "Its ASTRA programme in India screens deep-tech startups for possible Applied Ventures investment."
+        },
+        {
+          "name": "KRAFTON",
+          "hq": "Seoul, South Korea",
+          "type": "Strategic corporate investor",
+          "stage": "Growth / strategic",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "AI",
+            "Robotics",
+            "Deep tech",
+            "Interactive media"
+          ],
+          "india_portfolio": [
+            "Kuku FM",
+            "Pratilipi",
+            "Nautilus Mobile"
+          ],
+          "reach": "krafton.com",
+          "note": "Pledged $250M more for Indian AI, robotics and deep tech in Sep 2026. Expect an AI angle in every deal."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
     }
   },
   {
-    "post_after": "2026-11-29T10:00:00Z",
-    "id": "2026-11-29-investors-global-healthcare",
+    "post_after": "2026-11-30T10:00:00Z",
+    "id": "2026-11-30-investors-dfis",
     "preview": false,
-    "text": "Novo Holdings, the investment arm behind Ozempic maker Novo Nordisk, took a stake in Manipal Hospitals in 2024. It has since backed Surya Hospitals and set up a team in Mumbai.\n\nGlobal healthcare money is coming to India, and not only for hospitals. In this carousel: 9 global healthcare and life-sciences backers, from grant makers like Pfizer INDovation, Gates Foundation's Grand Challenges India, Wellcome and CEPI, to VCs like HealthQuad and Eight Roads, to large funds like OrbiMed, Quadria and Novo Holdings. You get stage, cheque size where public, sectors and Indian companies they have funded.\n\nQuick tip: if you are pre-revenue in medtech, diagnostics or biotech, start with grants. They are non-dilutive and give you validation data that VCs look for later. For a VC, show clinical evidence, a clear regulatory path and how you will get paid, whether by hospitals, insurers or patients.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #HealthTech",
-    "document_title": "9 global healthcare investors that back Indian founders",
+    "text": "In 1978, the World Bank's IFC took a small equity stake in a new Indian housing finance company. That company was HDFC, which went on to merge with HDFC Bank in 2023.\n\nDevelopment finance institutions still shape Indian venture today, mostly by backing the VC funds you pitch. In this carousel: 9 DFIs, from ADB Ventures (which backs early climate startups directly) to US DFC, Proparco, IFC, DEG, FMO, the European Investment Bank, Denmark's IFU and Finnfund, with the India funds and startups each has backed.\n\nQuick tip: most DFIs won't write a pre-seed cheque. The smart move is to pitch the India funds they back, like Blume, Omnivore, Vertex, Lok Capital or Avaana. DFI money comes with impact goals, so track jobs, emissions or inclusion data from day one. It helps with these funds and with the DFI itself later.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #ImpactInvesting",
+    "document_title": "9 DFIs that back Indian founders and India VC funds",
     "carousel": {
-      "kicker": "Investor list · Global healthcare",
-      "title": "9 global healthcare investors that back Indian founders",
-      "subtitle": "Grant makers, VCs and big funds in health and life sciences: stage, cheque and Indian bets",
+      "kicker": "Investor list · Development finance (DFIs)",
+      "title": "9 DFIs that back Indian founders and India VC funds",
+      "subtitle": "IFC, ADB, DFC, DEG, FMO and more: how they invest, and the India funds you can pitch instead",
       "investors": [
         {
-          "name": "Pfizer INDovation",
-          "hq": "Pfizer India",
-          "type": "Corporate grant + incubation",
-          "stage": "Validation to deployment-ready",
-          "cheque": "₹60 lakh per startup (2025 edition)",
+          "name": "ADB Ventures",
+          "hq": "Manila, Philippines",
+          "type": "Multilateral (ADB)",
+          "stage": "Early-stage direct + VC funds",
+          "cheque": "Not disclosed (India deals up to $4M)",
           "sectors": [
-            "Medtech",
-            "Diagnostics",
-            "Digital health",
-            "Primary care"
+            "Climate tech",
+            "E-mobility",
+            "Climate fintech",
+            "Agritech"
           ],
           "india_portfolio": [
-            "Neodocs",
-            "Blackfrog Technologies",
-            "Sunfox",
-            "AI Health Highway"
+            "Electrifi Mobility",
+            "Revfin",
+            "Blume Ventures Fund V"
           ],
-          "reach": "Calls via fitt-iitd.in and socialalpha.org",
-          "note": "Run with FITT IIT Delhi and Social Alpha. Deployment track pilots in public health centres."
+          "reach": "adb.org (ADB Ventures)",
+          "note": "One of the few DFIs that backs early climate startups directly. Else pitch ADB-backed Blume."
         },
         {
-          "name": "Gates Foundation / GCI",
-          "hq": "Seattle (GCI via BIRAC)",
-          "type": "Grants",
-          "stage": "Research to early product",
-          "cheque": "Up to ₹50 lakh or ₹2 Cr (GCI calls)",
+          "name": "US DFC",
+          "hq": "Washington DC, USA",
+          "type": "Bilateral DFI (US govt)",
+          "stage": "Via VC funds; growth direct",
+          "cheque": "Not disclosed (India fund tickets $10M)",
           "sectors": [
-            "Diagnostics",
-            "AI for health",
-            "Women's health",
-            "TB & vaccines"
+            "Climate",
+            "Health",
+            "Financial inclusion",
+            "Tech"
           ],
           "india_portfolio": [
-            "Huwel Lifesciences",
-            "PopVax",
-            "Daia Tech"
+            "Iron Pillar India Fund II",
+            "Avaana Capital fund"
           ],
-          "reach": "birac.nic.in (Current Calls)",
-          "note": "Grand Challenges India needs 51%+ shares held by Indian citizens."
+          "reach": "dfc.gov",
+          "note": "Early climate founder? Pitch Avaana. Growth-stage tech? Iron Pillar. Both are DFC-backed."
         },
         {
-          "name": "Wellcome / Wellcome Leap",
-          "hq": "London / US",
-          "type": "Charitable grants",
-          "stage": "Early R&D to scale-up studies",
-          "cheque": "Not disclosed",
+          "name": "Proparco (AFD Group)",
+          "hq": "Paris, France",
+          "type": "Bilateral DFI (France)",
+          "stage": "Via VC/PE funds; co-invests",
+          "cheque": "Not disclosed (India funds $5-15M)",
           "sectors": [
-            "Mental health",
-            "AMR",
-            "Infectious disease"
+            "Agritech",
+            "Climate",
+            "Gender inclusion",
+            "Rural"
           ],
           "india_portfolio": [
-            "Wysa",
-            "Tranalab"
+            "Omnivore Fund III",
+            "Lighthouse India Fund IV",
+            "Arya.ag"
           ],
-          "reach": "wellcome.org",
-          "note": "Funding comes through themed calls. Track open calls instead of pitching cold."
+          "reach": "proparco.fr",
+          "note": "Agri or rural startup? Pitch Omnivore. Its third fund was Proparco's first VC bet outside Africa."
         },
         {
-          "name": "CEPI",
-          "hq": "Oslo, Norway",
-          "type": "Global vaccine funder",
-          "stage": "Preclinical to clinical",
-          "cheque": "Deal-specific; up to $13.4M so far",
+          "name": "IFC (World Bank Group)",
+          "hq": "Washington DC, USA",
+          "type": "Multilateral DFI",
+          "stage": "Via VC/debt funds; growth direct",
+          "cheque": "Not disclosed (Transvolt: $20M)",
           "sectors": [
-            "Vaccines",
-            "mRNA platforms",
-            "Epidemic readiness"
+            "EV & climate",
+            "Agritech",
+            "Fintech",
+            "Health"
           ],
           "india_portfolio": [
-            "Immunoscript Life Science",
-            "Gennova Biopharmaceuticals"
+            "Transvolt Mobility",
+            "Arya.ag",
+            "Trifecta Venture Debt IV"
           ],
-          "reach": "cepi.net",
-          "note": "Funds small Indian vaccine platform startups too, not only big manufacturers."
+          "reach": "ifc.org",
+          "note": "Series A or later? Ask Trifecta about venture debt. Its fourth fund is IFC-backed."
         },
         {
-          "name": "HealthQuad",
-          "hq": "India (Quadria group)",
-          "type": "Healthcare VC",
-          "stage": "Early-growth, with traction",
-          "cheque": "Not disclosed",
+          "name": "DEG (KfW Group)",
+          "hq": "Cologne, Germany",
+          "type": "Bilateral DFI (Germany)",
+          "stage": "Via VC, PE and debt funds",
+          "cheque": "Not disclosed (India funds $15-25M)",
           "sectors": [
-            "Healthtech",
-            "Medtech",
-            "Biopharma tech",
-            "Care delivery"
+            "Tech",
+            "Manufacturing",
+            "Climate",
+            "Financial services"
           ],
           "india_portfolio": [
-            "Qure.ai",
-            "Redcliffe Labs",
-            "Cureskin",
-            "Medikabazaar"
+            "Vertex Ventures SEA & India V",
+            "Amicus Capital Fund II",
+            "Phi Capital Growth Fund"
           ],
-          "reach": "quadriacapital.com",
-          "note": "India-based arm of Singapore's Quadria. Fund III had a ₹550 Cr first close in 2026."
+          "reach": "deginvest.de",
+          "note": "Early stage? Pitch DEG-backed Vertex Ventures. Growth stage? Amicus and Phi Capital."
         },
         {
-          "name": "Eight Roads Ventures India",
-          "hq": "Global (Fidelity-backed)",
-          "type": "VC",
-          "stage": "Early stage and growth",
-          "cheque": "Up to $40M (healthcare fund)",
+          "name": "FMO",
+          "hq": "The Hague, Netherlands",
+          "type": "Bilateral DFI (Netherlands)",
+          "stage": "Via impact funds; growth direct",
+          "cheque": "Not disclosed (Lok Capital V: $15M)",
           "sectors": [
-            "Life sciences",
-            "Healthtech",
-            "Consumer health",
-            "Digital health"
+            "Financial inclusion",
+            "Climate",
+            "Agri",
+            "MSME credit"
           ],
           "india_portfolio": [
-            "PharmEasy",
-            "Cipla Health",
-            "Immuneel Therapeutics",
-            "Doceree"
+            "Ecofy",
+            "BlackSoil Capital",
+            "Lok Capital Fund V"
           ],
-          "reach": "eightroads.com/en/teams/india",
-          "note": "Runs a dedicated $250M India healthcare fund for 15-20 companies."
+          "reach": "fmo.nl",
+          "note": "Building for Bharat or inclusion? Pitch Lok Capital. Its fifth fund is FMO-backed."
         },
         {
-          "name": "OrbiMed",
-          "hq": "New York",
-          "type": "Healthcare VC, PE & credit",
-          "stage": "Seed to growth (growth in India)",
-          "cheque": "Not disclosed; ~$30-37M India deals",
+          "name": "European Investment Bank",
+          "hq": "Luxembourg",
+          "type": "Multilateral (EU bank)",
+          "stage": "Via PE / growth funds",
+          "cheque": "Not disclosed (Amicus II: up to $40M)",
           "sectors": [
-            "Care delivery",
-            "Consumer health",
-            "Medtech",
-            "Pharma"
+            "Energy transition",
+            "Climate",
+            "SME digitalisation"
           ],
           "india_portfolio": [
-            "Iswarya Fertility",
-            "TruNativ"
+            "Amicus Capital Fund II",
+            "India Energy Transition Fund"
           ],
-          "reach": "orbimed.com/contact-us",
-          "note": "Very active in India in 2026. Usually leads its India growth rounds."
+          "reach": "eib.org",
+          "note": "You can't pitch EIB directly. At growth stage, pitch the funds it backs, like Amicus."
         },
         {
-          "name": "Quadria Capital",
-          "hq": "Singapore",
-          "type": "Healthcare PE",
-          "stage": "Growth, minority or majority",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Hospitals",
-            "Pharma & CDMO",
-            "Healthtech",
-            "Consumer health"
-          ],
-          "india_portfolio": [
-            "Aragen Life Sciences",
-            "Maxivision",
-            "NephroPlus",
-            "MediBuddy"
-          ],
-          "reach": "quadriacapital.com",
-          "note": "One of Asia's largest healthcare-only funds; $1.07B Fund III."
-        },
-        {
-          "name": "Novo Holdings",
+          "name": "IFU (Denmark)",
           "hq": "Copenhagen, Denmark",
-          "type": "Life-sciences investor",
-          "stage": "Growth and late stage",
-          "cheque": "$50-125M avg. India ticket (per press)",
+          "type": "Bilateral DFI (Denmark)",
+          "stage": "Growth-stage equity & debt",
+          "cheque": "Not disclosed (Smart Joules: $8M)",
           "sectors": [
-            "Hospitals",
-            "Pharma manufacturing",
-            "Genomics",
-            "Medtech"
+            "Cleantech",
+            "Energy efficiency",
+            "Green finance"
           ],
           "india_portfolio": [
-            "Manipal Hospitals",
-            "SCHOTT Poonawalla",
-            "Surya Hospitals",
-            "MedGenome"
+            "Smart Joules",
+            "Ecofy"
           ],
-          "reach": "novoholdings.com",
-          "note": "Has a Mumbai team. A long-term target once you reach scale."
+          "reach": "ifu.dk",
+          "note": "India deals sit under the India-Denmark Green Strategic Partnership. Lead with climate impact."
+        },
+        {
+          "name": "Finnfund",
+          "hq": "Helsinki, Finland",
+          "type": "Bilateral DFI (Finland)",
+          "stage": "Growth-stage direct equity",
+          "cheque": "Not disclosed (Transvolt: $15M)",
+          "sectors": [
+            "E-mobility",
+            "Green finance",
+            "Digital infra"
+          ],
+          "india_portfolio": [
+            "Transvolt Mobility",
+            "Ecofy"
+          ],
+          "reach": "finnfund.fi",
+          "note": "Often joins after IFC. Landing one DFI makes the next much easier, so start with the lead."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
