@@ -376,5 +376,12 @@
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533277997852897280/",
   "image": false,
   "posted_at": "2026-11-30T21:17:13.797527+00:00"
+ },
+ {
+  "id": "2026-11-30-investors-dfis",
+  "urn": "urn:li:ugcPost:7533314066652704768",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533314066652704768/",
+  "image": true,
+  "posted_at": "2026-11-30T23:40:20.061233+00:00"
  }
 ]
