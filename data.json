@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -34,35 +34,6 @@
       ],
       "link": "https://www.undp.org/india/news/call-applications-undp-generali-msme-insurance-innovation-challenge-india",
       "note": "Applications close 10 December 2026 via the online form linked as 'Apply here' on the UNDP call page (closing time not stated). Read the FAQ for formal eligibility before applying; the applicant webinar (27 Oct) has already happened. Earlier reports cited 20 Nov — the official page now shows 10 Dec.",
-      "added": "2026-10-30"
-    },
-    {
-      "id": "kits-grassroot-innovation-2026",
-      "title": "Grassroot Innovation Programme 2026",
-      "org": "Govt of Karnataka (KITS)",
-      "type": "Grant",
-      "amount": "Up to ₹4 lakh per project",
-      "amountMax": 400000,
-      "deadline": "2026-11-23",
-      "region": "Karnataka",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "All sectors",
-        "Social impact"
-      ],
-      "equity": "No equity",
-      "summary": "Grant for grassroots innovators in Karnataka building solutions to local, community-level problems.",
-      "eligibility": [
-        "Innovators based in Karnataka"
-      ],
-      "benefits": [
-        "Grant up to ₹4 lakh"
-      ],
-      "link": "https://www2.fundsforngos.org/innovation/grassroot-innovation-programme-2026-grant-opportunity-for-innovators-in/",
-      "note": "Deadline 23 Nov 2026, 5 PM. Link is a listing page — confirm on the KITS portal.",
       "added": "2026-10-30"
     },
     {
@@ -1656,49 +1627,6 @@
       "added": "2026-11-10"
     },
     {
-      "id": "pi-rahi-sparks-2",
-      "title": "SPARKS 2.0 Grant for Deep-Tech Startups",
-      "org": "PI-RAHI (PU–IIT Ropar Regional Accelerator for Holistic Innovations), Northern Region S&T Cluster under the Office of the Principal Scientific Adviser",
-      "type": "Grant",
-      "amount": "Up to ₹10 lakh",
-      "amountMax": 1000000,
-      "deadline": "2026-11-23",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "AgriTech",
-        "Food Processing",
-        "CleanTech",
-        "EV & Mobility",
-        "HealthTech",
-        "MedTech",
-        "Pharma",
-        "Waste Management",
-        "Deep Tech"
-      ],
-      "equity": "Not stated",
-      "summary": "SPARKS 2.0 gives research-driven startups with a working MVP (TRL 4+) a grant of up to ₹10 lakh plus mentoring, IP and commercialisation help from the PU–IIT Ropar science-and-technology cluster. It is pitched at north Indian founders but is not restricted to them.",
-      "eligibility": [
-        "Startup or innovator with a product or service at MVP stage, technology at TRL 4 or higher",
-        "Registered as a Private Limited Company, or willing to incorporate as one within three months of selection",
-        "Innovation must fit at least one theme: agriculture & food processing; sustainable mobility & green energy; pharma, medical devices & healthcare; waste management & waste-to-wealth; indigenous technology development; or a cross-theme idea",
-        "Preference for entities registered in Punjab, Haryana, Chandigarh, Himachal Pradesh or Jammu & Kashmir, or targeting markets there — others may still apply"
-      ],
-      "benefits": [
-        "Grant support of up to ₹10 lakh, subject to selection and programme terms",
-        "Expert mentorship from the Panjab University–IIT Ropar ecosystem",
-        "Help with IP protection and commercialisation strategy",
-        "Introductions to investors and further funding sources",
-        "Acceleration support after selection"
-      ],
-      "link": "https://pi-rahi.com/sparks-2.0",
-      "note": "Last date 23 November 2026; apply through the Google Form linked on the PI-RAHI SPARKS 2.0 page. Process: online application → screening → shortlisted teams pitch to an evaluation panel. PI-RAHI has not published equity terms or a required-documents list, so email coo@pi-rahi.com if that matters to you. Keep TRL evidence, incorporation details (or a plan to incorporate within 3 months) and a short technical deck handy.",
-      "added": "2026-11-11"
-    },
-    {
       "id": "rockefeller-cities-deliver-ai-2026",
       "title": "Cities Deliver: AI Solutions for Public Services",
       "org": "The Rockefeller Foundation with the OpenAI Foundation",
@@ -2559,7 +2487,7 @@
       "type": "Equity",
       "amount": "Investment support — amount not disclosed",
       "amountMax": 0,
-      "deadline": "2026-11-23",
+      "deadline": "2026-12-05",
       "region": "National",
       "stages": [
         "MVP",
@@ -2588,7 +2516,7 @@
         "Committee-led evaluation with feedback on technical merit"
       ],
       "link": "https://www.birac.nic.in/",
-      "note": "Last date 23 Nov 2026 (BIRAC homepage notice; no closing time given, so submit by the evening of 22 Nov). Apply through the BIRAC portal and download the Femtech guidelines and flyer from the BIRAC homepage first. The amount and investment terms are not stated publicly — read the guidelines carefully for any equity conditions before applying. Keep your DPIIT certificate, incorporation documents and cap table ready.",
+      "note": "Extended: the BIRAC website now shows the last date as 5 December 2026, 5:30 PM IST (originally 23 Nov). Apply through the BIRAC portal and download the Femtech guidelines and flyer from the BIRAC homepage before starting.",
       "added": "2026-11-21"
     },
     {
@@ -5618,48 +5546,6 @@
       "added": "2026-11-27"
     },
     {
-      "id": "ahmedabad-university-venturestudio-nidhi-prayas",
-      "title": "NIDHI-PRAYAS Prototype Grant at VentureStudio, Ahmedabad University (up to ₹10 Lakh)",
-      "org": "VentureStudio, Ahmedabad University (DST NIDHI-PRAYAS centre)",
-      "type": "Grant",
-      "amount": "Up to ₹10 lakh",
-      "amountMax": 1000000,
-      "deadline": null,
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Manufacturing",
-        "Agriculture",
-        "Healthcare",
-        "Cleantech",
-        "Energy",
-        "Water",
-        "IoT",
-        "Hardware"
-      ],
-      "equity": "No equity",
-      "summary": "VentureStudio at Ahmedabad University is a DST NIDHI-PRAYAS centre that gives individual innovators and very young startups up to ₹10 lakh to turn a hardware or physical-product idea into a working prototype. The grant pays for outsourced fabrication, raw materials and similar prototyping costs, with capped amounts for travel, patents and contingencies.",
-      "eligibility": [
-        "Indian citizen aged 18 or older; teams must name one lead applicant who applies and receives the funds",
-        "Existing PRAYAS incubatees qualify only if the company is under 2 years old, has no significant revenue and is building a new product",
-        "Must be a physical product; pure software and pure academic research are not funded",
-        "Must register for pre-incubation or incubation at VentureStudio for the whole programme",
-        "Applicants who study or work at an institution need a no-objection certificate (NOC); doctoral projects and teaching faculty are not eligible",
-        "Support is given only once for the same concept"
-      ],
-      "benefits": [
-        "Grant of up to ₹10 lakh for building a prototype",
-        "Covers outsourcing, raw materials and fabrication, plus capped travel, patent and contingency costs",
-        "Pre-incubation or incubation support at Ahmedabad University's VentureStudio"
-      ],
-      "link": "https://ahduni.edu.in/academics/schools-centres/venturestudio/funding/nidhi-prayas",
-      "note": "The official page lets you apply through an online portal or by emailing the form, and gives no closing date. PRAYAS centres often review applications in batches, so check with VentureStudio when the next review is. Priority areas are manufacturing, agriculture, healthcare, cleantech, energy, water and IoT. Preference goes to bootstrapped or co-invested projects, women innovators and young innovators. No fees or equity are mentioned.",
-      "added": "2026-11-27"
-    },
-    {
       "id": "villgro-tvaran-3-maharashtra-tech-accelerator",
       "title": "TVARAN 3.0 — Maharashtra Tech Accelerator Project (T-MAP)",
       "org": "Villgro Innovations Foundation (part of Cisco's 40 Communities initiative)",
@@ -7446,6 +7332,525 @@
       "link": "https://www.startup.goa.gov.in/StartupIncentives",
       "note": "Rolling. Annual quota: 100 co-working, 50 incubator and 50 accelerator seats. Documents: Goa address proof, space agreement, cancelled cheque from a Goa bank account. Discretionary, not an entitlement.",
       "added": "2026-11-30"
+    },
+    {
+      "id": "ieee-undp-genai-for-good-cities-2026",
+      "title": "GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)",
+      "org": "IEEE Humanitarian Technologies with UNDP (Istanbul Regional Hub)",
+      "type": "Challenge",
+      "amount": "US$10,000 prototype grant + up to US$30,000 pilot funding",
+      "amountMax": 3520000,
+      "deadline": "2026-12-13",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "GovTech",
+        "Urban Mobility",
+        "Energy Efficiency",
+        "Climate"
+      ],
+      "equity": "No equity",
+      "summary": "Open-source generative AI challenge for three city problems set by UNDP partner municipalities: a multilingual transit-planning assistant for Pristina, an energy-efficiency investment adviser for Rivne and a green-cadastre data tool for Skopje. Nine teams get US$10,000 each to prototype, and up to three move on to city pilots with up to US$30,000 more.",
+      "eligibility": [
+        "Open to teams of technologists and innovators worldwide; Indian residents can apply",
+        "Teams apply as informal groups of at least two people aged 18 or over, so founders enter as individuals rather than as a registered company",
+        "The application has two parts: a technical assessment and a narrative proposal",
+        "Code you build has to be released under an open-source licence"
+      ],
+      "benefits": [
+        "US$10,000 (about ₹8.8 lakh) for each of nine teams picked to build a prototype",
+        "Up to US$30,000 (about ₹26.4 lakh) more for up to three teams chosen to pilot with a city",
+        "A real deployment partner: a municipal government in the Western Balkans or Ukraine"
+      ],
+      "link": "https://www.undp.org/index%2Ephp/node/613176",
+      "note": "UNDP's announcement of 5 Nov 2026 gives 13 Dec 2026 as the deadline. A secondary listing says it closes at 11:59 PM US Eastern on 13 Dec, which is 10:29 AM IST on 14 Dec, so Indian applicants should finish by the evening of 13 Dec IST. The problems are about European cities, not Indian ones. The pilot money depends on a separate agreement with the city. Apply through IEEE HT's GenAI for Good page (ieeeht.org/get-involved/funding-opportunities/genai-for-good/).",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-startup-patent-quality-certification-reimbursement",
+      "title": "UP Startup Patent & Quality Certification Reimbursement (UP Startup Policy 2026)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "Slab-based: 100% up to ₹50L spend, 75% from ₹50L–₹1Cr, 50% from ₹1–2Cr",
+      "amountMax": 20000000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Uttar Pradesh's 2026 startup policy pays back what recognised startups spend on filing patents and getting quality certifications. The rate falls in slabs as spending rises, and total eligible spend can go up to ₹2 crore.",
+      "eligibility": [
+        "Startup recognised under the UP Startup Policy 2026 and registered on the StartinUP portal",
+        "DPIIT recognition expected (the state's standard condition for its incentives)",
+        "Patent filing or quality-certification costs actually incurred and documented",
+        "Claims are approved by the policy's Project Implementation Unit (PIU), and the largest claims also need Cabinet sign-off"
+      ],
+      "benefits": [
+        "Full reimbursement of eligible spend up to ₹50 lakh",
+        "75% reimbursement for spend between ₹50 lakh and ₹1 crore",
+        "50% reimbursement for spend between ₹1 crore and ₹2 crore",
+        "Covers both IP filing and product or quality certifications needed to enter markets"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling under the UP Startup Policy 2026 (approved by Cabinet on 7 July 2026). Register and claim on startinup.up.gov.in. Keep filing receipts, attorney or agent invoices, certification-body invoices and payment proof. The detailed per-patent caps sit in the operational guidelines, so check them before you file. It is a reimbursement, so you pay first.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-deeptech-royalty-rd-matching-grant",
+      "title": "UP Deep-Tech Royalty-Based R&D Matching Grant (40% of R&D Cost)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh (U-Hub deep-tech pathway)",
+      "type": "Grant",
+      "amount": "40% of verified R&D spend; repaid as 3% revenue royalty after ₹1 Cr revenue",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI",
+        "Robotics",
+        "Quantum",
+        "SpaceTech",
+        "Any R&D-led"
+      ],
+      "equity": "No equity",
+      "summary": "Under UP's 2026 policy, R&D-heavy startups can have 40% of their verified research spend matched by the state. Repayment starts only once revenue passes ₹1 crore, as a 3% royalty on revenue.",
+      "eligibility": [
+        "Innovative or deep-tech startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "R&D expenditure must be verified, for example through audited accounts",
+        "Selection runs through the U-Hub or Centre of Excellence deep-tech pathway",
+        "Funds are limited and approval is at the discretion of the PIU"
+      ],
+      "benefits": [
+        "The state matches 40% of verified R&D costs",
+        "No repayment until the startup's revenue crosses ₹1 crore",
+        "Repaid only as a 3% royalty on revenue, with no interest or equity",
+        "Can be combined with U-Hub incubation, lab access and mentoring"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling under the UP Startup Policy 2026. Apply via startinup.up.gov.in. A recommendation from a U-Hub or CoE is the expected route in. The catch: this is contingent repayment (a royalty), not a free grant. The per-startup cap is not shown on the summary page, so confirm it in the policy guidelines.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-deeptech-enhanced-prototype-seed-grant",
+      "title": "UP Deep-Tech Enhanced Prototype & Seed Grants (2x Standard, up to ₹20L + ₹30L)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh (U-Hub / CoE pathway)",
+      "type": "Grant",
+      "amount": "Prototype up to ₹20 lakh + seed up to ₹30 lakh",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI",
+        "Robotics",
+        "Quantum",
+        "SpaceTech"
+      ],
+      "equity": "No equity",
+      "summary": "Deep-tech startups recommended by UP's U-Hub or one of its Centres of Excellence can get double the standard prototype and seed grants. That works out to about ₹20 lakh for prototyping and ₹30 lakh for seed and commercialisation.",
+      "eligibility": [
+        "Deep-tech startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "Must be recommended by the U-Hub (deep-tech hub) or a state-supported Centre of Excellence",
+        "Prototype and seed tranches are evaluated by the state's startup evaluation committee",
+        "Women, Divyangjan, transgender, EWS and Purvanchal/Bundelkhand founders may also qualify for the policy's 50% bonus on these grants"
+      ],
+      "benefits": [
+        "Prototype grant up to 2x the standard ₹10 lakh (about ₹20 lakh)",
+        "Seed and commercialisation grant up to 2x the standard ₹15 lakh (about ₹30 lakh)",
+        "Paid in milestone-linked tranches",
+        "Comes with U-Hub incubation, lab access and investor links"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling. This is separate from the standard StartinUP prototype and seed support already listed (startinup-up) because it needs a U-Hub or CoE recommendation and pays double. Register on startinup.up.gov.in and approach U-Hub or a CoE first. Expect to demonstrate the prototype and submit milestone reports for each tranche.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-startup-compute-power-reimbursement",
+      "title": "UP Startup Compute Power Reimbursement (Cloud/Data-Centre, up to ₹2 Lakh/Year)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "50% of cloud/data-centre spend above ₹50K, up to ₹2 lakh/year",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "AI and deep-tech startups recognised by Uttar Pradesh can claim back half of their cloud and data-centre bills above ₹50,000 a year. The reimbursement is capped at ₹2 lakh per financial year.",
+      "eligibility": [
+        "Startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "Building AI or deep-tech products that need compute",
+        "Cloud or data-centre spend of more than ₹50,000 in the financial year",
+        "Invoices must be in the startup's name"
+      ],
+      "benefits": [
+        "50% reimbursement of eligible compute spend above the ₹50,000 threshold",
+        "Up to ₹2 lakh per financial year"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling, claimed each year through startinup.up.gov.in. Keep cloud-provider invoices and payment proof. Credits from free programmes such as AWS Activate or Google for Startups are unlikely to count, because only real cash spend can be reimbursed.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-startup-event-participation-reimbursement",
+      "title": "UP Startup Event Participation Reimbursement (₹50K National / ₹2L International)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹50,000 (national) / ₹2 lakh (international)",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "UP-recognised startups can claim back the cost of showcasing at trade shows and startup events. The cap is ₹50,000 for an event in India and ₹2 lakh for one abroad.",
+      "eligibility": [
+        "Startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "Participation in a recognised national or international event, exhibition or trade fair",
+        "Expenses supported by bills (stall, travel, registration)"
+      ],
+      "benefits": [
+        "Reimbursement up to ₹50,000 for national events",
+        "Reimbursement up to ₹2 lakh for international events"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling. Claim after the event via startinup.up.gov.in with the invitation or registration proof, stall allotment, travel tickets, invoices and photos. Getting the event pre-approved by UP Startup Mission is advisable, because the operational guidelines set the per-year frequency limits.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-startup-accelerator-programme-support",
+      "title": "UP Startup Accelerator Programme Support (up to ₹3 Lakh per Programme)",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh per programme",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Early-traction startups in Uttar Pradesh can get up to ₹3 lakh towards the cost of joining a recognised accelerator programme.",
+      "eligibility": [
+        "Startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "Selected into a recognised accelerator programme",
+        "Early-traction stage (post-MVP)"
+      ],
+      "benefits": [
+        "Covers accelerator fees and related costs up to ₹3 lakh per programme"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling via startinup.up.gov.in. Attach the accelerator's selection letter, fee invoice and payment proof. Which accelerators count as recognised, and how many programmes can be claimed, are set in the operational guidelines.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "up-startup-interest-subvention",
+      "title": "UP Startup Interest Subvention — 4% on Loans up to ₹2 Crore for 3 Years",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Debt",
+      "amount": "4% interest subsidy on term loans up to ₹2 crore, 3 years",
+      "amountMax": 2400000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Uttar Pradesh pays 4 percentage points of the interest on bank term loans of up to ₹2 crore taken by recognised startups that are expanding. The subsidy runs for three years.",
+      "eligibility": [
+        "Startup recognised under the UP Startup Policy 2026 and registered on StartinUP",
+        "Term loan sanctioned by a bank or financial institution, of up to ₹2 crore",
+        "Expansion stage, using the loan for business growth",
+        "Repayments kept regular (lenders' standard condition for subvention)"
+      ],
+      "benefits": [
+        "4% annual interest subsidy",
+        "Applies to loans up to ₹2 crore",
+        "Runs for 3 years (worth up to about ₹24 lakh on a full ₹2 crore loan)"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling. Arrange the loan yourself, then claim the subvention through startinup.up.gov.in with the sanction letter, loan account statement and interest certificate from the bank. amountMax is an estimate (4% × ₹2 crore × 3 years). The actual benefit depends on the outstanding balance.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "venturestudio-ahmedabad-university-nidhi-ssp",
+      "title": "NIDHI Seed Support Programme at VentureStudio, Ahmedabad University (up to ₹1 Crore)",
+      "org": "VentureStudio, Ahmedabad University (DST NIDHI-SSP host incubator)",
+      "type": "Equity",
+      "amount": "Usually ₹20–50 lakh; up to ₹1 crore in exceptional cases",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "FinTech",
+        "CleanTech",
+        "AgriTech",
+        "Healthcare",
+        "Impact / Social Enterprise",
+        "Deep Tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "VentureStudio at Ahmedabad University invests DST NIDHI seed money in its own technology startups, typically ₹20–50 lakh through convertible debentures or other equity-linked instruments, released against milestones. The scheme page carries a live application form and says calls are announced on the website and social media.",
+      "eligibility": [
+        "Company registered in India, ideally DPIIT-recognised (or with recognition applied for)",
+        "Indian promoters must own at least 51%; Indian subsidiaries of foreign companies or MNCs are excluded",
+        "Must have been associated with VentureStudio as a resident or virtual incubatee for at least three months",
+        "Must be a technology business past the MVP stage with a customer-validated USP, a clear value proposition and a formal business plan",
+        "Ventures that already have substantial outside funding or no clear path to returns are not eligible"
+      ],
+      "benefits": [
+        "Seed investment usually of ₹20–50 lakh, going up to ₹1 crore in rare cases",
+        "Funds released in tranches as milestones are met",
+        "Continued incubation, mentoring and network access at VentureStudio",
+        "Product startups in fintech, cleantech, agritech, healthcare and impact-for-profit, and those tackling national priority problems, get preference"
+      ],
+      "link": "https://ahduni.edu.in/academics/schools-centres/venturestudio/programmes/funding-programmes/nidhi-ssp-seed-support-programme/",
+      "note": "Rolling: the page has no fixed deadline, and the form is at forms.gle/j3usZH7FrjzNht5YA (questions to vs@ahduni.edu.in). You must be a VentureStudio incubatee, resident or virtual, for three months before you can be funded. VentureStudio signs a CCD-based agreement before paying out, and progress is reported and checked against milestones. If any part is structured as debt, it is repaid over the incubation period, extendable to 5 years, possibly with a 12-month moratorium. Read the official NIDHI-SSP guidelines before applying. This is separate from VentureStudio's NIDHI-PRAYAS listing; the PRAYAS page now says it is not accepting applications.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "chitkara-ciif-nidhi-ssp-seed-support",
+      "title": "NIDHI Seed Support Programme at Chitkara Innovation Incubator Foundation (CIIF)",
+      "org": "Chitkara Innovation Incubator Foundation (CIIF), Chitkara University, Punjab (DST NIDHI-SSP host)",
+      "type": "Equity",
+      "amount": "₹10–25 lakh (more in exceptional cases)",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deep Tech",
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "CIIF at Chitkara University invests DST NIDHI seed capital, usually ₹10–25 lakh, in its incubated startups through equity, convertible preference shares, convertible debentures or debt. The committee picks the instrument for each case, and hardware products get preference.",
+      "eligibility": [
+        "Private limited company registered in India, preferably DPIIT-recognised (or applied for)",
+        "At least 51% held by Indian promoters; Indian subsidiaries of foreign companies or MNCs are excluded",
+        "Must already be a CIIF incubatee, or agree to be incubated at CIIF for three months before becoming eligible",
+        "Full-time founders, a technically sound product and team, a customer-validated USP and a revenue roadmap",
+        "Must be willing to give equity, and must not have received NIDHI seed support from another incubator"
+      ],
+      "benefits": [
+        "Seed investment, usually ₹10–25 lakh, with higher amounts possible in exceptional cases",
+        "Flexible instrument chosen by the Seed Support Management Committee: equity, CCPS, CCD or debt",
+        "Incubation at CIIF, with mentoring and investor access",
+        "Hardware startups, those with no earlier government funding and those with investor commitments get preference"
+      ],
+      "link": "https://chitkara.edu.in/ciif/nidhissp.php",
+      "note": "The page says CIIF is accepting applications, gives no closing date, and links the form at ciif.accubate.app/ext/form/12074/1/apply (questions to ciif@chitkara.edu.in). Equity is priced at a pre-money valuation, and selected startups sign a term sheet and shareholder agreement and share financials and MIS on an ongoing basis. Three months as a CIIF incubatee is required before funding. The page does not say whether you must work from the Punjab campus, so ask CIIF about physical presence.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "datadog-for-startups-credits",
+      "title": "Datadog for Startups — Up to 1 Year Free & $100K Credits",
+      "org": "Datadog",
+      "type": "Grant",
+      "amount": "Up to US$100,000 in credits / up to 12 months free platform access",
+      "amountMax": 8800000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "AI",
+        "DevOps",
+        "Cloud",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Datadog gives early-stage companies up to a year of free access to its full monitoring and observability platform, backed by up to US$100K in credits. Entry is through a referral from a participating VC, accelerator or cloud/vendor startup programme.",
+      "eligibility": [
+        "Company is at Series A or earlier",
+        "Must be referred by an official Datadog referral partner (participating VC, accelerator, or a hyperscaler/vendor startup programme)",
+        "Must be new to Datadog — current or former customers and past credit recipients are excluded",
+        "Indian startups can apply via a referring partner such as a cloud startup programme they already belong to"
+      ],
+      "benefits": [
+        "Free use of all generally available Datadog products for up to 12 months",
+        "Up to US$100,000 in usage credits",
+        "Access to preview products when space allows",
+        "Optional Technical Engagement Manager for onboarding",
+        "Customer success contact to plan the move off the programme"
+      ],
+      "link": "https://www.datadoghq.com/startups/",
+      "note": "Rolling; no deadline published. You can start a regular trial while the application is reviewed (decision usually in a few business days). Acceptance must be activated within 30 days or it lapses. Pick your data region carefully — it cannot be changed later. Accounts idle for three months get a warning and 30 days before removal. Billing at list price applies after the free period.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "drk-foundation-social-enterprise-funding",
+      "title": "Draper Richards Kaplan Foundation — Up to US$300K for Early-Stage Social Enterprises",
+      "org": "Draper Richards Kaplan (DRK) Foundation",
+      "type": "Grant",
+      "amount": "Up to US$300,000 over 3 years + in-kind support worth up to US$500,000",
+      "amountMax": 26400000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Social impact",
+        "Education",
+        "Health",
+        "Livelihoods",
+        "Climate",
+        "Any impact sector"
+      ],
+      "equity": "Varies",
+      "summary": "DRK backs early-stage social-impact organisations with up to US$300K, paid in tranches over roughly three years as either an unrestricted grant or investment capital, plus hands-on board-level support. Applications are taken all year.",
+      "eligibility": [
+        "Early-stage social-impact organisation (non-profit or for-profit) tackling a major social or environmental problem",
+        "Must show a proven ability to improve the lives of underserved people, with a bold and scalable approach",
+        "Located in one of DRK's focus geographies — its FAQ structure points to the US, Africa, Europe and India; confirm fit before applying",
+        "Founder-led team willing to accept a DRK board member for three years"
+      ],
+      "benefits": [
+        "Up to US$300,000 as unrestricted grant or investment capital, released in tranches",
+        "In-kind capacity-building support valued at up to US$500,000",
+        "A senior DRK partner serves on your board for three years",
+        "Access to DRK's network of funders and portfolio leaders"
+      ],
+      "link": "https://www.drkfoundation.org/apply-for-funding/",
+      "note": "Rolling, year-round applications via the DRK website. First review takes about 8–10 weeks; roughly 20% reach early interviews and under 10% of those go to formal diligence (2–4 months). The instrument (grant vs investment) and tranche schedule are fixed at closing, so for-profits may be offered investment terms. Board seat for DRK is part of the deal.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "wadhwani-liftoff-msme-growth",
+      "title": "Wadhwani Liftoff — Free 12-Week Growth Programme for Established MSMEs",
+      "org": "Wadhwani Foundation",
+      "type": "Accelerator",
+      "amount": "Free 12-week advisory programme (no cash; no fees)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food processing",
+        "Packaged goods",
+        "Healthcare",
+        "B2B services",
+        "Distribution"
+      ],
+      "equity": "No equity",
+      "summary": "Wadhwani Liftoff is a fully funded, online 12-week programme that pairs growing small businesses with a dedicated growth advisor and experts to produce and execute a 90-day growth plan. It is aimed at profitable, established MSMEs rather than early startups.",
+      "eligibility": [
+        "Annual revenue above ₹5 crore",
+        "At least 10 employees on payroll",
+        "In operation for at least 2 years",
+        "A clearly defined growth opportunity and 1–2 hours a week of founder time",
+        "Preference for manufacturing, food processing, packaged goods, healthcare, B2B services and distribution"
+      ],
+      "benefits": [
+        "Dedicated growth advisor for the 12 weeks",
+        "Growth-idea workshop and masterclasses",
+        "Matching with domain experts",
+        "24x7 AI business advisor and knowledge library",
+        "Membership of the Wadhwani Entrepreneur Network and continued expert access after the programme"
+      ],
+      "link": "https://wadhwanifoundation.org/programs/liftoff",
+      "note": "Rolling intake; if a batch is full, eligible firms may be moved to a later one. Selection is via online form, possible interview and expert panel. No cash grant or credits — value is advisory. Zero fees and zero equity per the official page.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "intel-liftoff-ai-startups",
+      "title": "Intel Liftoff for AI Startups — Free Cloud Credits & Engineering Support",
+      "org": "Intel",
+      "type": "Accelerator",
+      "amount": "Free Intel Tiber AI Cloud credits + partner cloud credits (value not published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "AI",
+        "Machine learning",
+        "Deep tech"
+      ],
+      "equity": "No equity",
+      "summary": "Intel's virtual programme for early-stage AI and ML startups offers free compute on Intel's AI cloud, partner cloud credits, toolkits and one-to-one help from Intel engineers. There are no cohorts or fixed timelines, so startups move through it at their own pace.",
+      "eligibility": [
+        "Early-stage startup building AI or machine-learning products",
+        "Willing to optimise models on Intel hardware and software (OpenVINO, oneAPI)",
+        "Must apply and be approved before benefits are unlocked",
+        "Open to startups worldwide, including India (no country restriction stated)"
+      ],
+      "benefits": [
+        "Free credits on Intel Tiber AI Cloud",
+        "Credits from partner cloud service providers",
+        "Access to OpenVINO, oneAPI and AI toolkits, plus early access to Intel hardware",
+        "One-to-one technical mentoring from Intel engineers",
+        "Go-to-market support and introductions to investors, including the Intel Capital network"
+      ],
+      "link": "https://developer.intel.com/liftoff",
+      "note": "No fees and no equity per the official page. Membership is self-paced (no cohorts). Intel does not publish credit amounts, so the value depends on what you are approved for; the public pages also do not show an application deadline.",
+      "added": "2026-12-01"
     }
   ],
   "archive": [
@@ -8065,6 +8470,120 @@
       "link": "https://tihiitb.org/programs/innovation-entrepreneurship-development/aarohan-7/",
       "note": "Apply online by 22 November 2026 (no closing time is published, so don't leave it to the last evening). Keep ready: certificate of incorporation, MoA/AoA, company PAN, DPIIT certificate or eligibility undertaking, up to three years of financial statements, a fully diluted cap table on letterhead, and the budget/milestone sheet and pitch deck in TIH's own templates (downloadable from the programme page). This is an investment, not a grant — expect equity or CCPS terms and an investment committee review after a possible pitch round. Queries: entredevelopment@tihiitb.org.",
       "added": "2026-11-14"
+    },
+    {
+      "id": "kits-grassroot-innovation-2026",
+      "title": "Grassroot Innovation Programme 2026",
+      "org": "Govt of Karnataka (KITS)",
+      "type": "Grant",
+      "amount": "Up to ₹4 lakh per project",
+      "amountMax": 400000,
+      "deadline": "2026-11-23",
+      "region": "Karnataka",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "All sectors",
+        "Social impact"
+      ],
+      "equity": "No equity",
+      "summary": "Grant for grassroots innovators in Karnataka building solutions to local, community-level problems.",
+      "eligibility": [
+        "Innovators based in Karnataka"
+      ],
+      "benefits": [
+        "Grant up to ₹4 lakh"
+      ],
+      "link": "https://www2.fundsforngos.org/innovation/grassroot-innovation-programme-2026-grant-opportunity-for-innovators-in/",
+      "note": "Deadline 23 Nov 2026, 5 PM. Link is a listing page — confirm on the KITS portal.",
+      "added": "2026-10-30"
+    },
+    {
+      "id": "pi-rahi-sparks-2",
+      "title": "SPARKS 2.0 Grant for Deep-Tech Startups",
+      "org": "PI-RAHI (PU–IIT Ropar Regional Accelerator for Holistic Innovations), Northern Region S&T Cluster under the Office of the Principal Scientific Adviser",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2026-11-23",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "AgriTech",
+        "Food Processing",
+        "CleanTech",
+        "EV & Mobility",
+        "HealthTech",
+        "MedTech",
+        "Pharma",
+        "Waste Management",
+        "Deep Tech"
+      ],
+      "equity": "Not stated",
+      "summary": "SPARKS 2.0 gives research-driven startups with a working MVP (TRL 4+) a grant of up to ₹10 lakh plus mentoring, IP and commercialisation help from the PU–IIT Ropar science-and-technology cluster. It is pitched at north Indian founders but is not restricted to them.",
+      "eligibility": [
+        "Startup or innovator with a product or service at MVP stage, technology at TRL 4 or higher",
+        "Registered as a Private Limited Company, or willing to incorporate as one within three months of selection",
+        "Innovation must fit at least one theme: agriculture & food processing; sustainable mobility & green energy; pharma, medical devices & healthcare; waste management & waste-to-wealth; indigenous technology development; or a cross-theme idea",
+        "Preference for entities registered in Punjab, Haryana, Chandigarh, Himachal Pradesh or Jammu & Kashmir, or targeting markets there — others may still apply"
+      ],
+      "benefits": [
+        "Grant support of up to ₹10 lakh, subject to selection and programme terms",
+        "Expert mentorship from the Panjab University–IIT Ropar ecosystem",
+        "Help with IP protection and commercialisation strategy",
+        "Introductions to investors and further funding sources",
+        "Acceleration support after selection"
+      ],
+      "link": "https://pi-rahi.com/sparks-2.0",
+      "note": "Last date 23 November 2026; apply through the Google Form linked on the PI-RAHI SPARKS 2.0 page. Process: online application → screening → shortlisted teams pitch to an evaluation panel. PI-RAHI has not published equity terms or a required-documents list, so email coo@pi-rahi.com if that matters to you. Keep TRL evidence, incorporation details (or a plan to incorporate within 3 months) and a short technical deck handy.",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "ahmedabad-university-venturestudio-nidhi-prayas",
+      "title": "NIDHI-PRAYAS Prototype Grant at VentureStudio, Ahmedabad University (up to ₹10 Lakh)",
+      "org": "VentureStudio, Ahmedabad University (DST NIDHI-PRAYAS centre)",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2026-12-01",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Agriculture",
+        "Healthcare",
+        "Cleantech",
+        "Energy",
+        "Water",
+        "IoT",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "VentureStudio at Ahmedabad University is a DST NIDHI-PRAYAS centre that gives individual innovators and very young startups up to ₹10 lakh to turn a hardware or physical-product idea into a working prototype. The grant pays for outsourced fabrication, raw materials and similar prototyping costs, with capped amounts for travel, patents and contingencies.",
+      "eligibility": [
+        "Indian citizen aged 18 or older; teams must name one lead applicant who applies and receives the funds",
+        "Existing PRAYAS incubatees qualify only if the company is under 2 years old, has no significant revenue and is building a new product",
+        "Must be a physical product; pure software and pure academic research are not funded",
+        "Must register for pre-incubation or incubation at VentureStudio for the whole programme",
+        "Applicants who study or work at an institution need a no-objection certificate (NOC); doctoral projects and teaching faculty are not eligible",
+        "Support is given only once for the same concept"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh for building a prototype",
+        "Covers outsourcing, raw materials and fabrication, plus capped travel, patent and contingency costs",
+        "Pre-incubation or incubation support at Ahmedabad University's VentureStudio"
+      ],
+      "link": "https://ahduni.edu.in/academics/schools-centres/venturestudio/funding/nidhi-prayas",
+      "note": "Closed: the official VentureStudio page showed on 1 Dec 2026 that it is no longer accepting NIDHI-PRAYAS applications. The official page lets you apply through an online portal or by emailing the form, and gives no closing date. PRAYAS centres often review applications in batches, so check with VentureStudio when the next review is. Priority areas are manufacturing, agriculture, healthcare, cleantech, energy, water and IoT. Preference goes to bootstrapped or co-invested projects, women innovators and young innovators. No fees or equity are mentioned.",
+      "added": "2026-11-27"
     }
   ]
 }
