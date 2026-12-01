@@ -1,353 +1,335 @@
 [
   {
-    "post_after": "2026-11-30T05:00:00Z",
-    "id": "2026-11-30-investors-global-ai-deeptech",
+    "post_after": "2026-12-01T05:00:00Z",
+    "id": "2026-12-01-investors-uk",
     "preview": false,
-    "text": "Pixxel's first big cheque came from Toronto, not Bengaluru. Canada's Radical Ventures led its Series A in 2022, and was still on board when Pixxel raised a $100M Series C in September 2026, reported as India's biggest spacetech round.\n\nIndian chip, space and AI startups are now pulling in serious global money. In this carousel: 8 investors from the US, Canada and Korea backing Indian deep tech, from Rocketship.vc and Celesta Capital at seed, to Dallas Venture Capital, Intel Capital, TDK Ventures, Radical Ventures, Applied Ventures and KRAFTON. For each: stage, cheque size where public, sectors and Indian companies they have backed.\n\nQuick tip: corporate VCs like Intel, TDK and Applied invest where your tech strengthens their own products. Before the pitch, map exactly how you fit their roadmap, and bring proof of IP, not just a demo.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #DeepTech",
-    "document_title": "8 global AI & deep-tech investors that back Indian founders",
+    "text": "When Jumbotail became a unicorn in 2025, the $120M round was led by SC Ventures, the London-based venture arm of Standard Chartered. The same arm had incubated Solv in India and then sold it to Jumbotail.\n\nUK money in Indian startups goes well beyond banks. In this carousel: 8 London-based investors, from seed backers like V3 Ventures and Unilever Ventures to bp ventures, Shell Foundation, SC Ventures, Apis Partners, M&G Catalyst and Actis, with the Indian companies each has backed.\n\nQuick tip: most UK corporate investors want a strategic fit before a cheque. If you sell to or partner with the parent company (Unilever, bp, Standard Chartered), lead with that story and ask for a pilot first. Investment often follows a working partnership.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #UKIndia",
+    "document_title": "8 UK investors that back Indian founders",
     "carousel": {
-      "kicker": "Investor list · Global AI & deep tech",
-      "title": "8 global AI & deep-tech investors that back Indian founders",
-      "subtitle": "US, Canadian and Korean funds backing Indian chips, space and AI: stage, cheque, sectors, India deals",
+      "kicker": "Investor list · United Kingdom",
+      "title": "8 UK investors that back Indian founders",
+      "subtitle": "Seed VCs, corporate VCs, a catalytic funder and growth funds from London, with their Indian bets",
       "investors": [
         {
-          "name": "Rocketship.vc",
-          "hq": "Silicon Valley, USA",
-          "type": "Independent VC",
-          "stage": "Seed to Series B",
+          "name": "V3 Ventures",
+          "hq": "London, UK",
+          "type": "Seed & Series A VC",
+          "stage": "Seed to Series A",
           "cheque": "Not disclosed",
           "sectors": [
-            "Spacetech",
-            "Semiconductors",
-            "Consumer",
-            "Fintech"
+            "Consumer brands",
+            "Consumer tech",
+            "Brand enablers"
           ],
           "india_portfolio": [
-            "Agnikul",
-            "Mindgrove Technologies"
+            "Scrubsy",
+            "The Hosteller",
+            "SuperYou",
+            "Salad Days"
           ],
-          "reach": "rocketship.vc",
-          "note": "Data-driven fund that hunts growth outliers. Lead with your growth metrics, not the story."
+          "reach": "v3.ventures",
+          "note": "Verlinvest-backed, with a Mumbai team. Very active in Indian seed and Series A rounds."
         },
         {
-          "name": "Celesta Capital",
-          "hq": "San Mateo, USA + Bengaluru",
-          "type": "Deep-tech VC",
-          "stage": "Seed to Series C",
-          "cheque": "$3-7M avg, India fund (Inc42, est.)",
-          "sectors": [
-            "Semiconductors",
-            "Edge AI & robotics",
-            "Bio-convergence",
-            "Infra software"
-          ],
-          "india_portfolio": [
-            "Agnikul",
-            "OneCell Diagnostics"
-          ],
-          "reach": "celesta.vc/contact",
-          "note": "Raising a dedicated India deep-tech fund. Best fit for IP-heavy hardware and chip startups."
-        },
-        {
-          "name": "Dallas Venture Capital",
-          "hq": "Dallas, USA + Hyderabad",
-          "type": "Cross-border B2B VC",
-          "stage": "Series A to Series B",
+          "name": "Unilever Ventures",
+          "hq": "London, UK",
+          "type": "Corporate VC (Unilever)",
+          "stage": "Seed to Series A",
           "cheque": "Not disclosed",
           "sectors": [
-            "AI/ML",
-            "B2B SaaS",
-            "Data",
-            "Cloud"
+            "Beauty & personal care",
+            "Wellness",
+            "Nutrition",
+            "D2C"
           ],
           "india_portfolio": [
-            "Simplismart",
-            "iTuring.ai",
-            "Mojro"
+            "Secret Alchemist",
+            "ClayCo",
+            "SkinInspired",
+            "What's Up Wellness"
           ],
-          "reach": "dallasvc.com",
-          "note": "Wants post-PMF B2B. US customers or a clear US go-to-market plan make your pitch much stronger."
+          "reach": "unileverventures.com",
+          "note": "Leads seed rounds in Indian beauty and wellness brands."
         },
         {
-          "name": "Intel Capital",
-          "hq": "Santa Clara, USA",
-          "type": "Corporate VC",
-          "stage": "Series A onwards",
-          "cheque": "Not disclosed",
+          "name": "Shell Foundation",
+          "hq": "London, UK",
+          "type": "Charity / catalytic funder",
+          "stage": "Early-stage to scaling",
+          "cheque": "Not disclosed (grants, catalytic capital)",
           "sectors": [
-            "AI infrastructure",
-            "Semiconductors",
-            "Cloud",
-            "Devices"
+            "Energy access",
+            "E-mobility",
+            "Inclusive finance",
+            "Agri cold chain"
           ],
           "india_portfolio": [
-            "TrueFoundry"
+            "Zypp Electric",
+            "Kinetic Green",
+            "Mufin Green Finance"
           ],
-          "reach": "intelcapital.com",
-          "note": "Led TrueFoundry's $19M Series A in 2025. Show how your AI-infra product fits Intel's ecosystem."
+          "reach": "shellfoundation.org/partner-with-us",
+          "note": "Non-dilutive and risk capital, not equity. Useful to de-risk lenders."
         },
         {
-          "name": "TDK Ventures",
-          "hq": "Silicon Valley, USA + Bengaluru",
-          "type": "Corporate VC",
-          "stage": "Series A onwards",
+          "name": "bp ventures",
+          "hq": "London, UK",
+          "type": "Corporate VC (bp)",
+          "stage": "Mostly Series A in India",
           "cheque": "Not disclosed",
           "sectors": [
-            "Energy storage",
-            "Mobility",
-            "Space",
-            "Semiconductors"
+            "Advanced mobility",
+            "Power & storage",
+            "Carbon management",
+            "Digital"
           ],
           "india_portfolio": [
-            "EtherealX",
-            "Exponent Energy",
-            "C2i Semiconductors"
+            "Zingbus",
+            "Magenta Mobility"
           ],
-          "reach": "tdk-ventures.com",
-          "note": "India is its 2nd-largest market by deal count. Hardware that could use TDK tech fits best."
+          "reach": "bp.com/en/global/bp-ventures.html",
+          "note": "Backs Indian mobility startups at Series A. No form; contact via its site."
         },
         {
-          "name": "Radical Ventures",
-          "hq": "Toronto, Canada",
-          "type": "AI-focused VC",
-          "stage": "Series A onwards",
+          "name": "SC Ventures",
+          "hq": "London, UK",
+          "type": "CVC (Standard Chartered)",
+          "stage": "Venture building to late stage",
           "cheque": "Not disclosed",
           "sectors": [
-            "AI",
-            "Earth observation",
-            "Deep tech"
+            "Fintech",
+            "SME commerce",
+            "Digital assets",
+            "AI"
           ],
           "india_portfolio": [
-            "Pixxel"
+            "Jumbotail",
+            "Solv India",
+            "Akashaverse"
           ],
-          "reach": "radical.vc",
-          "note": "Led Pixxel's Series A and kept backing it for 4 years. Pitch AI-native deep tech, not services."
+          "reach": "scventures.io",
+          "note": "Prefers firms it builds or pilots with. A bank partnership is the usual way in."
         },
         {
-          "name": "Applied Ventures",
-          "hq": "Santa Clara, USA",
-          "type": "Corporate VC (Applied Mat.)",
-          "stage": "Accelerator to growth",
+          "name": "Apis Partners",
+          "hq": "London, UK",
+          "type": "Growth PE (fintech)",
+          "stage": "Growth",
           "cheque": "Not disclosed",
           "sectors": [
-            "Semiconductors",
-            "AI hardware",
-            "Materials",
-            "Photonics"
+            "Fintech",
+            "Payments",
+            "Financial inclusion"
           ],
           "india_portfolio": [
-            "VVDN Technologies"
+            "Cashfree Payments",
+            "Moneyview"
           ],
-          "reach": "appliedmaterials.com/company/applied-ventures",
-          "note": "Its ASTRA programme in India screens deep-tech startups for possible Applied Ventures investment."
+          "reach": "apis.pe/contact-us",
+          "note": "Financial inclusion is part of its mandate. For fintechs already at scale."
         },
         {
-          "name": "KRAFTON",
-          "hq": "Seoul, South Korea",
-          "type": "Strategic corporate investor",
-          "stage": "Growth / strategic",
+          "name": "M&G Catalyst",
+          "hq": "London, UK",
+          "type": "Impact & growth capital",
+          "stage": "Growth",
           "cheque": "Not disclosed",
           "sectors": [
-            "AI",
-            "Robotics",
-            "Deep tech",
-            "Interactive media"
+            "Clean mobility",
+            "Water & health",
+            "SME finance"
           ],
           "india_portfolio": [
-            "Kuku FM",
-            "Pratilipi",
-            "Nautilus Mobile"
+            "Livpure",
+            "Montra Electric",
+            "Vivriti retail asset fund"
           ],
-          "reach": "krafton.com",
-          "note": "Pledged $250M more for Indian AI, robotics and deep tech in Sep 2026. Expect an AI angle in every deal."
+          "reach": "mandg.com",
+          "note": "Needs a measurable impact case. Best for later-stage companies."
+        },
+        {
+          "name": "Actis",
+          "hq": "London, UK",
+          "type": "Growth PE / infrastructure",
+          "stage": "Growth & platform building",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Renewables",
+            "Energy transition",
+            "Infrastructure"
+          ],
+          "india_portfolio": [
+            "Leo Energies",
+            "BluPine Energy"
+          ],
+          "reach": "act.is",
+          "note": "Fits capital-heavy climate and infra businesses, not early startups."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
     }
   },
   {
-    "post_after": "2026-11-30T10:00:00Z",
-    "id": "2026-11-30-investors-dfis",
+    "post_after": "2026-12-01T10:00:00Z",
+    "id": "2026-12-01-investors-global-saas",
     "preview": false,
-    "text": "In 1978, the World Bank's IFC took a small equity stake in a new Indian housing finance company. That company was HDFC, which went on to merge with HDFC Bank in 2023.\n\nDevelopment finance institutions still shape Indian venture today, mostly by backing the VC funds you pitch. In this carousel: 9 DFIs, from ADB Ventures (which backs early climate startups directly) to US DFC, Proparco, IFC, DEG, FMO, the European Investment Bank, Denmark's IFU and Finnfund, with the India funds and startups each has backed.\n\nQuick tip: most DFIs won't write a pre-seed cheque. The smart move is to pitch the India funds they back, like Blume, Omnivore, Vertex, Lok Capital or Avaana. DFI money comes with impact goals, so track jobs, emissions or inclusion data from day one. It helps with these funds and with the DFI itself later.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #ImpactInvesting",
-    "document_title": "9 DFIs that back Indian founders and India VC funds",
+    "text": "A Surat-founded AI startup, Rocket.new, raised a $15M seed round led by Salesforce Ventures and Accel in 2025. Global software investors are now writing cheques into Indian SaaS from day one.\n\nIn this carousel: 8 global SaaS and AI software investors, from seed fund Eniac Ventures and Salesforce Ventures to SIG Asia VC, Addition, ServiceNow Ventures, Warburg Pincus, Partners Group and KKR, with the Indian companies each has backed, like Darwinbox, Whatfix, SuperOps and TrueFoundry.\n\nQuick tip: global SaaS investors judge you on the same numbers as US companies. Know your net revenue retention, payback period and share of US revenue. If you sell to global customers from India, say so early, as it is often the reason they look at you.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SaaS",
+    "document_title": "8 global SaaS investors that back Indian founders",
     "carousel": {
-      "kicker": "Investor list · Development finance (DFIs)",
-      "title": "9 DFIs that back Indian founders and India VC funds",
-      "subtitle": "IFC, ADB, DFC, DEG, FMO and more: how they invest, and the India funds you can pitch instead",
+      "kicker": "Investor list · Global SaaS & AI software",
+      "title": "8 global SaaS investors that back Indian founders",
+      "subtitle": "US and European VCs, software CVCs and growth funds writing cheques into Indian SaaS and AI",
       "investors": [
         {
-          "name": "ADB Ventures",
-          "hq": "Manila, Philippines",
-          "type": "Multilateral (ADB)",
-          "stage": "Early-stage direct + VC funds",
-          "cheque": "Not disclosed (India deals up to $4M)",
+          "name": "Eniac Ventures",
+          "hq": "New York, US",
+          "type": "Seed VC",
+          "stage": "Seed",
+          "cheque": "About $1.5M initial (reported)",
           "sectors": [
-            "Climate tech",
-            "E-mobility",
-            "Climate fintech",
-            "Agritech"
+            "AI/ML",
+            "Data",
+            "Security",
+            "Fintech"
           ],
           "india_portfolio": [
-            "Electrifi Mobility",
-            "Revfin",
-            "Blume Ventures Fund V"
+            "TrueFoundry",
+            "Refold AI"
           ],
-          "reach": "adb.org (ADB Ventures)",
-          "note": "One of the few DFIs that backs early climate startups directly. Else pitch ADB-backed Blume."
+          "reach": "eniac.vc",
+          "note": "Leads seeds before product-market fit. Backs India + US founding teams."
         },
         {
-          "name": "US DFC",
-          "hq": "Washington DC, USA",
-          "type": "Bilateral DFI (US govt)",
-          "stage": "Via VC funds; growth direct",
-          "cheque": "Not disclosed (India fund tickets $10M)",
+          "name": "Salesforce Ventures",
+          "hq": "San Francisco, US",
+          "type": "Corporate VC (Salesforce)",
+          "stage": "Seed to growth",
+          "cheque": "Not disclosed",
           "sectors": [
-            "Climate",
-            "Health",
-            "Financial inclusion",
-            "Tech"
+            "Enterprise SaaS",
+            "AI",
+            "Dev tools",
+            "HR tech"
           ],
           "india_portfolio": [
-            "Iron Pillar India Fund II",
-            "Avaana Capital fund"
+            "Rocket.new",
+            "Atlan",
+            "Darwinbox"
           ],
-          "reach": "dfc.gov",
-          "note": "Early climate founder? Pitch Avaana. Growth-stage tech? Iron Pillar. Both are DFC-backed."
+          "reach": "salesforceventures.com",
+          "note": "Led a $15M seed in Rocket.new. Will lead early AI rounds."
         },
         {
-          "name": "Proparco (AFD Group)",
-          "hq": "Paris, France",
-          "type": "Bilateral DFI (France)",
-          "stage": "Via VC/PE funds; co-invests",
-          "cheque": "Not disclosed (India funds $5-15M)",
+          "name": "SIG Asia VC (Susquehanna)",
+          "hq": "Susquehanna Intl. Group, US",
+          "type": "VC arm of trading firm",
+          "stage": "Seed to IPO",
+          "cheque": "Not disclosed",
           "sectors": [
-            "Agritech",
-            "Climate",
-            "Gender inclusion",
-            "Rural"
+            "AI agents",
+            "B2B SaaS",
+            "Fintech"
           ],
           "india_portfolio": [
-            "Omnivore Fund III",
-            "Lighthouse India Fund IV",
-            "Arya.ag"
+            "Gushwork",
+            "GobbleCube",
+            "Runable",
+            "Skydo"
           ],
-          "reach": "proparco.fr",
-          "note": "Agri or rural startup? Pitch Omnivore. Its third fund was Proparco's first VC bet outside Africa."
+          "reach": "sig-asiavc.com",
+          "note": "One of the most active foreign leads in Indian AI and SaaS rounds in 2026."
         },
         {
-          "name": "IFC (World Bank Group)",
-          "hq": "Washington DC, USA",
-          "type": "Multilateral DFI",
-          "stage": "Via VC/debt funds; growth direct",
-          "cheque": "Not disclosed (Transvolt: $20M)",
+          "name": "Addition",
+          "hq": "New York, US",
+          "type": "VC / growth fund",
+          "stage": "Series A to growth",
+          "cheque": "Not disclosed",
           "sectors": [
-            "EV & climate",
-            "Agritech",
-            "Fintech",
-            "Health"
+            "SaaS",
+            "AI",
+            "Consumer internet",
+            "Logistics"
           ],
           "india_portfolio": [
-            "Transvolt Mobility",
-            "Arya.ag",
-            "Trifecta Venture Debt IV"
+            "SuperOps",
+            "Delhivery"
           ],
-          "reach": "ifc.org",
-          "note": "Series A or later? Ask Trifecta about venture debt. Its fourth fund is IFC-backed."
+          "reach": "addition.com",
+          "note": "Founded by Lee Fixel, an early Flipkart backer. Follows on in Indian SaaS."
         },
         {
-          "name": "DEG (KfW Group)",
-          "hq": "Cologne, Germany",
-          "type": "Bilateral DFI (Germany)",
-          "stage": "Via VC, PE and debt funds",
-          "cheque": "Not disclosed (India funds $15-25M)",
+          "name": "ServiceNow Ventures",
+          "hq": "California, US",
+          "type": "Corporate VC (ServiceNow)",
+          "stage": "Strategic growth",
+          "cheque": "Not disclosed",
           "sectors": [
-            "Tech",
-            "Manufacturing",
-            "Climate",
+            "Enterprise software",
+            "AI & automation",
+            "Banking software"
+          ],
+          "india_portfolio": [
+            "BusinessNext",
+            "inMorphis"
+          ],
+          "reach": "servicenow.com/company/ventures.html",
+          "note": "Deals usually come with a go-to-market partnership."
+        },
+        {
+          "name": "Warburg Pincus",
+          "hq": "New York, US",
+          "type": "Global growth & PE",
+          "stage": "Late stage",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Enterprise software",
+            "Consumer",
             "Financial services"
           ],
           "india_portfolio": [
-            "Vertex Ventures SEA & India V",
-            "Amicus Capital Fund II",
-            "Phi Capital Growth Fund"
+            "Whatfix",
+            "Ebco",
+            "Haier India"
           ],
-          "reach": "deginvest.de",
-          "note": "Early stage? Pitch DEG-backed Vertex Ventures. Growth stage? Amicus and Phi Capital."
+          "reach": "warburgpincus.com",
+          "note": "30 years in India. Led Whatfix's $125M Series E in 2024."
         },
         {
-          "name": "FMO",
-          "hq": "The Hague, Netherlands",
-          "type": "Bilateral DFI (Netherlands)",
-          "stage": "Via impact funds; growth direct",
-          "cheque": "Not disclosed (Lok Capital V: $15M)",
+          "name": "Partners Group",
+          "hq": "Switzerland",
+          "type": "Growth & private equity",
+          "stage": "Growth / buyout",
+          "cheque": "Not disclosed ($75M in Darwinbox, reported)",
           "sectors": [
-            "Financial inclusion",
-            "Climate",
-            "Agri",
-            "MSME credit"
+            "HR & enterprise SaaS",
+            "Financial services",
+            "IT"
           ],
           "india_portfolio": [
-            "Ecofy",
-            "BlackSoil Capital",
-            "Lok Capital Fund V"
+            "Darwinbox",
+            "Infinity Fincorp"
           ],
-          "reach": "fmo.nl",
-          "note": "Building for Bharat or inclusion? Pitch Lok Capital. Its fifth fund is FMO-backed."
+          "reach": "partnersgroup.com",
+          "note": "Co-led Darwinbox's $140M round in 2025, alongside KKR."
         },
         {
-          "name": "European Investment Bank",
-          "hq": "Luxembourg",
-          "type": "Multilateral (EU bank)",
-          "stage": "Via PE / growth funds",
-          "cheque": "Not disclosed (Amicus II: up to $40M)",
+          "name": "KKR",
+          "hq": "New York, US",
+          "type": "Global PE / growth",
+          "stage": "Growth / late stage",
+          "cheque": "Not disclosed",
           "sectors": [
-            "Energy transition",
-            "Climate",
-            "SME digitalisation"
+            "Enterprise SaaS",
+            "Consumer internet",
+            "Healthcare"
           ],
           "india_portfolio": [
-            "Amicus Capital Fund II",
-            "India Energy Transition Fund"
+            "Darwinbox",
+            "BookMyShow"
           ],
-          "reach": "eib.org",
-          "note": "You can't pitch EIB directly. At growth stage, pitch the funds it backs, like Amicus."
-        },
-        {
-          "name": "IFU (Denmark)",
-          "hq": "Copenhagen, Denmark",
-          "type": "Bilateral DFI (Denmark)",
-          "stage": "Growth-stage equity & debt",
-          "cheque": "Not disclosed (Smart Joules: $8M)",
-          "sectors": [
-            "Cleantech",
-            "Energy efficiency",
-            "Green finance"
-          ],
-          "india_portfolio": [
-            "Smart Joules",
-            "Ecofy"
-          ],
-          "reach": "ifu.dk",
-          "note": "India deals sit under the India-Denmark Green Strategic Partnership. Lead with climate impact."
-        },
-        {
-          "name": "Finnfund",
-          "hq": "Helsinki, Finland",
-          "type": "Bilateral DFI (Finland)",
-          "stage": "Growth-stage direct equity",
-          "cheque": "Not disclosed (Transvolt: $15M)",
-          "sectors": [
-            "E-mobility",
-            "Green finance",
-            "Digital infra"
-          ],
-          "india_portfolio": [
-            "Transvolt Mobility",
-            "Ecofy"
-          ],
-          "reach": "finnfund.fi",
-          "note": "Often joins after IFC. Landing one DFI makes the next much easier, so start with the lead."
+          "reach": "kkr.com",
+          "note": "Late rounds can include secondaries, so early backers can sell."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"

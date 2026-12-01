@@ -210,5 +210,33 @@
       "IFU (Denmark)",
       "Finnfund"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "UK investors",
+    "investors": [
+      "V3 Ventures",
+      "Unilever Ventures",
+      "Shell Foundation",
+      "bp ventures",
+      "SC Ventures",
+      "Apis Partners",
+      "M&G Catalyst",
+      "Actis"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "Global SaaS & AI software investors",
+    "investors": [
+      "Eniac Ventures",
+      "Salesforce Ventures",
+      "SIG Asia VC (Susquehanna)",
+      "Addition",
+      "ServiceNow Ventures",
+      "Warburg Pincus",
+      "Partners Group",
+      "KKR"
+    ]
   }
 ]
