@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -1668,45 +1668,6 @@
       "link": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
       "note": "Round 1 closes 29 November 2026 at 11:59 pm US Eastern (about 10:29 am IST on 30 November) on the citiesdeliver.rockefellerfoundation.org portal. Round 1 needs an eligibility screen, a short video demo of the AI solution, a certificate of incorporation (or 501(c)(3)-equivalency/fiscal-sponsor proof) and a city partner's letter of intent — getting the city letter is the real bottleneck, so start now. Shortlisted teams interview in January 2027 and submit full proposals by 1 March 2027. For-profit applicants cannot claim indirect costs.",
       "added": "2026-11-11"
-    },
-    {
-      "id": "start-up-chile-big13",
-      "title": "Start-Up Chile BIG 13 (Build, Ignite & Growth)",
-      "org": "Start-Up Chile (CORFO, Government of Chile)",
-      "type": "Accelerator",
-      "amount": "Up to CLP 75 million (~₹69 lakh), equity-free",
-      "amountMax": 6900000,
-      "deadline": "2026-11-24",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Sector-agnostic",
-        "Technology"
-      ],
-      "equity": "No equity",
-      "summary": "Chile's government-backed accelerator is taking applications for its 13th generation, with three tracks: Build (4 months, for teams moving from validated idea to first prototype), Ignite (4 months, for startups with an MVP chasing product-market fit) and Growth (6 months, for companies scaling and raising capital). Founders from any country can apply, and selected foreign teams get help with a work visa and setting up in Chile.",
-      "eligibility": [
-        "Technology-based, innovative and scalable startups from any country and any industry",
-        "Build: idea validated, working towards an initial prototype",
-        "Ignite: functional product (MVP) with early validation and under about three years of development",
-        "Growth: companies already expanding and looking to raise capital",
-        "Applicants must clear an eligibility check against the BIG 13 terms and conditions before evaluation"
-      ],
-      "benefits": [
-        "Equity-free funding: about CLP 15 million (Build, co-financed), CLP 30 million (Ignite) or CLP 75 million (Growth)",
-        "Free co-working space in Chile and discounts on partner services",
-        "Board sessions, training and access to Start-Up Chile's corporate and investor networks",
-        "Support to obtain a work visa and set up operations in Chile",
-        "Higher funding share (up to 90%) for teams with women leaders under the Female Founder Factor"
-      ],
-      "link": "https://startupchile.org/en/apply/",
-      "note": "Applications close 24 Nov 2026 at 1:00 PM Chile time (GMT-3), which is 9:30 PM IST. Programmes start in the first half of 2027. Funding is in Chilean pesos and Build requires co-financing from the startup. Expect to run your business from Chile during the programme — read the BIG 13 terms on the site before applying.",
-      "added": "2026-11-12"
     },
     {
       "id": "nvidia-inception",
@@ -7851,6 +7812,409 @@
       "link": "https://developer.intel.com/liftoff",
       "note": "No fees and no equity per the official page. Membership is self-paced (no cohorts). Intel does not publish credit amounts, so the value depends on what you are approved for; the public pages also do not show an application deadline.",
       "added": "2026-12-01"
+    },
+    {
+      "id": "entrepreneur-first-bangalore-ai-infra-2027",
+      "title": "Entrepreneur First — Bangalore AI Infra 2027 Programme",
+      "org": "Entrepreneur First (EF)",
+      "type": "Accelerator",
+      "amount": "Equity-free living-cost grant + up to $250K investment",
+      "amountMax": 22000000,
+      "deadline": "2026-12-14",
+      "region": "National",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "AI",
+        "AI Infrastructure",
+        "Deep Tech"
+      ],
+      "equity": "Varies",
+      "summary": "A new AI-infrastructure track from EF that brings together individual technical founders in Bangalore from February 2027, with no idea or cofounder needed. It runs 14 weeks in Bangalore, then 3 months in San Francisco, and teams that clear EF's investment committee can get up to $250K.",
+      "eligibility": [
+        "Individuals based in India (EF routes India-based applicants to its Bangalore programmes)",
+        "Early-career people with standout achievements compared with their peers; EF judges ambition and founder ability, not ideas",
+        "No cofounder or startup idea required; you can apply on your own",
+        "Must commit full-time and in person (Bangalore, then San Francisco)",
+        "You can apply to only one EF programme at a time"
+      ],
+      "benefits": [
+        "Talent Investment: an equity-free grant to cover living costs during the programme",
+        "Up to $250,000 equity investment for teams that pass the Investment Committee and move to San Francisco",
+        "Help finding a cofounder within the cohort",
+        "Three months in San Francisco after the Bangalore phase"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "14 Dec 2026 is the first of two selection rounds (programme starts February 2027); the closing time is not published. EF's site does not give the grant amount or equity terms for this track. A third-party tracker reports $125K on a post-money SAFE for 8% plus $125K on an uncapped MFN SAFE for the US pathway, so confirm the terms with EF. This is separate from the general EF Bangalore Winter 2027 programme that is already listed. It is India-based, so consider tagging the region as National.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "auth0-for-startups-free-year",
+      "title": "Auth0 for Startups — 1 Year Free (B2B Professional, up to 100K MAUs)",
+      "org": "Auth0 by Okta",
+      "type": "Grant",
+      "amount": "12 months free B2B Professional plan",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "SaaS",
+        "Developer Tools",
+        "Cybersecurity",
+        "AI"
+      ],
+      "equity": "No equity",
+      "summary": "Okta gives eligible young startups one year of Auth0's B2B Professional identity plan for free, covering roughly 100,000 monthly active users. The plan includes enterprise MFA, organisations, SCIM and enterprise SSO connections.",
+      "eligibility": [
+        "Venture-backed, with less than $5M raised",
+        "Less than $1M in annual recurring revenue",
+        "Incorporated less than two years ago",
+        "Not an existing paid Auth0/Okta customer (including self-serve plans) and not a past programme participant",
+        "No country restriction is stated on the official page"
+      ],
+      "benefits": [
+        "B2B Professional plan features free for 12 months, typically up to 100,000 MAUs",
+        "Enterprise MFA, unlimited organisations (within system limits) and inbound SCIM",
+        "Five enterprise connections and three third-party APIs, including Token Vault",
+        "Developer support: tickets, workshops, access to Developer Advocates and early features"
+      ],
+      "link": "https://auth0.com/startups",
+      "note": "Rolling. Apply through the 'Apply today' service-desk form. You must be VC-backed, so bootstrapped startups do not qualify. After 12 months the account moves to standard pricing. The MAU ceiling is described as 'typical', not guaranteed.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "sentry-for-startups-credits",
+      "title": "Sentry for Startups — Up to $5,000 in Credits",
+      "org": "Sentry (Functional Software, Inc.)",
+      "type": "Grant",
+      "amount": "Up to $5,000 credits",
+      "amountMax": 440000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "SaaS",
+        "Developer Tools",
+        "AI"
+      ],
+      "equity": "No equity",
+      "summary": "Sentry gives young startups up to $5,000 in credits for its error-monitoring and performance-tracing platform, plus priority support. Applications are usually answered within two to three days.",
+      "eligibility": [
+        "Company founded within the last two years",
+        "Less than $5M raised in venture capital",
+        "Not yet paying for Sentry",
+        "Must first create a free Sentry account and share its organisation slug",
+        "No country restriction is stated on the official page"
+      ],
+      "benefits": [
+        "Up to $5,000 in Sentry credits, valid for 12 months",
+        "Priority support",
+        "Decision typically within 2–3 days"
+      ],
+      "link": "https://sentry.io/for/startups/apply/",
+      "note": "Rolling. The form asks for startup name, website, Sentry org slug, founder names, founding date, total funding and investor names. Credits expire after 12 months. Founders in YC or a16z speedrun have a separate deal that cannot be combined with this one.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "vercel-for-startups-credits",
+      "title": "Vercel for Startups — Up to $30,000 Flexible Commitment",
+      "org": "Vercel",
+      "type": "Grant",
+      "amount": "Up to $30,000 in credits",
+      "amountMax": 2640000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "Developer Tools",
+        "AI",
+        "Web"
+      ],
+      "equity": "No equity",
+      "summary": "Vercel gives startups backed by its accelerator and VC partners up to $30,000 to spend over a year on hosting, compute, seats, v0 and its AI Gateway. Members also get a shared Slack channel with the Vercel team and invitations to private events.",
+      "eligibility": [
+        "Must be affiliated with one of Vercel's approved Startup Partners (accelerators or VCs); your VC can ask to be added as a partner",
+        "Raised Series A or earlier, and applying within 12 months of the latest funding round",
+        "Never received Vercel for Startups credits before",
+        "Company website with an email address on the same domain",
+        "Proof of the offer from your partner portal (a full-window screenshot)"
+      ],
+      "benefits": [
+        "Flexible commitment of up to $30,000 (the amount depends on the partner), usable for up to one year",
+        "Covers seats, data transfer, compute, AI Gateway and v0, with at most 50% usable on AI Gateway",
+        "Shared Slack channel with the Vercel team",
+        "Invitations to demo days, hackathons and other private events, plus possible featured marketing"
+      ],
+      "link": "https://vercel.com/startups/credits",
+      "note": "Rolling. Not open to independent startups without a partner. A payment method must be on file, and use beyond the credit is billed at list price. Unused credit does not roll over. Review takes about 5–7 days and activation another 5–7 business days. Vercel can revoke credits at its discretion.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "miro-startup-program-credits",
+      "title": "Miro Startup Program — $500 to $1,000 in Credits",
+      "org": "Miro (RealtimeBoard, Inc.)",
+      "type": "Grant",
+      "amount": "$1,000 credit (partner-linked) / $500 (independent)",
+      "amountMax": 88000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "SaaS",
+        "Productivity",
+        "Design"
+      ],
+      "equity": "No equity",
+      "summary": "Miro gives startups a one-time credit toward any paid plan of its online whiteboard: $1,000 if you come through a Miro partner accelerator, incubator or VC, and $500 if you apply on your own. Already-paying, venture-backed startups can ask for 25% off the Enterprise plan instead.",
+      "eligibility": [
+        "Partner route: connected to a Miro Startup Program partner and fewer than 30 employees",
+        "Independent route: a funded startup, verified on Crunchbase, approved case by case",
+        "Not an admin or member of an existing paid Miro subscription",
+        "Independently owned product company; consultancies and other service providers are excluded",
+        "Must apply with an email on the company's own domain"
+      ],
+      "benefits": [
+        "One-time $1,000 credit (partner) or $500 credit (independent) on any Miro plan",
+        "Venture-backed startups already on a paid plan can request 25% off Enterprise instead"
+      ],
+      "link": "https://help.miro.com/hc/en-us/articles/360014912819-Miro-Program-for-Startups",
+      "note": "Rolling. Independent applications are reviewed within about 15 days. Stay on the Free plan while waiting, because starting a trial can affect eligibility. Activate the credit within 6 months. Changing plans after applying cancels the credit. Miro may ask you to take part in a case study or let it use your logo.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "puducherry-startup-seed-grant-founder-allowance",
+      "title": "Puducherry Startup Policy — Seed Support Grant (₹3 Lakh) & Monthly Founder Allowance",
+      "org": "Department of Industries & Commerce, Government of Puducherry (Puducherry Startup Cell)",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh seed grant + ₹10,000–15,000/month per founder",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Puducherry",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Aspiring Puducherry Innovation and Startup Policy 2019, which the UT has kept in force past its 2024 end date, startups recommended by a recognised incubator can get a seed grant of up to ₹3 lakh. Founders in the early build phase can also draw a monthly allowance, at a higher rate for under-represented founders.",
+      "eligibility": [
+        "Startup recognised under the Puducherry startup policy and based in the UT",
+        "Must be recommended by a recognised incubator (for the seed grant)",
+        "Allowance is for founders in the initial development stage, for up to 5 team members",
+        "Entities formed by splitting or reconstructing an existing business are excluded"
+      ],
+      "benefits": [
+        "Seed support grant of up to ₹3 lakh",
+        "₹10,000 per month per founder, for up to 5 founders",
+        "₹15,000 per month for startups led by women, SC, persons with disability or transgender founders",
+        "Marketing help for MVP-stage startups (exhibitions, media), IP filing fast-track, free access to ERP/cloud tools and government/university labs",
+        "Exemption from prior-experience and turnover rules in public procurement"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/startup-scheme/state-startup-policies/Puducherry-state-policy.html",
+      "note": "No online portal is published. Apply through a recognised incubator in Puducherry (e.g. Pondicherry University's ACIC-PUSH), or contact the Department of Industries & Commerce, Thattanchavady (0413 224 8168). Amounts are confirmed in the Startup India States' Startup Ranking 2026 report for Puducherry. The policy document gives no fixed call dates, and the UT's separate seed fund is still only proposed, so confirm current disbursement with the department before applying.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "tamil-nadu-women-startup-free-coworking",
+      "title": "StartupTN Women-Led Startup Package — Free First-Year Co-working (up to ₹2 Lakh)",
+      "org": "StartupTN (Tamil Nadu Startup and Innovation Mission), MSME Department, Government of Tamil Nadu",
+      "type": "Grant",
+      "amount": "First-year rent/membership waived, up to ₹2 lakh",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Women-led startups that take a seat in a state-supported or state-funded university incubator in Tamil Nadu pay no rent or membership fee for the first year. The waiver is worth up to ₹2 lakh and comes with entrepreneurship training through EDII-TN.",
+      "eligibility": [
+        "Women-led startup based in Tamil Nadu",
+        "Must be incubated in a state-supported incubator or a state-funded university incubator",
+        "Registration on the StartupTN portal is expected"
+      ],
+      "benefits": [
+        "Co-working rent and membership waived for the first year, capped at ₹2 lakh",
+        "Entrepreneurship training through EDII-TN",
+        "Can be combined with TANSEED, where 25% of funds are set aside for women-led startups with grants of up to ₹15 lakh"
+      ],
+      "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Tamil_Nadu_State_Report.pdf",
+      "note": "Apply through the incubator when you join: ask the StartupTN-supported or university incubator to process the waiver. Terms are confirmed in the Startup India States' Startup Ranking 2026 report for Tamil Nadu. No separate application window is published, so check seat availability with the incubator or StartupTN (startuptn.in).",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "ksum-rent-subsidy-scaleup-startups",
+      "title": "KSUM Rent Subsidy for Scale-up Startups (50% of Rent, up to ₹20/sq ft)",
+      "org": "Kerala Startup Mission (KSUM), Government of Kerala",
+      "type": "Grant",
+      "amount": "50% of rent or ₹20 per sq ft, whichever is lower",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Fast-growing Kerala startups that lease space in government-owned IT parks or government-leased buildings can have part of their rent reimbursed. KSUM pays 50% of the rent or ₹20 per sq ft, whichever is lower, as long as the startup keeps showing growth.",
+      "eligibility": [
+        "Startup with a valid KSUM Unique ID",
+        "Operating from a government-owned park (e.g. Technopark, Infopark, Cyberpark) or government-leased premises",
+        "Must show growth, such as revenue, hiring or funding; aimed at high-performing scale-up firms",
+        "Incorporated as a Pvt Ltd, LLP or OPC"
+      ],
+      "benefits": [
+        "Reimbursement of 50% of office rent, capped at ₹20 per sq ft",
+        "Lowers the cost of moving out of incubation into larger park space"
+      ],
+      "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Kerala_State_Report.pdf",
+      "note": "Apply through the KSUM portal (startupmission.kerala.gov.in) using your Unique ID. Keep the lease agreement, rent receipts and proof of growth ready. The rate is confirmed in the Startup India States' Startup Ranking 2026 report for Kerala. The scheme page on the KSUM site could not be fetched, so check the current cap and claim period with KSUM.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "icreate-pro-fund-gateway",
+      "title": "iCreate Pro-Fund Gateway — Prototype Funding (₹2 Lakh to ₹30 Lakh)",
+      "org": "iCreate (International Centre for Entrepreneurship and Technology), Ahmedabad — routing DST NIDHI, MeitY TIDE 2.0 and Startup Gujarat funds",
+      "type": "Grant",
+      "amount": "₹2 lakh (TEC) up to ₹30 lakh (Startup Gujarat); TIDE investment up to ₹40 lakh",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deep Tech",
+        "Energy",
+        "EV",
+        "Industry 4.0",
+        "AgriTech",
+        "HealthTech",
+        "Electronics"
+      ],
+      "equity": "Varies",
+      "summary": "A single application window at the Ahmedabad incubator iCreate that matches hardware innovators to one of five prototype-stage funds, from its own ₹2 lakh TEC grant through NIDHI-PRAYAS (₹10 lakh) and TIDE 2.0 to the Gujarat government's ₹30 lakh startup assistance. Applications are shown as open on a rolling basis.",
+      "eligibility": [
+        "Indian citizen applying as an individual innovator, student or startup",
+        "Idea-to-proof-of-concept stage with a hardware-led technology innovation; plain software, services or resold products are out of scope",
+        "You own or are building the core technology, with scope for defensible IP and scale",
+        "At least one founder full-time, or committing to go full-time within three months of incubation",
+        "The Startup Gujarat track needs a Gujarat-registered Pvt Ltd or LLP"
+      ],
+      "benefits": [
+        "TEC grant up to ₹2 lakh, non-repayable, for a 90-day proof of concept",
+        "NIDHI-PRAYAS up to ₹10 lakh over 18 months for physical product prototypes",
+        "MeitY TIDE 2.0: ₹4 lakh EIR, ₹7 lakh grant, or up to ₹40 lakh investment for later stages",
+        "Startup Gujarat support up to ₹30 lakh over 12 months for product development and go-to-market",
+        "NIDHI-EIR stipend of ₹10,000–30,000 a month for 12 months, plus lab and workspace access"
+      ],
+      "link": "https://icreate.org.in/program_listing/pro-fund/",
+      "note": "Apply through the Apply Now form on iCreate's accubate portal, linked from the programme page. iCreate decides which fund suits you, and every grant depends on that scheme's rules and available money. Living on the Ahmedabad (Deo Dholera) campus is strongly encouraged and helps selection. TIDE investments may take equity; the other tracks are grants or stipends.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "mp-startup-monthly-founder-allowance",
+      "title": "MP Startup Monthly Allowance (₹5,000 per Founder for a Year)",
+      "org": "MP Start-up Centre / MSME Department, Government of Madhya Pradesh",
+      "type": "Grant",
+      "amount": "₹5,000/month per founder, up to 3 founders, for 1 year",
+      "amountMax": 180000,
+      "deadline": null,
+      "region": "Madhya Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Madhya Pradesh Startup Policy 2025, founders of early-stage MP startups can draw a monthly living allowance for a year, so a three-founder team can receive up to ₹1.8 lakh. It sits alongside the state's investment, patent, lease-rental and event incentives.",
+      "eligibility": [
+        "DPIIT-recognised startup registered and operating in Madhya Pradesh",
+        "Registered on the MP Startup Portal under the MP Startup Policy 2025",
+        "Up to three founders per startup can claim",
+        "Early-stage startups; earlier policy versions tied the allowance to joining a recognised MP incubator"
+      ],
+      "benefits": [
+        "₹5,000 a month for each founder, for up to three founders",
+        "Paid for up to 12 months (up to ₹1.8 lakh per startup)",
+        "Can be combined with the other incentives in the MP startup policy"
+      ],
+      "link": "https://invest.mp.gov.in/wp-content/uploads/2025/02/Assistance.pdf",
+      "note": "Register on the MP Startup Portal run by the MP Start-up Centre (MSME Department, Bhopal) and apply for the allowance there. Have your DPIIT certificate, incorporation documents, founder KYC and incubator letter ready if you have one. The state's 2025 assistance sheet gives ₹5,000 per founder, but an older Startup India summary of MP's earlier policy lists ₹10,000 a month released after 3 months in an incubator. Confirm the current amount and conditions with the MP Start-up Centre before applying.",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "mp-startup-product-development-marketing-assistance",
+      "title": "MP Startup Product Development & Marketing Assistance (up to ₹15 Lakh)",
+      "org": "MP Start-up Centre / MSME Department, Government of Madhya Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹15 lakh",
+      "amountMax": 1500000,
+      "deadline": null,
+      "region": "Madhya Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "AgriTech",
+        "HealthTech",
+        "FinTech",
+        "EdTech",
+        "AI"
+      ],
+      "equity": "No equity",
+      "summary": "A Madhya Pradesh Startup Policy 2025 grant of up to ₹15 lakh to help MP startups finish their product and take it to market. Priority sectors such as agritech, healthtech, fintech, edtech and AI, plus women-led and rural or tribal startups, are flagged for extra incentives.",
+      "eligibility": [
+        "DPIIT-recognised startup registered and operating in Madhya Pradesh",
+        "Registered on the MP Startup Portal",
+        "Has a product or prototype that needs development or marketing spend",
+        "Must meet the policy's conditions on spending and documentation (bills and proof of expenditure)"
+      ],
+      "benefits": [
+        "Assistance of up to ₹15 lakh for product development and marketing",
+        "Extra incentives for priority sectors and for women-led, Tier-2/3, rural and tribal startups (amounts not stated)",
+        "Can be combined with MP investment, patent, lease-rental and event support"
+      ],
+      "link": "https://invest.mp.gov.in/wp-content/uploads/2025/02/Assistance.pdf",
+      "note": "Apply through the MP Startup Portal of the MP Start-up Centre (MSME Department, Bhopal). The state's assistance sheet gives the ₹15 lakh ceiling but not the reimbursement percentage or tranche structure. Expect to need the DPIIT certificate, a project plan and bills for what you spent, and check the exact rules in the MP Startup Policy & Implementation Scheme 2025 before you commit money.",
+      "added": "2026-12-02"
     }
   ],
   "archive": [
@@ -8584,6 +8948,45 @@
       "link": "https://ahduni.edu.in/academics/schools-centres/venturestudio/funding/nidhi-prayas",
       "note": "Closed: the official VentureStudio page showed on 1 Dec 2026 that it is no longer accepting NIDHI-PRAYAS applications. The official page lets you apply through an online portal or by emailing the form, and gives no closing date. PRAYAS centres often review applications in batches, so check with VentureStudio when the next review is. Priority areas are manufacturing, agriculture, healthcare, cleantech, energy, water and IoT. Preference goes to bootstrapped or co-invested projects, women innovators and young innovators. No fees or equity are mentioned.",
       "added": "2026-11-27"
+    },
+    {
+      "id": "start-up-chile-big13",
+      "title": "Start-Up Chile BIG 13 (Build, Ignite & Growth)",
+      "org": "Start-Up Chile (CORFO, Government of Chile)",
+      "type": "Accelerator",
+      "amount": "Up to CLP 75 million (~₹69 lakh), equity-free",
+      "amountMax": 6900000,
+      "deadline": "2026-11-24",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Technology"
+      ],
+      "equity": "No equity",
+      "summary": "Chile's government-backed accelerator is taking applications for its 13th generation, with three tracks: Build (4 months, for teams moving from validated idea to first prototype), Ignite (4 months, for startups with an MVP chasing product-market fit) and Growth (6 months, for companies scaling and raising capital). Founders from any country can apply, and selected foreign teams get help with a work visa and setting up in Chile.",
+      "eligibility": [
+        "Technology-based, innovative and scalable startups from any country and any industry",
+        "Build: idea validated, working towards an initial prototype",
+        "Ignite: functional product (MVP) with early validation and under about three years of development",
+        "Growth: companies already expanding and looking to raise capital",
+        "Applicants must clear an eligibility check against the BIG 13 terms and conditions before evaluation"
+      ],
+      "benefits": [
+        "Equity-free funding: about CLP 15 million (Build, co-financed), CLP 30 million (Ignite) or CLP 75 million (Growth)",
+        "Free co-working space in Chile and discounts on partner services",
+        "Board sessions, training and access to Start-Up Chile's corporate and investor networks",
+        "Support to obtain a work visa and set up operations in Chile",
+        "Higher funding share (up to 90%) for teams with women leaders under the Female Founder Factor"
+      ],
+      "link": "https://startupchile.org/en/apply/",
+      "note": "Applications close 24 Nov 2026 at 1:00 PM Chile time (GMT-3), which is 9:30 PM IST. Programmes start in the first half of 2027. Funding is in Chilean pesos and Build requires co-financing from the startup. Expect to run your business from Chile during the programme — read the BIG 13 terms on the site before applying.",
+      "added": "2026-11-12"
     }
   ]
 }
