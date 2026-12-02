@@ -238,5 +238,33 @@
       "Partners Group",
       "KKR"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "theme": "Korean investors",
+    "investors": [
+      "K-Startup Grand Challenge",
+      "Samsung (SMA / Samsung Ventures)",
+      "Hashed Emergent",
+      "Korea Investment Partners",
+      "KB Investment",
+      "Mirae Asset Venture Inv.",
+      "NAVER",
+      "IMM Investment (India Fund)"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "theme": "Indian-diaspora-led funds & angel networks abroad",
+    "investors": [
+      "SamVed",
+      "Arka Venture Labs",
+      "Golden Sparrow Ventures",
+      "BAT VC",
+      "ThinKuvate",
+      "Leo Capital",
+      "Future Wealth Investments",
+      "DSG Consumer Partners"
+    ]
   }
 ]

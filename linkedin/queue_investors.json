@@ -1,175 +1,5 @@
 [
   {
-    "post_after": "2026-12-01T05:00:00Z",
-    "id": "2026-12-01-investors-uk",
-    "preview": false,
-    "text": "When Jumbotail became a unicorn in 2025, the $120M round was led by SC Ventures, the London-based venture arm of Standard Chartered. The same arm had incubated Solv in India and then sold it to Jumbotail.\n\nUK money in Indian startups goes well beyond banks. In this carousel: 8 London-based investors, from seed backers like V3 Ventures and Unilever Ventures to bp ventures, Shell Foundation, SC Ventures, Apis Partners, M&G Catalyst and Actis, with the Indian companies each has backed.\n\nQuick tip: most UK corporate investors want a strategic fit before a cheque. If you sell to or partner with the parent company (Unilever, bp, Standard Chartered), lead with that story and ask for a pilot first. Investment often follows a working partnership.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #UKIndia",
-    "document_title": "8 UK investors that back Indian founders",
-    "carousel": {
-      "kicker": "Investor list · United Kingdom",
-      "title": "8 UK investors that back Indian founders",
-      "subtitle": "Seed VCs, corporate VCs, a catalytic funder and growth funds from London, with their Indian bets",
-      "investors": [
-        {
-          "name": "V3 Ventures",
-          "hq": "London, UK",
-          "type": "Seed & Series A VC",
-          "stage": "Seed to Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer brands",
-            "Consumer tech",
-            "Brand enablers"
-          ],
-          "india_portfolio": [
-            "Scrubsy",
-            "The Hosteller",
-            "SuperYou",
-            "Salad Days"
-          ],
-          "reach": "v3.ventures",
-          "note": "Verlinvest-backed, with a Mumbai team. Very active in Indian seed and Series A rounds."
-        },
-        {
-          "name": "Unilever Ventures",
-          "hq": "London, UK",
-          "type": "Corporate VC (Unilever)",
-          "stage": "Seed to Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Beauty & personal care",
-            "Wellness",
-            "Nutrition",
-            "D2C"
-          ],
-          "india_portfolio": [
-            "Secret Alchemist",
-            "ClayCo",
-            "SkinInspired",
-            "What's Up Wellness"
-          ],
-          "reach": "unileverventures.com",
-          "note": "Leads seed rounds in Indian beauty and wellness brands."
-        },
-        {
-          "name": "Shell Foundation",
-          "hq": "London, UK",
-          "type": "Charity / catalytic funder",
-          "stage": "Early-stage to scaling",
-          "cheque": "Not disclosed (grants, catalytic capital)",
-          "sectors": [
-            "Energy access",
-            "E-mobility",
-            "Inclusive finance",
-            "Agri cold chain"
-          ],
-          "india_portfolio": [
-            "Zypp Electric",
-            "Kinetic Green",
-            "Mufin Green Finance"
-          ],
-          "reach": "shellfoundation.org/partner-with-us",
-          "note": "Non-dilutive and risk capital, not equity. Useful to de-risk lenders."
-        },
-        {
-          "name": "bp ventures",
-          "hq": "London, UK",
-          "type": "Corporate VC (bp)",
-          "stage": "Mostly Series A in India",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Advanced mobility",
-            "Power & storage",
-            "Carbon management",
-            "Digital"
-          ],
-          "india_portfolio": [
-            "Zingbus",
-            "Magenta Mobility"
-          ],
-          "reach": "bp.com/en/global/bp-ventures.html",
-          "note": "Backs Indian mobility startups at Series A. No form; contact via its site."
-        },
-        {
-          "name": "SC Ventures",
-          "hq": "London, UK",
-          "type": "CVC (Standard Chartered)",
-          "stage": "Venture building to late stage",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Fintech",
-            "SME commerce",
-            "Digital assets",
-            "AI"
-          ],
-          "india_portfolio": [
-            "Jumbotail",
-            "Solv India",
-            "Akashaverse"
-          ],
-          "reach": "scventures.io",
-          "note": "Prefers firms it builds or pilots with. A bank partnership is the usual way in."
-        },
-        {
-          "name": "Apis Partners",
-          "hq": "London, UK",
-          "type": "Growth PE (fintech)",
-          "stage": "Growth",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Fintech",
-            "Payments",
-            "Financial inclusion"
-          ],
-          "india_portfolio": [
-            "Cashfree Payments",
-            "Moneyview"
-          ],
-          "reach": "apis.pe/contact-us",
-          "note": "Financial inclusion is part of its mandate. For fintechs already at scale."
-        },
-        {
-          "name": "M&G Catalyst",
-          "hq": "London, UK",
-          "type": "Impact & growth capital",
-          "stage": "Growth",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Clean mobility",
-            "Water & health",
-            "SME finance"
-          ],
-          "india_portfolio": [
-            "Livpure",
-            "Montra Electric",
-            "Vivriti retail asset fund"
-          ],
-          "reach": "mandg.com",
-          "note": "Needs a measurable impact case. Best for later-stage companies."
-        },
-        {
-          "name": "Actis",
-          "hq": "London, UK",
-          "type": "Growth PE / infrastructure",
-          "stage": "Growth & platform building",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Renewables",
-            "Energy transition",
-            "Infrastructure"
-          ],
-          "india_portfolio": [
-            "Leo Energies",
-            "BluPine Energy"
-          ],
-          "reach": "act.is",
-          "note": "Fits capital-heavy climate and infra businesses, not early startups."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
-  },
-  {
     "post_after": "2026-12-01T10:00:00Z",
     "id": "2026-12-01-investors-global-saas",
     "preview": false,
@@ -330,6 +160,350 @@
           ],
           "reach": "kkr.com",
           "note": "Late rounds can include secondaries, so early backers can sell."
+        }
+      ],
+      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+    }
+  },
+  {
+    "post_after": "2026-12-02T05:00:00Z",
+    "id": "2026-12-02-investors-korea",
+    "preview": false,
+    "text": "Zomato, BigBasket and Ola all took early money from a Korean fund, years before most founders thought of Seoul as a source of capital.\n\nThat fund was the Mirae Asset–Naver Asia Growth Fund. In April 2026, Naver and KRAFTON went further and launched a ₹6,000 Cr India-focused growth fund with Mirae Asset. Korean capital is no longer a side bet on India.\n\nThis carousel lists 8 Korean investors with real Indian deals: a government grant competition open to Indian CEOs, Samsung's no-equity proof-of-concept programme, a Web3 seed fund with a Bengaluru office, bank-group VCs such as KB Investment and Korea Investment Partners, and growth funds for when you are past Series A.\n\nOne practical tip: most Korean VCs move in syndicates and lean on a local co-investor. If you are pre-seed or seed, start with the grant and PoC routes, build traction, then approach the VCs alongside an Indian lead who can vouch for you.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #KoreaIndia",
+    "document_title": "8 Korean investors that back Indian founders",
+    "carousel": {
+      "kicker": "Investor list · South Korea",
+      "title": "8 Korean investors that back Indian founders",
+      "subtitle": "Grants, Web3 seed, bank-group VCs and growth funds from Seoul with real Indian deals",
+      "investors": [
+        {
+          "name": "K-Startup Grand Challenge",
+          "hq": "Seoul (Ministry of SMEs)",
+          "type": "Govt accelerator + grants",
+          "stage": "Pre-seed to early stage",
+          "cheque": "Up to KRW 100M prize (1st place)",
+          "sectors": [
+            "Sector-agnostic"
+          ],
+          "india_portfolio": [
+            "Konnect (1st prize, 2025)"
+          ],
+          "reach": "ksgc.global",
+          "note": "Open only to non-Korean CEOs. Indian startup Konnect won the 2025 edition."
+        },
+        {
+          "name": "Samsung (SMA / Samsung Ventures)",
+          "hq": "Suwon & Seoul, South Korea",
+          "type": "CVC + corporate PoC grants",
+          "stage": "Early stage",
+          "cheque": "Up to $50K PoC grant, no equity (SMA)",
+          "sectors": [
+            "AI",
+            "XR & camera",
+            "Security",
+            "Health wearables"
+          ],
+          "india_portfolio": [
+            "Gnani.ai",
+            "Indus OS",
+            "Silvan Innovation Labs"
+          ],
+          "reach": "developer.samsung.com/open-innovation",
+          "note": "Samsung's India R&D centres run SMA: paid proof-of-concepts for mobile-tech startups."
+        },
+        {
+          "name": "Hashed Emergent",
+          "hq": "Bengaluru (Hashed, Seoul)",
+          "type": "Web3 VC",
+          "stage": "Pre-seed to seed",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Web3 infra",
+            "DeFi",
+            "Gaming",
+            "Consumer onchain"
+          ],
+          "india_portfolio": [
+            "Glip",
+            "Crypso"
+          ],
+          "reach": "hashedem.com",
+          "note": "Has a Bengaluru office and backs India Web3 builders at the earliest stage."
+        },
+        {
+          "name": "Korea Investment Partners",
+          "hq": "Seoul, South Korea",
+          "type": "VC",
+          "stage": "Early to growth stage",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "AI",
+            "Fintech",
+            "Consumer",
+            "Healthcare"
+          ],
+          "india_portfolio": [
+            "Redrob",
+            "GlowRoad",
+            "HappyEasyGo"
+          ],
+          "reach": "partners.koreainvestment.com",
+          "note": "Led India-focused AI startup Redrob's $10M Series A in Nov 2025."
+        },
+        {
+          "name": "KB Investment",
+          "hq": "Seoul (KB Financial Group)",
+          "type": "Bank-group VC",
+          "stage": "Series A to growth",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "SaaS",
+            "Fintech",
+            "Edtech",
+            "Mobility"
+          ],
+          "india_portfolio": [
+            "Rupeek",
+            "Spinny",
+            "FarEye",
+            "Redrob"
+          ],
+          "reach": "kbic.co.kr",
+          "note": "Also anchors India's Elev8 Venture Partners via a $100M KB Group commitment."
+        },
+        {
+          "name": "Mirae Asset Venture Inv.",
+          "hq": "Mumbai (Mirae Asset, Seoul)",
+          "type": "VC",
+          "stage": "Series B to D (Fund II)",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Consumer tech",
+            "AI & SaaS",
+            "Fintech",
+            "Deeptech"
+          ],
+          "india_portfolio": [
+            "Jupiter Money",
+            "Nexedge Capital",
+            "Shadowfax",
+            "KreditBee"
+          ],
+          "reach": "No public form; reach via warm intro",
+          "note": "Fund II hit a ₹1,125 Cr first close in Aug 2026. Best once you are past Series A."
+        },
+        {
+          "name": "NAVER",
+          "hq": "Seongnam, South Korea",
+          "type": "Strategic investor / LP",
+          "stage": "Growth stage",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Consumer internet",
+            "AI & software",
+            "Marketplaces"
+          ],
+          "india_portfolio": [
+            "Zomato",
+            "BigBasket",
+            "Ola",
+            "Shadowfax"
+          ],
+          "reach": "navercorp.com",
+          "note": "Co-backs the ₹6,000 Cr India Unicorn Growth Fund (2026), which Mirae Asset manages."
+        },
+        {
+          "name": "IMM Investment (India Fund)",
+          "hq": "Seoul, South Korea",
+          "type": "VC / growth PE",
+          "stage": "Growth (pre-IPO path)",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Consumer brands",
+            "SaaS & fintech",
+            "Gaming & media"
+          ],
+          "india_portfolio": [
+            "SUGAR Cosmetics",
+            "True Balance"
+          ],
+          "reach": "imm.co.kr",
+          "note": "Runs a dedicated India fund for growth startups with a clear route to IPO."
+        }
+      ],
+      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+    }
+  },
+  {
+    "post_after": "2026-12-02T10:00:00Z",
+    "id": "2026-12-02-investors-diaspora-funds",
+    "preview": false,
+    "text": "Around 205 current or former unicorns abroad have Indian-origin founders, according to the Prosus–Dealroom Indian Diaspora Index. Many of those operators now write cheques back home.\n\nThis carousel lists 8 diaspora-led micro-VCs and angel networks based in the US and Singapore that back founders building in India. Most of them write small first cheques, from about $80K to $2M, and several focus on B2B, deep tech and consumer brands.\n\nWhat they bring beyond money is the corridor: introductions to US or Southeast Asian customers, overseas talent, and the next round of global investors.\n\nOne practical tip: tell them clearly why your company can win outside India, or how their network speeds up your next 12 months. Diaspora investors get many \"India-only\" pitches. A crisp cross-border story stands out. Many have no public form, so look for a warm intro through their portfolio founders.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #IndianDiaspora",
+    "document_title": "8 diaspora-led funds abroad that back Indian founders",
+    "carousel": {
+      "kicker": "Investor list · Diaspora-led funds",
+      "title": "8 diaspora-led funds abroad that back Indian founders",
+      "subtitle": "Micro-VCs and angel networks in the US and Singapore, run by Indian-origin investors",
+      "investors": [
+        {
+          "name": "SamVed",
+          "hq": "United States",
+          "type": "Diaspora micro-VC",
+          "stage": "Pre-seed to pre-Series A",
+          "cheque": "$80K-120K pre-seed; $250K-1M pre-A",
+          "sectors": [
+            "AI",
+            "Agritech",
+            "Fintech",
+            "Consumer brands"
+          ],
+          "india_portfolio": [
+            "FarmDidi",
+            "OneStack"
+          ],
+          "reach": "No public form; reach via warm intro",
+          "note": "$50M fund. Small pre-seed cheques, bigger follow-ons at pre-Series A."
+        },
+        {
+          "name": "Arka Venture Labs",
+          "hq": "Silicon Valley + Bengaluru",
+          "type": "India-US cross-border fund",
+          "stage": "Pre-seed / seed (B2B)",
+          "cheque": "Up to $200K (stated at launch, 2019)",
+          "sectors": [
+            "B2B SaaS",
+            "AI & deep tech",
+            "Supply chain",
+            "Robotics"
+          ],
+          "india_portfolio": [
+            "Catalyx Space",
+            "Jovian",
+            "DotIn"
+          ],
+          "reach": "arka.vc",
+          "note": "For B2B startups with an MVP or paying users aiming at US or European buyers."
+        },
+        {
+          "name": "Golden Sparrow Ventures",
+          "hq": "US (Bengaluru office)",
+          "type": "US micro-VC, India deep tech",
+          "stage": "Pre-seed / seed",
+          "cheque": "~$650K average (Fund II)",
+          "sectors": [
+            "Deep tech",
+            "Enterprise AI",
+            "Semiconductors",
+            "Space"
+          ],
+          "india_portfolio": [
+            "EtherealX",
+            "Morphing Machines",
+            "Theranautilus"
+          ],
+          "reach": "goldensparrow.substack.com",
+          "note": "US venture partners help founders work the US-India talent and customer corridor."
+        },
+        {
+          "name": "BAT VC",
+          "hq": "New York",
+          "type": "Cross-border VC",
+          "stage": "Early stage, pre-PMF",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "AI",
+            "Fintech",
+            "SaaS"
+          ],
+          "india_portfolio": [
+            "StockGro",
+            "Uptiq (India R&D hub)"
+          ],
+          "reach": "No public form; reach via warm intro",
+          "note": "$100M Fund II (2025) is for India + US AI startups; invests before product-market fit."
+        },
+        {
+          "name": "ThinKuvate",
+          "hq": "Singapore",
+          "type": "Angel network + India fund",
+          "stage": "Seed to Series A (B2B)",
+          "cheque": "₹1.5-4 Cr average (Entrackr)",
+          "sectors": [
+            "Healthtech",
+            "Fintech",
+            "AI/ML",
+            "IoT"
+          ],
+          "india_portfolio": [
+            "CoreShield",
+            "RoshAi",
+            "Pantherun",
+            "Zippee"
+          ],
+          "reach": "thinkuvate.com",
+          "note": "Members sit in Singapore, the UK, Gulf, US and Australia. Runs a ₹100 Cr India Fund I."
+        },
+        {
+          "name": "Leo Capital",
+          "hq": "Singapore",
+          "type": "India-focused early-stage VC",
+          "stage": "Seed to pre-Series A",
+          "cheque": "$500K-2M (Inc42, 2021)",
+          "sectors": [
+            "Fintech",
+            "Insurtech",
+            "Applied AI",
+            "SaaS"
+          ],
+          "india_portfolio": [
+            "DecoverAI",
+            "BeatO",
+            "LambdaTest",
+            "Meesho"
+          ],
+          "reach": "leo.capital",
+          "note": "Likes founders building from India for global markets."
+        },
+        {
+          "name": "Future Wealth Investments",
+          "hq": "Singapore",
+          "type": "India-UAE-SG corridor VC",
+          "stage": "Pre-seed to Series A",
+          "cheque": "$250K-5M initial",
+          "sectors": [
+            "AI",
+            "Consumer",
+            "Logistics",
+            "Hardware"
+          ],
+          "india_portfolio": [
+            "Heads Up For Tails",
+            "Zippee",
+            "Tantrayut"
+          ],
+          "reach": "No public form; reach via warm intro",
+          "note": "$50M debut fund (2026); advisers include founders of listed firms in India and UAE."
+        },
+        {
+          "name": "DSG Consumer Partners",
+          "hq": "Singapore",
+          "type": "Consumer-brand VC",
+          "stage": "Pre-incorporation to Series A",
+          "cheque": "Up to $5M (official)",
+          "sectors": [
+            "Consumer brands",
+            "Health & wellness",
+            "Food & beverage",
+            "Premium D2C"
+          ],
+          "india_portfolio": [
+            "Rabitat",
+            "Epigamia",
+            "Sula Vineyards",
+            "Veeba"
+          ],
+          "reach": "dsgcp.com/pitch-to-us",
+          "note": "Wants to be your first institutional cheque. Pitch form has an India option."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
