@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -2281,46 +2281,6 @@
       ],
       "link": "https://neatehub.org/programs/rkvy-raftaar",
       "note": "Applications opened 9 Nov 2026 and close 30 Nov 2026; they are reviewed on a rolling basis, so earlier is better. Apply via NEATEHUB's Accubate form linked on the programme page. Budget for travel to Jorhat for the committee pitch.",
-      "added": "2026-11-18"
-    },
-    {
-      "id": "fintech-innovation-lab-new-york-2027",
-      "title": "FinTech Innovation Lab New York — 2027 Class",
-      "org": "FinTech Innovation Lab (Partnership Fund for New York City with Accenture)",
-      "type": "Accelerator",
-      "amount": "Non-dilutive; pairing with 3–6 global financial institutions",
-      "amountMax": 0,
-      "deadline": "2026-11-25",
-      "region": "Global",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Fintech",
-        "Insurtech",
-        "Cybersecurity",
-        "Enterprise SaaS",
-        "AI"
-      ],
-      "equity": "No equity",
-      "summary": "A free, 12-week hybrid programme in New York (March–June 2027) that pairs B2B fintech startups with senior executives at three to six of the 40+ participating banks, insurers and asset managers to work towards paid pilots. No equity, no fees, and non-US startups — including Indian ones — can apply.",
-      "eligibility": [
-        "Early- or growth-stage company with at least a beta product; typically pre-seed to Series B",
-        "Building technology relevant to financial-services institutions (B2B fintech, insurtech, cyber, data/AI for banks)",
-        "Open to companies from any country, but the core team must be able to attend in-person sessions in New York and arrange its own US visas",
-        "Pilot Track applicants must be growth-stage with a production-ready product"
-      ],
-      "benefits": [
-        "Mentorship and pairing with 3–6 financial institutions, each with an executive sponsor and a day-to-day contact",
-        "Access to the Lab's network of 40+ banks, insurers and asset managers",
-        "Pilot Track: proof-of-concept support with Accenture's Innovation Garage",
-        "Cohorts of about 10 companies typically start 20–40 proofs of concept",
-        "No equity taken and no application or participation fee"
-      ],
-      "link": "https://fintechinnovationlab.com/apply/new-york/",
-      "note": "Applications close 25 Nov 2026 (US time — submit by 24 Nov evening IST to be safe) via portal.fintechinnovationlab.com. Notifications mid-January; Shark Tank Day 2 Feb and Finalist Demo Fair 4 Feb 2027. Catch: the Lab does not sponsor visas or reimburse travel, and core team members must be in New York for in-person sessions during the programme.",
       "added": "2026-11-18"
     },
     {
@@ -8215,6 +8175,366 @@
       "link": "https://invest.mp.gov.in/wp-content/uploads/2025/02/Assistance.pdf",
       "note": "Apply through the MP Startup Portal of the MP Start-up Centre (MSME Department, Bhopal). The state's assistance sheet gives the ₹15 lakh ceiling but not the reimbursement percentage or tranche structure. Expect to need the DPIIT certificate, a project plan and bills for what you spent, and check the exact rules in the MP Startup Policy & Implementation Scheme 2025 before you commit money.",
       "added": "2026-12-02"
+    },
+    {
+      "id": "atlassian-codegeist-2026",
+      "title": "Atlassian Codegeist 2026 Hackathon (US$120,000 Prize Pool)",
+      "org": "Atlassian",
+      "type": "Challenge",
+      "amount": "US$120,000 total prize pool + US$1,500 bonus awards",
+      "amountMax": 0,
+      "deadline": "2026-12-22",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "SaaS",
+        "Developer Tools"
+      ],
+      "equity": "No equity",
+      "summary": "Atlassian's annual online hackathon for apps built on its Forge platform and Rovo AI agents, with entries judged in tracks for software teams, business teams and specialised industries. Indian developer teams and early SaaS startups can use it to win cash and get an app in front of Atlassian's marketplace customers.",
+      "eligibility": [
+        "Open to solo builders and teams; no company registration needed",
+        "Participants need a free Atlassian Cloud developer site to build and demo the app",
+        "The app must be built for Atlassian products (Jira, Confluence, etc.) using Forge and/or Rovo",
+        "Country and age rules are set in the Devpost official rules; check that India is not excluded before entering"
+      ],
+      "benefits": [
+        "Share of a US$120,000 cash prize pool across three tracks",
+        "US$1,500 bonus awards for Best Rovo Agent, Best MCP App, Best Teamwork Graph Integration and Best Marketplace Published App",
+        "Exposure to Atlassian's developer and Marketplace ecosystem, useful for building a paid Marketplace app business",
+        "Keep your code and product; it's a prize, not an investment"
+      ],
+      "link": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+      "note": "Submissions close 22 December 2026 at 12:00 PM Pacific Time (1:30 AM IST on 23 December). Entries are submitted on Devpost (codegeist.devpost.com), where the full rules, per-prize breakdown and country eligibility are published. Read them before you build, because Devpost hackathons often exclude some countries.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "cognizant-open-agentic-web-challenge-2027",
+      "title": "Cognizant Open Agentic Web Challenge",
+      "org": "Cognizant AI Lab (with MIT Media Lab NANDA and Mozilla as supporting organisations)",
+      "type": "Challenge",
+      "amount": "US$13,000 prize fund (split among winners)",
+      "amountMax": 0,
+      "deadline": "2027-01-11",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "DeepTech"
+      ],
+      "equity": "No equity",
+      "summary": "A worldwide build challenge for multi-agent AI. Entrants either build public, interconnected agentic websites or the underlying protocols and standards that let AI agents find each other, prove who they are, transact and work together safely. Winners will be announced at the World Economic Forum Annual Meeting in Davos in January 2027.",
+      "eligibility": [
+        "Open worldwide to developers, researchers, startups, businesses and students; the official page sets no country restriction",
+        "Entries must be an agentic website or enabling infrastructure such as agent discovery, identity, orchestration, portable agent programs, transactions or governance",
+        "Teams may use any tech stack; open-source tools like MIT NANDA's Web Agentica/NandaIndex, Cognizant's Neuro SAN and Mozilla's Otari router are optional",
+        "No entry fee is mentioned"
+      ],
+      "benefits": [
+        "Share of a US$13,000 prize fund",
+        "Winners recognised at the World Economic Forum Annual Meeting in Davos (January 2027)",
+        "Visibility with Cognizant AI Lab, MIT Media Lab and the wider Worldwide Agentic Web collaborator network",
+        "Useful early validation for Indian AI-agent infrastructure startups"
+      ],
+      "link": "https://www.cognizant.com/us/en/ai-lab/blog/open-agentic-web-challenge",
+      "note": "Submissions close 11 January 2027 (the official page gives no time zone, so submit a day early). Entries go through Devpost at cognizant-agenticweb.devpost.com, which carries the full rules, judging criteria and prize split. The prize fund is small, so treat this mainly as a visibility play for agent-infrastructure startups.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "bihar-startup-acceleration-programme-support",
+      "title": "Bihar Start-up Policy 2022 — Acceleration Programme Fee Support (up to ₹3 Lakh)",
+      "org": "Department of Industries, Government of Bihar (Startup Bihar / Bihar Start-up Fund Trust)",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh per startup",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Bihar-certified startups that win a seat in a recognised national or international accelerator can get the state to cover the programme's fees and charges, up to ₹3 lakh per startup. It is a reimbursement-style support line under the Bihar Start-up Policy 2022, separate from the state's interest-free seed fund.",
+      "eligibility": [
+        "Entity incorporated or registered in Bihar with an office in the state (private limited company, LLP or registered partnership)",
+        "Not more than 10 years from incorporation and turnover never above ₹100 crore in any financial year",
+        "Certified as a startup under the Bihar Start-up Policy 2022 through the Startup Bihar online portal (rating-based certification)",
+        "Working on an innovative or scalable product/service, not formed by splitting or restructuring an existing business",
+        "The accelerator must be one the department accepts (it keeps a list of eligible hosts)"
+      ],
+      "benefits": [
+        "Fees/charges for attending an accepted acceleration programme treated as eligible expenditure",
+        "Support capped at ₹3 lakh per startup",
+        "Non-dilutive — no equity taken by the state",
+        "Can be combined with other Bihar policy benefits such as the seed fund, subject to policy caps"
+      ],
+      "link": "https://startup.bihar.gov.in/",
+      "note": "Rolling: apply on the Startup Bihar portal before the programme begins; expect a document check and an interaction with the department, and approval is not automatic. Fees are typically settled with the host, and a post-programme report is expected. The policy runs five years from its 2022 gazette notification (cabinet approval 17 June 2022), so it lapses around mid-2027 unless extended. Women, SC/ST and differently-abled founders get an extra margin over the cap (see separate listing).",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "bihar-startup-matching-loan-success-fee",
+      "title": "Bihar Start-up Policy 2022 — Matching Loan & 2% Success Fee on Angel/AIF Investment",
+      "org": "Department of Industries, Government of Bihar (Startup Bihar / Bihar Start-up Fund Trust)",
+      "type": "Debt",
+      "amount": "Loan equal to angel/Cat-I AIF investment + 2% success fee",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "When a certified Bihar startup raises money from angel groups or Category I AIFs, the Bihar Start-up Fund Trust can lend it a matching amount, up to what the investors put in. Separately, startups that mobilise early-stage money from state-registered angel investors earn a success fee of 2% of the amount raised.",
+      "eligibility": [
+        "Startup incorporated/registered in Bihar with an office in the state",
+        "Within 10 years of incorporation, with turnover never exceeding ₹100 crore in a year",
+        "Certified under the Bihar Start-up Policy 2022 via the Startup Bihar portal",
+        "For the matching loan: investment received from an angel group or a SEBI Category I AIF",
+        "For the success fee: funds raised from angel investors registered with the state"
+      ],
+      "benefits": [
+        "Matching loan up to the value of the qualifying angel/AIF investment",
+        "2% success fee on early-stage funds raised from state-registered angels",
+        "Leverages private investment without further dilution to the state",
+        "Backed by the Bihar Start-up Fund Trust (₹500 crore corpus)"
+      ],
+      "link": "https://startup.bihar.gov.in/",
+      "note": "Rolling. The matching amount is a loan, not a grant — interest rate and repayment terms are set and notified from time to time by the policy's management committee, so confirm terms before relying on it. Keep the investment agreement, share allotment records and bank proof of funds received. Policy valid five years from its 2022 notification (lapses around mid-2027 unless extended).",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "bihar-startup-patent-cost-support",
+      "title": "Bihar Start-up Policy 2022 — Patent Filing Cost Support (Domestic & Foreign)",
+      "org": "Department of Industries, Government of Bihar (Startup Bihar)",
+      "type": "Grant",
+      "amount": "Full domestic filing cost; foreign filing fees on grant",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "DeepTech"
+      ],
+      "equity": "No equity",
+      "summary": "Certified Bihar startups can have the state pay the full cost of filing Indian patents, and get filing fees reimbursed for foreign patents once those patents are granted. No rupee ceiling is stated in the policy text.",
+      "eligibility": [
+        "Startup incorporated/registered and operating from Bihar",
+        "Certified under the Bihar Start-up Policy 2022 on the Startup Bihar portal",
+        "Within 10 years of incorporation and turnover below ₹100 crore in every year",
+        "The patent must relate to the startup's own innovation"
+      ],
+      "benefits": [
+        "State bears the entire cost of filing domestic patents",
+        "Reimbursement of filing fees for foreign patents that are awarded",
+        "No equity or repayment",
+        "Supplements central schemes such as the SIPP fee concession for DPIIT startups"
+      ],
+      "link": "https://startup.bihar.gov.in/",
+      "note": "Rolling. Foreign-patent support is paid only after the patent is granted, so budget the upfront cost yourself. Keep filing receipts, attorney invoices and the grant certificate. The policy text sets no cap, but the department may apply limits in its guidelines — confirm with Startup Bihar (startup.care@bihar.gov.in). Policy runs to around mid-2027.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "bihar-startup-women-sc-st-pwd-additional-support",
+      "title": "Bihar Start-up Policy 2022 — Extra Support for Women, SC/ST & Differently-Abled Founders",
+      "org": "Department of Industries, Government of Bihar (Startup Bihar / Bihar Start-up Fund Trust)",
+      "type": "Grant",
+      "amount": "+5% (women) / +15% (SC/ST, differently-abled) over standard limits",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "Bihar tops up its startup support for under-represented founders: women-owned startups get 5% more than the normal ceilings on seed and other financial assistance, and startups owned by SC/ST or differently-abled founders get 15% more. 22% of the overall fund corpus is also reserved for SC/ST beneficiaries.",
+      "eligibility": [
+        "Startup wholly owned by a woman/women, by SC/ST persons, or by differently-abled persons (or a group from that category)",
+        "Incorporated/registered in Bihar with an office in the state",
+        "Certified under the Bihar Start-up Policy 2022 via the Startup Bihar portal",
+        "Within 10 years of incorporation and turnover under ₹100 crore in every year"
+      ],
+      "benefits": [
+        "Additional 5% over the policy's financial-assistance limits for women enterprises",
+        "Additional 15% for SC/ST-owned startups",
+        "Additional 15% for startups owned by differently-abled founders",
+        "22% of the total funding corpus reserved for SC/ST beneficiaries"
+      ],
+      "link": "https://startup.bihar.gov.in/",
+      "note": "Rolling; applied automatically on top of eligible benefits (e.g., the interest-free seed fund up to ₹10 lakh and the acceleration support) when ownership criteria are met — carry category certificates (caste/disability) and the shareholding pattern showing full ownership. Policy valid five years from its 2022 notification (around mid-2027).",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "dot-tdip-telecom-standards-support-startups",
+      "title": "DoT TDIP Support for Startups in Telecom Standards — up to 98% of TSDSI Fees + ₹5 Lakh Travel per Meeting",
+      "org": "Department of Telecommunications (DoT), Ministry of Communications, with TSDSI (Telecommunications Standards Development Society, India)",
+      "type": "Grant",
+      "amount": "Up to 98% of TSDSI membership fee; up to 80% of travel costs (max ₹5 lakh per person per meeting)",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Telecom",
+        "DeepTech",
+        "5G/6G"
+      ],
+      "equity": "No equity",
+      "summary": "Under its revised ₹203 crore Technology Development and Investment Promotion (TDIP) scheme for 2026–31, DoT pays most of the cost for Indian startups and MSMEs to join and take part in telecom standards bodies such as TSDSI and 3GPP. The aim is to get Indian companies writing 5G-Advanced and 6G standards, which feeds the Bharat 6G Mission.",
+      "eligibility": [
+        "DPIIT-recognised startups, or MSMEs with turnover up to ₹10 crore, qualify for the top 98% rate on TSDSI membership fees",
+        "MSMEs with turnover between ₹10 crore and ₹500 crore get a lower rate, up to 80% of the TSDSI fee",
+        "Travel support is for startups and MSMEs that attend international standards meetings (e.g. ITU, 3GPP, oneM2M)",
+        "Organisation must be Indian. Academia, research institutions and industry are also covered under the wider TDIP scheme"
+      ],
+      "benefits": [
+        "TSDSI membership fee covered up to 98% for startups",
+        "Support for 3GPP individual membership fees on similar terms",
+        "Up to 80% of eligible travel costs to international standards meetings, capped at ₹5 lakh per person per meeting",
+        "Support to host standards meetings in India",
+        "The wider TDIP scheme also funds pilots, proofs of concept and technology demonstrations"
+      ],
+      "link": "https://www.dot.gov.in/static/uploads/2026/07/4232f549a2eb2b6d8288221a0ad2897c.pdf",
+      "note": "This is a standing support scheme, not a time-bound call, and it runs 2026–31. The DoT–TSDSI MoU was announced on 10 July 2026. Neither PIB release gives an online application form. Detailed procedures are in the TDIP guidelines on dot.gov.in, and TSDSI handles the membership-fee support. The 3GPP fee share and hosting amounts are not stated. Support is paid as reimbursement, so expect to spend first and claim later.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "himachal-startup-dpr-preparation-subsidy",
+      "title": "Himachal Startup DPR Preparation Subsidy — 75% up to ₹1 Lakh",
+      "org": "Department of Industries, Government of Himachal Pradesh (Startup/Innovation Projects scheme)",
+      "type": "Grant",
+      "amount": "75% of DPR cost, up to ₹1 lakh",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Himachal Pradesh refunds three-quarters of what a startup or innovator spends on a Detailed Project Report (DPR), up to ₹1 lakh per case. A DPR is often needed for bank loans, land allotment and other state incentives.",
+      "eligibility": [
+        "Startup innovators, alone or as a group, whose idea an institution or incubation centre has recommended",
+        "Idea must be cleared by the Department of Industries' scrutiny committee after an online application",
+        "Startup/unit must be set up in Himachal Pradesh",
+        "Post-commercialisation benefits are claimed through the Emerging Himachal single-window portal"
+      ],
+      "benefits": [
+        "Reimbursement of 75% of DPR preparation cost, capped at ₹1 lakh per case",
+        "Can be combined with other HP startup incentives such as the ₹25,000/month sustenance allowance, patent support and 5% interest subvention",
+        "Applications can be tracked online with a unique application number"
+      ],
+      "link": "https://emerginghimachal.hp.gov.in/startup/about/incentive-procedure/",
+      "note": "Open on a rolling basis with no closing date. The process runs: online application, then committee scrutiny, then an incubation centre recommendation, then committee approval (within 20 days of the recommendation). Keep invoices from the DPR consultant to claim the reimbursement. The official page does not say which documents are required, so contact the Directorate of Industries, Shimla, before you commission a DPR.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "uttarakhand-startup-marketing-assistance",
+      "title": "Uttarakhand Startup Marketing Assistance — up to ₹5 Lakh (₹7.5 Lakh for Women/SC/ST/Divyang Founders)",
+      "org": "Startup Cell, Department of Industries, Government of Uttarakhand (Startup Uttarakhand)",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh (₹7.5 lakh for women, SC/ST, differently-abled or Category-A district startups)",
+      "amountMax": 750000,
+      "deadline": null,
+      "region": "Uttarakhand",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time grant from Startup Uttarakhand to help recognised startups market and promote an innovative product, process or service. Startups led by women, SC/ST or differently-abled founders, or based in Category-A hill districts, can get a higher cap.",
+      "eligibility": [
+        "Private limited company, registered partnership firm or LLP, incorporated in or operating from Uttarakhand",
+        "Must hold a Startup Uttarakhand Certificate of Recognition (out-of-state companies need at least 50% of full-time staff from Uttarakhand)",
+        "Working on an innovative, scalable product, process or service. Must not be formed by splitting or restructuring an existing business",
+        "Under 10 years from incorporation, with turnover never above ₹100 crore in any year"
+      ],
+      "benefits": [
+        "Up to ₹5 lakh for marketing and publicity for general-category startups",
+        "Up to ₹7.5 lakh for startups led by women, SC/ST or differently-abled founders, or located in Category-A districts",
+        "Can be combined with the monthly allowance, seed fund and patent reimbursement under the same policy"
+      ],
+      "link": "https://startuputtarakhand.uk.gov.in/faq",
+      "note": "Available once per startup and needs Startup Council/Task Force approval. Apply by logging into the Startup Uttarakhand portal, opening 'Apply for Incentives' on the dashboard and uploading the documents. The portal FAQ gives these amounts, and they match the 2018 policy. The revised 2023 policy may have changed them, so confirm the current cap with the Startup Cell (startupcelluk@gmail.com) before applying. Rolling, with no closing date.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "uttarakhand-startup-product-development-assistance",
+      "title": "Uttarakhand Startup Product Development Assistance — up to ₹5 Lakh",
+      "org": "Startup Cell, Department of Industries, Government of Uttarakhand (Startup Uttarakhand)",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh (one-time, need-based)",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Uttarakhand",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Manufacturing",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time, need-based grant of up to ₹5 lakh from Startup Uttarakhand. It pays for raw materials, components and related equipment when a recognised startup's innovation depends on those specific inputs.",
+      "eligibility": [
+        "Startup Uttarakhand-recognised entity (private limited company, partnership firm or LLP) incorporated in or operating from Uttarakhand",
+        "Innovation must depend on specific raw materials, components or equipment",
+        "Needs Startup Council approval",
+        "Under 10 years old, with turnover below ₹100 crore in every year"
+      ],
+      "benefits": [
+        "Up to ₹5 lakh towards raw materials, components and related equipment for product development",
+        "No equity taken",
+        "Can be combined with the monthly allowance, marketing assistance and patent reimbursement"
+      ],
+      "link": "https://startuputtarakhand.uk.gov.in/faq",
+      "note": "One-time and need-based. You must show why the inputs are essential to the innovation. Apply via 'Apply for Incentives' on the Startup Uttarakhand portal dashboard after recognition. The figures come from the portal FAQ and startupindia.gov.in's Uttarakhand policy page (the 2018 policy). Ask the Startup Cell to confirm the component still runs under the revised 2023 policy. Rolling, with no closing date.",
+      "added": "2026-12-03"
     }
   ],
   "archive": [
@@ -8987,6 +9307,46 @@
       "link": "https://startupchile.org/en/apply/",
       "note": "Applications close 24 Nov 2026 at 1:00 PM Chile time (GMT-3), which is 9:30 PM IST. Programmes start in the first half of 2027. Funding is in Chilean pesos and Build requires co-financing from the startup. Expect to run your business from Chile during the programme — read the BIG 13 terms on the site before applying.",
       "added": "2026-11-12"
+    },
+    {
+      "id": "fintech-innovation-lab-new-york-2027",
+      "title": "FinTech Innovation Lab New York — 2027 Class",
+      "org": "FinTech Innovation Lab (Partnership Fund for New York City with Accenture)",
+      "type": "Accelerator",
+      "amount": "Non-dilutive; pairing with 3–6 global financial institutions",
+      "amountMax": 0,
+      "deadline": "2026-11-25",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Fintech",
+        "Insurtech",
+        "Cybersecurity",
+        "Enterprise SaaS",
+        "AI"
+      ],
+      "equity": "No equity",
+      "summary": "A free, 12-week hybrid programme in New York (March–June 2027) that pairs B2B fintech startups with senior executives at three to six of the 40+ participating banks, insurers and asset managers to work towards paid pilots. No equity, no fees, and non-US startups — including Indian ones — can apply.",
+      "eligibility": [
+        "Early- or growth-stage company with at least a beta product; typically pre-seed to Series B",
+        "Building technology relevant to financial-services institutions (B2B fintech, insurtech, cyber, data/AI for banks)",
+        "Open to companies from any country, but the core team must be able to attend in-person sessions in New York and arrange its own US visas",
+        "Pilot Track applicants must be growth-stage with a production-ready product"
+      ],
+      "benefits": [
+        "Mentorship and pairing with 3–6 financial institutions, each with an executive sponsor and a day-to-day contact",
+        "Access to the Lab's network of 40+ banks, insurers and asset managers",
+        "Pilot Track: proof-of-concept support with Accenture's Innovation Garage",
+        "Cohorts of about 10 companies typically start 20–40 proofs of concept",
+        "No equity taken and no application or participation fee"
+      ],
+      "link": "https://fintechinnovationlab.com/apply/new-york/",
+      "note": "Applications close 25 Nov 2026 (US time — submit by 24 Nov evening IST to be safe) via portal.fintechinnovationlab.com. Notifications mid-January; Shark Tank Day 2 Feb and Finalist Demo Fair 4 Feb 2027. Catch: the Lab does not sponsor visas or reimburse travel, and core team members must be in New York for in-person sessions during the programme.",
+      "added": "2026-11-18"
     }
   ]
 }
