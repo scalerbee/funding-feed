@@ -266,5 +266,33 @@
       "Future Wealth Investments",
       "DSG Consumer Partners"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "theme": "Indian angel networks",
+    "investors": [
+      "LVX (formerly LetsVenture)",
+      "Inflection Point Ventures",
+      "We Founder Circle",
+      "The Chennai Angels",
+      "Indian Angel Network (IAN)",
+      "Venture Catalysts",
+      "Keiretsu Forum India",
+      "Hyderabad Angels"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "theme": "Consumer & D2C investors",
+    "investors": [
+      "Titan Capital",
+      "Rukam Capital",
+      "Sauce.vc",
+      "Fireside Ventures",
+      "Wipro Consumer Care Ventures",
+      "Sixth Sense Ventures",
+      "Verlinvest",
+      "L Catterton"
+    ]
   }
 ]
