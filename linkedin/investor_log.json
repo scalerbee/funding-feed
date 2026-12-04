@@ -294,5 +294,34 @@
       "Verlinvest",
       "L Catterton"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "Indian pre-seed & seed micro VCs",
+    "investors": [
+      "First Cheque",
+      "Upsparks Capital",
+      "100X.VC",
+      "Eximius Ventures",
+      "Huddle Ventures",
+      "Seafund",
+      "Speciale Invest",
+      "Java Capital",
+      "Kae Capital"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "Agritech & food investors",
+    "investors": [
+      "Pusa Krishi (ICAR-IARI)",
+      "Villgro",
+      "Social Alpha",
+      "Rainmatter (Zerodha)",
+      "Ankur Capital",
+      "Omnivore",
+      "NABVENTURES (NABARD)",
+      "Aavishkaar Capital"
+    ]
   }
 ]
