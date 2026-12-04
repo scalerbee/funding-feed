@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -8535,6 +8535,307 @@
       "link": "https://startuputtarakhand.uk.gov.in/faq",
       "note": "One-time and need-based. You must show why the inputs are essential to the innovation. Apply via 'Apply for Incentives' on the Startup Uttarakhand portal dashboard after recognition. The figures come from the portal FAQ and startupindia.gov.in's Uttarakhand policy page (the 2018 policy). Ask the Startup Cell to confirm the component still runs under the revised 2023 policy. Rolling, with no closing date.",
       "added": "2026-12-03"
+    },
+    {
+      "id": "meity-tide-2-grant-stem-sid-iisc",
+      "title": "MeitY TIDE 2.0 Grant at STEM, SID IISc Bengaluru",
+      "org": "STEM incubation cell, Society for Innovation and Development (SID), Indian Institute of Science, under MeitY's TIDE 2.0 scheme",
+      "type": "Grant",
+      "amount": "Up to ₹40 lakh (per SID page, subject to MeitY terms)",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Karnataka",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Education",
+        "Agriculture",
+        "Infrastructure & Transport",
+        "CleanTech",
+        "Clean Energy",
+        "AI",
+        "IoT",
+        "Blockchain",
+        "Robotics"
+      ],
+      "equity": "Not stated",
+      "summary": "IISc's STEM cell is a MeitY TIDE 2.0 partner and is taking business plans from early-stage tech startups that use IoT, AI, blockchain or robotics to solve problems in six national-priority themes. Startups that are picked can get a grant of up to ₹40 lakh, under MeitY's conditions.",
+      "eligibility": [
+        "Early-stage startup whose product is built on technology",
+        "Uses an emerging technology such as IoT, AI, blockchain or robotics",
+        "Works in one of these themes: healthcare, education, agriculture, infrastructure and transportation, environment and clean tech, or clean energy",
+        "MeitY's TIDE 2.0 scheme rules also apply"
+      ],
+      "benefits": [
+        "Grant support of up to ₹40 lakh for selected startups (subject to MeitY terms)",
+        "Incubation through IISc's STEM cell and SID ecosystem"
+      ],
+      "link": "https://sid.iisc.ac.in/?p=1379743",
+      "note": "How to apply: email a business plan to stem.cell@iisc.ac.in with the subject line \"TIDE 2.0 Application\". The page has no online form and no closing date, and it says applications are being accepted. Catches: the page carries no posting date. The ₹40 lakh figure is much higher than the usual TIDE 2.0 tiers at other centres (EIR about ₹4 lakh, prototype grant about ₹7 lakh), so applicants should confirm the tranche structure and any equity or incubation terms with STEM before applying. Verified on the official SID IISc page (sid.iisc.ac.in) on 2026-12-04. Leads came from startupgrantsindia (FSID/STEM provider listing).",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "iit-kharagpur-platinum-jubilee-seed-fund",
+      "title": "IIT Kharagpur Platinum Jubilee Seed Fund (up to ₹50 Lakh, Rolling)",
+      "org": "Office of the Associate Dean (Innovation & Entrepreneurship), IIT Kharagpur, via the IIT KGP Research Park",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "West Bengal",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "IIT Kharagpur's Platinum Jubilee Seed Fund backs ventures started by the institute's students, faculty, staff and alumni with up to ₹50 lakh. A special 2026 drive closed on 11 June, but the institute says it will keep accepting seed-fund proposals all year on a rolling basis.",
+      "eligibility": [
+        "Open to IIT Kharagpur students (UG, PG, PhD), faculty, staff, alumni and innovators linked to the institute",
+        "Faculty and staff must attach a signed No-Conflict of Interest form",
+        "Submit a pitch deck (institute template recommended) as a drive link",
+        "Incomplete submissions may not be considered"
+      ],
+      "benefits": [
+        "Seed funding of up to ₹50 lakh",
+        "Access to IIT KGP's incubation hubs: Research Park, STEP, AI4ICPS and ABIF",
+        "Routes to national schemes such as DSIR PRISM and BIRAC via the institute's entrepreneurship office"
+      ],
+      "link": "https://respark.iitkgp.ac.in/entrepreneurship-policy",
+      "note": "The official page marks the June 2026 special drive (closed 11 June, 11:59 PM IST) as over, but also says proposals will continue to be accepted year-round on a rolling basis. The page does not say whether the money is a grant, soft loan or equity, and it does not describe how proposals are evaluated. The Apply button had no visible URL in the fetched text. Queries: adeanie2@iitkgp.ac.in. Verified on the official IIT KGP Research Park entrepreneurship-policy page on 2026-12-04. The type is listed as Grant provisionally, so confirm the instrument with the office.",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "aic-iiith-akash-acceleration-program",
+      "title": "Akash Acceleration Program (latest cohort) at AIC-IIITH Foundation",
+      "org": "AIC-IIIT Hyderabad Foundation (Atal Incubation Centre at IIIT Hyderabad)",
+      "type": "Accelerator",
+      "amount": "Up to ₹2 lakh seed investment + incubation",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Deep Tech",
+        "Smart Cities"
+      ],
+      "equity": "Not stated",
+      "summary": "The Atal Incubation Centre at IIIT Hyderabad runs this as its main acceleration track for tech-driven social enterprises. Selected teams get a small seed investment, mentoring, and access to IIITH research labs and the campus Smart City test bed.",
+      "eligibility": [
+        "Technology-based social enterprises, preferably working from research",
+        "Must be willing to work with IIIT Hyderabad labs and mentors",
+        "Full terms and conditions are in the eligibility document linked from the AIC-IIITH programmes page"
+      ],
+      "benefits": [
+        "Seed investment of up to ₹2 lakh",
+        "Incubation support at AIC-IIITH",
+        "Access to IIITH research labs and the Smart City living-lab test bed",
+        "Mentorship network"
+      ],
+      "link": "https://aic.iiit.ac.in/?p=190",
+      "note": "Verified on AIC-IIITH's official 'Latest Programs' page, which says applications are now open and gives no closing date. Applications go through F6S (f6s.com/6th-akash-acceleration-program). The page text calls it the 5th cohort, but the form URL says 6th. The page calls the money a 'seed investment' without giving equity terms, so ask AIC-IIITH about dilution before signing.",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "intercom-early-stage-program-93-off",
+      "title": "Intercom Early Stage Program — 93% Off in Year 1, Discounts for 3 Years",
+      "org": "Intercom",
+      "type": "Grant",
+      "amount": "93% off year 1 ($65/mo vs $903 list), 50% off year 2, 25% off year 3",
+      "amountMax": 884928,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "SaaS",
+        "Customer support",
+        "AI",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Intercom sells its customer-service platform, including the Fin AI agent, to young startups at a steep discount that tapers over three years: about $65 a month in the first year against a list price of roughly $903. Founders apply on their own, with no investor referral needed.",
+      "eligibility": [
+        "Startup has raised no more than US$10 million",
+        "Team of fewer than 15 employees",
+        "Must not already be an Intercom customer (no active subscription or annual plan)",
+        "One-time offer: a company that leaves the programme cannot rejoin"
+      ],
+      "benefits": [
+        "Year 1: 93% off list price (about US$65/month instead of US$903)",
+        "Year 2: 50% off; Year 3: 25% off",
+        "Intercom shares plan options 30 days before you move to standard pricing"
+      ],
+      "link": "https://www.intercom.com/early-stage",
+      "note": "Rolling; no deadline. Some applications are approved automatically, others get a manual review (usually 1–2 business days). Once approved, start the subscription within 7 days; if it isn't activated within 30 days the approval lapses and you must reapply. Usage-based extras (Fin/Fin Voice outcomes beyond the included amount, SMS, outbound WhatsApp, phone) are billed at full list price. Intercom's help article covers members who joined before 29 Jun 2026 or from 8 Oct 2026 onward. Verified on Intercom's help-centre article 15359850 (Early Stage Program), 4 Dec 2026. The amountMax is the year-1 saving only (~US$10,056 × 88).",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "amplitude-startup-scholarship-free-year",
+      "title": "Amplitude for Startups — 1 Year Free on the Growth Plan",
+      "org": "Amplitude",
+      "type": "Grant",
+      "amount": "12 months of the Growth plan free (up to 100M events/month or 200K MTUs)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "Consumer apps",
+        "Product analytics",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Amplitude's startup scholarship gives small teams a year of its Growth plan for free, covering product analytics, session replay and experimentation with unlimited seats. You sign up for a free account and fill in the in-app application, with no card or investor referral needed.",
+      "eligibility": [
+        "Fewer than 20 employees",
+        "Less than US$10 million raised",
+        "Apply from a free Amplitude account (existing paid-plan customers follow a separate process in Amplitude's docs)",
+        "YC companies get a separate deal through Bookface; partner-programme startups may have different terms"
+      ],
+      "benefits": [
+        "Growth plan free for 12 months",
+        "Up to 100M events/month or 200K monthly tracked users (you can ask to switch meters)",
+        "Product analytics, session replay, experimentation and unlimited seats",
+        "After year 1: 40% off an annual Plus plan, or drop to the free tier and keep data and dashboards",
+        "Continuing alumni discounts on Plus and Growth annual plans"
+      ],
+      "link": "https://amplitude.com/startups",
+      "note": "Rolling; no deadline. Apply after creating a free account. The form appears after sign-up, or under Settings → Organization Settings → Plans & Billing. Amplitude says most approvals come within hours. The scholarship can't be extended past one year. If you don't upgrade, the account falls back to the free plan without being billed. Going over the usage cap more than twice also moves you to the free plan. No dollar value is published. Questions: scholarship@amplitude.com. Verified on amplitude.com/startups and the Amplitude scholarship FAQ in its docs, 4 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "jetbrains-startup-program-50-off",
+      "title": "JetBrains Startup Program — 50% Off IDEs & Team Tools for 5 Years",
+      "org": "JetBrains",
+      "type": "Grant",
+      "amount": "50% off up to 10 IDE/All Products Pack licences + 10 team-tool subscriptions",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Software",
+        "Developer tools",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Privately held companies under five years old get half off JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm and others, or the All Products Pack) and its team tools for five years. Founders apply directly, and no accelerator affiliation is needed.",
+      "eligibility": [
+        "Privately owned company",
+        "Incorporated within the last 5 years, with documents to prove it",
+        "Has a website or other public online presence",
+        "Organisation-level licences only: no personal or floating licences, no subsidiaries of an already-approved company; one-time per organisation and not stackable with other JetBrains discounts"
+      ],
+      "benefits": [
+        "50% off up to 10 IDE or All Products Pack subscriptions",
+        "50% off up to 10 paid team/learning tool subscriptions (Qodana, Datalore, JetBrains Academy)",
+        "YouTrack 50% off for up to 250 users; TeamCity On-Premises 50% off for up to 10 build agents",
+        "Plugins at 50% off (up to 10 licences each)",
+        "Discount valid for 5 years from approval"
+      ],
+      "link": "https://www.jetbrains.com/store/startups/",
+      "note": "Rolling; no deadline. JetBrains says it reviews applications within 48 hours. Approved companies get an email and then a quote. Rejections usually come from missing incorporation proof. The discount ends after 5 years or once the licence caps are reached, whichever comes first. Teams of 50+ are pointed to business plans instead. Verified on jetbrains.com/startups, 4 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "github-for-startups-enterprise-free",
+      "title": "GitHub for Startups — 20 Free GitHub Enterprise Seats for a Year",
+      "org": "GitHub (Microsoft)",
+      "type": "Grant",
+      "amount": "Up to 20 GitHub Enterprise seats free for 12 months, then 50% off in year 2",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Software",
+        "Developer tools",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Early-stage startups that belong to a GitHub partner accelerator, incubator or VC portfolio get up to 20 GitHub Enterprise seats free for a year. A second year follows at half price if they renew straight away.",
+      "eligibility": [
+        "Must be linked to a current GitHub for Startups partner (accelerator, incubator or VC fund), or be referred by a GitHub employee",
+        "Bootstrapped or funded up to Series A",
+        "Must not be a current GitHub Enterprise customer or a past recipient of GitHub Enterprise credits",
+        "Indian applicants must include a Tax ID in the billing address (contact GitHub if you don't have one)"
+      ],
+      "benefits": [
+        "Up to 20 GitHub Enterprise seats free for the first year",
+        "50% off up to 20 seats in year 2 if renewed immediately after year 1",
+        "Existing GitHub organisations can be folded into the new Enterprise account"
+      ],
+      "link": "https://resources.github.com/startups/",
+      "note": "Rolling; no deadline. The sign-up form asks for a short company description, a billing address, the name of your partner accelerator/incubator/VC (or a GitHub referrer's email), the URLs of any existing GitHub orgs, and the owner's email (use a company address). GitHub replies in 2–3 business days. Startups without a partner can also get GitHub Enterprise through Microsoft for Startups. Contact: startups@github.com. Verified on resources.github.com/startups, 4 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "linear-for-startups-business-plan-free",
+      "title": "Linear for Startups — Up to 6 Months Free on the Business Plan",
+      "org": "Linear",
+      "type": "Grant",
+      "amount": "Up to 6 months of Linear Business plan free",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Software",
+        "SaaS",
+        "Any tech"
+      ],
+      "equity": "No equity",
+      "summary": "Linear, the issue-tracking and product-planning tool, gives early-stage teams up to six months free on its Business plan. The offer is redeemed through a link or code from one of Linear's partner investors, accelerators or startup communities.",
+      "eligibility": [
+        "Must be affiliated with an official Linear partner (investor, accelerator or startup community)",
+        "Fewer than 50 employees",
+        "Must not currently be paying for Linear",
+        "Redeemed by a logged-in workspace admin"
+      ],
+      "benefits": [
+        "Business plan free for up to 6 months (some partner links give 3 months)",
+        "Full Business-plan features for the whole workspace during the free period"
+      ],
+      "link": "https://linear.app/startups",
+      "note": "Rolling; no deadline. Get the partner-specific link from your accelerator or VC (the length of the free period depends on the partner: 3 or 6 months). The plan renews at the standard Business rate after the free period unless you downgrade or cancel first, so set a reminder. Verified on linear.app/startups, 4 Dec 2026.",
+      "added": "2026-12-04"
     }
   ],
   "archive": [
