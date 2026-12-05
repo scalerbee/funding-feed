@@ -323,5 +323,34 @@
       "NABVENTURES (NABARD)",
       "Aavishkaar Capital"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Indian incubators with seed funds",
+    "investors": [
+      "KIIT-TBI",
+      "Venture Center",
+      "FITT, IIT Delhi",
+      "CIE, IIIT Hyderabad",
+      "SIIC, IIT Kanpur",
+      "IIT Madras Incubation Cell",
+      "SINE, IIT Bombay",
+      "IIM Calcutta Innovation Park",
+      "IIMA Ventures (ex-CIIE.CO)"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Indian corporate VCs",
+    "investors": [
+      "Flipkart Ventures",
+      "Info Edge Ventures",
+      "JSW Ventures",
+      "RPSG Capital Ventures",
+      "Zoho Corp",
+      "HDFC Capital (H@ART)",
+      "IndiaMART",
+      "Infosys Innovation Fund"
+    ]
   }
 ]
