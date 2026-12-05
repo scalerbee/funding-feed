@@ -516,5 +516,12 @@
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535026814314774528/",
   "image": false,
   "posted_at": "2026-12-05T17:06:22.203781+00:00"
+ },
+ {
+  "id": "2026-12-04-investors-agritech-food",
+  "urn": "urn:li:ugcPost:7535054516992327681",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535054516992327681/",
+  "image": true,
+  "posted_at": "2026-12-05T18:56:18.786781+00:00"
  }
 ]
