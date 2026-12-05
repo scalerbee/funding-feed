@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -8836,6 +8836,234 @@
       "link": "https://linear.app/startups",
       "note": "Rolling; no deadline. Get the partner-specific link from your accelerator or VC (the length of the free period depends on the partner: 3 or 6 months). The plan renews at the standard Business rate after the free period unless you downgrade or cancel first, so set a reminder. Verified on linear.app/startups, 4 Dec 2026.",
       "added": "2026-12-04"
+    },
+    {
+      "id": "global-citizen-cisco-youth-leadership-award-2027",
+      "title": "Global Citizen Prize 2027: Cisco Youth Leadership Award",
+      "org": "Global Citizen with Cisco",
+      "type": "Challenge",
+      "amount": "US$250,000 per winner (US$225,000 cash + up to US$25,000 Cisco products)",
+      "amountMax": 22000000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Technology",
+        "Poverty Alleviation"
+      ],
+      "equity": "No equity",
+      "summary": "A global prize for young leaders aged 18 to 35 who use technology to tackle extreme poverty. Three winners each receive US$250,000 for their organisation: US$225,000 in cash plus up to US$25,000 in Cisco products.",
+      "eligibility": [
+        "Applicants must be 18 to 35 years old as of 31 December 2026",
+        "Open worldwide, India included, except where barred by law or by US sanctions",
+        "The applicant must run or work for an existing organisation, and the prize money goes to that organisation",
+        "Anyone who has already received prize or direct grant funding from Cisco or the Cisco Foundation cannot apply, and neither can staff of the organisers or their families",
+        "Judging looks at impact, vision, catalytic potential, global citizenship and technological innovation"
+      ],
+      "benefits": [
+        "US$225,000 in cash for the winner's organisation, which can be spent with no time limit",
+        "Cisco product award worth up to US$25,000, chosen from three packages within 12 months",
+        "Global visibility through the Global Citizen Prize, with up to five finalists and three winners"
+      ],
+      "link": "https://globalcitizen.org/en/terms/cyla-27",
+      "note": "Entries close at 5:00 PM EST on 18 December 2026 (about 3:30 AM IST on 19 December). Entries opened on 11 November 2026. Finalists will be told around 8 February 2027 and winners chosen around 3 March 2027. Finalists must send quarterly updates on how they use the prize and take part in media work for three years. Any part of the US$25,000 product award that goes unused is lost and is not paid out in cash. Winners need a valid passport in case travel is required.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "cie-iiith-nidhi-prayas-prototype-grant",
+      "title": "NIDHI-PRAYAS Prototyping Grant at CIE IIIT Hyderabad",
+      "org": "Centre for Innovation & Entrepreneurship (CIE), IIIT Hyderabad — DST NIDHI-PRAYAS Centre",
+      "type": "Grant",
+      "amount": "Prototype grant (DST NIDHI-PRAYAS; typically up to ₹10 Lakh) + PC Fab Lab access",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deeptech",
+        "Manufacturing",
+        "IoT"
+      ],
+      "equity": "No equity",
+      "summary": "CIE at IIIT Hyderabad runs a DST NIDHI-PRAYAS centre that funds individual innovators, teams and very early startups to build a working prototype of a new technology product, with access to its PC Fab Lab for 3D printing, cutting, welding and electronics work. The centre's page lists applications as open, with shortlisting done in periodic rounds.",
+      "eligibility": [
+        "Indian citizens aged 18 or above (proof of nationality required); teams must nominate one lead innovator to apply",
+        "Startups must be no more than 7 years from incorporation, with turnover not above ₹25 lakh in any financial year since inception",
+        "The prototype must be for a new product that has not already received similar support",
+        "Employees and students of academic or R&D institutions need a No Objection Certificate allowing them to apply, giving time for the project and confirming IP rests with them"
+      ],
+      "benefits": [
+        "Non-dilutive prototyping grant under DST's NIDHI-PRAYAS scheme, released to the lead innovator after selection",
+        "Access to the PRAYAS/PC Fab Lab at CIE (3D printing, cutting, welding, electrical lab) with slot booking",
+        "IP generated stays with the innovator, team or startup",
+        "Mentoring and a path into CIE IIIT Hyderabad's incubation programmes"
+      ],
+      "link": "https://cie.iiit.ac.in/dst-nidhi/",
+      "note": "Rolling: CIE's DST-NIDHI page shows 'Applications now open' and says shortlisting happens in batches (next round mentioned as March, no year or cut-off given). CIE's page does not state the grant ceiling; the NIDHI-PRAYAS norm has been up to ₹10 lakh per innovator (up to ₹20 lakh at centres upgraded under PRAYAS 2.0) — confirm the exact amount with CIE. Apply via the online form linked on the page; keep proof of nationality and any NOC ready. No fee or equity is mentioned.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "cie-iiith-nidhi-eir-fellowship",
+      "title": "DST NIDHI Entrepreneur-in-Residence (EIR) at CIE IIIT Hyderabad — AI, Computer Vision & Robotics",
+      "org": "Centre for Innovation & Entrepreneurship (CIE), IIIT Hyderabad — DST NIDHI-EIR",
+      "type": "Fellowship",
+      "amount": "₹30,000/month fellowship; seed support up to ₹25 Lakh on milestones",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Computer Vision",
+        "Robotics",
+        "Mobility",
+        "MedTech",
+        "Smart Cities",
+        "Industry 4.0"
+      ],
+      "equity": "Not stated",
+      "summary": "CIE IIIT Hyderabad offers a DST NIDHI Entrepreneur-in-Residence fellowship that pays would-be founders ₹30,000 a month to work full-time on a venture built on AI/ML, computer vision or robotics. CIE says seed funding of up to ₹25 lakh can follow once agreed milestones are met.",
+      "eligibility": [
+        "Degree or diploma in science or engineering, with either 4 years of full-time UG/PG study, or 3 years of study plus 2 years of full-time work",
+        "Must work on the venture full-time and hold no other salary or fellowship during the EIR",
+        "Needs a business model, but a registered company is not required",
+        "Solution must use AI/ML, computer vision or robotics; listed verticals include smart cities, mobility, medtech, traffic and road safety, natural-language translation and Industry 4.0"
+      ],
+      "benefits": [
+        "₹30,000 per month living fellowship under DST's NIDHI-EIR programme",
+        "Seed funding of up to ₹25 lakh once milestones are achieved (per CIE)",
+        "Incubation, mentoring and lab access within CIE IIIT Hyderabad's AI/robotics ecosystem"
+      ],
+      "link": "https://cie.iiit.ac.in/dst-nidhi/",
+      "note": "Rolling: CIE's DST-NIDHI page shows an 'Apply now' form for EIR with no closing date. The page does not say whether the ₹25 lakh seed support is a grant or an investment, or how many fellows are taken — ask CIE (contact listed on the page) before relying on it. Eligibility can be self-checked at nidhi-eir.in.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "itnt-hub-pathfinder-foundation-fund",
+      "title": "iTNT Hub PATHFINDER Incubation with iTNT Foundation Fund (up to ₹40 Lakh)",
+      "org": "iTNT Hub (Tamil Nadu Technology Hub), Government of Tamil Nadu",
+      "type": "Equity",
+      "amount": "Up to ₹40 lakh seed investment + free co-working",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "Emerging Tech",
+        "AI",
+        "IoT",
+        "Hardware"
+      ],
+      "equity": "Takes equity",
+      "summary": "PATHFINDER is the Tamil Nadu government tech hub's incubation programme for deep-tech and emerging-tech startups that already have a validated idea (TRL 3+). Incubated startups can be considered for the iTNT Foundation Fund, which invests up to ₹40 lakh per venture through CCPS or direct equity.",
+      "eligibility": [
+        "Technology startup at TRL 3 or above, with a working prototype, MVP or scalable product",
+        "For the Foundation Fund: a Private Limited company registered in Tamil Nadu (other entity types get 30 days to convert)",
+        "Indian promoters must hold at least 51%; Indian subsidiaries of foreign or multinational companies are excluded",
+        "Must not be formed by splitting or reconstructing an existing business, or be a subsidiary, joint venture or associate of another company"
+      ],
+      "benefits": [
+        "Seed investment of up to ₹40 lakh from the iTNT Foundation Fund, as CCPS or equity, with terms set after due diligence",
+        "Up to 4 free co-working seats for the first 6 months in Chennai or a regional hub",
+        "Technical mentors up to MVP and business mentors after it",
+        "Access to IoT, rapid-prototyping and hardware-design labs and an AI Centre of Excellence, plus discounted partner labs",
+        "Help with IP and patents, free TRL certification through NETRA, introductions to government and corporate buyers, and guidance on other grants"
+      ],
+      "link": "https://itnthub.tn.gov.in/incubation.html",
+      "note": "No closing date is published. You register through the 'Register Now' form on the PATHFINDER page, and questions go to incubation@tnthub.org. The Foundation Fund has no separate application: it only invests in startups that come through PATHFINDER or the iAccelerate programme. It is an investment, not a grant. Valuation and the stake taken are decided case by case. Co-working is charged after the first 6 months, and the page does not give the rate. Fund details: https://itnthub.tn.gov.in/foundation_fund.html",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ksidc-startup-scale-up-funding",
+      "title": "KSIDC Scale Up Funding for Startups — up to ₹1 Crore at 7%",
+      "org": "Kerala State Industrial Development Corporation (KSIDC), Government of Kerala",
+      "type": "Debt",
+      "amount": "Up to ₹1 crore (70% of project cost) at 7%",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Varies",
+      "summary": "A Kerala state corporation offers loan or equity support of up to ₹1 crore to help home-grown startups that already sell their product to scale up. Loans up to ₹50 lakh need no collateral.",
+      "eligibility": [
+        "Private Limited company with valid KSUM or DPIIT registration",
+        "Product development complete, with commercial operations started or revenue coming in",
+        "Or: earlier seed assistance used well, with repayment under way or the account closed; or major recognition from a reputed institution; or external investor funding",
+        "Promoters must bring in and spend at least 30% of the project cost before the first tranche is released"
+      ],
+      "benefits": [
+        "Loan or equity of up to ₹1 crore per venture, capped at 70% of project cost",
+        "Up to ₹50 lakh is collateral-free, backed only by a personal guarantee and primary security",
+        "Interest of 7% at the current rate",
+        "4-year tenure, including a 1-year moratorium from the first disbursement"
+      ],
+      "link": "https://ksidc.org/projectfinancing/thematic-financial-products-for-women-and-young-entrepreneurs-2",
+      "note": "This is a standing KSIDC product with no closing date. The official page was last updated on 17 April 2025. Amounts between ₹50 lakh and ₹1 crore need collateral worth at least 50% of the loan, plus a personal guarantee and primary security. KSIDC says the interest rate can change without notice. Application forms are on the KSIDC website (Loan Schemes, Application Forms). Contact +91 471 2318922 or enquiry@ksidcmail.org. This is a different scheme from the KFC Startup Kerala Loan.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "tn-annal-ambedkar-business-champions-scheme",
+      "title": "Annal Ambedkar Business Champions Scheme (AABCS) — 35% Capital Subsidy up to ₹1.5 Crore for SC/ST Founders",
+      "org": "Department of MSME, Government of Tamil Nadu",
+      "type": "Grant",
+      "amount": "35% capital subsidy up to ₹1.5 crore + 6% interest subvention",
+      "amountMax": 15000000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading"
+      ],
+      "equity": "No equity",
+      "summary": "A Tamil Nadu scheme for first-generation entrepreneurs from Scheduled Caste and Scheduled Tribe communities. It pays 35% of the eligible project cost upfront, up to ₹1.5 crore, and cuts 6% off the interest on machinery loans.",
+      "eligibility": [
+        "Enterprise 100% owned by people from SC/ST communities",
+        "Applicant under 55 years of age, with no minimum educational qualification",
+        "New manufacturing, service or trading ventures, or expansion, diversification or modernisation of an existing unit (trading must exceed the UYEGP assistance threshold)",
+        "Project cost can include land (up to 20%), plant, machinery, testing equipment and computers; vehicles count only if integral to the business"
+      ],
+      "benefits": [
+        "Capital subsidy of 35% of eligible project cost, capped at ₹1.5 crore",
+        "6% interest subvention on machinery and equipment loans for up to 10 years, paid upfront to the bank",
+        "Interest subvention on sanctioned working capital for up to 2 years",
+        "Self-financed projects without bank credit can also qualify, with the subsidy released at the end",
+        "Free entrepreneurship and skill training through EDII-TN; can be combined with subsidies from non-state agencies"
+      ],
+      "link": "https://www.msmetamilnadu.tn.gov.in/aabcs.php",
+      "note": "This is a standing scheme with no closing date. Apply online at www.msmeonline.tn.gov.in with a project report and supporting documents. District Industries Centres help connect applicants with banks. Without bank credit the subsidy is paid at the end, not upfront. This is an MSME capital subsidy, not a startup grant: it is paid against assets such as plant and machinery. Subsistence farming does not qualify.",
+      "added": "2026-12-05"
     }
   ],
   "archive": [
