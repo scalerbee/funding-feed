@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -9064,6 +9064,769 @@
       "link": "https://www.msmetamilnadu.tn.gov.in/aabcs.php",
       "note": "This is a standing scheme with no closing date. Apply online at www.msmeonline.tn.gov.in with a project report and supporting documents. District Industries Centres help connect applicants with banks. Without bank credit the subsidy is paid at the end, not upfront. This is an MSME capital subsidy, not a startup grant: it is paid against assets such as plant and machinery. Subsistence farming does not qualify.",
       "added": "2026-12-05"
+    },
+    {
+      "id": "indiaai-ncg-catch-2-cancer-ai-2026",
+      "title": "IndiaAI–NCG Cancer AI & Technology Challenge (CATCH 2.0)",
+      "org": "IndiaAI Mission (MeitY) with the National Cancer Grid (NCG)",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh pilot grant per team (₹12 Cr pool); up to ₹1 Cr scale-up grant",
+      "amountMax": 5000000,
+      "deadline": "2026-12-22",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "HealthTech",
+        "AI",
+        "Oncology"
+      ],
+      "equity": "No equity",
+      "summary": "The second round of the government's cancer-care AI grant programme funds validated AI tools that will be piloted in hospitals of the National Cancer Grid network. Up to 10 teams get milestone-linked pilot money, and the best performers can move on to a larger national roll-out grant.",
+      "eligibility": [
+        "Open to startups, healthtech companies, academic institutions, hospitals and non-profits",
+        "Each application must pair a technology lead with a clinical lead (NCG-affiliated or otherwise validated)",
+        "Solution must be at Technology Readiness Level 5 or higher, meaning tested in a simulated real-world setting",
+        "Proposal must include a clear plan for implementation and clinical validation",
+        "Tracks include screening, diagnostics, treatment decision support, patient engagement, research enablement, hospital operations and cancer data curation"
+      ],
+      "benefits": [
+        "Pilot grant of up to ₹50 lakh per selected team, released in two milestone-based instalments of up to ₹25 lakh each",
+        "Up to 7 successful pilots can be considered for IndiaAI scale-up grants of up to ₹1 crore for national deployment",
+        "Access to NCG clinical validation sites and help with ethics approvals",
+        "Mentoring and national visibility through IndiaAI and NCG"
+      ],
+      "link": "https://aikosh.indiaai.gov.in/home/competitions/active",
+      "note": "Proposals close 22 December 2026 at 11:59 PM IST (as shown on the IndiaAI AIKosh competitions page). Up to 10 proposals will be chosen. The instalment split and number of scale-up grants come from the December 2026 launch coverage; read the CATCH 2.0 submission guidelines on AIKosh for IP terms and required documents before applying. Applications without a clinical partner will not qualify.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "startuptn-gi-startup-innovation-challenge-2026",
+      "title": "GI Startup Innovation Challenge 2026",
+      "org": "StartupTN (Tamil Nadu Startup and Innovation Mission) with the Tamil Nadu State Council for Science and Technology (TNSCST)",
+      "type": "Challenge",
+      "amount": "Paid pilot opportunity + mentorship (no cash prize stated)",
+      "amountMax": 0,
+      "deadline": "2026-12-20",
+      "region": "Tamil Nadu",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Supply Chain",
+        "Packaging",
+        "Agritech",
+        "Anti-counterfeiting"
+      ],
+      "equity": "No equity",
+      "summary": "Tamil Nadu is looking for startups, MSMEs and researchers with technology that protects and preserves the state's Geographical Indication (GI) products. Winners get to pilot their solution in the Tamil Nadu GI ecosystem and receive mentoring.",
+      "eligibility": [
+        "Open to startups, MSMEs and researchers (separate categories on the challenge page)",
+        "Solution must address one of three problem statements: tamper-proof, unclonable tags or labels to prove GI authenticity; low-cost portable controlled-atmosphere or post-harvest storage that keeps GI produce's colour, aroma and flavour; or smart or sustainable thermal packaging that tracks quality in transit",
+        "Each applicant chooses a single problem statement"
+      ],
+      "benefits": [
+        "Opportunity to pilot the solution in real conditions with Tamil Nadu GI producers",
+        "Mentoring for the selected innovations",
+        "Exposure to StartupTN and TNSCST networks"
+      ],
+      "link": "https://hackathons.startuptn.in/",
+      "note": "Last date is 20 December 2026; no closing time is given, so submit earlier that day. Applications go through the Google Form linked on the challenge page. No cash prize or grant is mentioned, so the main reward is the pilot. Queries: support@startuptn.in or 155343.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "up-startup-special-category-grant-top-up",
+      "title": "UP Startup Policy 2026 — 50% Extra on Prototype & Seed Grants for Women, Divyang, EWS, Transgender & Purvanchal/Bundelkhand Founders",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "+50% on standard grants (prototype up to ~₹15L, seed up to ~₹22.5L)",
+      "amountMax": 3750000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "AgriTech",
+        "Circular Economy",
+        "Climate",
+        "Renewable Energy",
+        "Waste Management",
+        "Rural Impact"
+      ],
+      "equity": "No equity",
+      "summary": "Under the UP Startup Policy 2026, a startup that is at least 51% owned by women, persons with disabilities, EWS or transgender founders, or that is based in Purvanchal or Bundelkhand, gets an extra 50% on top of the standard prototype grant (normally up to ₹10 lakh) and seed grant (normally up to ₹15 lakh). The same top-up applies to startups in agritech, circular economy, rural impact, waste management, sustainability, renewable energy and climate.",
+      "eligibility": [
+        "Startup registered on the StartinUP portal and recognised under the UP Startup Policy 2026",
+        "At least 51% founder equity held by women, Divyangjan, EWS or transgender founders, OR operating from Purvanchal/Bundelkhand, OR working in one of the listed green and rural sectors",
+        "Must first qualify for the standard prototype or seed grant, which is assessed by the state's evaluation committee",
+        "Prototype grant is meant for startups that have not yet reached the commercial stage. Seed grant is for taking an MVP to market"
+      ],
+      "benefits": [
+        "Prototype grant raised by 50%, so up to about ₹15 lakh instead of ₹10 lakh",
+        "Seed grant raised by 50%, so up to about ₹22.5 lakh instead of ₹15 lakh",
+        "Paid alongside the ₹20,000/month sustenance allowance and other UP Startup Policy 2026 incentives",
+        "Non-dilutive. The state takes no equity"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/startup-policy",
+      "note": "Rolling. Apply through the StartinUP portal (startinup.up.gov.in). The prototype grant is released in two parts: 70% upfront and 30% on reimbursement. Seed is released in two milestone-linked tranches. The official pages say '50% additional' without giving the exact cap formula, so the amounts here (1.5× the standard caps) are our reading. Confirm with UP Startup Mission. Keep proof of category ready (cap table showing the 51% holding, disability/EWS certificate, or registered address in a Purvanchal/Bundelkhand district). This builds on the existing StartinUP prototype/seed listing: it is a top-up, not a separate grant.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "mp-product-startup-employment-generation-assistance",
+      "title": "MP Product-Based Startup Employment Assistance — ₹5,000/Month per New Employee for 3 Years",
+      "org": "MP Start-up Centre / MSME Department, Government of Madhya Pradesh",
+      "type": "Grant",
+      "amount": "₹5,000 per employee per month, up to 25 employees, 3 years each",
+      "amountMax": 4500000,
+      "deadline": null,
+      "region": "Madhya Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Hardware",
+        "Product-based"
+      ],
+      "equity": "No equity",
+      "summary": "Product-based startups recognised under the Madhya Pradesh Startup Policy 2025 get a wage subsidy of ₹5,000 a month for each new hire, for up to 25 employees and up to three years per employee. The subsidy depends on most of the workforce being from Madhya Pradesh.",
+      "eligibility": [
+        "Product-based startup recognised under the MP Startup Policy and Implementation Scheme 2025 and operating in Madhya Pradesh",
+        "Employees hired within 3 years of the start of commercial production. No claims after 5 years from production start",
+        "Share of MP-native employees must reach 50% within year 1, 75% within year 2 and 90% within year 3. A shortfall cuts the payout proportionately",
+        "Capped at 25 employees per startup"
+      ],
+      "benefits": [
+        "₹5,000 per employee per month",
+        "Up to 3 years for each eligible employee (max about ₹45 lakh for 25 staff)",
+        "Can be combined with other product-startup benefits: training reimbursement, 3-year electricity duty exemption, ₹5/unit power tariff, access to machines at MSME Technology Centres Bhopal/Indore"
+      ],
+      "link": "https://invest.mp.gov.in/wp-content/uploads/2025/02/Fianancial-Assistance.pdf",
+      "note": "Rolling. Register on the MP Startup Portal (MP Start-up Centre, Bhopal) and claim with payroll records, EPF/ESI challans and domicile proof for employees. The domicile thresholds are strict, so track your MP-native ratio from day one. The policy runs for five years from its 2025 notification. amountMax assumes 25 employees × 36 months.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "mp-product-startup-training-reimbursement",
+      "title": "MP Product-Based Startup Training Reimbursement — ₹13,000 per New Employee per Year",
+      "org": "MP Start-up Centre / MSME Department, Government of Madhya Pradesh",
+      "type": "Grant",
+      "amount": "₹13,000 per employee per year, up to 25 employees, 3 years",
+      "amountMax": 975000,
+      "deadline": null,
+      "region": "Madhya Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Hardware",
+        "Product-based"
+      ],
+      "equity": "No equity",
+      "summary": "Madhya Pradesh pays back training costs for new staff at product-based startups: ₹13,000 per new employee per year, for up to 25 employees and three years. Only employees domiciled in MP count.",
+      "eligibility": [
+        "Product-based startup recognised under the MP Startup Policy and Implementation Scheme 2025",
+        "Trainees must be new employees who are domiciles of Madhya Pradesh",
+        "Up to 25 employees per startup",
+        "Unit operating in Madhya Pradesh"
+      ],
+      "benefits": [
+        "₹13,000 per new employee per year",
+        "Up to 3 years (max about ₹9.75 lakh for 25 employees)",
+        "Can be combined with the ₹5,000/month employment generation assistance"
+      ],
+      "link": "https://invest.mp.gov.in/wp-content/uploads/2025/02/Fianancial-Assistance.pdf",
+      "note": "Rolling reimbursement: run the training first, then claim on the MP Startup Portal with attendance, training invoices or cost records, appointment letters and domicile certificates. The policy runs for five years from its 2025 notification.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "rajasthan-rips-2024-startup-training-reimbursement",
+      "title": "Rajasthan RIPS 2024 Startup Skilling & Training Reimbursement — 50%, up to ₹1 Lakh per Employee",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (RIPS 2024)",
+      "type": "Grant",
+      "amount": "50% of training cost: ₹4,000/worker/month for 6 months OR ₹1 lakh/employee/yr for 20 staff",
+      "amountMax": 2000000,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Rajasthan Investment Promotion Scheme 2024, startups with an iStart QRate score of Bronze or higher can get half of their employee training costs back. They choose one of two one-time options: up to ₹4,000 per worker per month for six months, or up to ₹1 lakh per employee for a year for up to 20 employees.",
+      "eligibility": [
+        "Startup registered with iStart Rajasthan with a QRate assessment of Bronze or higher",
+        "Operating in Rajasthan, with commercial operations starting within the RIPS 2024 operative period",
+        "Training costs actually incurred for the startup's employees",
+        "All RIPS startup incentives together are capped at ₹5 crore a year"
+      ],
+      "benefits": [
+        "Option A: 50% of training cost, up to ₹4,000 per worker per month, for up to 6 months",
+        "Option B: 50% of training cost, up to ₹1 lakh per employee per year, for up to 20 employees (up to ₹20 lakh)",
+        "One-time benefit that sits alongside the RIPS startup patent reimbursement"
+      ],
+      "link": "https://www.epch.in/sites/default/files/policies/RIPS-2024-Notified-on-8-10-2024.pdf",
+      "note": "Rolling until 3 March 2029, or earlier if a new policy replaces RIPS 2024 (notified 8 Oct 2024). Apply via Rajasthan's Rajnivesh single-window portal for an entitlement certificate. Get your iStart registration and QRate score first. Only one of the two options can be chosen, once. The link is a copy of the official notification hosted by EPCH.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "jk-mission-yuva-nano-enterprise-support",
+      "title": "J&K Mission YUVA Nano Enterprise Support — Up to ₹1 Lakh Capital Grant + 5% Interest Subvention",
+      "org": "Labour & Employment Department, Govt of J&K (Mission YUVA), with J&K Bank (Nano Udaan scheme)",
+      "type": "Debt",
+      "amount": "Loan up to 90% of ₹10L project + 25–30% capital grant (max ₹1L) + 5% interest subvention (max ₹50K)",
+      "amountMax": 150000,
+      "deadline": null,
+      "region": "Jammu & Kashmir",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Mission YUVA is J&K's five-year entrepreneurship drive, launched in June 2025. Its nano-enterprise track finances new ventures with project costs up to ₹10 lakh: a bank loan of up to 90% of the cost, a one-time capital grant of 25% (30% for women and persons with disabilities) capped at ₹1 lakh, and 5% interest subvention for five years.",
+      "eligibility": [
+        "J&K domicile aged 18–59, setting up a new enterprise inside the Union Territory",
+        "Project cost up to ₹10 lakh. No minimum education required",
+        "Past government self-employment loans must be fully repaid at least 6 months before applying, and no family member may be a defaulter",
+        "For creating new units only, not expanding existing ones"
+      ],
+      "benefits": [
+        "Bank loan up to 90% of project cost at RLLR + 1%, no processing fee",
+        "Capital grant: 25% of project cost (30% for women and persons with 40%+ disability), up to ₹1 lakh, paid in two halves",
+        "5% interest subvention for up to 5 years, capped at ₹50,000",
+        "Collateral-free for MSE loans under CGTMSE, with the guarantee fee reimbursed by the government"
+      ],
+      "link": "https://jkbank.com/sites/default/files/2025-07/Annexure-I%20Nano%20Scheme.pdf",
+      "note": "Rolling. Apply through the Mission YUVA portal/app (built by BISAG-N); the application is vetted by the district Labour & Employment office and then sent to the bank. Bring at least 10% of the project cost as margin money. The second half of the capital grant is paid only after the unit is set up, within a year. Moratorium of up to 6 months, then a maximum of 66 EMIs. amountMax counts only the non-repayable grant plus the subvention cap, not the loan.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "jk-mission-yuva-msme-aghaaz-interest-subvention",
+      "title": "J&K Mission YUVA MSME Aghaaz — 6% Interest Subvention for 5 Years on New Ventures in Sunrise Sectors",
+      "org": "Labour & Employment Department, Govt of J&K (Mission YUVA), with J&K Bank (MSME Aghaaz scheme)",
+      "type": "Debt",
+      "amount": "6% interest subvention for 5 yrs (cap ₹5L micro / ₹30L small / ₹75L medium) on loans for ₹10L+ projects",
+      "amountMax": 7500000,
+      "deadline": null,
+      "region": "Jammu & Kashmir",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AgriTech",
+        "Food Processing",
+        "Renewable Energy",
+        "Tourism",
+        "IT"
+      ],
+      "equity": "No equity",
+      "summary": "For new MSMEs in J&K's focus and sunrise sectors with project costs above ₹10 lakh, Mission YUVA pairs bank finance of up to 80% of the cost with a 6% annual interest subvention for five years. The subvention is capped by enterprise size: ₹5 lakh for micro, ₹30 lakh for small and ₹75 lakh for medium units.",
+      "eligibility": [
+        "J&K domicile (Kashmiri migrants included) aged 18–59, with the business located in the Union Territory",
+        "New enterprise in a focus/sunrise sector (e.g. agritech, food processing, renewable energy, tourism, IT). The sector list is indicative",
+        "Project cost above ₹10 lakh and up to ₹125 crore, with at least 20% promoter margin",
+        "Past government scheme loans fully repaid at least 6 months before applying, and no family defaulters. Units making tobacco or liquor products are excluded"
+      ],
+      "benefits": [
+        "6% per year interest subvention for 5 years",
+        "Subvention caps: micro (≤₹2.5 Cr investment) ₹5 lakh; small ₹30 lakh; medium ₹75 lakh",
+        "Term loan and/or working capital up to 80% of project cost, no processing fee",
+        "CGTMSE cover available for MSE units"
+      ],
+      "link": "https://jkbank.com/sites/default/files/2025-07/Annexure-II%20New%20MSMEs%20Scheme.pdf",
+      "note": "Rolling. Apply via the Mission YUVA portal/app. Units are selected and then financed by J&K Bank. Collateral may be required above certain limits (third-party guarantees or a property mortgage worth at least 75% of the limit), depending on the bank's assessment. Moratorium of up to 6 months, then a maximum of 66 EMIs. amountMax is the medium-enterprise cap. Most early startups will fall in the micro band (₹5 lakh cap).",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-patent-reimbursement",
+      "title": "Sikkim Start-up Policy 2025 – Patent Filing Reimbursement (₹3 Lakh India / ₹6 Lakh Foreign)",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "100% of costs, up to ₹3 lakh (domestic) / ₹6 lakh (international)",
+      "amountMax": 600000,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Sikkim's 2025 startup policy repays the full actual cost of protecting an invention, with a higher ceiling for patents filed abroad.",
+      "eligibility": [
+        "Private limited company, OPC, registered partnership or LLP, no more than 10 years old (15 for biotech) with turnover not above ₹100 crore in any year",
+        "At least 51% of equity held by Sikkim-origin individuals holding a valid Certificate of Identification (COI)",
+        "Working on a scalable, technology- or IP-led product, process or service; not a split-off or extension of an existing/family business",
+        "Must hold a SPARK ID issued through the state's SPARK portal to claim benefits"
+      ],
+      "benefits": [
+        "Reimbursement of 100% of actual patent costs",
+        "Covers filing, attorney, search and maintenance fees",
+        "Cap of ₹3 lakh for Indian patents and ₹6 lakh for international patents"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "Rolling reimbursement; keep invoices for every fee paid. Policy notified in the Sikkim Gazette (No. 421, 10 Nov 2025) and valid for five years. Detailed operating guidelines are to be issued separately, so check the current claim procedure with the Commerce & Industries Department. A benefit claimed under another state policy cannot also be claimed here, and startups exit the policy if Sikkim-origin ownership falls below 26%.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-marketing-networking",
+      "title": "Sikkim Start-up Policy 2025 – Marketing & Networking Support (up to ₹3 Lakh/yr International)",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "50% of costs; up to ₹1 lakh/yr domestic, ₹3 lakh/yr international",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Half the cost of taking a Sikkim startup to trade shows, hackathons, pitch competitions and meetups, travel included, is reimbursed each year.",
+      "eligibility": [
+        "Private limited company, OPC, registered partnership or LLP, no more than 10 years old (15 for biotech) with turnover not above ₹100 crore in any year",
+        "At least 51% of equity held by Sikkim-origin individuals holding a valid Certificate of Identification (COI)",
+        "Working on a scalable, technology- or IP-led product, process or service; not a split-off or extension of an existing/family business",
+        "Must hold a SPARK ID issued through the state's SPARK portal to claim benefits"
+      ],
+      "benefits": [
+        "50% of actual expenses, including travel",
+        "Up to ₹1 lakh per year for events within India",
+        "Up to ₹3 lakh per year for events abroad",
+        "Covers trade shows, hackathons, pitch competitions and networking meetups"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "Paid only after expenses are verified, so keep tickets, registration receipts and proof of participation. Policy notified in the Sikkim Gazette (No. 421, 10 Nov 2025) and valid for five years. Detailed operating guidelines are to be issued separately, so check the current claim procedure with the Commerce & Industries Department. A benefit claimed under another state policy cannot also be claimed here, and startups exit the policy if Sikkim-origin ownership falls below 26%.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-quality-certification",
+      "title": "Sikkim Start-up Policy 2025 – Quality Certification Reimbursement (50%, up to ₹3 Lakh)",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "50% of fees, up to ₹3 lakh",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Sikkim refunds half of what a startup pays to obtain industry-standard quality certifications, for as many as three certificates.",
+      "eligibility": [
+        "Private limited company, OPC, registered partnership or LLP, no more than 10 years old (15 for biotech) with turnover not above ₹100 crore in any year",
+        "At least 51% of equity held by Sikkim-origin individuals holding a valid Certificate of Identification (COI)",
+        "Working on a scalable, technology- or IP-led product, process or service; not a split-off or extension of an existing/family business",
+        "Must hold a SPARK ID issued through the state's SPARK portal to claim benefits"
+      ],
+      "benefits": [
+        "50% of certification fees reimbursed",
+        "Overall ceiling of ₹3 lakh",
+        "Up to three industry-standard certifications covered"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "Rolling reimbursement claimed after the certificate is obtained. Policy notified in the Sikkim Gazette (No. 421, 10 Nov 2025) and valid for five years. Detailed operating guidelines are to be issued separately, so check the current claim procedure with the Commerce & Industries Department. A benefit claimed under another state policy cannot also be claimed here, and startups exit the policy if Sikkim-origin ownership falls below 26%.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-rnd-lab-subsidy",
+      "title": "Sikkim Start-up Policy 2025 – R&D Lab Set-up Capital Subsidy (50%, up to ₹10 Lakh)",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "50% capital subsidy, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time capital subsidy covering half the cost of setting up a research and development lab for a Sikkim startup.",
+      "eligibility": [
+        "Private limited company, OPC, registered partnership or LLP, no more than 10 years old (15 for biotech) with turnover not above ₹100 crore in any year",
+        "At least 51% of equity held by Sikkim-origin individuals holding a valid Certificate of Identification (COI)",
+        "Working on a scalable, technology- or IP-led product, process or service; not a split-off or extension of an existing/family business",
+        "Must hold a SPARK ID issued through the state's SPARK portal to claim benefits"
+      ],
+      "benefits": [
+        "50% of capital spent on setting up an R&D lab",
+        "Ceiling of ₹10 lakh",
+        "Released after expenditure is verified"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "You spend first and claim later; the subsidy is paid only after the department verifies the lab expenditure. Policy notified in the Sikkim Gazette (No. 421, 10 Nov 2025) and valid for five years. Detailed operating guidelines are to be issued separately, so check the current claim procedure with the Commerce & Industries Department. A benefit claimed under another state policy cannot also be claimed here, and startups exit the policy if Sikkim-origin ownership falls below 26%.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "nagaland-ntiip-brand-building-assistance",
+      "title": "Nagaland NTIIP 2025 – Brand Building Assistance (50%, up to ₹5 Lakh)",
+      "org": "Department of Industries & Commerce, Government of Nagaland",
+      "type": "Grant",
+      "amount": "50% of costs, up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Under Nagaland's 2025 trade and industrial policy, new enterprises, startups included, can get half their brand-building spend reimbursed once.",
+      "eligibility": [
+        "New enterprise set up and registered in Nagaland, with Udyam registration and a new GSTIN",
+        "At least 5 employees on payroll, with at least half being indigenous inhabitants of Nagaland",
+        "Registered under NTIIP 2025 through the online NTIIP portal before claiming",
+        "Assistance can be availed only once per unit"
+      ],
+      "benefits": [
+        "Reimbursement of 50% of brand-building expenses",
+        "Ceiling of ₹5 lakh per unit",
+        "One-time support"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "nagaland-ntiip-ip-patent-filing-assistance",
+      "title": "Nagaland NTIIP 2025 – IP, GI Tag & Patent Filing Assistance (100%)",
+      "org": "Department of Industries & Commerce, Government of Nagaland",
+      "type": "Grant",
+      "amount": "100% of filing costs (no cap stated)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Nagaland's 2025 industrial policy pays the full cost of filing intellectual property, GI tags or patents for new enterprises registered in the state.",
+      "eligibility": [
+        "New enterprise set up and registered in Nagaland, with Udyam registration and a new GSTIN",
+        "At least 5 employees on payroll, with at least half being indigenous inhabitants of Nagaland",
+        "Registered under NTIIP 2025 through the online NTIIP portal before claiming",
+        "Assistance can be availed only once per unit"
+      ],
+      "benefits": [
+        "100% of IP, GI tag or patent filing costs reimbursed",
+        "The policy states no upper cap",
+        "Free handholding from District Industries Centres for new enterprises and startups"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years. The 5-employee minimum applies, so very early solo teams may not qualify.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "manipur-startup-scheme-seed-grant",
+      "title": "Startup Manipur Scheme 2.0 – Idea/PoC Seed Grant (up to ₹3 Lakh)",
+      "org": "Planning Department, Government of Manipur (Startup Manipur)",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Manipur",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Any",
+        "Agritech",
+        "Healthcare",
+        "Food Processing",
+        "Waste Management",
+        "Textiles"
+      ],
+      "equity": "No equity",
+      "summary": "An early grant from Startup Manipur for founders who need money to prove a concept, build a prototype, run product trials or make a first market entry.",
+      "eligibility": [
+        "Individual enterprises or business entities/firms with an innovative, scalable idea",
+        "Based in Manipur under the Startup Manipur scheme",
+        "Preference for priority sectors such as social impact, waste management, water, agriculture, food processing, health, energy and textiles"
+      ],
+      "benefits": [
+        "Grant of up to ₹3 lakh",
+        "Can be used for proof of concept, prototype development, product trials and market entry",
+        "Startup Manipur and DPIIT-recognised startups are exempt from EMD in state tenders"
+      ],
+      "link": "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/state_startup_policies/Manipur%20State%20Policy%202022%20-%20Incentives.pdf",
+      "note": "Startup Manipur Scheme 2.0 was launched in November 2022 with a five-year life, so it runs to about late 2027. Selection happens in rounds run by the Planning Department, and the policy summary does not publish a fixed application window. Confirm the current intake with Startup Manipur before applying.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "manipur-startup-scheme-revenue-stage-finance",
+      "title": "Startup Manipur Scheme 2.0 – Revenue-Stage & Stand-Up Finance (up to ₹1 Crore, 30% Grant)",
+      "org": "Planning Department, Government of Manipur (Startup Manipur)",
+      "type": "Debt",
+      "amount": "Up to ₹100 lakh financing, incl. 30% grant",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Manipur",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Revenue-stage Manipur startups, and those in the 'Stand Up' category, can get financing of up to ₹1 crore through financial institutions, with 30% of it given as a grant by Startup Manipur.",
+      "eligibility": [
+        "Startup in Manipur that has reached revenue stage, or falls under the scheme's 'Stand Up' category",
+        "Must qualify for financing from a partner financial institution",
+        "Preference for the scheme's priority sectors"
+      ],
+      "benefits": [
+        "Project financing of up to ₹100 lakh from financial institutions",
+        "30% of the amount provided as a grant by Startup Manipur",
+        "100% reimbursement of stamp duty and registration fees on the first sale or lease deed (a separate incentive)"
+      ],
+      "link": "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/state_startup_policies/Manipur%20State%20Policy%202022%20-%20Incentives.pdf",
+      "note": "About 70% of the money is a loan that must be repaid. The policy summary does not define 'revenue stage' or 'Stand Up'; ask the Planning Department for the full guidelines. The scheme was launched in November 2022 for five years, with a venture fund tie-up with NEDFi.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "nedfi-loan-for-women-entrepreneurs",
+      "title": "NEDFi Loan for Women Entrepreneurs (North East, up to ₹15 Lakh Projects)",
+      "org": "North Eastern Development Finance Corporation Ltd (NEDFi)",
+      "type": "Debt",
+      "amount": "Term loan up to 75% of project cost (project ≤ ₹15 lakh)",
+      "amountMax": 1125000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Handloom & Handicraft",
+        "Agriculture",
+        "Food Processing",
+        "Retail"
+      ],
+      "equity": "No equity",
+      "summary": "A concessional NEDFi loan for women in the North East who are starting, expanding, modernising or diversifying a small manufacturing or services business.",
+      "eligibility": [
+        "Skilled women entrepreneurs aged 18 to 50 in the North Eastern Region",
+        "Sole proprietorship, partnership, LLP or private limited company; new or existing MSME",
+        "Manufacturing or services activity, e.g. handloom, handicraft, agri and allied, food processing, retail",
+        "Promoters must bring in at least 25% of the project cost"
+      ],
+      "benefits": [
+        "Term loan covering up to 75% of a project costing up to ₹15 lakh, working capital included",
+        "Interest of about 7–8% a year on a reducing balance",
+        "Repayment over up to 84 months, with up to 6 months of moratorium",
+        "No detailed project report needed for loans up to ₹15 lakh"
+      ],
+      "link": "https://nedfi.com/?p=2052",
+      "note": "This is a loan, not a grant. NEDFi's page lists an 8% rate but also advertises rates from 7% (with a 1% + GST processing fee), so confirm the rate and the upfront fee before signing. Security includes hypothecation of current assets plus the promoters' personal guarantee. Apply through the 'Apply Now' form on nedfi.com or call 0361-222-2200. Rolling, with no deadline.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "pmegp-msme-margin-money-subsidy",
+      "title": "PMEGP — Margin Money Subsidy of up to 35% on Bank Loans for New Micro Enterprises",
+      "org": "Ministry of MSME, implemented by KVIC with State KVIBs and District Industries Centres",
+      "type": "Grant",
+      "amount": "15–35% subsidy on projects up to ₹50 lakh (manufacturing) / ₹20 lakh (services)",
+      "amountMax": 1750000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Rural enterprise",
+        "Agri & food processing"
+      ],
+      "equity": "No equity",
+      "summary": "The Centre's flagship credit-linked subsidy for first-time founders setting up a new micro unit: a bank sanctions the loan and the government adds a one-time margin-money subsidy that is adjusted against it. The MSME Ministry's 2026-27 budget earmarks ₹4,500 crore for the scheme, so applications continue through the KVIC online portal.",
+      "eligibility": [
+        "Individuals aged 18 or older; there is no income ceiling",
+        "Applicants must have passed at least Class VIII for manufacturing projects above ₹10 lakh or service projects above ₹5 lakh",
+        "Only new projects qualify: units that have already received a government subsidy under another scheme are excluded",
+        "Societies, production cooperatives and charitable trusts can also apply",
+        "Founders from SC/ST/OBC, minority, women, ex-servicemen, divyang, NER, hill and border-area categories get the higher 'special category' rates"
+      ],
+      "benefits": [
+        "Subsidy of 15% (urban) or 25% (rural) of project cost for general-category founders",
+        "Subsidy of 25% (urban) or 35% (rural) for special-category founders",
+        "Founder's own contribution is only 10% (general) or 5% (special); the bank finances the rest",
+        "Well-performing PMEGP units can apply for a second loan for upgradation, which also comes with a subsidy",
+        "Free entrepreneurship development training before the loan is released"
+      ],
+      "link": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+      "note": "Rolling. Apply online at the KVIC PMEGP e-portal ('Application for New Unit'); the file goes through a district task force to the bank. Keep ready: project report, Aadhaar, caste/special-category certificate if claiming higher rates, education certificate, and rural-area certificate where relevant. The subsidy is kept as a 3-year term deposit and adjusted against the loan only if the unit is still running after that lock-in. Not suited to trading businesses, and some activities (e.g. meat processing, tobacco and liquor) are on a negative list.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "agriculture-infrastructure-fund-3pct-subvention",
+      "title": "Agriculture Infrastructure Fund (AIF) — 3% Interest Subvention on Loans up to ₹2 Crore",
+      "org": "Ministry of Agriculture & Farmers Welfare, through banks and financial institutions (e.g. SBI)",
+      "type": "Debt",
+      "amount": "Loans up to ₹50 crore; 3% p.a. interest subvention on the first ₹2 crore",
+      "amountMax": 500000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Agritech",
+        "Post-harvest & cold chain",
+        "Food processing",
+        "Precision farming"
+      ],
+      "equity": "No equity",
+      "summary": "A central financing facility that cuts the cost of bank loans for post-harvest and community farming infrastructure. Agri-entrepreneurs and startups are named borrowers, and the interest subvention runs for up to seven years.",
+      "eligibility": [
+        "Open to agri-entrepreneurs and startups, as well as farmers, FPOs, SHGs, JLGs, PACS, cooperatives, APMCs and PPP projects",
+        "The project must be eligible infrastructure, such as cold storage and cold chain, warehouses, silos, sorting/grading/packing units, ripening chambers, or e-marketing points",
+        "Smart and precision agriculture infrastructure, community farming assets (e.g. organic or bio-input units) and integrated primary-plus-secondary processing also qualify",
+        "Standalone secondary processing does not qualify and is covered by MoFPI schemes instead",
+        "Bank-appraised project with a detailed project report"
+      ],
+      "benefits": [
+        "3% per year interest subvention on loans up to ₹2 crore, for up to 7 years",
+        "Credit guarantee on loans up to ₹2 crore: CGTMSE for MSME-registered units, NABSanrakshan for FPOs",
+        "Repayment period of up to 10 years, with a 6–24 month moratorium",
+        "A borrower can take several projects in different locations, each eligible for subvention"
+      ],
+      "link": "https://sbi.bank.in/web/agri-rural/agriculture-banking/government-schemes/aif-scheme",
+      "note": "Rolling. Register the project on the AIF portal (agriinfra.dac.gov.in) and pick a lending bank, or approach a participating bank branch directly. Documents: loan application with photographs, income and KYC papers, a detailed project report and supplier quotations. Press reports say the loan-sanction window runs to March 2027, so apply early. The bank may charge a guarantee fee, and the bank decides the loan; the subvention does not guarantee approval.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "sidbi-venture-debt-msme-startups",
+      "title": "SIDBI Venture Debt for VC-Backed Startups & MSMEs (up to ₹15 Crore)",
+      "org": "Small Industries Development Bank of India (SIDBI)",
+      "type": "Debt",
+      "amount": "Up to ₹10 crore, extendable to ₹15 crore",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A 3-year rupee term loan from SIDBI for VC- or AIF-backed companies that need runway between equity rounds without further dilution. It is sector-agnostic and covered by the CGTMSE/CGSS guarantee schemes.",
+      "eligibility": [
+        "Early- or growth-stage MSME or startup less than 10 years old",
+        "At least ₹10 crore of equity raised, with a VC or AIF investor on the cap table",
+        "Operating income of ₹10 crore over the last two years, with positive unit economics",
+        "Net worth at least equal to the loan sought, and debt-to-equity no higher than 2:1"
+      ],
+      "benefits": [
+        "Term loan up to ₹10 crore, which can be raised to ₹15 crore",
+        "3-year tenor, including the moratorium",
+        "Non-dilutive capital to bridge to the next equity round",
+        "Eligible for risk cover under CGTMSE and the Credit Guarantee Scheme for Startups"
+      ],
+      "link": "https://www.sidbi.in/head/uploads/other_loans_document/Venture%20Debt%20Financing%20to%20MSMEs.pdf",
+      "note": "Rolling. SIDBI's product note does not give an interest rate or an online form. Contact the nearest SIDBI branch or the toll-free line (1800-22-6753) with audited financials, cap table/investor details and projections. This is for funded companies with revenue, not pre-revenue founders. Pricing and covenants are decided case by case.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "msme-innovative-ipr-reimbursement",
+      "title": "MSME Innovative (IPR) — Up to ₹10 Lakh Indian / ₹15 Lakh Foreign Patent Reimbursement",
+      "org": "Ministry of MSME (MSME Champions Scheme – Innovative component), via IP Facilitation Centres and TTFCs",
+      "type": "Grant",
+      "amount": "70% of cost, up to ₹15 lakh (foreign patent)",
+      "amountMax": 1500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Deeptech",
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "The IPR part of the MSME Ministry's Innovative scheme. It reimburses most of the cost of protecting a Udyam-registered enterprise's patents, trademarks and designs, and it is separate from the scheme's incubation grant. The project committee approved new IPR proposals as recently as March 2026, and the MSME Champions scheme has a budget line for 2026-27.",
+      "eligibility": [
+        "Enterprise must have a valid Udyam Registration",
+        "Must self-declare that no other central or state funding was taken for the same IP",
+        "Foreign trademarks or designs must be registered in the applicant's name; proprietors need full ownership and partnership firms need at least 51%",
+        "Several applications are allowed, but total claims stay within the caps"
+      ],
+      "benefits": [
+        "70% of actual cost, up to ₹10 lakh, for a granted Indian patent",
+        "70% of actual cost, up to ₹15 lakh, for a foreign patent",
+        "Up to ₹1.5 lakh per foreign trademark and up to ₹1.5 lakh per foreign design registration",
+        "Up to ₹2 lakh for domestic trademark registration, plus free legal and filing help from IP Facilitation Centres"
+      ],
+      "link": "https://www.dcmsme.gov.in/CLCS_TUS_Scheme/IPFC/Guideline%20SCIP%20MSME%20INNOVATIVE%20IPR%20SCheme%2019.12.2023.pdf",
+      "note": "Rolling. Claim online on the MSME Innovative portal (innovative.msme.gov.in) after the IP is registered or granted; an empanelled IPFC/TTFC checks the claim. Documents: Udyam certificate, bank mandate, original bills and vouchers, and the registration or grant certificate. Funds are released only after registration or grant, so you pay filing costs first. The current guidelines cover the cycle up to 2025-26; check the portal for any revision for 2026-27. DPIIT startups can also use the separate SIPP fee-rebate scheme, but the same IP cannot be claimed twice.",
+      "added": "2026-12-06"
     }
   ],
   "archive": [
