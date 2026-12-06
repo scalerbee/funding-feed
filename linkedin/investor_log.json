@@ -352,5 +352,34 @@
       "IndiaMART",
       "Infosys Innovation Fund"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "theme": "Indian seed & Series A VCs",
+    "investors": [
+      "India Quotient",
+      "Surge by Peak XV",
+      "Blume Ventures",
+      "3one4 Capital",
+      "Elevation Capital",
+      "Chiratae Ventures",
+      "Stellaris Venture Partners",
+      "Prime Venture Partners",
+      "Z47"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "theme": "Family offices",
+    "investors": [
+      "Randev Ventures",
+      "Mehta Ventures",
+      "Sharrp Ventures",
+      "Gruhas",
+      "Unilazer Ventures",
+      "Premji Invest",
+      "Artha India Ventures",
+      "Pratithi Investments"
+    ]
   }
 ]
