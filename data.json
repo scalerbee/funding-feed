@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -1625,49 +1625,6 @@
       "link": "https://iie.smu.edu.sg/lkygbpc",
       "note": "Final registration closes 31 Mar 2027; an early-bird round closes 31 Jan 2027, so registering early is wise. No closing time zone is published — treat it as Singapore time (IST+2:30). The university link is a hard requirement: a founder without a current enrolment or a degree from the last five years makes the team ineligible.",
       "added": "2026-11-10"
-    },
-    {
-      "id": "rockefeller-cities-deliver-ai-2026",
-      "title": "Cities Deliver: AI Solutions for Public Services",
-      "org": "The Rockefeller Foundation with the OpenAI Foundation",
-      "type": "Grant",
-      "amount": "$500K–$2M (≈₹4.4–17.6 Cr) over 24 months",
-      "amountMax": 176000000,
-      "deadline": "2026-11-29",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "AI",
-        "GovTech",
-        "HealthTech",
-        "Climate",
-        "Civic Tech",
-        "Social Impact"
-      ],
-      "equity": "No equity",
-      "summary": "A $50 million global grant programme for teams that partner with a city to deploy AI that improves public services for underserved residents — in health, economic mobility, environmental resilience or civic services. Indian non-profits, public benefit companies and, in limited cases, for-profit startups can apply if they have a city government on board.",
-      "eligibility": [
-        "Lead applicant must be a non-profit (including university labs and fiscally sponsored groups), a public benefit corporation, or a for-profit company whose project is charitable and benefits the business only incidentally",
-        "Must have a city partner — a city of 50,000+ residents with its own municipal government — that provides a letter of intent; governments cannot apply directly",
-        "Project must use AI to improve access to or quality of public services for poor, vulnerable or underserved communities in public health, economic mobility, environmental resilience or civic engagement (election/voting projects excluded)",
-        "Open globally including India; organisations in countries under comprehensive US OFAC sanctions are excluded",
-        "For-profits must disclose their business model, show an open-source approach for lasting public benefit, and ring-fence grant funds"
-      ],
-      "benefits": [
-        "Seed track: $500,000 to under $1 million for early concepts ready for a first city pilot",
-        "Scale track: $1–2 million for solutions already piloted in a city with early results",
-        "24-month grant, half paid upfront and half after a mid-term milestone",
-        "No equity taken",
-        "Visibility within a global cohort backed by the Rockefeller and OpenAI foundations"
-      ],
-      "link": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
-      "note": "Round 1 closes 29 November 2026 at 11:59 pm US Eastern (about 10:29 am IST on 30 November) on the citiesdeliver.rockefellerfoundation.org portal. Round 1 needs an eligibility screen, a short video demo of the AI solution, a certificate of incorporation (or 501(c)(3)-equivalency/fiscal-sponsor proof) and a city partner's letter of intent — getting the city letter is the real bottleneck, so start now. Shortlisted teams interview in January 2027 and submit full proposals by 1 March 2027. For-profit applicants cannot claim indirect costs.",
-      "added": "2026-11-11"
     },
     {
       "id": "nvidia-inception",
@@ -9827,6 +9784,432 @@
       "link": "https://www.dcmsme.gov.in/CLCS_TUS_Scheme/IPFC/Guideline%20SCIP%20MSME%20INNOVATIVE%20IPR%20SCheme%2019.12.2023.pdf",
       "note": "Rolling. Claim online on the MSME Innovative portal (innovative.msme.gov.in) after the IP is registered or granted; an empanelled IPFC/TTFC checks the claim. Documents: Udyam certificate, bank mandate, original bills and vouchers, and the registration or grant certificate. Funds are released only after registration or grant, so you pay filing costs first. The current guidelines cover the cycle up to 2025-26; check the portal for any revision for 2026-27. DPIIT startups can also use the separate SIPP fee-rebate scheme, but the same IP cannot be claimed twice.",
       "added": "2026-12-06"
+    },
+    {
+      "id": "nidhi-prayas-tides-iit-roorkee",
+      "title": "NIDHI-PRAYAS Prototype Grant at TIDES, IIT Roorkee (up to ₹10 Lakh)",
+      "org": "TIDES Business Incubator, IIT Roorkee (DST NIDHI-PRAYAS centre)",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Hardware",
+        "Manufacturing",
+        "Agriculture",
+        "Healthcare",
+        "Clean Tech",
+        "Energy",
+        "Water",
+        "IoT"
+      ],
+      "equity": "No equity",
+      "summary": "TIDES at IIT Roorkee runs DST's NIDHI-PRAYAS scheme, giving individual innovators and early startups up to ₹10 lakh to turn a hardware idea into a working prototype over 12–18 months. The TIDES programme page currently shows a live application form with no closing date.",
+      "eligibility": [
+        "Indian citizen with government-issued proof of nationality (e.g. passport or voter ID)",
+        "At least 18 years old on the date of application",
+        "Project must be a physical/hardware product at idea or proof-of-concept stage — pure software, e-commerce, app or service ideas are not supported",
+        "Products already beyond the prototype stage are not eligible",
+        "Selected innovators are incubated at TIDES IIT Roorkee for the grant period"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh for prototype development",
+        "Access to IIT Roorkee labs and fabrication facilities",
+        "Co-working space and incubation at TIDES",
+        "Mentoring plus help with business development, legal compliance and IP management"
+      ],
+      "link": "https://tides.iitr.ac.in/programs/nidhi-prayas",
+      "note": "No deadline is shown on the official page; applications go through the TIDES Accubate form linked from it. The full eligibility criteria are in a downloadable document on the page. Programme duration is 12–18 months. Questions go to tides-nidhiprayas@iitr.ac.in. The page does not mention fees or equity, and NIDHI-PRAYAS grants are normally non-dilutive.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "tides-iit-roorkee-tbi-incubation",
+      "title": "TIDES IIT Roorkee Startup Incubation (Open Year-Round)",
+      "org": "TIDES Business Incubator, IIT Roorkee",
+      "type": "Accelerator",
+      "amount": "Incubation support; funding access (amount not stated)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Uttarakhand",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "Sector Agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "IIT Roorkee's TIDES incubator takes applications all year from individual founders and registered startups, offering space, lab access, mentoring and access to the funding schemes it runs. Individuals who are selected must incorporate a company within three months.",
+      "eligibility": [
+        "Any Indian citizen, applying alone or with a team",
+        "Registered entities must meet the Startup India (DPIIT) definition of a startup",
+        "Selected individuals must register a legal entity within three months of approval",
+        "Founders must commit fully to the venture during incubation"
+      ],
+      "benefits": [
+        "Office infrastructure and incubation space at IIT Roorkee",
+        "Technical lab support from IIT Roorkee",
+        "Access to funding support, plus legal, accounting and IPR help",
+        "Mentoring, networking and a startup toolkit"
+      ],
+      "link": "https://tides.iitr.ac.in/programs/tides-tbi-incubation",
+      "note": "The official page says applications are open year-round with no deadline; apply through the TIDES Accubate form (tides.accubate.app). The page does not state fees, an equity stake or a cash amount, so confirm these with tides@iitr.ac.in before joining. Physical incubation is in Roorkee.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "i-dapt-hub-iit-bhu-startup-incubation",
+      "title": "I-DAPT HUB Startup Incubation at IIT (BHU) Varanasi — Data Analytics & Predictive Tech",
+      "org": "I-DAPT HUB Foundation, IIT (BHU) Varanasi (Technology Innovation Hub under DST NM-ICPS)",
+      "type": "Accelerator",
+      "amount": "Incubation with funding access (amount not stated on official page)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "AI / Data Analytics",
+        "Healthcare",
+        "Transportation",
+        "Defence",
+        "Power",
+        "Telecom",
+        "Energy & Environment",
+        "Agritech"
+      ],
+      "equity": "Not stated",
+      "summary": "I-DAPT HUB, IIT (BHU)'s technology innovation hub for data analytics and predictive technologies, accepts incubation applications at any time from DPIIT-recognised startups whose core product is built on data analytics or prediction. Incubated startups get funding access, mentoring and IIT (BHU) resources.",
+      "eligibility": [
+        "Company incorporated in India with DPIIT recognition",
+        "At least one founder working on the startup full-time",
+        "At least one founder holding 51% equity",
+        "Open to any sector, but data analytics and predictive technology must be central to the product"
+      ],
+      "benefits": [
+        "Incubation at the IIT (BHU) technology innovation hub",
+        "Access to funding (the official page does not give an amount)",
+        "Mentoring and links to the institute's research ecosystem",
+        "Focus-area exposure in health, transport, defence, power and telecom"
+      ],
+      "link": "https://www.idapthub.org/applications/startup_incubation",
+      "note": "The official page says applications can be sent at any time; the form is hosted on F6S. Documents needed: certificate of incorporation, DPIIT certificate, founders' shareholding pattern, business plan and technology/product documentation (a pitch-deck template is provided). Aggregators mention a Cohort 4 deadline of around 15–17 Dec 2026 and larger grant figures, but the official page gives neither, so ask office.idapt@iitbhu.ac.in about funding amounts and any equity terms.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "iiitd-ic-seed-investment",
+      "title": "IIIT-Delhi Innovation & Incubation Center Seed Investment (up to ₹50 Lakh)",
+      "org": "IIIT-Delhi Innovation & Incubation Center (IIITD-IC)",
+      "type": "Equity",
+      "amount": "Up to ₹50 lakh (more in exceptional cases)",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Technology",
+        "Sector Agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "IIIT-Delhi's incubator offers seed funding of up to ₹50 lakh per startup, decided by its investment committee, with larger amounts possible for exceptional ventures. The seed page has a live 'Apply Now' link (the centre's EIR page, by contrast, is marked closed).",
+      "eligibility": [
+        "Early-stage technology startups applying through the IIITD-IC portal (connect.iiitdic.in)",
+        "The committee decides funding case by case on merit and potential",
+        "The official page does not publish detailed criteria; check with the centre before applying"
+      ],
+      "benefits": [
+        "Seed funding of up to ₹50 lakh",
+        "Larger amounts possible for exceptional ventures",
+        "Access to IIIT-Delhi incubation support and network"
+      ],
+      "link": "https://iiitdic.in/seed",
+      "note": "No deadline is shown; the application is through connect.iiitdic.in. The page does not say whether the money is equity, convertible or debt, and it does not list eligibility rules. Ask info@iiitdic.in or +91 836 817 2810 before applying. The centre is at IIIT Delhi, Okhla Phase III, New Delhi.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "nsrcel-maruti-suzuki-mobility-incubation-cohort-5",
+      "title": "Mobility Startups Incubation Program, Cohort 5 — NSRCEL × Maruti Suzuki",
+      "org": "NSRCEL, IIM Bangalore, with Maruti Suzuki India",
+      "type": "Accelerator",
+      "amount": "Prizes up to ₹1 Cr + possible paid PoC",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Mobility",
+        "Automotive",
+        "Manufacturing",
+        "AI/Digital"
+      ],
+      "equity": "No equity",
+      "summary": "A free six-month hybrid programme for tech startups working on mobility and automotive problems. NSRCEL at IIM Bangalore runs it with Maruti Suzuki, and promising startups can win a paid proof-of-concept with the carmaker.",
+      "eligibility": [
+        "Startup recognised by DPIIT",
+        "Company less than 10 years old",
+        "Technology-based business",
+        "Annual turnover below ₹100 crore",
+        "Best suited to startups with an MVP or a paid pilot that want to scale, though earlier-stage teams may also apply"
+      ],
+      "benefits": [
+        "Chance of a paid proof-of-concept with Maruti Suzuki if the use case proves viable",
+        "Prize pool of up to ₹1 crore, which includes a Maruti Suzuki car and an international immersion trip",
+        "Mentoring from domain experts plus regulatory and needs-assessment guidance",
+        "Introductions to VCs and help with fundraising",
+        "Fully sponsored: no fee and no equity taken"
+      ],
+      "link": "https://nsrcel.org/mobility/",
+      "note": "The official page says Cohort 5 applications are open but gives no closing date, so apply early. Questions go to nsrcel.mobility@iimb.ac.in. The 'Register Your Interest' form only records interest; you still need to submit the full application form on NSRCEL's Accubate portal. The programme is hybrid, with in-person events mostly in Bengaluru.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "t-hub-flashpoint-kheyti-agritech-venture-studio",
+      "title": "Flashpoint × Kheyti Agri-tech Venture Studio (Cohort 1) — ₹1 Lakh/Month Stipend",
+      "org": "T-Hub, Hyderabad, anchored by Kheyti",
+      "type": "Fellowship",
+      "amount": "₹1 lakh/month stipend + sponsored pilots",
+      "amountMax": 900000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Agritech",
+        "Supply Chain",
+        "Logistics",
+        "Commerce"
+      ],
+      "equity": "No equity",
+      "summary": "T-Hub's venture studio helps founders build agri-market-access businesses on top of Kheyti's network of more than 8,000 greenhouse farming families. Teams that move past discovery into the build stage get a monthly stipend and sponsored field pilots.",
+      "eligibility": [
+        "Individual founders or founding teams, from pre-product to early traction",
+        "Operators, engineers or entrepreneurs with a background in agriculture, commerce, logistics or supply chain",
+        "Willing to work on the ground with farmers",
+        "Ventures may target B2B (buyer linkage and logistics), B2C (commerce and post-harvest) or B2G (institutional procurement and market intelligence), or propose their own approach"
+      ],
+      "benefits": [
+        "₹1 lakh per month stipend during the 6–9 month Build & Pilot stage (EIR model)",
+        "Pilot budgets sponsored where needed",
+        "Access to Kheyti's farmer network from the first week",
+        "Mentoring and support for a first raise, with introductions to T-Hub's network of 200+ investors",
+        "Founders keep 100% of their equity and their IP"
+      ],
+      "link": "https://www.t-hub.co/agritech-venture-studio-t-hub-anchored-by-kheyti",
+      "note": "Applications are reviewed on a rolling basis and there is no closing date. Up to 5 teams enter the 4–8 week Discover & Validate stage, and up to 2 go on to Build & Pilot. The studio is based in Hyderabad. The Apply buttons on the page had no working link when checked, so contact dharsha.udayakumar@t-hub.co to apply. Any later investment would need a separate agreement. amountMax is the stipend over 9 months.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "c-camp-aim-seed-fund-co-investment",
+      "title": "C-CAMP AIM Seed Fund — ₹12.5 Lakh Equity Co-investment",
+      "org": "C-CAMP (Centre for Cellular and Molecular Platforms), Bengaluru — AIM-supported seed fund",
+      "type": "Equity",
+      "amount": "₹12.5 lakh (matched by private investors)",
+      "amountMax": 1250000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Life Sciences",
+        "Biotech",
+        "Healthcare",
+        "Agritech",
+        "Deep Tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "C-CAMP puts ₹12.5 lakh of equity into product-focused, IP-led startups, on condition that private investors put in a matching amount. The money can pay for proof-of-concept work, prototypes, validation, patents and building the company.",
+      "eligibility": [
+        "Indian company registered under the Companies Act, 2013, with at least 51% of shares held by Indian citizens (OCI/PIO holdings don't count)",
+        "No more than 5 years since incorporation",
+        "Turnover has never been above ₹25 crore in any financial year",
+        "Building a product, not a service, based on new technology with IP potential that meets an unmet need",
+        "Capable technical and business team with a commercialisation roadmap and a credible business plan"
+      ],
+      "benefits": [
+        "₹12.5 lakh equity investment from C-CAMP, matched by private co-investors",
+        "Can be used for proof-of-concept studies, prototyping, scale-up and validation data",
+        "Can cover patent costs, market research and consultancy",
+        "Access to C-CAMP's wider bio-incubation ecosystem"
+      ],
+      "link": "https://www.ccamp.res.in/seed-funding-aim",
+      "note": "This is a standing scheme. The page links to a seed-funding application form and lists no closing date, but it doesn't explicitly call the call rolling, so confirm timing with funding@ccamp.res.in or +91-80-67185055. You need a matching private investor, and C-CAMP takes equity.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "c-camp-leap-fund-equity-up-to-1-crore",
+      "title": "C-CAMP LEAP Fund — Equity up to ₹1 Crore for Affordable Product Startups",
+      "org": "C-CAMP (Centre for Cellular and Molecular Platforms), Bengaluru",
+      "type": "Equity",
+      "amount": "Up to ₹1 crore",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Life Sciences",
+        "Biotech",
+        "Healthcare",
+        "Agritech",
+        "Deep Tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "LEAP (Launching Entrepreneurs for Affordable Products) puts up to ₹1 crore of equity or equity-linked funding into Indian startups that are commercialising new, IP-backed products. It is aimed at companies further along than C-CAMP's ₹12.5 lakh seed fund.",
+      "eligibility": [
+        "Indian company registered under the Companies Act, 2013, with at least 51% of shares held by Indian citizens (OCI/PIO holdings don't count)",
+        "No more than 10 years since incorporation",
+        "Turnover has never been above ₹100 crore in any financial year",
+        "Building a product, not a service, based on new technology with IP potential that meets an unmet need",
+        "Has a commercialisation strategy, clear knowledge of customers and market size, and is willing to give up equity"
+      ],
+      "benefits": [
+        "Up to ₹1 crore per startup in equity or equity-linked instruments",
+        "Funds commercialisation of tech- or IP-driven products",
+        "Access to C-CAMP's incubation, technology transfer and investor networks"
+      ],
+      "link": "https://ccamp.res.in/seed-funding-leap",
+      "note": "This is a standing fund with no closing date on the official page. You apply through C-CAMP's seed-funding application form; the page points to the shared seed-schemes form, so confirm with funding@ccamp.res.in (+91-80-67185055) that it covers LEAP. Funding is equity or equity-linked, not a grant.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "databricks-for-startups-credits",
+      "title": "Databricks for Startups — Up to $200K in Databricks & Neon Credits",
+      "org": "Databricks",
+      "type": "Grant",
+      "amount": "Up to US$200,000 in platform credits",
+      "amountMax": 17600000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Data & Analytics",
+        "SaaS",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "Databricks gives venture-backed startups building data and AI products credits worth up to $200,000, usable on the Databricks Data + AI platform and on Neon's serverless Postgres. Applications are reviewed on a rolling basis, and startups can also be nominated by a partner investor.",
+      "eligibility": [
+        "Early-stage startups that have raised institutional (venture) funding, typically pre-seed to Series A",
+        "Building data, analytics or AI products that can run on Databricks or Neon",
+        "Applicants unsure whether they qualify can still submit for review, or ask a Databricks partner VC (e.g. a16z, Battery, General Catalyst, Insight, Menlo, NEA) to nominate them",
+        "The credit amount awarded depends on Databricks' assessment of each company"
+      ],
+      "benefits": [
+        "Up to $200K in combined Databricks and Neon credits",
+        "Hands-on technical guidance from Databricks for building data products",
+        "Solution accelerators, product tours and reference architectures",
+        "Access to Databricks' foundation-model, investment and go-to-market partners",
+        "Founder community events and networking"
+      ],
+      "link": "https://www.databricks.com/product/startups",
+      "note": "Rolling programme with no published deadline (relaunched 16 June 2026). Databricks doesn't publish a funding cap or a company-age limit. Bootstrapped companies aren't explicitly excluded, but the programme is aimed at VC-backed startups. The separate Databricks AI Accelerator (with investment) is invite-only and isn't covered here.",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "together-ai-startup-accelerator",
+      "title": "Together AI Startup Accelerator — Up to $50K Inference & Fine-Tuning Credits",
+      "org": "Together AI",
+      "type": "Accelerator",
+      "amount": "US$15K–$50K in platform credits + engineering hours",
+      "amountMax": 4400000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Generative AI",
+        "SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "Together AI selects AI-native startups for a tiered programme that pays for open-source model inference, fine-tuning and GPU clusters on its cloud, plus hours with its forward-deployed engineers. The credit level depends on how much funding the startup has raised.",
+      "eligibility": [
+        "AI-native startups building applications on open-source or custom models",
+        "Build tier: raised up to $5M. Scale tier: $5M–$10M. Grow tier: more than $10M",
+        "Selection-based: Together AI reviews each application, so acceptance isn't automatic",
+        "No country restriction is stated on the official page"
+      ],
+      "benefits": [
+        "Platform credits: up to $15K (Build), $30K (Scale) or $50K (Grow)",
+        "3, 6 or 10 hours of forward-deployed engineering help, depending on tier",
+        "Credits usable on serverless inference, dedicated endpoints, fine-tuning and instant GPU clusters",
+        "Joint go-to-market and co-marketing to Together AI's developer base",
+        "Introductions to Together AI's VC network and community events"
+      ],
+      "link": "https://www.together.ai/startup-accelerator",
+      "note": "Apply through the form on the official page. No deadline or cohort dates are published, so treat it as rolling. Credits can't be used on Reserved GPU Clusters. Bootstrapped and pre-funding teams fall under the Build tier (up to $5M raised).",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "modal-for-startups-gpu-credits",
+      "title": "Modal for Startups — Free Serverless GPU Credits for AI Teams",
+      "org": "Modal Labs",
+      "type": "Grant",
+      "amount": "Thousands of dollars in GPU credits (custom package for Series B+)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Generative AI",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "Modal gives VC-backed startups a one-time grant of free credits on its serverless GPU cloud for running inference, training and batch AI jobs. Later-stage companies can get a custom package, along with direct support from Modal's engineers.",
+      "eligibility": [
+        "Seed to Series A tier: raised any amount from a Modal partner VC (e.g. Y Combinator, a16z, Sequoia, Khosla, Lux, Pear VC, Neo, HF0), or more than $1M from any investor",
+        "Scaling / Series B+ tier: raised more than $30M or post-Series B, and backed by a partner-network VC",
+        "Must be new to Modal",
+        "Each tier's credits can be received only once"
+      ],
+      "benefits": [
+        "One-time grant of free Modal GPU/compute credits",
+        "Direct access to Modal's engineering team for technical help",
+        "Go-to-market amplification for product launches and fundraises",
+        "Founder community with online and in-person events"
+      ],
+      "link": "https://modal.com/startups",
+      "note": "Modal doesn't publish an exact credit amount for the Seed–Series A tier. Bootstrapped startups and those that have raised under $1M from non-partner investors don't qualify. A payment method is required on the account. No deadline is shown, so apply through the form on the page.",
+      "added": "2026-12-07"
     }
   ],
   "archive": [
@@ -10639,6 +11022,49 @@
       "link": "https://fintechinnovationlab.com/apply/new-york/",
       "note": "Applications close 25 Nov 2026 (US time — submit by 24 Nov evening IST to be safe) via portal.fintechinnovationlab.com. Notifications mid-January; Shark Tank Day 2 Feb and Finalist Demo Fair 4 Feb 2027. Catch: the Lab does not sponsor visas or reimburse travel, and core team members must be in New York for in-person sessions during the programme.",
       "added": "2026-11-18"
+    },
+    {
+      "id": "rockefeller-cities-deliver-ai-2026",
+      "title": "Cities Deliver: AI Solutions for Public Services",
+      "org": "The Rockefeller Foundation with the OpenAI Foundation",
+      "type": "Grant",
+      "amount": "$500K–$2M (≈₹4.4–17.6 Cr) over 24 months",
+      "amountMax": 176000000,
+      "deadline": "2026-11-29",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "GovTech",
+        "HealthTech",
+        "Climate",
+        "Civic Tech",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "A $50 million global grant programme for teams that partner with a city to deploy AI that improves public services for underserved residents — in health, economic mobility, environmental resilience or civic services. Indian non-profits, public benefit companies and, in limited cases, for-profit startups can apply if they have a city government on board.",
+      "eligibility": [
+        "Lead applicant must be a non-profit (including university labs and fiscally sponsored groups), a public benefit corporation, or a for-profit company whose project is charitable and benefits the business only incidentally",
+        "Must have a city partner — a city of 50,000+ residents with its own municipal government — that provides a letter of intent; governments cannot apply directly",
+        "Project must use AI to improve access to or quality of public services for poor, vulnerable or underserved communities in public health, economic mobility, environmental resilience or civic engagement (election/voting projects excluded)",
+        "Open globally including India; organisations in countries under comprehensive US OFAC sanctions are excluded",
+        "For-profits must disclose their business model, show an open-source approach for lasting public benefit, and ring-fence grant funds"
+      ],
+      "benefits": [
+        "Seed track: $500,000 to under $1 million for early concepts ready for a first city pilot",
+        "Scale track: $1–2 million for solutions already piloted in a city with early results",
+        "24-month grant, half paid upfront and half after a mid-term milestone",
+        "No equity taken",
+        "Visibility within a global cohort backed by the Rockefeller and OpenAI foundations"
+      ],
+      "link": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+      "note": "Round 1 closes 29 November 2026 at 11:59 pm US Eastern (about 10:29 am IST on 30 November) on the citiesdeliver.rockefellerfoundation.org portal. Round 1 needs an eligibility screen, a short video demo of the AI solution, a certificate of incorporation (or 501(c)(3)-equivalency/fiscal-sponsor proof) and a city partner's letter of intent — getting the city letter is the real bottleneck, so start now. Shortlisted teams interview in January 2027 and submit full proposals by 1 March 2027. For-profit applicants cannot claim indirect costs.",
+      "added": "2026-11-11"
     }
   ]
 }
