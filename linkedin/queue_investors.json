@@ -1,750 +1,765 @@
 [
-  {
-    "post_after": "2026-12-05T05:00:00Z",
-    "id": "2026-12-05-investors-seed-incubators",
-    "preview": false,
-    "text": "Ather Energy and Uniphore both started inside one campus incubator: the IIT Madras Incubation Cell, which has now incubated more than 500 startups.\n\nBefore your first angel cheque, India's institute incubators can give you seed money, grants, loans, lab access and a credible stamp on your deck. Many also run the Startup India Seed Fund Scheme, which offers grants of up to ₹20 lakh and debt of up to ₹50 lakh through selected incubators.\n\nThis carousel lists 9 incubators that fund early founders, from KIIT-TBI and Venture Center to IIT Madras, SINE IIT Bombay and IIMA Ventures. Each slide gives the stage, the cheque where it is public, sectors, startups they have backed and the official place to apply.\n\nA practical tip: incubators fund founders they can see making progress. Apply with a working prototype or clear technical proof, show why their labs or network matter to you, and join early, since some seed loans only open after a few months of incubation.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #Incubators",
-    "document_title": "9 Indian incubators that write seed cheques",
-    "carousel": {
-      "kicker": "Investor list · Seed incubators",
-      "title": "9 Indian incubators that write seed cheques",
-      "subtitle": "Institute incubators and TBIs with seed money, grants and loans for idea-to-prototype founders",
-      "investors": [
-        {
-          "name": "KIIT-TBI",
-          "hq": "Bhubaneswar, Odisha",
-          "type": "University TBI (KIIT)",
-          "stage": "Idea to early revenue",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Biotech",
-            "Agritech",
-            "Healthtech",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "GoCarin",
-            "iServeU",
-            "Bionivid",
-            "InDNA Life Sciences"
-          ],
-          "reach": "kiitincubator.in",
-          "note": "Biotech or agri? Its BIRAC programmes have funded startups like GoCarin (₹49L, 2025)."
-        },
-        {
-          "name": "Venture Center",
-          "hq": "Pune, Maharashtra",
-          "type": "Govt-backed TBI",
-          "stage": "Pre-seed / seed, science-led",
-          "cheque": "₹20L–₹1Cr equity; SISFS grant up to ₹20L",
-          "sectors": [
-            "Biotech",
-            "Medtech",
-            "Cleantech",
-            "Materials"
-          ],
-          "india_portfolio": [
-            "PadCare Labs",
-            "Blackfrog",
-            "EyeROV",
-            "Batterypool"
-          ],
-          "reach": "seedfund.venturecenter.co.in/apply-here/",
-          "note": "Runs several seed funds (BIRAC, NIDHI, TDB, SISFS). Ask which one fits your stage."
-        },
-        {
-          "name": "FITT, IIT Delhi",
-          "hq": "New Delhi",
-          "type": "Institute incubator",
-          "stage": "Proof of concept to market entry",
-          "cheque": "SISFS: ₹20L grant / ₹50L debt",
-          "sectors": [
-            "Deeptech",
-            "Defence",
-            "Mobility",
-            "Water tech"
-          ],
-          "india_portfolio": [
-            "Mobisec Technologies",
-            "iKITES",
-            "Aaizel Technologies",
-            "MachPhy Solutions"
-          ],
-          "reach": "fitt-iitd.in/web/sisfs",
-          "note": "SISFS calls open in windows. Check the page and keep your deck ready before it opens."
-        },
-        {
-          "name": "CIE, IIIT Hyderabad",
-          "hq": "Hyderabad, Telangana",
-          "type": "Institute incubator",
-          "stage": "Pre-seed, deeptech",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "AI/ML",
-            "Robotics",
-            "Medtech",
-            "Enterprise tech"
-          ],
-          "india_portfolio": [
-            "Revos",
-            "Instoried",
-            "Avinya NeuroTech"
-          ],
-          "reach": "cie.iiit.ac.in",
-          "note": "Aim for its deeptech cohort, which ends in a demo day with seed VCs."
-        },
-        {
-          "name": "SIIC, IIT Kanpur",
-          "hq": "Kanpur, Uttar Pradesh",
-          "type": "Institute incubator",
-          "stage": "Seed (after 3 months incubated)",
-          "cheque": "Seed loan ₹15–25 lakh",
-          "sectors": [
-            "Cleantech",
-            "Medtech",
-            "Agritech",
-            "Aerospace"
-          ],
-          "india_portfolio": [
-            "Offgrid Energy Labs",
-            "Primary Healthtech",
-            "AgrowSure"
-          ],
-          "reach": "siicincubator.com",
-          "note": "The seed loan opens only after 3 months of incubation, so join before you need cash."
-        },
-        {
-          "name": "IIT Madras Incubation Cell",
-          "hq": "Chennai, Tamil Nadu",
-          "type": "Institute incubator",
-          "stage": "Pre-seed / seed, deeptech",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Spacetech",
-            "EV/mobility",
-            "Robotics",
-            "Semiconductors"
-          ],
-          "india_portfolio": [
-            "Ather Energy",
-            "Agnikul Cosmos",
-            "ePlane",
-            "Planys"
-          ],
-          "reach": "rtbi.in/incubationiitm/incubation.html",
-          "note": "Deeptech only. Lead with your IP and any research link to IIT Madras."
-        },
-        {
-          "name": "SINE, IIT Bombay",
-          "hq": "Mumbai, Maharashtra",
-          "type": "Institute incubator",
-          "stage": "Pre-seed / seed, tech",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Deeptech",
-            "Cleantech",
-            "Medtech",
-            "Spacetech"
-          ],
-          "india_portfolio": [
-            "ideaForge",
-            "Bellatrix Aerospace",
-            "atomberg"
-          ],
-          "reach": "sineiitb.org/incubation",
-          "note": "4-step selection with expert pitches. Bring a technical deep-dive, not just a pitch deck."
-        },
-        {
-          "name": "IIM Calcutta Innovation Park",
-          "hq": "Kolkata, West Bengal",
-          "type": "Institute incubator",
-          "stage": "Early stage",
-          "cheque": "Not disclosed (₹50 Cr cleantech fund)",
-          "sectors": [
-            "Cleantech",
-            "Sustainability",
-            "Agritech",
-            "Healthtech"
-          ],
-          "india_portfolio": [
-            "DeHaat",
-            "5C Network"
-          ],
-          "reach": "iimcip.org",
-          "note": "Climate founders: a new ₹50 Cr pool launched in Aug 2025 is being deployed here."
-        },
-        {
-          "name": "IIMA Ventures (ex-CIIE.CO)",
-          "hq": "Ahmedabad, Gujarat",
-          "type": "Incubator and investor",
-          "stage": "Pre-seed / seed",
-          "cheque": "$25K–$200K",
-          "sectors": [
-            "Deeptech",
-            "Climate",
-            "Fintech",
-            "Defence"
-          ],
-          "india_portfolio": [
-            "Agnikul Cosmos",
-            "ideaForge",
-            "PierSight",
-            "GalaxEye"
-          ],
-          "reach": "iimaventures.com",
-          "note": "Aerospace or defence? Ask about its dedicated fund with Jaivel for early-stage startups."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+ {
+  "post_after": "2026-12-06T05:00:00Z",
+  "id": "2026-12-06-investors-indian-seed-series-a-vcs",
+  "preview": false,
+  "text": "Peak XV now writes seed cheques of up to $5 million through Surge. Stellaris says its Series A cheques go up to $10 million. Early-stage money in India is getting bigger, if you know who leads.\n\nThis carousel lists 9 Indian VCs that lead seed and Series A rounds, ordered from earliest stage to latest: India Quotient, Surge by Peak XV, Blume, 3one4 Capital, Elevation, Chiratae, Stellaris, Prime and Z47. Each slide shows stage, cheque size where public, sectors, recent Indian portfolio and how to pitch.\n\nA practical tip: these funds make only a handful of new bets a year (Prime says about five). Pick the 3 or 4 whose stage and sector match yours, study who in the partnership has backed companies like yours, and get a warm intro to that person through a founder they have funded.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SeriesA",
+  "document_title": "9 seed-to-Series A VCs that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Indian seed & Series A VCs",
+   "title": "9 seed-to-Series A VCs that back Indian founders",
+   "subtitle": "From pre-seed to Series A: stage, cheque size, sectors, recent Indian bets and how to pitch each fund",
+   "investors": [
+    {
+     "name": "India Quotient",
+     "hq": "Mumbai, India",
+     "type": "Early-stage VC (Fund V)",
+     "stage": "Pre-seed & seed",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Consumer brands",
+      "Content & social",
+      "Fintech",
+      "SaaS"
+     ],
+     "india_portfolio": [
+      "Reo.Dev",
+      "Sugar Cosmetics",
+      "Kuku FM",
+      "ShareChat"
+     ],
+     "reach": "indiaquotient.in",
+     "note": "Raised a $129M fifth fund in 2025 to back founders before their category is obvious."
+    },
+    {
+     "name": "Surge by Peak XV",
+     "hq": "India & Southeast Asia",
+     "type": "Seed programme of Peak XV",
+     "stage": "Seed",
+     "cheque": "Up to $5M per company",
+     "sectors": [
+      "AI",
+      "Consumer",
+      "Fintech",
+      "Deep tech"
+     ],
+     "india_portfolio": [
+      "Wingit",
+      "Tribe Money",
+      "ULOOK",
+      "August AI"
+     ],
+     "reach": "surge.peakxv.com/apply",
+     "note": "Cohort-based seed route; Peak XV usually keeps investing in later rounds."
+    },
+    {
+     "name": "Blume Ventures",
+     "hq": "Mumbai, India",
+     "type": "Early-stage VC (Fund V)",
+     "stage": "Seed to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Health-tech",
+      "B2B AI",
+      "Consumer",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "Ozi",
+      "PowerUp Money",
+      "Mave Health",
+      "Turtlemint"
+     ],
+     "reach": "blume.vc",
+     "note": "Fund V hit a $175M first close in 2025 for Indian and cross-border startups."
+    },
+    {
+     "name": "3one4 Capital",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC",
+     "stage": "Seed & Series A",
+     "cheque": "$0.5M–5M average (Fund IV)",
+     "sectors": [
+      "AI & SaaS",
+      "Fintech",
+      "Deep tech",
+      "Consumer internet"
+     ],
+     "india_portfolio": [
+      "Elixiir Foods",
+      "ZenStatement"
+     ],
+     "reach": "3one4capital.com",
+     "note": "Raising Fund V (target about $225M) for seed and Series A rounds."
+    },
+    {
+     "name": "Elevation Capital",
+     "hq": "Delhi-NCR & Bengaluru",
+     "type": "Early-stage VC (Fund IX)",
+     "stage": "Seed & Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Consumer",
+      "Fintech",
+      "Enterprise AI",
+      "Frontier tech"
+     ],
+     "india_portfolio": [
+      "Adopt AI",
+      "ZFunds",
+      "Jeh Aerospace"
+     ],
+     "reach": "elevationcapital.com/pitch",
+     "note": "Fund IX of $500M is aimed at seed and Series A rounds."
+    },
+    {
+     "name": "Chiratae Ventures",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC (Fund V)",
+     "stage": "Seed to Series B",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "AI & deep tech",
+      "Health-tech",
+      "Consumer",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "CtrlB",
+      "HouseEazy",
+      "Pepsales",
+      "Zilo"
+     ],
+     "reach": "chiratae.com",
+     "note": "Also runs the Sonic DeepTech programme for seed to Series A deep-tech founders."
+    },
+    {
+     "name": "Stellaris Venture Partners",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC (Fund III)",
+     "stage": "Seed & Series A",
+     "cheque": "$1–3M seed; $3–10M Series A",
+     "sectors": [
+      "Consumer",
+      "AI",
+      "Deep tech"
+     ],
+     "india_portfolio": [
+      "PlatinumRx",
+      "Peeko",
+      "FlickTV",
+      "Arrowhead"
+     ],
+     "reach": "stellarisvp.com",
+     "note": "Concentrated: about 30 bets from a $300M fund, with reserves for follow-ons."
+    },
+    {
+     "name": "Prime Venture Partners",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC (Fund V)",
+     "stage": "Early stage",
+     "cheque": "$2–4M first cheque; up to $12M",
+     "sectors": [
+      "AI",
+      "Deep tech",
+      "Global SaaS",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "Niyo",
+      "PlanetSpark",
+      "Dozee",
+      "Zuper"
+     ],
+     "reach": "primevp.in",
+     "note": "Makes only about five new bets a year, so come with clear early traction."
+    },
+    {
+     "name": "Z47",
+     "hq": "India (formerly Matrix India)",
+     "type": "Multi-stage VC",
+     "stage": "Seed to growth; often Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "AI & SaaS",
+      "Consumer",
+      "Fintech",
+      "Industrial tech"
+     ],
+     "india_portfolio": [
+      "Wootz.work",
+      "Atomicwork",
+      "Confido Health",
+      "Aramya"
+     ],
+     "reach": "z47.com",
+     "note": "Recently led Series A rounds in Wootz.work and Atomicwork."
     }
-  },
-  {
-    "post_after": "2026-12-05T10:00:00Z",
-    "id": "2026-12-05-investors-indian-corporate-vcs",
-    "preview": false,
-    "text": "Naukri's parent Info Edge put about ₹4.7 crore into an early Zomato. It has since made more than ₹3,000 crore from selling Zomato shares.\n\nIndian corporates are quietly becoming some of the most useful early investors in the country. Beyond money, they bring distribution, customers and industry know-how that a regular fund cannot.\n\nThis carousel lists 8 Indian corporate VCs and strategic investors, from Flipkart Ventures and Info Edge Ventures to JSW Ventures, RPSG Capital Ventures, Zoho, HDFC Capital, IndiaMART and the Infosys Innovation Fund. Each slide covers stage, cheque where public, sectors, recent Indian bets and how to reach them.\n\nA practical tip: a corporate investor always asks \"why us?\". Show how your product helps their core business, through their customers, sellers or supply chain, and agree early on terms like rights of first refusal so they don't limit your next round.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #CorporateVC",
-    "document_title": "8 Indian corporate VCs that back startups",
-    "carousel": {
-      "kicker": "Investor list · Indian corporate VCs",
-      "title": "8 Indian corporate VCs that back startups",
-      "subtitle": "Venture arms and strategic investors of Indian companies, with stage, sectors and recent bets",
-      "investors": [
-        {
-          "name": "Flipkart Ventures",
-          "hq": "Bengaluru",
-          "type": "Corporate VC (e-commerce)",
-          "stage": "Early stage (Leap Ahead)",
-          "cheque": "Up to $500K",
-          "sectors": [
-            "AI-native",
-            "Drones",
-            "Quick commerce",
-            "Retail tech"
-          ],
-          "india_portfolio": [
-            "Dopplr",
-            "Rightbot",
-            "Saara",
-            "Keploy"
-          ],
-          "reach": "ventures.flipkart.com",
-          "note": "Apply to Leap Ahead with a working pilot that plugs into commerce or supply chain."
-        },
-        {
-          "name": "Info Edge Ventures",
-          "hq": "Noida",
-          "type": "Corporate VC (internet)",
-          "stage": "Seed to Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "AI / SaaS",
-            "Consumer internet",
-            "Deeptech"
-          ],
-          "india_portfolio": [
-            "Revspot",
-            "GobbleCube",
-            "Factrika"
-          ],
-          "reach": "infoedgeventures.in",
-          "note": "Runs separate early, deeptech and growth funds. Route your pitch to the right one."
-        },
-        {
-          "name": "JSW Ventures",
-          "hq": "Mumbai",
-          "type": "VC backed by JSW Group",
-          "stage": "Pre-Series A to Series A+",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer",
-            "Fintech",
-            "Healthtech",
-            "Deeptech"
-          ],
-          "india_portfolio": [
-            "StayVista",
-            "Hyperbots",
-            "Convin",
-            "Purplle"
-          ],
-          "reach": "jswvc.com/contact",
-          "note": "They aim to say no fast if it's not a fit, so share traction data upfront."
-        },
-        {
-          "name": "RPSG Capital Ventures",
-          "hq": "Gurugram",
-          "type": "Corporate VC (RPSG Group)",
-          "stage": "Pre-Series A to Series A",
-          "cheque": "₹10–40 Cr initial cheque",
-          "sectors": [
-            "D2C food",
-            "Beauty",
-            "Wellness",
-            "Lifestyle"
-          ],
-          "india_portfolio": [
-            "Good Monk",
-            "Supertails",
-            "Perfora",
-            "The Souled Store"
-          ],
-          "reach": "rpsgcapital.vc",
-          "note": "Consumer brands only. Show repeat purchase and a path to profitable unit economics."
-        },
-        {
-          "name": "Zoho Corp",
-          "hq": "Chennai",
-          "type": "Strategic investor (SaaS)",
-          "stage": "Early stage to Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Deeptech",
-            "Semiconductors",
-            "Drones",
-            "Manufacturing"
-          ],
-          "india_portfolio": [
-            "Netrasemi",
-            "Yali Aerospace",
-            "Ultraviolette"
-          ],
-          "reach": "zoho.com",
-          "note": "Backs Indian-built deeptech. Lead with home-grown IP and jobs beyond big cities."
-        },
-        {
-          "name": "HDFC Capital (H@ART)",
-          "hq": "Mumbai",
-          "type": "Corporate VC (proptech)",
-          "stage": "Early-stage proptech",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Proptech",
-            "Affordable housing",
-            "Construction tech",
-            "Housing fintech"
-          ],
-          "india_portfolio": [
-            "TruBoard",
-            "Reloy",
-            "Monsoon CreditTech"
-          ],
-          "reach": "hdfccapital.com",
-          "note": "Show how you cut cost or time for affordable-housing developers."
-        },
-        {
-          "name": "IndiaMART",
-          "hq": "Noida",
-          "type": "Strategic investor (B2B)",
-          "stage": "Series A to Series C",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "SME SaaS",
-            "Logistics tech",
-            "Sales tech"
-          ],
-          "india_portfolio": [
-            "Fleetx",
-            "Bizom"
-          ],
-          "reach": "corporate.indiamart.com",
-          "note": "Build software its millions of SME sellers would buy, and show you can sell to them."
-        },
-        {
-          "name": "Infosys Innovation Fund",
-          "hq": "Bengaluru",
-          "type": "Corporate VC (IT services)",
-          "stage": "Late Series A to Series B",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Enterprise AI",
-            "Spacetech",
-            "Healthtech"
-          ],
-          "india_portfolio": [
-            "GalaxEye",
-            "4baseCare"
-          ],
-          "reach": "infosys.com/about/innovation-fund.html",
-          "note": "Wants IP proven with big enterprises. Show how Infosys could take it to clients."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
-  },
-  {
-    "post_after": "2026-12-06T05:00:00Z",
-    "id": "2026-12-06-investors-indian-seed-series-a-vcs",
-    "preview": false,
-    "text": "Peak XV now writes seed cheques of up to $5 million through Surge. Stellaris says its Series A cheques go up to $10 million. Early-stage money in India is getting bigger, if you know who leads.\n\nThis carousel lists 9 Indian VCs that lead seed and Series A rounds, ordered from earliest stage to latest: India Quotient, Surge by Peak XV, Blume, 3one4 Capital, Elevation, Chiratae, Stellaris, Prime and Z47. Each slide shows stage, cheque size where public, sectors, recent Indian portfolio and how to pitch.\n\nA practical tip: these funds make only a handful of new bets a year (Prime says about five). Pick the 3 or 4 whose stage and sector match yours, study who in the partnership has backed companies like yours, and get a warm intro to that person through a founder they have funded.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SeriesA",
-    "document_title": "9 seed-to-Series A VCs that back Indian founders",
-    "carousel": {
-      "kicker": "Investor list · Indian seed & Series A VCs",
-      "title": "9 seed-to-Series A VCs that back Indian founders",
-      "subtitle": "From pre-seed to Series A: stage, cheque size, sectors, recent Indian bets and how to pitch each fund",
-      "investors": [
-        {
-          "name": "India Quotient",
-          "hq": "Mumbai, India",
-          "type": "Early-stage VC (Fund V)",
-          "stage": "Pre-seed & seed",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer brands",
-            "Content & social",
-            "Fintech",
-            "SaaS"
-          ],
-          "india_portfolio": [
-            "Reo.Dev",
-            "Sugar Cosmetics",
-            "Kuku FM",
-            "ShareChat"
-          ],
-          "reach": "indiaquotient.in",
-          "note": "Raised a $129M fifth fund in 2025 to back founders before their category is obvious."
-        },
-        {
-          "name": "Surge by Peak XV",
-          "hq": "India & Southeast Asia",
-          "type": "Seed programme of Peak XV",
-          "stage": "Seed",
-          "cheque": "Up to $5M per company",
-          "sectors": [
-            "AI",
-            "Consumer",
-            "Fintech",
-            "Deep tech"
-          ],
-          "india_portfolio": [
-            "Wingit",
-            "Tribe Money",
-            "ULOOK",
-            "August AI"
-          ],
-          "reach": "surge.peakxv.com/apply",
-          "note": "Cohort-based seed route; Peak XV usually keeps investing in later rounds."
-        },
-        {
-          "name": "Blume Ventures",
-          "hq": "Mumbai, India",
-          "type": "Early-stage VC (Fund V)",
-          "stage": "Seed to Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Health-tech",
-            "B2B AI",
-            "Consumer",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "Ozi",
-            "PowerUp Money",
-            "Mave Health",
-            "Turtlemint"
-          ],
-          "reach": "blume.vc",
-          "note": "Fund V hit a $175M first close in 2025 for Indian and cross-border startups."
-        },
-        {
-          "name": "3one4 Capital",
-          "hq": "Bengaluru, India",
-          "type": "Early-stage VC",
-          "stage": "Seed & Series A",
-          "cheque": "$0.5M–5M average (Fund IV)",
-          "sectors": [
-            "AI & SaaS",
-            "Fintech",
-            "Deep tech",
-            "Consumer internet"
-          ],
-          "india_portfolio": [
-            "Elixiir Foods",
-            "ZenStatement"
-          ],
-          "reach": "3one4capital.com",
-          "note": "Raising Fund V (target about $225M) for seed and Series A rounds."
-        },
-        {
-          "name": "Elevation Capital",
-          "hq": "Delhi-NCR & Bengaluru",
-          "type": "Early-stage VC (Fund IX)",
-          "stage": "Seed & Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer",
-            "Fintech",
-            "Enterprise AI",
-            "Frontier tech"
-          ],
-          "india_portfolio": [
-            "Adopt AI",
-            "ZFunds",
-            "Jeh Aerospace"
-          ],
-          "reach": "elevationcapital.com/pitch",
-          "note": "Fund IX of $500M is aimed at seed and Series A rounds."
-        },
-        {
-          "name": "Chiratae Ventures",
-          "hq": "Bengaluru, India",
-          "type": "Early-stage VC (Fund V)",
-          "stage": "Seed to Series B",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "AI & deep tech",
-            "Health-tech",
-            "Consumer",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "CtrlB",
-            "HouseEazy",
-            "Pepsales",
-            "Zilo"
-          ],
-          "reach": "chiratae.com",
-          "note": "Also runs the Sonic DeepTech programme for seed to Series A deep-tech founders."
-        },
-        {
-          "name": "Stellaris Venture Partners",
-          "hq": "Bengaluru, India",
-          "type": "Early-stage VC (Fund III)",
-          "stage": "Seed & Series A",
-          "cheque": "$1–3M seed; $3–10M Series A",
-          "sectors": [
-            "Consumer",
-            "AI",
-            "Deep tech"
-          ],
-          "india_portfolio": [
-            "PlatinumRx",
-            "Peeko",
-            "FlickTV",
-            "Arrowhead"
-          ],
-          "reach": "stellarisvp.com",
-          "note": "Concentrated: about 30 bets from a $300M fund, with reserves for follow-ons."
-        },
-        {
-          "name": "Prime Venture Partners",
-          "hq": "Bengaluru, India",
-          "type": "Early-stage VC (Fund V)",
-          "stage": "Early stage",
-          "cheque": "$2–4M first cheque; up to $12M",
-          "sectors": [
-            "AI",
-            "Deep tech",
-            "Global SaaS",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "Niyo",
-            "PlanetSpark",
-            "Dozee",
-            "Zuper"
-          ],
-          "reach": "primevp.in",
-          "note": "Makes only about five new bets a year, so come with clear early traction."
-        },
-        {
-          "name": "Z47",
-          "hq": "India (formerly Matrix India)",
-          "type": "Multi-stage VC",
-          "stage": "Seed to growth; often Series A",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "AI & SaaS",
-            "Consumer",
-            "Fintech",
-            "Industrial tech"
-          ],
-          "india_portfolio": [
-            "Wootz.work",
-            "Atomicwork",
-            "Confido Health",
-            "Aramya"
-          ],
-          "reach": "z47.com",
-          "note": "Recently led Series A rounds in Wootz.work and Atomicwork."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
-  },
-  {
-    "post_after": "2026-12-06T10:00:00Z",
-    "id": "2026-12-06-investors-family-offices",
-    "preview": false,
-    "text": "Harsh Mariwala's family office backed Mamaearth, Nykaa and HealthKart. Azim Premji's family office backed SpotDraft and Emversity. Family offices are now some of the most active startup investors in India.\n\nThis carousel lists 8 family offices and family-backed investors, from early-stage ones like Randev Ventures, Mehta Ventures, Sharrp Ventures and Gruhas to later-stage players like Premji Invest, Artha India Ventures and Pratithi Investments. Each slide covers stage, sectors, recent Indian bets and the official way to reach them.\n\nA practical tip: family offices invest their own money, so decisions can be quick but deeply personal. Show how your business fits the family's own industry or network, keep governance and reporting clean from day one, and expect them to value steady, profitable growth over blitzscaling.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #FamilyOffice",
-    "document_title": "8 family office investors that back Indian founders",
-    "carousel": {
-      "kicker": "Investor list · Family offices",
-      "title": "8 family office investors that back Indian founders",
-      "subtitle": "Patient family capital, from early cheques to late rounds: focus, recent Indian bets and how to reach each",
-      "investors": [
-        {
-          "name": "Randev Ventures",
-          "hq": "India & UAE",
-          "type": "Single family office",
-          "stage": "Early stage",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "B2B & SaaS",
-            "Deep tech",
-            "Cleantech",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "abCoffee",
-            "EMO Energy",
-            "50Fin",
-            "BreatheESG"
-          ],
-          "reach": "randevventures.com/contact-us",
-          "note": "Calls itself a closed-network fund, so a warm intro works far better than a cold email."
-        },
-        {
-          "name": "Mehta Ventures",
-          "hq": "India",
-          "type": "Family office",
-          "stage": "Early stage",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Deep tech",
-            "Consumer brands",
-            "Enterprise B2B",
-            "Consumer internet"
-          ],
-          "india_portfolio": [
-            "Zepto",
-            "CoinDCX",
-            "Krave Mart",
-            "AccioJob"
-          ],
-          "reach": "mehtaventures.co/pitch",
-          "note": "Looks for fast-growing markets where no company has taken pole position yet."
-        },
-        {
-          "name": "Sharrp Ventures",
-          "hq": "Mumbai, India",
-          "type": "Mariwala family office",
-          "stage": "Seed (first institutional cheque)",
-          "cheque": "Up to ~$1M first cheque (est.)",
-          "sectors": [
-            "Consumer brands",
-            "Consumer tech",
-            "Health-tech"
-          ],
-          "india_portfolio": [
-            "Protein Pantry",
-            "Kapiva",
-            "mCaffeine",
-            "Cureskin"
-          ],
-          "reach": "sharrpventures.com/pitch",
-          "note": "Wants founders with some product traction; decks can be uploaded on the site."
-        },
-        {
-          "name": "Gruhas",
-          "hq": "India",
-          "type": "Family-backed investor",
-          "stage": "Pre-seed onwards",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer brands",
-            "Proptech",
-            "Climate",
-            "Creator economy"
-          ],
-          "india_portfolio": [
-            "LehLah",
-            "nailinit",
-            "SolarSquare",
-            "Rare Rabbit"
-          ],
-          "reach": "gruhas.com (Pitch Us form)",
-          "note": "Set up by Nikhil Kamath and Abhijeet Pai; invests via consumer, climate and proptech funds."
-        },
-        {
-          "name": "Unilazer Ventures",
-          "hq": "Mumbai, India",
-          "type": "Screwvala's investment firm",
-          "stage": "Pre-seed to growth",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Consumer brands",
-            "Edtech",
-            "AI"
-          ],
-          "india_portfolio": [
-            "CuePilot AI",
-            "Lenskart",
-            "DailyObjects"
-          ],
-          "reach": "unilazer.com",
-          "note": "Led CuePilot AI's $1.8M pre-seed in Dec 2025, so it does write early cheques."
-        },
-        {
-          "name": "Premji Invest",
-          "hq": "Bengaluru & Menlo Park",
-          "type": "Azim Premji's family office",
-          "stage": "Series A–B; also growth",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "AI",
-            "Consumer",
-            "Enterprise",
-            "Healthcare"
-          ],
-          "india_portfolio": [
-            "Emversity",
-            "SpotDraft",
-            "Increff",
-            "Amagi"
-          ],
-          "reach": "premjiinvest.com",
-          "note": "Its early-stage practice backs teams that are already past early product-market fit."
-        },
-        {
-          "name": "Artha India Ventures",
-          "hq": "Mumbai, India",
-          "type": "Family-office-backed VC",
-          "stage": "Multi-stage; Select Fund B–C",
-          "cheque": "~₹20 Cr average (Select Fund)",
-          "sectors": [
-            "Fintech",
-            "Spacetech",
-            "AI",
-            "Premium consumer"
-          ],
-          "india_portfolio": [
-            "Agnikul Cosmos",
-            "InstaAstro",
-            "Rapido",
-            "Purplle"
-          ],
-          "reach": "artha.vc",
-          "note": "Began as the Damani family's investment arm; family offices anchor most of its new fund."
-        },
-        {
-          "name": "Pratithi Investments",
-          "hq": "Bengaluru, India",
-          "type": "Gopalakrishnan family office",
-          "stage": "Mostly late stage",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Sector agnostic",
-            "Deep tech"
-          ],
-          "india_portfolio": [
-            "Agnikul Cosmos",
-            "Myelin Foundry"
-          ],
-          "reach": "pratithi.com",
-          "note": "Mostly co-invests alongside institutional VCs, often in later rounds."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
   }
+ },
+ {
+  "post_after": "2026-12-06T10:00:00Z",
+  "id": "2026-12-06-investors-family-offices",
+  "preview": false,
+  "text": "Harsh Mariwala's family office backed Mamaearth, Nykaa and HealthKart. Azim Premji's family office backed SpotDraft and Emversity. Family offices are now some of the most active startup investors in India.\n\nThis carousel lists 8 family offices and family-backed investors, from early-stage ones like Randev Ventures, Mehta Ventures, Sharrp Ventures and Gruhas to later-stage players like Premji Invest, Artha India Ventures and Pratithi Investments. Each slide covers stage, sectors, recent Indian bets and the official way to reach them.\n\nA practical tip: family offices invest their own money, so decisions can be quick but deeply personal. Show how your business fits the family's own industry or network, keep governance and reporting clean from day one, and expect them to value steady, profitable growth over blitzscaling.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #FamilyOffice",
+  "document_title": "8 family office investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Family offices",
+   "title": "8 family office investors that back Indian founders",
+   "subtitle": "Patient family capital, from early cheques to late rounds: focus, recent Indian bets and how to reach each",
+   "investors": [
+    {
+     "name": "Randev Ventures",
+     "hq": "India & UAE",
+     "type": "Single family office",
+     "stage": "Early stage",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "B2B & SaaS",
+      "Deep tech",
+      "Cleantech",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "abCoffee",
+      "EMO Energy",
+      "50Fin",
+      "BreatheESG"
+     ],
+     "reach": "randevventures.com/contact-us",
+     "note": "Calls itself a closed-network fund, so a warm intro works far better than a cold email."
+    },
+    {
+     "name": "Mehta Ventures",
+     "hq": "India",
+     "type": "Family office",
+     "stage": "Early stage",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Deep tech",
+      "Consumer brands",
+      "Enterprise B2B",
+      "Consumer internet"
+     ],
+     "india_portfolio": [
+      "Zepto",
+      "CoinDCX",
+      "Krave Mart",
+      "AccioJob"
+     ],
+     "reach": "mehtaventures.co/pitch",
+     "note": "Looks for fast-growing markets where no company has taken pole position yet."
+    },
+    {
+     "name": "Sharrp Ventures",
+     "hq": "Mumbai, India",
+     "type": "Mariwala family office",
+     "stage": "Seed (first institutional cheque)",
+     "cheque": "Up to ~$1M first cheque (est.)",
+     "sectors": [
+      "Consumer brands",
+      "Consumer tech",
+      "Health-tech"
+     ],
+     "india_portfolio": [
+      "Protein Pantry",
+      "Kapiva",
+      "mCaffeine",
+      "Cureskin"
+     ],
+     "reach": "sharrpventures.com/pitch",
+     "note": "Wants founders with some product traction; decks can be uploaded on the site."
+    },
+    {
+     "name": "Gruhas",
+     "hq": "India",
+     "type": "Family-backed investor",
+     "stage": "Pre-seed onwards",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Consumer brands",
+      "Proptech",
+      "Climate",
+      "Creator economy"
+     ],
+     "india_portfolio": [
+      "LehLah",
+      "nailinit",
+      "SolarSquare",
+      "Rare Rabbit"
+     ],
+     "reach": "gruhas.com (Pitch Us form)",
+     "note": "Set up by Nikhil Kamath and Abhijeet Pai; invests via consumer, climate and proptech funds."
+    },
+    {
+     "name": "Unilazer Ventures",
+     "hq": "Mumbai, India",
+     "type": "Screwvala's investment firm",
+     "stage": "Pre-seed to growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Consumer brands",
+      "Edtech",
+      "AI"
+     ],
+     "india_portfolio": [
+      "CuePilot AI",
+      "Lenskart",
+      "DailyObjects"
+     ],
+     "reach": "unilazer.com",
+     "note": "Led CuePilot AI's $1.8M pre-seed in Dec 2025, so it does write early cheques."
+    },
+    {
+     "name": "Premji Invest",
+     "hq": "Bengaluru & Menlo Park",
+     "type": "Azim Premji's family office",
+     "stage": "Series A–B; also growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "AI",
+      "Consumer",
+      "Enterprise",
+      "Healthcare"
+     ],
+     "india_portfolio": [
+      "Emversity",
+      "SpotDraft",
+      "Increff",
+      "Amagi"
+     ],
+     "reach": "premjiinvest.com",
+     "note": "Its early-stage practice backs teams that are already past early product-market fit."
+    },
+    {
+     "name": "Artha India Ventures",
+     "hq": "Mumbai, India",
+     "type": "Family-office-backed VC",
+     "stage": "Multi-stage; Select Fund B–C",
+     "cheque": "~₹20 Cr average (Select Fund)",
+     "sectors": [
+      "Fintech",
+      "Spacetech",
+      "AI",
+      "Premium consumer"
+     ],
+     "india_portfolio": [
+      "Agnikul Cosmos",
+      "InstaAstro",
+      "Rapido",
+      "Purplle"
+     ],
+     "reach": "artha.vc",
+     "note": "Began as the Damani family's investment arm; family offices anchor most of its new fund."
+    },
+    {
+     "name": "Pratithi Investments",
+     "hq": "Bengaluru, India",
+     "type": "Gopalakrishnan family office",
+     "stage": "Mostly late stage",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Sector agnostic",
+      "Deep tech"
+     ],
+     "india_portfolio": [
+      "Agnikul Cosmos",
+      "Myelin Foundry"
+     ],
+     "reach": "pratithi.com",
+     "note": "Mostly co-invests alongside institutional VCs, often in later rounds."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-07T05:00:00Z",
+  "id": "2026-12-07-investors-ev-mobility",
+  "preview": false,
+  "text": "Indian EV startups raised over $1.4B in 2025, yet the number of active EV investors fell from about 150 to 70, and early-stage funding dropped by half (Tracxn data).\n\nSo knowing who is still writing cheques matters. This carousel lists 9 investors actively backing Indian EV, charging, battery and mobility startups, from Climate Angels, FAAD Network and AdvantEdge Founders at pre-seed, to Micelio, Transition VC and Avaana Capital at seed and Series A, and Hero MotoCorp as a strategic partner. Each slide covers stage, cheque size where disclosed, Indian portfolio and the official way to reach them.\n\nA practical tip: mobility investors back unit economics, not just vehicles. Show cost per km or per swap, utilisation and fleet or OEM pilots, and pitch hardware-heavy ideas to specialist funds that understand longer build cycles.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #EVStartups",
+  "document_title": "9 EV & mobility investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · EV & mobility",
+   "title": "9 EV & mobility investors that back Indian founders",
+   "subtitle": "Angel funds to strategic CVCs backing EVs, charging, batteries and fleets: focus, deals and how to pitch",
+   "investors": [
+    {
+     "name": "Climate Angels",
+     "hq": "Gurugram, India",
+     "type": "Climate angel fund (Cat-I)",
+     "stage": "Pre-seed / seed",
+     "cheque": "Rounds of ₹50L–₹10Cr (official)",
+     "sectors": [
+      "Mobility",
+      "Energy",
+      "Waste",
+      "Agri"
+     ],
+     "india_portfolio": [
+      "Milo Drive",
+      "Matter",
+      "Revfin"
+     ],
+     "reach": "climateangels.in/for-founders",
+     "note": "Climate-only angel syndicate; a good first cheque for EV startups before you approach VCs."
+    },
+    {
+     "name": "FAAD Network",
+     "hq": "Gurugram, India",
+     "type": "Angel network & angel fund",
+     "stage": "Pre-seed to Series A",
+     "cheque": "$100K–$1M (YourStory)",
+     "sectors": [
+      "EV",
+      "Mobility",
+      "Logistics",
+      "Sector-agnostic"
+     ],
+     "india_portfolio": [
+      "Battery Smart",
+      "BluWheelz",
+      "RoadGrid"
+     ],
+     "reach": "faad.in",
+     "note": "Its 2020 seed cheque in Battery Smart returned 61x; strong fit for charging and fleet plays."
+    },
+    {
+     "name": "AdvantEdge Founders",
+     "hq": "Delhi NCR, India",
+     "type": "Mobility-focused VC",
+     "stage": "Pre-seed / seed",
+     "cheque": "Up to $1M (official)",
+     "sectors": [
+      "EV",
+      "Mobility",
+      "Energy",
+      "Deeptech"
+     ],
+     "india_portfolio": [
+      "Rapido",
+      "Exponent Energy",
+      "Moonrider",
+      "Astranova Mobility"
+     ],
+     "reach": "advantedge.vc/funding",
+     "note": "Prefers commercial EVs (2W/3W fleets, tractors) over private cars; often the first institutional round."
+    },
+    {
+     "name": "Anicut Capital",
+     "hq": "Chennai, India",
+     "type": "Multi-strategy VC, seed arm",
+     "stage": "Seed to pre-Series A",
+     "cheque": "Rounds up to $1M, syndicated (official)",
+     "sectors": [
+      "EV components",
+      "Deeptech",
+      "Sector-agnostic"
+     ],
+     "india_portfolio": [
+      "Attron Automotive",
+      "Chargeup"
+     ],
+     "reach": "anicutcapital.com/seed",
+     "note": "Not an EV specialist, but has led EV hardware rounds; looks at tech startups from MVP stage."
+    },
+    {
+     "name": "Micelio Fund",
+     "hq": "Bengaluru, India",
+     "type": "Clean-mobility VC fund",
+     "stage": "Pre-seed to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "EV",
+      "Charging",
+      "Batteries",
+      "Aviation"
+     ],
+     "india_portfolio": [
+      "ElectricPe",
+      "RACEnergy",
+      "Moonrider",
+      "The ePlane Company"
+     ],
+     "reach": "micelio.com/get-in-touch",
+     "note": "India's first clean-mobility-only fund; also offers a testing studio and founder community."
+    },
+    {
+     "name": "Caret Capital",
+     "hq": "India",
+     "type": "Sustainability-themed VC",
+     "stage": "Seed to Series A",
+     "cheque": "Up to ₹15 Cr (official)",
+     "sectors": [
+      "Smart mobility",
+      "Logistics",
+      "Supply chain"
+     ],
+     "india_portfolio": [
+      "EVeez",
+      "Milo Drive",
+      "Vahak",
+      "SuperProcure"
+     ],
+     "reach": "caretcapital.in",
+     "note": "Best fit for EV-for-gig-work and freight-tech founders; also runs the Caret accelerator."
+    },
+    {
+     "name": "Transition VC",
+     "hq": "Bengaluru, India",
+     "type": "Energy-transition VC",
+     "stage": "Seed to Series A",
+     "cheque": "$2–5M, Fund II (Entrackr)",
+     "sectors": [
+      "Electrification",
+      "Batteries",
+      "Motors",
+      "Storage"
+     ],
+     "india_portfolio": [
+      "EMO Energy",
+      "Matel Motion",
+      "Dynolt"
+     ],
+     "reach": "transitionventurecapital.com/contact",
+     "note": "Backs engineering-led EV component makers (packs, motors, power electronics), not consumer apps."
+    },
+    {
+     "name": "Avaana Capital",
+     "hq": "Mumbai, India",
+     "type": "Climate & deeptech VC",
+     "stage": "Pre-seed to Series B",
+     "cheque": "₹10–30 Cr initial (Entrepreneur India)",
+     "sectors": [
+      "Energy",
+      "Mobility",
+      "Supply chains",
+      "Materials"
+     ],
+     "india_portfolio": [
+      "Kazam",
+      "Tsuyo",
+      "Drivn",
+      "Turno"
+     ],
+     "reach": "avaanacapital.com",
+     "note": "Writes large early cheques for capital-heavy EV infra, powertrains and fleets; pitch form on site."
+    },
+    {
+     "name": "Hero MotoCorp",
+     "hq": "New Delhi, India",
+     "type": "Corporate strategic & accel.",
+     "stage": "Early (accelerator) to growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "EV 2W/3W",
+      "Auto components",
+      "Mobility"
+     ],
+     "india_portfolio": [
+      "Ather Energy",
+      "Euler Motors"
+     ],
+     "reach": "heromotocorp.com (Hero For Startups)",
+     "note": "Its Hero For Startups accelerator offers paid pilots to prototype-stage mobility startups."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-07T10:00:00Z",
+  "id": "2026-12-07-investors-gaming-media",
+  "preview": false,
+  "text": "Last week Japan's MIXI led a $5.7M seed round in Indian gaming startup MetaMob. Global gaming investors are now writing early cheques into Indian studios.\n\nThis carousel lists 9 investors backing Indian gaming, media and creator-tech founders: from equity-free grants at LVL Zero and small first cheques at ChimeraVC and Gemba Capital, to gaming specialists Lumikai and BITKRAFT, media-tech fund Audacity VC, and strategics like MIXI, Bandai Namco's 021 Fund and Nazara. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: gaming investors want proof, not just a pitch deck. Share a playable build, early retention numbers (D1, D7) and your monetisation plan, and show your team has shipped games before. Strategic investors also care about your IP and how it fits their catalogue.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #GamingStartups",
+  "document_title": "9 gaming & media investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Gaming & media",
+   "title": "9 gaming & media investors that back Indian founders",
+   "subtitle": "From equity-free grants to strategic cheques for game studios, media and creator-tech: focus and how to reach",
+   "investors": [
+    {
+     "name": "LVL Zero",
+     "hq": "India",
+     "type": "Gaming incubator",
+     "stage": "Pre-seed / studio stage",
+     "cheque": "$10K equity-free grant + 100-day programme",
+     "sectors": [
+      "Game studios",
+      "Game-tech"
+     ],
+     "india_portfolio": [
+      "Kalp Studio",
+      "Xigma Games",
+      "Kyrel Games",
+      "Wrought Studio"
+     ],
+     "reach": "lvlzero.xyz",
+     "note": "Backed by Nazara and MIXI; cohort 1 drew 240+ applications for 10 spots, so prep early."
+    },
+    {
+     "name": "ChimeraVC",
+     "hq": "Bengaluru, India",
+     "type": "Gaming-focused seed fund",
+     "stage": "Pre-seed to seed",
+     "cheque": "~$150K first cheque; $500–700K follow-ons",
+     "sectors": [
+      "Game studios",
+      "Game infra",
+      "AR/VR",
+      "Creator tools"
+     ],
+     "india_portfolio": [
+      "Qila Games",
+      "PlaySuper",
+      "Exiles Interactives",
+      "MetaMob"
+     ],
+     "reach": "chimeravc.com",
+     "note": "A $10M India gaming fund that leads small first cheques into very early studios."
+    },
+    {
+     "name": "Gemba Capital",
+     "hq": "Bengaluru, India",
+     "type": "Micro VC (seed fund)",
+     "stage": "Pre-seed to seed",
+     "cheque": "~₹5 Cr initial cheque (Fund II)",
+     "sectors": [
+      "Consumer tech",
+      "Gaming",
+      "Content",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "LightFury Games",
+      "Flick TV"
+     ],
+     "reach": "gembacapital.in",
+     "note": "Generalist seed fund backing games and microdrama; pitch it as a consumer-scale story."
+    },
+    {
+     "name": "Lumikai",
+     "hq": "India",
+     "type": "Gaming & interactive VC",
+     "stage": "Pre-seed to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Games",
+      "Creator economy",
+      "Game tools",
+      "AI/XR"
+     ],
+     "india_portfolio": [
+      "Studio Sirah",
+      "Giga Fun Studios",
+      "Mayhem Studios",
+      "QuriousBit Games"
+     ],
+     "reach": "lumikai.com",
+     "note": "India's first gaming-dedicated VC; its $50M Fund II also covers creator and UGC platforms."
+    },
+    {
+     "name": "BITKRAFT Ventures",
+     "hq": "Global; India team in Mumbai",
+     "type": "Gaming & interactive VC",
+     "stage": "Pre-seed to Series B",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Games",
+      "Game-tech/AI",
+      "Esports",
+      "Interactive media"
+     ],
+     "india_portfolio": [
+      "GameRamp",
+      "Airoclip",
+      "Gamezop"
+     ],
+     "reach": "bitkraft.vc",
+     "note": "$1B+ global gaming fund with an India partner; led GameRamp's $5.4M pre-seed in 2025."
+    },
+    {
+     "name": "Audacity VC",
+     "hq": "India / US",
+     "type": "Media-tech VC",
+     "stage": "Early focus, stage-agnostic",
+     "cheque": "~$500K–$10M",
+     "sectors": [
+      "Media & streaming",
+      "Creator economy",
+      "Gaming",
+      "AR/VR"
+     ],
+     "india_portfolio": [
+      "Rusk Media",
+      "PlaySuper",
+      "VideoVerse"
+     ],
+     "reach": "audacityvc.com",
+     "note": "A $60M fund built for media and creator-tech that keeps following on in winners."
+    },
+    {
+     "name": "MIXI Global Investments",
+     "hq": "Tokyo, Japan",
+     "type": "Corporate VC (MIXI)",
+     "stage": "Seed to pre-Series B",
+     "cheque": "$0.5M–$2M (Inc42)",
+     "sectors": [
+      "Gaming",
+      "Digital entertainment",
+      "Consumer"
+     ],
+     "india_portfolio": [
+      "MetaMob",
+      "LightFury Games",
+      "Felicity Games"
+     ],
+     "reach": "mixi.co.jp/en",
+     "note": "Has a $50M fund for Indian entertainment startups; led MetaMob's $5.7M seed in Dec 2026."
+    },
+    {
+     "name": "Bandai Namco 021 Fund",
+     "hq": "Tokyo, Japan",
+     "type": "Corporate VC (Bandai Namco)",
+     "stage": "Pre-seed to later stage",
+     "cheque": "¥10M–¥500M per deal (official)",
+     "sectors": [
+      "Games",
+      "Entertainment IP",
+      "AI",
+      "XR"
+     ],
+     "india_portfolio": [
+      "SuperGaming",
+      "STAN"
+     ],
+     "reach": "021fund.bn-ent.net/en/",
+     "note": "IP-rich strategic that has backed SuperGaming three times; a fit for IP-led studios."
+    },
+    {
+     "name": "Nazara Technologies",
+     "hq": "Mumbai, India",
+     "type": "Listed gaming co., strategic",
+     "stage": "Grants to growth rounds",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Games",
+      "Esports",
+      "Digital media",
+      "Gaming IP"
+     ],
+     "india_portfolio": [
+      "nCore Games",
+      "Rusk Media",
+      "Xigma Games"
+     ],
+     "reach": "nazara.com",
+     "note": "India's listed gaming group; brings distribution and publishing muscle along with capital."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ }
 ]

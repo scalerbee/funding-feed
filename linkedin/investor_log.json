@@ -1,385 +1,415 @@
 [
-  {
-    "date": "2026-11-23",
-    "theme": "Singapore investors",
-    "investors": [
-      "Antler",
-      "BEENEXT",
-      "Jungle Ventures",
-      "Vertex Ventures SEA & India",
-      "Qualgro",
-      "Venturi Partners",
-      "EvolutionX Debt Capital",
-      "Temasek"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "Japanese investors",
-    "investors": [
-      "Incubate Fund India",
-      "Beyond Next Ventures India",
-      "Enrission India Capital",
-      "UNLEASH Capital Partners",
-      "GMO VenturePartners",
-      "Sony Innovation Fund",
-      "SMBC Asia Rising Fund",
-      "SoftBank Vision Fund"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "US seed funds, accelerators and VCs",
-    "investors": [
-      "Emergent Ventures India",
-      "South Park Commons",
-      "Y Combinator",
-      "Pioneer Fund",
-      "Soma Capital",
-      "Lightspeed",
-      "General Catalyst",
-      "Goodwater Capital"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "theme": "Middle East investors",
-    "investors": [
-      "Hub71",
-      "BeyondSeed",
-      "AUM Ventures",
-      "Gulf Islamic Investments",
-      "Investcorp (India PE)",
-      "Mubadala",
-      "ADIA",
-      "Qatar Investment Authority"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "theme": "European investors",
-    "investors": [
-      "Entrepreneur First",
-      "Picus Capital",
-      "Foundamental",
-      "RTP Global",
-      "Prosus Ventures",
-      "Sofina",
-      "Bertelsmann India Inv.",
-      "British Intl. Investment"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Global corporate VCs",
-    "investors": [
-      "Google for Startups Accel.",
-      "PayPal Ventures",
-      "Qualcomm Ventures",
-      "Amazon Smbhav Venture Fund",
-      "NVIDIA",
-      "Hitachi Ventures",
-      "Visa",
-      "MUFG"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Global impact & climate investors",
-    "investors": [
-      "Accion Ventures",
-      "Acumen",
-      "Elevar Equity",
-      "ABC Impact",
-      "Lightrock",
-      "Circulate Capital",
-      "LeapFrog Investments",
-      "GEF Capital Partners"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "Global fintech investors",
-    "investors": [
-      "Tenity",
-      "Coinbase Ventures",
-      "Saison Capital",
-      "Flourish Ventures",
-      "QED Investors",
-      "Quona Capital",
-      "Ribbit Capital",
-      "FinSight Ventures"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "Global accelerators",
-    "investors": [
-      "Founder Institute",
-      "Accel Atoms",
-      "Techstars",
-      "500 Global",
-      "Microsoft for Startups",
-      "UChicago India Deep Tech Accel.",
-      "Stanford Seed Spark",
-      "AWS Generative AI Accelerator"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "US VCs with India teams",
-    "investors": [
-      "Together Fund",
-      "Nexus Venture Partners",
-      "Khosla Ventures",
-      "Bessemer Venture Partners",
-      "B Capital",
-      "Insight Partners",
-      "General Atlantic",
-      "WestBridge Capital"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "Venture debt & revenue-based finance",
-    "investors": [
-      "GetVantage",
-      "Velocity",
-      "Recur Club",
-      "BlackSoil Capital",
-      "Stride Ventures",
-      "Trifecta Capital",
-      "Alteria Capital",
-      "InnoVen Capital"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "theme": "Women-founder-focused funds & programmes",
-    "investors": [
-      "NSRCEL Women Startup Program",
-      "WE Hub",
-      "Rebalance",
-      "Kalaari Capital - CXXO",
-      "She Capital",
-      "Cartier Women's Initiative",
-      "Colossa WomenFirst Fund",
-      "Goldman Sachs 10,000 Women"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "theme": "Global healthcare & life-sciences investors",
-    "investors": [
-      "Pfizer INDovation",
-      "Gates Foundation / GCI",
-      "Wellcome / Wellcome Leap",
-      "CEPI",
-      "HealthQuad",
-      "Eight Roads Ventures India",
-      "OrbiMed",
-      "Quadria Capital",
-      "Novo Holdings"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Global AI & deep-tech investors",
-    "investors": [
-      "Rocketship.vc",
-      "Celesta Capital",
-      "Dallas Venture Capital",
-      "Intel Capital",
-      "TDK Ventures",
-      "Radical Ventures",
-      "Applied Ventures",
-      "KRAFTON"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Development finance institutions (DFIs)",
-    "investors": [
-      "ADB Ventures",
-      "US DFC",
-      "Proparco (AFD Group)",
-      "IFC (World Bank Group)",
-      "DEG (KfW Group)",
-      "FMO",
-      "European Investment Bank",
-      "IFU (Denmark)",
-      "Finnfund"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "UK investors",
-    "investors": [
-      "V3 Ventures",
-      "Unilever Ventures",
-      "Shell Foundation",
-      "bp ventures",
-      "SC Ventures",
-      "Apis Partners",
-      "M&G Catalyst",
-      "Actis"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "Global SaaS & AI software investors",
-    "investors": [
-      "Eniac Ventures",
-      "Salesforce Ventures",
-      "SIG Asia VC (Susquehanna)",
-      "Addition",
-      "ServiceNow Ventures",
-      "Warburg Pincus",
-      "Partners Group",
-      "KKR"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "Korean investors",
-    "investors": [
-      "K-Startup Grand Challenge",
-      "Samsung (SMA / Samsung Ventures)",
-      "Hashed Emergent",
-      "Korea Investment Partners",
-      "KB Investment",
-      "Mirae Asset Venture Inv.",
-      "NAVER",
-      "IMM Investment (India Fund)"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "Indian-diaspora-led funds & angel networks abroad",
-    "investors": [
-      "SamVed",
-      "Arka Venture Labs",
-      "Golden Sparrow Ventures",
-      "BAT VC",
-      "ThinKuvate",
-      "Leo Capital",
-      "Future Wealth Investments",
-      "DSG Consumer Partners"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "Indian angel networks",
-    "investors": [
-      "LVX (formerly LetsVenture)",
-      "Inflection Point Ventures",
-      "We Founder Circle",
-      "The Chennai Angels",
-      "Indian Angel Network (IAN)",
-      "Venture Catalysts",
-      "Keiretsu Forum India",
-      "Hyderabad Angels"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "Consumer & D2C investors",
-    "investors": [
-      "Titan Capital",
-      "Rukam Capital",
-      "Sauce.vc",
-      "Fireside Ventures",
-      "Wipro Consumer Care Ventures",
-      "Sixth Sense Ventures",
-      "Verlinvest",
-      "L Catterton"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "Indian pre-seed & seed micro VCs",
-    "investors": [
-      "First Cheque",
-      "Upsparks Capital",
-      "100X.VC",
-      "Eximius Ventures",
-      "Huddle Ventures",
-      "Seafund",
-      "Speciale Invest",
-      "Java Capital",
-      "Kae Capital"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "Agritech & food investors",
-    "investors": [
-      "Pusa Krishi (ICAR-IARI)",
-      "Villgro",
-      "Social Alpha",
-      "Rainmatter (Zerodha)",
-      "Ankur Capital",
-      "Omnivore",
-      "NABVENTURES (NABARD)",
-      "Aavishkaar Capital"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Indian incubators with seed funds",
-    "investors": [
-      "KIIT-TBI",
-      "Venture Center",
-      "FITT, IIT Delhi",
-      "CIE, IIIT Hyderabad",
-      "SIIC, IIT Kanpur",
-      "IIT Madras Incubation Cell",
-      "SINE, IIT Bombay",
-      "IIM Calcutta Innovation Park",
-      "IIMA Ventures (ex-CIIE.CO)"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Indian corporate VCs",
-    "investors": [
-      "Flipkart Ventures",
-      "Info Edge Ventures",
-      "JSW Ventures",
-      "RPSG Capital Ventures",
-      "Zoho Corp",
-      "HDFC Capital (H@ART)",
-      "IndiaMART",
-      "Infosys Innovation Fund"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Indian seed & Series A VCs",
-    "investors": [
-      "India Quotient",
-      "Surge by Peak XV",
-      "Blume Ventures",
-      "3one4 Capital",
-      "Elevation Capital",
-      "Chiratae Ventures",
-      "Stellaris Venture Partners",
-      "Prime Venture Partners",
-      "Z47"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Family offices",
-    "investors": [
-      "Randev Ventures",
-      "Mehta Ventures",
-      "Sharrp Ventures",
-      "Gruhas",
-      "Unilazer Ventures",
-      "Premji Invest",
-      "Artha India Ventures",
-      "Pratithi Investments"
-    ]
-  }
+ {
+  "date": "2026-11-23",
+  "theme": "Singapore investors",
+  "investors": [
+   "Antler",
+   "BEENEXT",
+   "Jungle Ventures",
+   "Vertex Ventures SEA & India",
+   "Qualgro",
+   "Venturi Partners",
+   "EvolutionX Debt Capital",
+   "Temasek"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "theme": "Japanese investors",
+  "investors": [
+   "Incubate Fund India",
+   "Beyond Next Ventures India",
+   "Enrission India Capital",
+   "UNLEASH Capital Partners",
+   "GMO VenturePartners",
+   "Sony Innovation Fund",
+   "SMBC Asia Rising Fund",
+   "SoftBank Vision Fund"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "theme": "US seed funds, accelerators and VCs",
+  "investors": [
+   "Emergent Ventures India",
+   "South Park Commons",
+   "Y Combinator",
+   "Pioneer Fund",
+   "Soma Capital",
+   "Lightspeed",
+   "General Catalyst",
+   "Goodwater Capital"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "theme": "Middle East investors",
+  "investors": [
+   "Hub71",
+   "BeyondSeed",
+   "AUM Ventures",
+   "Gulf Islamic Investments",
+   "Investcorp (India PE)",
+   "Mubadala",
+   "ADIA",
+   "Qatar Investment Authority"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "theme": "European investors",
+  "investors": [
+   "Entrepreneur First",
+   "Picus Capital",
+   "Foundamental",
+   "RTP Global",
+   "Prosus Ventures",
+   "Sofina",
+   "Bertelsmann India Inv.",
+   "British Intl. Investment"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "theme": "Global corporate VCs",
+  "investors": [
+   "Google for Startups Accel.",
+   "PayPal Ventures",
+   "Qualcomm Ventures",
+   "Amazon Smbhav Venture Fund",
+   "NVIDIA",
+   "Hitachi Ventures",
+   "Visa",
+   "MUFG"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "theme": "Global impact & climate investors",
+  "investors": [
+   "Accion Ventures",
+   "Acumen",
+   "Elevar Equity",
+   "ABC Impact",
+   "Lightrock",
+   "Circulate Capital",
+   "LeapFrog Investments",
+   "GEF Capital Partners"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "theme": "Global fintech investors",
+  "investors": [
+   "Tenity",
+   "Coinbase Ventures",
+   "Saison Capital",
+   "Flourish Ventures",
+   "QED Investors",
+   "Quona Capital",
+   "Ribbit Capital",
+   "FinSight Ventures"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "theme": "Global accelerators",
+  "investors": [
+   "Founder Institute",
+   "Accel Atoms",
+   "Techstars",
+   "500 Global",
+   "Microsoft for Startups",
+   "UChicago India Deep Tech Accel.",
+   "Stanford Seed Spark",
+   "AWS Generative AI Accelerator"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "theme": "US VCs with India teams",
+  "investors": [
+   "Together Fund",
+   "Nexus Venture Partners",
+   "Khosla Ventures",
+   "Bessemer Venture Partners",
+   "B Capital",
+   "Insight Partners",
+   "General Atlantic",
+   "WestBridge Capital"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "theme": "Venture debt & revenue-based finance",
+  "investors": [
+   "GetVantage",
+   "Velocity",
+   "Recur Club",
+   "BlackSoil Capital",
+   "Stride Ventures",
+   "Trifecta Capital",
+   "Alteria Capital",
+   "InnoVen Capital"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "theme": "Women-founder-focused funds & programmes",
+  "investors": [
+   "NSRCEL Women Startup Program",
+   "WE Hub",
+   "Rebalance",
+   "Kalaari Capital - CXXO",
+   "She Capital",
+   "Cartier Women's Initiative",
+   "Colossa WomenFirst Fund",
+   "Goldman Sachs 10,000 Women"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "theme": "Global healthcare & life-sciences investors",
+  "investors": [
+   "Pfizer INDovation",
+   "Gates Foundation / GCI",
+   "Wellcome / Wellcome Leap",
+   "CEPI",
+   "HealthQuad",
+   "Eight Roads Ventures India",
+   "OrbiMed",
+   "Quadria Capital",
+   "Novo Holdings"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "theme": "Global AI & deep-tech investors",
+  "investors": [
+   "Rocketship.vc",
+   "Celesta Capital",
+   "Dallas Venture Capital",
+   "Intel Capital",
+   "TDK Ventures",
+   "Radical Ventures",
+   "Applied Ventures",
+   "KRAFTON"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "theme": "Development finance institutions (DFIs)",
+  "investors": [
+   "ADB Ventures",
+   "US DFC",
+   "Proparco (AFD Group)",
+   "IFC (World Bank Group)",
+   "DEG (KfW Group)",
+   "FMO",
+   "European Investment Bank",
+   "IFU (Denmark)",
+   "Finnfund"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "theme": "UK investors",
+  "investors": [
+   "V3 Ventures",
+   "Unilever Ventures",
+   "Shell Foundation",
+   "bp ventures",
+   "SC Ventures",
+   "Apis Partners",
+   "M&G Catalyst",
+   "Actis"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "theme": "Global SaaS & AI software investors",
+  "investors": [
+   "Eniac Ventures",
+   "Salesforce Ventures",
+   "SIG Asia VC (Susquehanna)",
+   "Addition",
+   "ServiceNow Ventures",
+   "Warburg Pincus",
+   "Partners Group",
+   "KKR"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "theme": "Korean investors",
+  "investors": [
+   "K-Startup Grand Challenge",
+   "Samsung (SMA / Samsung Ventures)",
+   "Hashed Emergent",
+   "Korea Investment Partners",
+   "KB Investment",
+   "Mirae Asset Venture Inv.",
+   "NAVER",
+   "IMM Investment (India Fund)"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "theme": "Indian-diaspora-led funds & angel networks abroad",
+  "investors": [
+   "SamVed",
+   "Arka Venture Labs",
+   "Golden Sparrow Ventures",
+   "BAT VC",
+   "ThinKuvate",
+   "Leo Capital",
+   "Future Wealth Investments",
+   "DSG Consumer Partners"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "Indian angel networks",
+  "investors": [
+   "LVX (formerly LetsVenture)",
+   "Inflection Point Ventures",
+   "We Founder Circle",
+   "The Chennai Angels",
+   "Indian Angel Network (IAN)",
+   "Venture Catalysts",
+   "Keiretsu Forum India",
+   "Hyderabad Angels"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "Consumer & D2C investors",
+  "investors": [
+   "Titan Capital",
+   "Rukam Capital",
+   "Sauce.vc",
+   "Fireside Ventures",
+   "Wipro Consumer Care Ventures",
+   "Sixth Sense Ventures",
+   "Verlinvest",
+   "L Catterton"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "theme": "Indian pre-seed & seed micro VCs",
+  "investors": [
+   "First Cheque",
+   "Upsparks Capital",
+   "100X.VC",
+   "Eximius Ventures",
+   "Huddle Ventures",
+   "Seafund",
+   "Speciale Invest",
+   "Java Capital",
+   "Kae Capital"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "theme": "Agritech & food investors",
+  "investors": [
+   "Pusa Krishi (ICAR-IARI)",
+   "Villgro",
+   "Social Alpha",
+   "Rainmatter (Zerodha)",
+   "Ankur Capital",
+   "Omnivore",
+   "NABVENTURES (NABARD)",
+   "Aavishkaar Capital"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "theme": "Indian incubators with seed funds",
+  "investors": [
+   "KIIT-TBI",
+   "Venture Center",
+   "FITT, IIT Delhi",
+   "CIE, IIIT Hyderabad",
+   "SIIC, IIT Kanpur",
+   "IIT Madras Incubation Cell",
+   "SINE, IIT Bombay",
+   "IIM Calcutta Innovation Park",
+   "IIMA Ventures (ex-CIIE.CO)"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "theme": "Indian corporate VCs",
+  "investors": [
+   "Flipkart Ventures",
+   "Info Edge Ventures",
+   "JSW Ventures",
+   "RPSG Capital Ventures",
+   "Zoho Corp",
+   "HDFC Capital (H@ART)",
+   "IndiaMART",
+   "Infosys Innovation Fund"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "Indian seed & Series A VCs",
+  "investors": [
+   "India Quotient",
+   "Surge by Peak XV",
+   "Blume Ventures",
+   "3one4 Capital",
+   "Elevation Capital",
+   "Chiratae Ventures",
+   "Stellaris Venture Partners",
+   "Prime Venture Partners",
+   "Z47"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "Family offices",
+  "investors": [
+   "Randev Ventures",
+   "Mehta Ventures",
+   "Sharrp Ventures",
+   "Gruhas",
+   "Unilazer Ventures",
+   "Premji Invest",
+   "Artha India Ventures",
+   "Pratithi Investments"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "theme": "EV & mobility investors",
+  "investors": [
+   "Climate Angels",
+   "FAAD Network",
+   "AdvantEdge Founders",
+   "Anicut Capital",
+   "Micelio Fund",
+   "Caret Capital",
+   "Transition VC",
+   "Avaana Capital",
+   "Hero MotoCorp"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "theme": "Gaming, media & creator-economy investors",
+  "investors": [
+   "LVL Zero",
+   "ChimeraVC",
+   "Gemba Capital",
+   "Lumikai",
+   "BITKRAFT Ventures",
+   "Audacity VC",
+   "MIXI Global Investments",
+   "Bandai Namco 021 Fund",
+   "Nazara Technologies"
+  ]
+ }
 ]
