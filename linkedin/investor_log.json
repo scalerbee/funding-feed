@@ -411,5 +411,34 @@
    "Bandai Namco 021 Fund",
    "Nazara Technologies"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "theme": "Edtech & skilling investors",
+  "investors": [
+   "gradCapital",
+   "GSF Accelerator",
+   "All In Capital",
+   "Pravega Ventures",
+   "GSV Ventures",
+   "Owl Ventures",
+   "Michael & Susan Dell Foundation",
+   "Classplus",
+   "PhysicsWallah"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "theme": "Spacetech & defence-tech investors",
+  "investors": [
+   "iDEX (Ministry of Defence)",
+   "Piper Serica",
+   "pi Ventures",
+   "Ideaspring Capital",
+   "Navam Capital",
+   "Inflexor Ventures",
+   "Antariksh VC Fund",
+   "360 ONE Asset"
+  ]
  }
 ]

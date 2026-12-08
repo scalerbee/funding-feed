@@ -1,381 +1,5 @@
 [
  {
-  "post_after": "2026-12-06T05:00:00Z",
-  "id": "2026-12-06-investors-indian-seed-series-a-vcs",
-  "preview": false,
-  "text": "Peak XV now writes seed cheques of up to $5 million through Surge. Stellaris says its Series A cheques go up to $10 million. Early-stage money in India is getting bigger, if you know who leads.\n\nThis carousel lists 9 Indian VCs that lead seed and Series A rounds, ordered from earliest stage to latest: India Quotient, Surge by Peak XV, Blume, 3one4 Capital, Elevation, Chiratae, Stellaris, Prime and Z47. Each slide shows stage, cheque size where public, sectors, recent Indian portfolio and how to pitch.\n\nA practical tip: these funds make only a handful of new bets a year (Prime says about five). Pick the 3 or 4 whose stage and sector match yours, study who in the partnership has backed companies like yours, and get a warm intro to that person through a founder they have funded.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SeriesA",
-  "document_title": "9 seed-to-Series A VCs that back Indian founders",
-  "carousel": {
-   "kicker": "Investor list · Indian seed & Series A VCs",
-   "title": "9 seed-to-Series A VCs that back Indian founders",
-   "subtitle": "From pre-seed to Series A: stage, cheque size, sectors, recent Indian bets and how to pitch each fund",
-   "investors": [
-    {
-     "name": "India Quotient",
-     "hq": "Mumbai, India",
-     "type": "Early-stage VC (Fund V)",
-     "stage": "Pre-seed & seed",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Consumer brands",
-      "Content & social",
-      "Fintech",
-      "SaaS"
-     ],
-     "india_portfolio": [
-      "Reo.Dev",
-      "Sugar Cosmetics",
-      "Kuku FM",
-      "ShareChat"
-     ],
-     "reach": "indiaquotient.in",
-     "note": "Raised a $129M fifth fund in 2025 to back founders before their category is obvious."
-    },
-    {
-     "name": "Surge by Peak XV",
-     "hq": "India & Southeast Asia",
-     "type": "Seed programme of Peak XV",
-     "stage": "Seed",
-     "cheque": "Up to $5M per company",
-     "sectors": [
-      "AI",
-      "Consumer",
-      "Fintech",
-      "Deep tech"
-     ],
-     "india_portfolio": [
-      "Wingit",
-      "Tribe Money",
-      "ULOOK",
-      "August AI"
-     ],
-     "reach": "surge.peakxv.com/apply",
-     "note": "Cohort-based seed route; Peak XV usually keeps investing in later rounds."
-    },
-    {
-     "name": "Blume Ventures",
-     "hq": "Mumbai, India",
-     "type": "Early-stage VC (Fund V)",
-     "stage": "Seed to Series A",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Health-tech",
-      "B2B AI",
-      "Consumer",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "Ozi",
-      "PowerUp Money",
-      "Mave Health",
-      "Turtlemint"
-     ],
-     "reach": "blume.vc",
-     "note": "Fund V hit a $175M first close in 2025 for Indian and cross-border startups."
-    },
-    {
-     "name": "3one4 Capital",
-     "hq": "Bengaluru, India",
-     "type": "Early-stage VC",
-     "stage": "Seed & Series A",
-     "cheque": "$0.5M–5M average (Fund IV)",
-     "sectors": [
-      "AI & SaaS",
-      "Fintech",
-      "Deep tech",
-      "Consumer internet"
-     ],
-     "india_portfolio": [
-      "Elixiir Foods",
-      "ZenStatement"
-     ],
-     "reach": "3one4capital.com",
-     "note": "Raising Fund V (target about $225M) for seed and Series A rounds."
-    },
-    {
-     "name": "Elevation Capital",
-     "hq": "Delhi-NCR & Bengaluru",
-     "type": "Early-stage VC (Fund IX)",
-     "stage": "Seed & Series A",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Consumer",
-      "Fintech",
-      "Enterprise AI",
-      "Frontier tech"
-     ],
-     "india_portfolio": [
-      "Adopt AI",
-      "ZFunds",
-      "Jeh Aerospace"
-     ],
-     "reach": "elevationcapital.com/pitch",
-     "note": "Fund IX of $500M is aimed at seed and Series A rounds."
-    },
-    {
-     "name": "Chiratae Ventures",
-     "hq": "Bengaluru, India",
-     "type": "Early-stage VC (Fund V)",
-     "stage": "Seed to Series B",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "AI & deep tech",
-      "Health-tech",
-      "Consumer",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "CtrlB",
-      "HouseEazy",
-      "Pepsales",
-      "Zilo"
-     ],
-     "reach": "chiratae.com",
-     "note": "Also runs the Sonic DeepTech programme for seed to Series A deep-tech founders."
-    },
-    {
-     "name": "Stellaris Venture Partners",
-     "hq": "Bengaluru, India",
-     "type": "Early-stage VC (Fund III)",
-     "stage": "Seed & Series A",
-     "cheque": "$1–3M seed; $3–10M Series A",
-     "sectors": [
-      "Consumer",
-      "AI",
-      "Deep tech"
-     ],
-     "india_portfolio": [
-      "PlatinumRx",
-      "Peeko",
-      "FlickTV",
-      "Arrowhead"
-     ],
-     "reach": "stellarisvp.com",
-     "note": "Concentrated: about 30 bets from a $300M fund, with reserves for follow-ons."
-    },
-    {
-     "name": "Prime Venture Partners",
-     "hq": "Bengaluru, India",
-     "type": "Early-stage VC (Fund V)",
-     "stage": "Early stage",
-     "cheque": "$2–4M first cheque; up to $12M",
-     "sectors": [
-      "AI",
-      "Deep tech",
-      "Global SaaS",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "Niyo",
-      "PlanetSpark",
-      "Dozee",
-      "Zuper"
-     ],
-     "reach": "primevp.in",
-     "note": "Makes only about five new bets a year, so come with clear early traction."
-    },
-    {
-     "name": "Z47",
-     "hq": "India (formerly Matrix India)",
-     "type": "Multi-stage VC",
-     "stage": "Seed to growth; often Series A",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "AI & SaaS",
-      "Consumer",
-      "Fintech",
-      "Industrial tech"
-     ],
-     "india_portfolio": [
-      "Wootz.work",
-      "Atomicwork",
-      "Confido Health",
-      "Aramya"
-     ],
-     "reach": "z47.com",
-     "note": "Recently led Series A rounds in Wootz.work and Atomicwork."
-    }
-   ],
-   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-  }
- },
- {
-  "post_after": "2026-12-06T10:00:00Z",
-  "id": "2026-12-06-investors-family-offices",
-  "preview": false,
-  "text": "Harsh Mariwala's family office backed Mamaearth, Nykaa and HealthKart. Azim Premji's family office backed SpotDraft and Emversity. Family offices are now some of the most active startup investors in India.\n\nThis carousel lists 8 family offices and family-backed investors, from early-stage ones like Randev Ventures, Mehta Ventures, Sharrp Ventures and Gruhas to later-stage players like Premji Invest, Artha India Ventures and Pratithi Investments. Each slide covers stage, sectors, recent Indian bets and the official way to reach them.\n\nA practical tip: family offices invest their own money, so decisions can be quick but deeply personal. Show how your business fits the family's own industry or network, keep governance and reporting clean from day one, and expect them to value steady, profitable growth over blitzscaling.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #FamilyOffice",
-  "document_title": "8 family office investors that back Indian founders",
-  "carousel": {
-   "kicker": "Investor list · Family offices",
-   "title": "8 family office investors that back Indian founders",
-   "subtitle": "Patient family capital, from early cheques to late rounds: focus, recent Indian bets and how to reach each",
-   "investors": [
-    {
-     "name": "Randev Ventures",
-     "hq": "India & UAE",
-     "type": "Single family office",
-     "stage": "Early stage",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "B2B & SaaS",
-      "Deep tech",
-      "Cleantech",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "abCoffee",
-      "EMO Energy",
-      "50Fin",
-      "BreatheESG"
-     ],
-     "reach": "randevventures.com/contact-us",
-     "note": "Calls itself a closed-network fund, so a warm intro works far better than a cold email."
-    },
-    {
-     "name": "Mehta Ventures",
-     "hq": "India",
-     "type": "Family office",
-     "stage": "Early stage",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Deep tech",
-      "Consumer brands",
-      "Enterprise B2B",
-      "Consumer internet"
-     ],
-     "india_portfolio": [
-      "Zepto",
-      "CoinDCX",
-      "Krave Mart",
-      "AccioJob"
-     ],
-     "reach": "mehtaventures.co/pitch",
-     "note": "Looks for fast-growing markets where no company has taken pole position yet."
-    },
-    {
-     "name": "Sharrp Ventures",
-     "hq": "Mumbai, India",
-     "type": "Mariwala family office",
-     "stage": "Seed (first institutional cheque)",
-     "cheque": "Up to ~$1M first cheque (est.)",
-     "sectors": [
-      "Consumer brands",
-      "Consumer tech",
-      "Health-tech"
-     ],
-     "india_portfolio": [
-      "Protein Pantry",
-      "Kapiva",
-      "mCaffeine",
-      "Cureskin"
-     ],
-     "reach": "sharrpventures.com/pitch",
-     "note": "Wants founders with some product traction; decks can be uploaded on the site."
-    },
-    {
-     "name": "Gruhas",
-     "hq": "India",
-     "type": "Family-backed investor",
-     "stage": "Pre-seed onwards",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Consumer brands",
-      "Proptech",
-      "Climate",
-      "Creator economy"
-     ],
-     "india_portfolio": [
-      "LehLah",
-      "nailinit",
-      "SolarSquare",
-      "Rare Rabbit"
-     ],
-     "reach": "gruhas.com (Pitch Us form)",
-     "note": "Set up by Nikhil Kamath and Abhijeet Pai; invests via consumer, climate and proptech funds."
-    },
-    {
-     "name": "Unilazer Ventures",
-     "hq": "Mumbai, India",
-     "type": "Screwvala's investment firm",
-     "stage": "Pre-seed to growth",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Consumer brands",
-      "Edtech",
-      "AI"
-     ],
-     "india_portfolio": [
-      "CuePilot AI",
-      "Lenskart",
-      "DailyObjects"
-     ],
-     "reach": "unilazer.com",
-     "note": "Led CuePilot AI's $1.8M pre-seed in Dec 2025, so it does write early cheques."
-    },
-    {
-     "name": "Premji Invest",
-     "hq": "Bengaluru & Menlo Park",
-     "type": "Azim Premji's family office",
-     "stage": "Series A–B; also growth",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "AI",
-      "Consumer",
-      "Enterprise",
-      "Healthcare"
-     ],
-     "india_portfolio": [
-      "Emversity",
-      "SpotDraft",
-      "Increff",
-      "Amagi"
-     ],
-     "reach": "premjiinvest.com",
-     "note": "Its early-stage practice backs teams that are already past early product-market fit."
-    },
-    {
-     "name": "Artha India Ventures",
-     "hq": "Mumbai, India",
-     "type": "Family-office-backed VC",
-     "stage": "Multi-stage; Select Fund B–C",
-     "cheque": "~₹20 Cr average (Select Fund)",
-     "sectors": [
-      "Fintech",
-      "Spacetech",
-      "AI",
-      "Premium consumer"
-     ],
-     "india_portfolio": [
-      "Agnikul Cosmos",
-      "InstaAstro",
-      "Rapido",
-      "Purplle"
-     ],
-     "reach": "artha.vc",
-     "note": "Began as the Damani family's investment arm; family offices anchor most of its new fund."
-    },
-    {
-     "name": "Pratithi Investments",
-     "hq": "Bengaluru, India",
-     "type": "Gopalakrishnan family office",
-     "stage": "Mostly late stage",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Sector agnostic",
-      "Deep tech"
-     ],
-     "india_portfolio": [
-      "Agnikul Cosmos",
-      "Myelin Foundry"
-     ],
-     "reach": "pratithi.com",
-     "note": "Mostly co-invests alongside institutional VCs, often in later rounds."
-    }
-   ],
-   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-  }
- },
- {
   "post_after": "2026-12-07T05:00:00Z",
   "id": "2026-12-07-investors-ev-mobility",
   "preview": false,
@@ -757,6 +381,364 @@
      ],
      "reach": "nazara.com",
      "note": "India's listed gaming group; brings distribution and publishing muscle along with capital."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-08T05:00:00Z",
+  "id": "2026-12-08-investors-edtech-skilling",
+  "preview": false,
+  "text": "PhysicsWallah became a unicorn on its very first institutional cheque: a $100M Series A in 2022 led by WestBridge and US edtech specialist GSV Ventures.\n\nEdtech money in India hasn't disappeared. It has moved to founders who can show real learning outcomes and sound unit economics.\n\nThis carousel lists 9 investors backing Indian edtech and skilling founders: student-founder fund gradCapital, early-stage players GSF, All In Capital and Pravega Ventures, global edtech specialists GSV and Owl Ventures, the Michael & Susan Dell Foundation, and two strategic buyers, Classplus and PhysicsWallah. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: edtech investors have already paid for growth bought with ads. Lead with completion rates, score or placement gains, and how fast you earn back what you spend to acquire a learner. Pitching a strategic like PW or Classplus? Show the new exam, region or learner segment you bring them.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #EdTech",
+  "document_title": "9 edtech & skilling investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Edtech & skilling",
+   "title": "9 edtech & skilling investors that back Indian founders",
+   "subtitle": "Student funds, edtech specialists, impact capital and strategic buyers: stage, cheques and how to reach",
+   "investors": [
+    {
+     "name": "gradCapital",
+     "hq": "Bengaluru, India",
+     "type": "Student-founder VC",
+     "stage": "Pre-seed (college student teams)",
+     "cheque": "~$40K for ~4% (2023 report)",
+     "sectors": [
+      "Sector-agnostic",
+      "Student-built tech"
+     ],
+     "india_portfolio": [
+      "Stimuler",
+      "Zepto"
+     ],
+     "reach": "gradcapital.in",
+     "note": "Still in college? Its whole fund is for student founders; it backed English-learning app Stimuler."
+    },
+    {
+     "name": "GSF Accelerator",
+     "hq": "India",
+     "type": "Accelerator + angel network",
+     "stage": "Pre-seed to seed",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Edtech",
+      "Consumer tech",
+      "Deeptech"
+     ],
+     "india_portfolio": [
+      "Arivihan",
+      "Codingal"
+     ],
+     "reach": "gsfindia.com",
+     "note": "Its angels joined AI-tutoring startup Arivihan's rounds; useful for first-time founders who need a network."
+    },
+    {
+     "name": "All In Capital",
+     "hq": "Mumbai, India",
+     "type": "Pre-seed VC",
+     "stage": "Pre-seed & seed (leads rounds)",
+     "cheque": "₹3–5 Cr (Fund II target)",
+     "sectors": [
+      "Consumer tech",
+      "Fintech",
+      "Deeptech",
+      "Edtech"
+     ],
+     "india_portfolio": [
+      "NPrep",
+      "Magma",
+      "NewMe",
+      "PierSight"
+     ],
+     "reach": "allincapital.vc",
+     "note": "Only invests as lead, even at pre-seed. It led nursing-prep startup NPrep's 2025 round."
+    },
+    {
+     "name": "Pravega Ventures",
+     "hq": "India",
+     "type": "Early-stage VC",
+     "stage": "Seed to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Edu-finance",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "GyanDhan",
+      "Otto Money"
+     ],
+     "reach": "pravegavc.com",
+     "note": "Co-invested in GyanDhan's ₹50 Cr Series A with Classplus. A fit if you finance education."
+    },
+    {
+     "name": "GSV Ventures",
+     "hq": "Chicago, USA",
+     "type": "Edtech-specialist VC",
+     "stage": "Seed to growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Edtech",
+      "Workforce",
+      "AI learning"
+     ],
+     "india_portfolio": [
+      "PhysicsWallah",
+      "Classplus",
+      "LEAD"
+     ],
+     "reach": "gsv.ventures",
+     "note": "Co-led PhysicsWallah's first institutional round. Show learning outcomes and unit economics, not just users."
+    },
+    {
+     "name": "Owl Ventures",
+     "hq": "San Francisco, USA",
+     "type": "Edtech-specialist VC",
+     "stage": "Pre-seed to IPO",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Edtech",
+      "Workforce",
+      "AI learning"
+     ],
+     "india_portfolio": [
+      "Tetr College",
+      "Leap"
+     ],
+     "reach": "owlvc.com (Share Your Deck form)",
+     "note": "Co-led Tetr College's $18M round in 2025. Pitch with a global or cross-border angle."
+    },
+    {
+     "name": "Michael & Susan Dell Foundation",
+     "hq": "Austin, USA (India programme)",
+     "type": "Foundation: equity & debt",
+     "stage": "Early to growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "K-12",
+      "Skilling",
+      "Higher ed",
+      "Livelihoods"
+     ],
+     "india_portfolio": [
+      "Airblack",
+      "byteXL",
+      "ConveGenius",
+      "Vidyakul"
+     ],
+     "reach": "dell.org/apply",
+     "note": "Impact-first: lead with job or learning outcomes for low-income learners. Offers equity and debt."
+    },
+    {
+     "name": "Classplus",
+     "hq": "Noida, India",
+     "type": "Strategic (edtech company)",
+     "stage": "Strategic stakes, early to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Test prep",
+      "Creator-led edtech",
+      "Edu-finance"
+     ],
+     "india_portfolio": [
+      "Gyan Live",
+      "Abhinay Maths",
+      "GyanDhan",
+      "Testbook"
+     ],
+     "reach": "classplusapp.com",
+     "note": "Backs creator-led and regional test-prep players, and brings its platform and distribution with the money."
+    },
+    {
+     "name": "PhysicsWallah",
+     "hq": "Noida, India",
+     "type": "Strategic (listed edtech)",
+     "stage": "Minority & majority stakes",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Test prep",
+      "Civil services",
+      "Higher ed",
+      "Skilling"
+     ],
+     "india_portfolio": [
+      "Sarrthi IAS",
+      "Xylem Learning",
+      "Utkarsh Classes",
+      "College Vidya"
+     ],
+     "reach": "pw.live/investor-relations",
+     "note": "Buys stakes in profitable, offline-heavy prep brands, so treat it as a later partner or exit route."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-08T10:00:00Z",
+  "id": "2026-12-08-investors-spacetech-defence",
+  "preview": false,
+  "text": "Skyroot became India's first spacetech unicorn in May 2026, in a round co-led by Sherpalo and Singapore's GIC.\n\nSpace and defence-tech is now one of India's busiest deeptech themes, and the money isn't only for late-stage companies.\n\nThis carousel lists 8 investors backing Indian spacetech and defence-tech founders: the Ministry of Defence's iDEX grants, early deeptech funds Piper Serica, pi Ventures, Ideaspring, Navam and Inflexor, the government-anchored Antariksh VC Fund, and 360 ONE's defence and space fund for later rounds. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: hardware takes longer and costs more, so these investors back milestones, not hype. Show your technology readiness level, test results, IP and a clear buyer, whether that's ISRO, the armed forces or commercial customers. A non-dilutive iDEX grant can fund your prototype before you raise equity.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SpaceTech",
+  "document_title": "8 spacetech & defence investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Spacetech & defence",
+   "title": "8 spacetech & defence investors that back Indian founders",
+   "subtitle": "From iDEX grants to deeptech VCs and a defence-space fund: stage, cheques, portfolio and how to reach",
+   "investors": [
+    {
+     "name": "iDEX (Ministry of Defence)",
+     "hq": "New Delhi, India",
+     "type": "Govt grant (non-dilutive)",
+     "stage": "Prototype to pre-seed",
+     "cheque": "Grant: up to ₹1.5 Cr (SPARK)",
+     "sectors": [
+      "Defence electronics",
+      "Drones & counter-drone",
+      "Space awareness"
+     ],
+     "india_portfolio": [
+      "Optimized Electrotech",
+      "Constelli India"
+     ],
+     "reach": "idex.gov.in",
+     "note": "Win a forces' challenge, build the prototype with no dilution, and get a direct route to defence orders."
+    },
+    {
+     "name": "Piper Serica",
+     "hq": "Mumbai, India",
+     "type": "VC + SEBI angel fund",
+     "stage": "Pre-seed to Series B",
+     "cheque": "₹2.5–3 Cr (angel fund); ₹25–50 Cr (growth)",
+     "sectors": [
+      "Spacetech",
+      "Defence tech",
+      "Semiconductors",
+      "AI"
+     ],
+     "india_portfolio": [
+      "Astrogate Labs",
+      "Xovian Aerospace",
+      "Inbound Aerospace"
+     ],
+     "reach": "piperserica.com",
+     "note": "Led several 2025 pre-seed space rounds; its newer growth fund can follow on into Series A/B."
+    },
+    {
+     "name": "pi Ventures",
+     "hq": "Bengaluru, India",
+     "type": "Deeptech VC",
+     "stage": "Pre-seed to Series A",
+     "cheque": "$250K–2.5M (est.)",
+     "sectors": [
+      "Spacetech",
+      "Aerospace",
+      "AI",
+      "Deeptech"
+     ],
+     "india_portfolio": [
+      "Agnikul Cosmos",
+      "Orbitt Space",
+      "Aule Space"
+     ],
+     "reach": "piventures.in",
+     "note": "Backs hard science before revenue; lead with your tech edge and a clear path to scale."
+    },
+    {
+     "name": "Ideaspring Capital",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage deeptech VC",
+     "stage": "Early stage (under $1M revenue)",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Defence",
+      "Drones & UAVs",
+      "Deeptech",
+      "AI"
+     ],
+     "india_portfolio": [
+      "BluJ Aero",
+      "Okulo Aerospace"
+     ],
+     "reach": "ideaspringcap.com/contact",
+     "note": "Has a dedicated defence portfolio; product-first Indian teams with their own IP fit best."
+    },
+    {
+     "name": "Navam Capital",
+     "hq": "Kolkata, India",
+     "type": "Deeptech VC",
+     "stage": "Seed to pre-Series A",
+     "cheque": "₹5–8 Cr first cheque",
+     "sectors": [
+      "Spacetech",
+      "Drone tech",
+      "Robotics",
+      "Semiconductors"
+     ],
+     "india_portfolio": [
+      "Agnikul Cosmos",
+      "GalaxEye",
+      "TechEagle",
+      "Vayudh"
+     ],
+     "reach": "navamcapital.com/contact",
+     "note": "Pitch via its contact form; drones and space are core themes of its ₹315 Cr maiden fund."
+    },
+    {
+     "name": "Inflexor Ventures",
+     "hq": "Mumbai, India",
+     "type": "Deeptech VC",
+     "stage": "Pre-Series A to Series A",
+     "cheque": "₹15–45 Cr initial (Fund III)",
+     "sectors": [
+      "Spacetech",
+      "Deeptech",
+      "Cybersecurity",
+      "Engineering"
+     ],
+     "india_portfolio": [
+      "Bellatrix Aerospace",
+      "CloudSEK",
+      "Atomberg"
+     ],
+     "reach": "inflexor.vc",
+     "note": "Likes high entry barriers; come with tech proof and early customer traction for a Series A."
+    },
+    {
+     "name": "Antariksh VC Fund",
+     "hq": "Mumbai, India (SIDBI VC)",
+     "type": "Govt-anchored space VC",
+     "stage": "TRL 4+ startups, all stages",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Satellites",
+      "Launch",
+      "Earth observation",
+      "Space infra"
+     ],
+     "india_portfolio": [
+      "Dhruva Space",
+      "SatSure"
+     ],
+     "reach": "sidbiventure.co.in",
+     "note": "IN-SPACe-anchored space fund run by SIDBI VC; fill its preliminary form once you reach TRL 4."
+    },
+    {
+     "name": "360 ONE Asset",
+     "hq": "Mumbai, India",
+     "type": "PE/VC (defence-space fund)",
+     "stage": "Series A to pre-IPO",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Defence",
+      "Spacetech",
+      "Defence electronics"
+     ],
+     "india_portfolio": [
+      "Digantara",
+      "Pixxel",
+      "CoreEL Technologies"
+     ],
+     "reach": "360.one",
+     "note": "Runs a ₹1,000 Cr defence and space fund; approach once you have orders and revenue."
     }
    ],
    "cta_url": "scalerbee.com/TheFundGuy/contact.html"
