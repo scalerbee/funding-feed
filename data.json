@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -606,83 +606,6 @@
       "link": "https://imaginecup.microsoft.com/support/faq",
       "note": "Submissions close 11:59 pm US Central Time on 28 Feb 2027 (about 11:29 am IST on 1 Mar). You cannot edit after submitting. Cash prize amounts are not listed on the official FAQ, and the Official Rules override the FAQ, so read them before entering.",
       "added": "2026-11-02"
-    },
-    {
-      "id": "medtech-innovator-2027",
-      "title": "MedTech Innovator 2027 Accelerator",
-      "org": "MedTech Innovator (non-profit)",
-      "type": "Accelerator",
-      "amount": "Share of USD 700K+ prizes (top prize USD 350K)",
-      "amountMax": 30800000,
-      "deadline": "2026-12-01",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Medical devices",
-        "Diagnostics",
-        "Digital health"
-      ],
-      "equity": "Varies",
-      "summary": "A five-month, mentor-led accelerator for medical device, diagnostics and digital health companies that ends in a public prize competition. Non-US startups, including Indian ones, are welcome as long as they plan to enter the US market.",
-      "eligibility": [
-        "Building a medical device, diagnostic or digital health product",
-        "Early to mid-stage, with clinical validation in progress or on the horizon",
-        "A founder or C-suite leader must commit to the full five-month programme",
-        "Companies outside the US can apply but need a clear US market strategy",
-        "No fee to apply"
-      ],
-      "benefits": [
-        "Mentor matching with industry leaders and access to investors",
-        "Early-stage track competes for USD 350K and mid-stage track for USD 250K at the finals, plus extra awards",
-        "Showcase at The MedTech Conference",
-        "Partner resources and in-kind services through the programme"
-      ],
-      "link": "https://medtechinnovator.org/apply/",
-      "note": "Applications close 1 Dec 2026 (US time, so submit by 30 Nov in India to be safe). Applying is free, but selected companies pay a USD 15,000 programme fee in cash or as a USD 50K SAFE. Scholarships exist, and some specialty tracks require a USD 50K SAFE. Expect US travel for in-person events.",
-      "added": "2026-11-03"
-    },
-    {
-      "id": "biotools-innovator-2027",
-      "title": "BioTools Innovator 2027 Accelerator",
-      "org": "BioTools Innovator (MedTech Innovator group)",
-      "type": "Accelerator",
-      "amount": "Up to USD 250K grand prize (USD 300K+ pool)",
-      "amountMax": 22000000,
-      "deadline": "2026-12-01",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Life science tools",
-        "Diagnostics",
-        "Biotech"
-      ],
-      "equity": "Varies",
-      "summary": "A non-profit accelerator and prize competition for companies building life science research tools, diagnostics, software and services used by drug developers. Startups headquartered anywhere, including India, can apply if they have a US go-to-market plan.",
-      "eligibility": [
-        "Life science tools, diagnostics, software or services for drug developers (drug, biologic, cell and gene therapy developers are out of scope)",
-        "Pre-seed to Series B, with a prototype and proof of concept in hand or close to it",
-        "Raised no more than USD 25M in equity",
-        "International companies welcome with a clear US market strategy",
-        "Must be incorporated before the programme starts and attend two mandatory in-person events"
-      ],
-      "benefits": [
-        "USD 250K for the finals winner, USD 25K for each of up to four finalists and USD 10K for the best video",
-        "Mentorship from corporate partners, workshops and investor pitching",
-        "A BARDA-backed VANGUARD track for up to ten biotools startups, with its programme fee fully covered"
-      ],
-      "link": "https://biotoolsinnovator.org/apply/",
-      "note": "Closes 1 Dec 2026; no closing time is published, so submit a few days early. No application fee, but accepted companies pay USD 15,000 (cash, two instalments, or a USD 50K SAFE) unless they win a scholarship or join VANGUARD.",
-      "added": "2026-11-03"
     },
     {
       "id": "sushi-tech-challenge-2027",
@@ -9166,7 +9089,7 @@
         "One-time support"
       ],
       "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
-      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years.",
+      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years. Caution: a September 2026 Morung Express report said the department had no application portal yet and the policy's incentives had not started being disbursed — confirm with the Department of Industries & Commerce before spending in expectation of a claim.",
       "added": "2026-12-06"
     },
     {
@@ -9201,7 +9124,7 @@
         "Free handholding from District Industries Centres for new enterprises and startups"
       ],
       "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
-      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years. The 5-employee minimum applies, so very early solo teams may not qualify.",
+      "note": "Claims are filed online with Form 15.0 plus the Form 15.1 checklist and move through the DIC, district and state screening committees and the SIDFC. Claims must be lodged within 2 years of the NTIIP registration certificate and within 6 months of starting commercial production; late applications are not condoned. NTIIP 2025 guidelines apply from 8 May 2025 and the policy runs for five years. The 5-employee minimum applies, so very early solo teams may not qualify. Caution: a September 2026 Morung Express report said the department had no application portal yet and the policy's incentives had not started being disbursed — confirm with the Department of Industries & Commerce before spending in expectation of a claim.",
       "added": "2026-12-06"
     },
     {
@@ -10306,6 +10229,313 @@
       "link": "https://psgstep.org/index.php?page_id=202",
       "note": "No closing date shown; PSG-STEP's page carries an 'Apply Now' link (psgstep.fibenis.org) and its partner listing invites applications for NIDHI-PRAYAS and NIDHI-EIR. Software-only, app or service ideas generally don't qualify for PRAYAS. Check the centre's eligibility tab for the exact document list before applying.",
       "added": "2026-12-08"
+    },
+    {
+      "id": "punjab-startup-patent-cost-reimbursement",
+      "title": "Punjab Startup & MSME Patent Cost Reimbursement — 75%, up to ₹20 Lakh (International)",
+      "org": "Department of Industries & Commerce, Government of Punjab (Startup Punjab / Invest Punjab)",
+      "type": "Grant",
+      "amount": "75% of cost, up to ₹10 lakh (India) / ₹20 lakh (international)",
+      "amountMax": 2000000,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Deep Tech",
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "Under Punjab's Industrial & Business Development Policy 2022, startups registered with Startup Punjab can claim back three-quarters of what they spend on getting a patent, with a higher ceiling for international filings. Startups are explicitly allowed to use the MSME patent incentive in addition to the startup-only benefits.",
+      "eligibility": [
+        "Private limited company, partnership firm or LLP incorporated in India less than 10 years ago",
+        "Turnover not above ₹100 crore in any previous year, and working on an innovative or scalable product, process or service",
+        "Incubated in or operating from Punjab and registered with Startup Punjab (Punjab Start-up Coordination Committee)",
+        "Not formed by splitting up or reconstructing an existing business"
+      ],
+      "benefits": [
+        "Reimbursement of 75% of patent registration expenses",
+        "Ceiling of ₹10 lakh for a domestic patent",
+        "Ceiling of ₹20 lakh for an international patent",
+        "Can be combined with Startup Punjab's seed grant, interest subsidy and lease rental subsidy"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Punjab-state-policy.html",
+      "note": "Rolling; the IBDP 2022 runs for 5 years from 17 October 2022 (to about October 2027). Claimed once per policy period on Form PR, filed within three months of the expense. It is a reimbursement, so pay attorney and filing fees first and keep invoices and the patent application/grant papers. Startup Punjab registration is a precondition for any startup benefit.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "punjab-startup-quality-certification-reimbursement",
+      "title": "Punjab Quality Certification Reimbursement for Startups & MSMEs — 100%, up to ₹10 Lakh (incl. ZED)",
+      "org": "Department of Industries & Commerce, Government of Punjab (Startup Punjab / Invest Punjab)",
+      "type": "Grant",
+      "amount": "100% of certification cost, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Hardware",
+        "Food Processing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Punjab's Industrial & Business Development Policy 2022 pays back the full cost of quality and product certifications, including the central ZED (Zero Defect Zero Effect) certification, up to ₹10 lakh. Startups registered with Startup Punjab get this MSME incentive on top of their startup-specific benefits.",
+      "eligibility": [
+        "Startup registered with Startup Punjab (company, LLP or partnership, under 10 years old, turnover up to ₹100 crore), or an MSME unit in Punjab",
+        "Operating from Punjab",
+        "Certification obtained for the unit's own products or processes during the policy period",
+        "Unit must not be in default of statutory dues"
+      ],
+      "benefits": [
+        "Full reimbursement of certification charges",
+        "Ceiling of ₹10 lakh per unit",
+        "ZED certification costs are covered",
+        "Helps hardware and food startups meet buyer and export compliance without burning runway"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Punjab-state-policy.html",
+      "note": "Rolling until the IBDP 2022 period ends (5 years from 17 October 2022). Reimbursement only: pay the certifying body first and apply through the Invest Punjab / Department of Industries claim process with invoices and the certificate. The exact list of covered certifications is in the policy's operational guidelines — confirm yours is covered before you spend.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "punjab-startup-stamp-duty-reimbursement",
+      "title": "Startup Punjab Stamp Duty Reimbursement — 100% on MoA/AoA Registration",
+      "org": "Department of Industries & Commerce, Government of Punjab (Startup Punjab)",
+      "type": "Grant",
+      "amount": "100% of stamp duty on MoA/AoA",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Punjab refunds the entire stamp duty a startup pays when registering its Memorandum and Articles of Association. It is a small but easy win for newly incorporated Punjab startups and is paid in one go once the state committee approves the claim.",
+      "eligibility": [
+        "Punjab-based startup registered with Startup Punjab",
+        "Company, LLP or partnership incorporated less than 10 years ago with turnover up to ₹100 crore",
+        "Incubated in or operating from Punjab",
+        "Stamp duty paid on registration of the MoA/AoA (incorporation documents)"
+      ],
+      "benefits": [
+        "Full refund of stamp duty paid on MoA/AoA registration",
+        "Paid as a single instalment after approval by the state-level committee",
+        "Stacks with the Startup Punjab seed grant (up to ₹3 lakh), interest subsidy and lease rental subsidy"
+      ],
+      "link": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Punjab-state-policy.html",
+      "note": "Rolling under the Industrial & Business Development Policy 2022 (valid 5 years from 17 October 2022). Keep the stamp-duty receipts from incorporation; you must first register on the Startup Punjab portal. Amount depends on your authorised capital, so the value is usually modest.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "up-cm-yuva-interest-free-loan",
+      "title": "UP CM-YUVA (Mukhyamantri Yuva Udyami Vikas Abhiyan) — Interest-Free, Collateral-Free Loan up to ₹5 Lakh",
+      "org": "Department of MSME & Export Promotion, Government of Uttar Pradesh (via District Industries & Enterprise Promotion Centres and banks)",
+      "type": "Debt",
+      "amount": "Up to ₹5 lakh interest-free + 10% margin money subsidy",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Manufacturing",
+        "Services",
+        "Handicrafts"
+      ],
+      "equity": "No equity",
+      "summary": "Uttar Pradesh's CM-YUVA scheme lets young first-time entrepreneurs borrow up to ₹5 lakh from a bank with the state paying the full interest and no collateral needed, plus a 10% margin-money subsidy on the project cost. It suits small product, service and craft ventures more than venture-scale startups.",
+      "eligibility": [
+        "Aged 21 to 40 years",
+        "At least Class 8 pass, or holding certified training, a diploma or a degree from a recognised institution",
+        "Training under schemes such as ODOP, Vishwakarma Shram Samman or a recognised skilling programme is given preference",
+        "Must not already be receiving benefits under another central or state loan-subsidy scheme",
+        "Priority to unemployed youth, women, SC/ST/OBC, minorities and persons with disabilities"
+      ],
+      "benefits": [
+        "Bank loan up to ₹5 lakh with 100% of the interest borne by the state",
+        "No collateral; loans covered under CGTMSE",
+        "10% margin money subsidy on the project cost",
+        "Projects of ₹5–10 lakh are allowed, but the benefits apply to the first ₹5 lakh only"
+      ],
+      "link": "https://msme1connect.up.gov.in/Home/SchemesList/66",
+      "note": "Rolling. Apply online on the UP MSME portal (msme.up.gov.in) with ID and age proof, education/training certificate and a project report; the District Industries centre screens it and the bank sanctions the loan. Own contribution is needed: 15% (general), 12.5% (OBC), 10% (SC/ST/divyang/aspirational districts). Interest-free status generally depends on repaying on time.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "rajasthan-vishwakarma-yuva-udyami-protsahan-yojana",
+      "title": "Rajasthan Vishwakarma Yuva Udyami Protsahan Yojana — Up to 8% Interest Subsidy on Loans up to ₹2 Crore + ₹5 Lakh Margin Money",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (via District Industries & Commerce Centres)",
+      "type": "Debt",
+      "amount": "Up to 8% interest subsidy on loans up to ₹2 crore + margin money up to ₹5 lakh",
+      "amountMax": 20000000,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Rajasthan's VYUPY scheme cuts the cost of bank loans of up to ₹2 crore for young founders setting up or expanding a micro or small enterprise, with an interest subsidy of up to 8% and a margin-money grant of 25% capped at ₹5 lakh. Women, SC/ST, divyang, rural and artisan founders get an extra 1% subsidy on loans above ₹1 crore.",
+      "eligibility": [
+        "Permanent resident of Rajasthan aged 18 to 45",
+        "Setting up a new MSME or expanding, diversifying or modernising an existing one in Rajasthan",
+        "Individual applicant, or a partnership, LLP or company in which the applicant holds at least 51%",
+        "Must not be a defaulter with any bank or financial institution"
+      ],
+      "benefits": [
+        "Interest subsidy of up to 8% on loans up to ₹2 crore",
+        "Margin money assistance of 25% (capped at ₹5 lakh)",
+        "Additional 1% interest subsidy for women, SC/ST, divyang, rural and card-holding artisan entrepreneurs on loans between ₹1 crore and ₹2 crore",
+        "Backed by a ₹150 crore state corpus"
+      ],
+      "link": "https://en.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-rajasthan/vishwakarma-yuva-udyami-protsahan-yojana-of-rajasthan-govt?lgn=en",
+      "note": "Open until 31 March 2029 (scheme end date). Apply via the Rajasthan SSO portal; applications go through the District Industries & Commerce Centre and then a bank. Subsidy rates step down for larger loan slabs, so check the exact rate for your loan size with the DIC. Subsidy is paid on loans actually sanctioned and serviced — not an upfront grant.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+      "title": "Uttarakhand Mukhyamantri Swarojgar Yojana 2.0 — Up to 30% Margin Money Subsidy on Projects up to ₹25 Lakh",
+      "org": "MSME Department, Government of Uttarakhand (via District Industries Centres and banks)",
+      "type": "Grant",
+      "amount": "15–30% margin money subsidy (+5% booster) on projects up to ₹25 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Uttarakhand",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Retail",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "MSY 2.0 is Uttarakhand's 2025–30 self-employment scheme: banks fund new enterprises of up to ₹25 lakh (manufacturing) or ₹10 lakh (services/trade), and the state turns 15–30% of the project cost into a subsidy, depending on project size and how remote the area is. One extra 5% booster is available for rural units, women or divyang founders, or ODOP/GI products.",
+      "eligibility": [
+        "Permanent or native resident of Uttarakhand with a domicile certificate, aged 18 or above (no upper age limit)",
+        "No minimum education required",
+        "Not a defaulter with any bank, and no self-employment scheme benefit in the last 5 financial years",
+        "Only one member of a family can benefit, and only once",
+        "Project must be commercially viable and in a permitted activity"
+      ],
+      "benefits": [
+        "Margin money subsidy of 30% / 25% / 20% (Category A & B areas) or 25% / 20% / 15% (Category C & D) for projects up to ₹2 lakh / ₹2–10 lakh / ₹10–25 lakh",
+        "One additional 5% booster for rural or Nagar Panchayat units, women or divyang entrepreneurs, or ODOP/ODTP/GI-tagged manufacturing",
+        "Bank loan covers 90–95% of project cost; own contribution only 10% (general) or 5% (special categories)",
+        "District committee selection with interviews not mandatory, and time-bound bank decisions"
+      ],
+      "link": "https://startuputtarakhand.uk.gov.in/attachments/MSY.pdf",
+      "note": "Runs FY 2025-26 to FY 2029-30. Apply online at msy.uk.gov.in with Aadhaar, domicile certificate, project report (CA-certified above ₹10 lakh), photo, category certificate and a stamp-paper affidavit. Catch: the subsidy is held as margin money and only adjusted after the unit has run successfully for 2 financial years. Manufacturing cap ₹25 lakh; services and trade cap ₹10 lakh.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "oil-india-sneh-startup-fund",
+      "title": "Oil India SNEH Start-up Fund — Grant to Proof of Concept, Equity Beyond (Rolling)",
+      "org": "Oil India Limited (OIL), Start-up Initiative 'SNEH', with partner incubators such as IIT Guwahati, IIT Bhubaneswar and IIT Delhi",
+      "type": "Grant",
+      "amount": "Need-based grant to PoC + equity for scale-up (amount not published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas",
+        "Deep Tech",
+        "Cleantech",
+        "Technology"
+      ],
+      "equity": "Varies",
+      "summary": "Oil India's SNEH initiative backs technology-led startups with grant money up to the proof-of-concept stage, and can follow on with an equity investment once the product moves into commercialisation. Selected startups are placed in a partner incubator under a three-way agreement between OIL, the incubator and the startup.",
+      "eligibility": [
+        "Startup must hold DPIIT recognition",
+        "Indian promoters must own at least 51% of the shares on the date of applying",
+        "Technology must sit at the core of the product, service, business model or delivery method, with a credible route to market and scale",
+        "OIL's start-up page also states the company should be no more than 2 years old and must not have already received more than ₹10 lakh of similar support",
+        "Pure academic/PhD research, R&D with no commercial angle, ideas with no novelty, and proposals with serious ethical or EHS risks are not funded"
+      ],
+      "benefits": [
+        "Grant funding to take an idea to a validated proof of concept",
+        "Option of equity investment from OIL for commercialisation after PoC (under a separate agreement)",
+        "Incubation seat with office space, internet, power, lab/workshop and library access at a partner incubator",
+        "Mentoring and a techno-commercial review by OIL's Start-up Steering Committee",
+        "No application fee"
+      ],
+      "link": "https://www.oil-india.com/start-fund",
+      "note": "Apply only through OIL's online start-up portal (linked as 'Apply Now For Start Up' on the official page) — postal or email applications are rejected. The portal accepts proposals all year, but OIL evaluates them in half-yearly batches, so expect a wait. Shortlisted founders are called for a presentation or one-to-one interaction. OIL does not publish a fixed grant size; support is decided case by case. Queries: startup@oilindia.in.",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "nedfi-loan-existing-new-business",
+      "title": "NEDFi Term Loan for New & Existing Businesses in the North East (from 7% p.a.)",
+      "org": "North Eastern Development Finance Corporation Ltd (NEDFi)",
+      "type": "Debt",
+      "amount": "Term loan up to 75% of project cost, from 7% p.a.",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading",
+        "MSME"
+      ],
+      "equity": "No equity",
+      "summary": "NEDFi, the development finance institution for India's North Eastern Region, offers term loans to both new and running businesses in manufacturing, services and trading, covering up to three-quarters of the project cost. Rates start at 7% a year, with up to 7 years to repay and up to a year's moratorium.",
+      "eligibility": [
+        "Sole proprietorships, partnership firms, LLPs and private limited companies can apply",
+        "Business must be in manufacturing, services or trading — both new and existing units qualify",
+        "Project must be located in NEDFi's area of operation, the eight North Eastern states",
+        "Promoters must bring in at least 25% of the project cost as their own contribution"
+      ],
+      "benefits": [
+        "Term loan of up to 75% of the project cost",
+        "Interest from 7% p.a., calculated on a reducing balance",
+        "Repayment period of up to 84 months, with a moratorium of up to 12 months",
+        "Up to 18 months allowed for project implementation",
+        "No detailed project report needed for loans up to ₹25 lakh"
+      ],
+      "link": "https://www.nedfi.com/loan-for-existing-and-new-business/",
+      "note": "This is a repayable loan, not a grant. Security required: first charge on the unit's fixed assets, hypothecation of current assets, personal guarantee of promoters, plus any extra collateral available. An upfront fee of 1% of the loan + GST applies. Keep KYC documents and business proof (trade licence, MOA/AOA, GST registration, ITR or partnership deed) ready; apply via the 'Apply Now' form on NEDFi's site or call 0361-222-2200. The headline 7% is a starting rate — your actual rate depends on NEDFi's appraisal.",
+      "added": "2026-12-09"
     }
   ],
   "archive": [
@@ -11482,6 +11712,83 @@
       "link": "https://neatehub.org/programs/rkvy-raftaar",
       "note": "Applications opened 9 Nov 2026 and close 30 Nov 2026; they are reviewed on a rolling basis, so earlier is better. Apply via NEATEHUB's Accubate form linked on the programme page. Budget for travel to Jorhat for the committee pitch.",
       "added": "2026-11-18"
+    },
+    {
+      "id": "medtech-innovator-2027",
+      "title": "MedTech Innovator 2027 Accelerator",
+      "org": "MedTech Innovator (non-profit)",
+      "type": "Accelerator",
+      "amount": "Share of USD 700K+ prizes (top prize USD 350K)",
+      "amountMax": 30800000,
+      "deadline": "2026-12-01",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Medical devices",
+        "Diagnostics",
+        "Digital health"
+      ],
+      "equity": "Varies",
+      "summary": "A five-month, mentor-led accelerator for medical device, diagnostics and digital health companies that ends in a public prize competition. Non-US startups, including Indian ones, are welcome as long as they plan to enter the US market.",
+      "eligibility": [
+        "Building a medical device, diagnostic or digital health product",
+        "Early to mid-stage, with clinical validation in progress or on the horizon",
+        "A founder or C-suite leader must commit to the full five-month programme",
+        "Companies outside the US can apply but need a clear US market strategy",
+        "No fee to apply"
+      ],
+      "benefits": [
+        "Mentor matching with industry leaders and access to investors",
+        "Early-stage track competes for USD 350K and mid-stage track for USD 250K at the finals, plus extra awards",
+        "Showcase at The MedTech Conference",
+        "Partner resources and in-kind services through the programme"
+      ],
+      "link": "https://medtechinnovator.org/apply/",
+      "note": "Applications close 1 Dec 2026 (US time, so submit by 30 Nov in India to be safe). Applying is free, but selected companies pay a USD 15,000 programme fee in cash or as a USD 50K SAFE. Scholarships exist, and some specialty tracks require a USD 50K SAFE. Expect US travel for in-person events.",
+      "added": "2026-11-03"
+    },
+    {
+      "id": "biotools-innovator-2027",
+      "title": "BioTools Innovator 2027 Accelerator",
+      "org": "BioTools Innovator (MedTech Innovator group)",
+      "type": "Accelerator",
+      "amount": "Up to USD 250K grand prize (USD 300K+ pool)",
+      "amountMax": 22000000,
+      "deadline": "2026-12-01",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Life science tools",
+        "Diagnostics",
+        "Biotech"
+      ],
+      "equity": "Varies",
+      "summary": "A non-profit accelerator and prize competition for companies building life science research tools, diagnostics, software and services used by drug developers. Startups headquartered anywhere, including India, can apply if they have a US go-to-market plan.",
+      "eligibility": [
+        "Life science tools, diagnostics, software or services for drug developers (drug, biologic, cell and gene therapy developers are out of scope)",
+        "Pre-seed to Series B, with a prototype and proof of concept in hand or close to it",
+        "Raised no more than USD 25M in equity",
+        "International companies welcome with a clear US market strategy",
+        "Must be incorporated before the programme starts and attend two mandatory in-person events"
+      ],
+      "benefits": [
+        "USD 250K for the finals winner, USD 25K for each of up to four finalists and USD 10K for the best video",
+        "Mentorship from corporate partners, workshops and investor pitching",
+        "A BARDA-backed VANGUARD track for up to ten biotools startups, with its programme fee fully covered"
+      ],
+      "link": "https://biotoolsinnovator.org/apply/",
+      "note": "Closes 1 Dec 2026; no closing time is published, so submit a few days early. No application fee, but accepted companies pay USD 15,000 (cash, two instalments, or a USD 50K SAFE) unless they win a scholarship or join VANGUARD.",
+      "added": "2026-11-03"
     }
   ]
 }
