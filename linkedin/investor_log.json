@@ -440,5 +440,33 @@
    "Antariksh VC Fund",
    "360 ONE Asset"
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "theme": "Proptech & construction-tech investors",
+  "investors": [
+   "Brigade REAP",
+   "SucSEED Indovation Fund",
+   "Arali Ventures",
+   "SenseAI Ventures",
+   "Anthill Ventures",
+   "Athera Venture Partners",
+   "Mela Ventures",
+   "Orios Venture Partners"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "theme": "Founder-led & operator-led funds",
+  "investors": [
+   "Upekkha",
+   "Bharat Founders Fund",
+   "Better Capital",
+   "2am VC",
+   "Zeropearl VC",
+   "WEH Ventures",
+   "Whiteboard Capital",
+   "PeerCapital"
+  ]
  }
 ]
