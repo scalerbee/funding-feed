@@ -1,19 +1,18 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "roundups": [
   {
    "slug": "new-this-week",
    "kind": "time",
    "title": "New startup funding opportunities this week",
-   "intro": "Grants, challenges and accelerators added to The Fund Guy in the last 7 days. 75 open opportunities right now: the next deadline is 18 December 2026 (Global Citizen Prize 2027: Cisco Youth Leadership Award); 67 accept applications on a rolling basis; 62 take no equity; the largest is Agriculture Infrastructure Fund (AIF) — 3% Interest Subvention on Loans up to ₹2 Crore at up to ₹50 crore.",
-   "count": 75,
+   "intro": "Grants, challenges and accelerators added to The Fund Guy in the last 7 days. 70 open opportunities right now: the next deadline is 18 December 2026 (Global Citizen Prize 2027: Cisco Youth Leadership Award); 63 accept applications on a rolling basis; 55 take no equity; the largest is Agriculture Infrastructure Fund (AIF) — 3% Interest Subvention on Loans up to ₹2 Crore at up to ₹50 crore.",
+   "count": 70,
    "ids": [
     "global-citizen-cisco-youth-leadership-award-2027",
     "startuptn-gi-startup-innovation-challenge-2026",
     "indiaai-ncg-catch-2-cancer-ai-2026",
-    "atlassian-codegeist-2026",
     "karnataka-urban-solutions-challenge-2026",
-    "cognizant-open-agentic-web-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "bayer-foundation-women-entrepreneurs-award-2027",
     "alliance-dao-all20-crypto-accelerator",
     "agriculture-infrastructure-fund-3pct-subvention",
@@ -46,30 +45,24 @@
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
     "punjab-startup-quality-certification-reimbursement",
+    "cie-iiith-seeding-launchpad",
     "mp-product-startup-training-reimbursement",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
     "intercom-early-stage-program-93-off",
-    "uttarakhand-startup-marketing-assistance",
     "psg-step-meity-tide-2-eir-grant",
     "sikkim-startup-policy-2025-patent-reimbursement",
     "karnataka-startup-quality-certification-reimbursement",
-    "dot-tdip-telecom-standards-support-startups",
-    "uttarakhand-startup-product-development-assistance",
     "nagaland-ntiip-brand-building-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
-    "bihar-startup-acceleration-programme-support",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "sikkim-startup-policy-2025-marketing-networking",
     "sikkim-startup-policy-2025-quality-certification",
     "manipur-startup-scheme-seed-grant",
     "aic-iiith-akash-acceleration-program",
     "jk-mission-yuva-nano-enterprise-support",
-    "himachal-startup-dpr-preparation-subsidy",
     "goa-startup-promotion-marketing-assistance",
     "goa-startup-trademark-reimbursement",
-    "bihar-startup-matching-loan-success-fee",
-    "bihar-startup-patent-cost-support",
-    "bihar-startup-women-sc-st-pwd-additional-support",
     "amplitude-startup-scholarship-free-year",
     "jetbrains-startup-program-50-off",
     "github-for-startups-enterprise-free",
@@ -82,15 +75,17 @@
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "closing-soon",
    "kind": "time",
    "title": "Startup grants and challenges closing in the next 14 days",
-   "intro": "Apply soon: these calls close within two weeks. 17 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 15 take no equity; the largest is RE:FRAME PropTech Accelerator — Cohort 01 at up to ₹15 crore.",
-   "count": 17,
+   "intro": "Apply soon: these calls close within two weeks. 18 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 16 take no equity; the largest is RE:FRAME PropTech Accelerator — Cohort 01 at up to ₹15 crore.",
+   "count": 18,
    "ids": [
     "undp-generali-msme-insurance-2026",
     "ieee-undp-genai-for-good-cities-2026",
@@ -108,15 +103,16 @@
     "inc42-devx-reframe-proptech-2027",
     "startuptn-gi-startup-innovation-challenge-2026",
     "indiaai-ncg-catch-2-cancer-ai-2026",
-    "atlassian-codegeist-2026"
+    "atlassian-codegeist-2026",
+    "karnataka-urban-solutions-challenge-2026"
    ]
   },
   {
    "slug": "rolling",
    "kind": "time",
    "title": "Startup grants and schemes open all year (rolling)",
-   "intro": "No fixed last date: these schemes take applications throughout the year. 234 open opportunities right now: 234 accept applications on a rolling basis; 181 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 234,
+   "intro": "No fixed last date: these schemes take applications throughout the year. 238 open opportunities right now: 238 accept applications on a rolling basis; 184 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 238,
    "ids": [
     "prip-call-2-pharma-medtech",
     "mcgs-msme-equipment-loan-guarantee",
@@ -248,6 +244,7 @@
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
     "punjab-startup-quality-certification-reimbursement",
+    "cie-iiith-seeding-launchpad",
     "mp-product-startup-training-reimbursement",
     "chandigarh-startup-seed-mvp-grant",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
@@ -278,6 +275,7 @@
     "nagaland-ntiip-brand-building-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "sentry-for-startups-credits",
     "tides-iit-roorkee-tide-2-eir",
@@ -351,15 +349,17 @@
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "no-equity",
    "kind": "money",
    "title": "Non-dilutive startup funding (no equity taken)",
-   "intro": "Grants, prizes and schemes that do not take a stake in your company. 219 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 181 accept applications on a rolling basis; 219 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 219,
+   "intro": "Grants, prizes and schemes that do not take a stake in your company. 222 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 184 accept applications on a rolling basis; 222 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 222,
    "ids": [
     "prip-call-2-pharma-medtech",
     "mcgs-msme-equipment-loan-guarantee",
@@ -506,6 +506,7 @@
     "nagaland-ntiip-brand-building-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "sentry-for-startups-credits",
     "himachal-cm-startup-scheme-sustenance-allowance",
@@ -579,7 +580,9 @@
     "miller-center-accelerator-june-2027",
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
@@ -660,8 +663,8 @@
    "slug": "under-10-lakh",
    "kind": "money",
    "title": "Small startup grants up to ₹10 lakh",
-   "intro": "Smaller, faster grants for validating an idea or building a prototype. 86 open opportunities right now: the next deadline is 15 December 2026 (QNX Global Hackathon 2026 ($50,000 in Cash Prizes)); 81 accept applications on a rolling basis; 81 take no equity; the largest is Haryana Seed Funding for Startups Scheme — up to ₹10 Lakh at up to ₹10 lakh.",
-   "count": 86,
+   "intro": "Smaller, faster grants for validating an idea or building a prototype. 88 open opportunities right now: the next deadline is 15 December 2026 (QNX Global Hackathon 2026 ($50,000 in Cash Prizes)); 83 accept applications on a rolling basis; 82 take no equity; the largest is Haryana Seed Funding for Startups Scheme — up to ₹10 Lakh at up to ₹10 lakh.",
+   "count": 88,
    "ids": [
     "haryana-startup-seed-grant",
     "ihub-srujan",
@@ -680,6 +683,7 @@
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
     "punjab-startup-quality-certification-reimbursement",
+    "cie-iiith-seeding-launchpad",
     "mp-product-startup-training-reimbursement",
     "chandigarh-startup-seed-mvp-grant",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
@@ -713,6 +717,7 @@
     "nagaland-ntiip-brand-building-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "sentry-for-startups-credits",
     "tides-iit-roorkee-tide-2-eir",
@@ -803,9 +808,10 @@
    "slug": "students",
    "kind": "who",
    "title": "Startup funding open to students",
-   "intro": "Opportunities that student founders and campus teams can apply for. 18 open opportunities right now: the next deadline is 11 January 2027 (Cognizant Open Agentic Web Challenge); 14 accept applications on a rolling basis; 14 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
-   "count": 18,
+   "intro": "Opportunities that student founders and campus teams can apply for. 20 open opportunities right now: the next deadline is 10 January 2027 (Campus Tank Season 2 (2026–27) — Pitch for a Share of a $15M Pledged Fund); 15 accept applications on a rolling basis; 15 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
+   "count": 20,
    "ids": [
+    "apna-campus-tank-season-2-2026",
     "cognizant-open-agentic-web-challenge-2027",
     "xprize-accelerate-learning-last-mile-moonshot-2027",
     "microsoft-imagine-cup-2027",
@@ -822,6 +828,7 @@
     "cie-iiith-nidhi-prayas-prototype-grant",
     "psg-step-nidhi-prayas-prototype-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "tides-iit-roorkee-tide-2-eir",
     "gujarat-ssip"
    ]
@@ -830,8 +837,8 @@
    "slug": "type-grant",
    "kind": "type",
    "title": "Startup grants open now",
-   "intro": "Startup grants currently accepting applications. 162 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 151 accept applications on a rolling basis; 150 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 162,
+   "intro": "Startup grants currently accepting applications. 165 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 154 accept applications on a rolling basis; 153 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 165,
    "ids": [
     "elevate-nxt-2026-27",
     "elevate-minorities-2026",
@@ -942,6 +949,7 @@
     "uttarakhand-startup-product-development-assistance",
     "nagaland-ntiip-brand-building-assistance",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "sentry-for-startups-credits",
     "himachal-cm-startup-scheme-sustenance-allowance",
@@ -994,15 +1002,17 @@
     "modal-for-startups-gpu-credits",
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
-    "oil-india-sneh-startup-fund"
+    "oil-india-sneh-startup-fund",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "type-challenge",
    "kind": "type",
    "title": "Startup challenges and competitions open now",
-   "intro": "Startup challenges and competitions currently accepting applications. 29 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 3 accept applications on a rolling basis; 25 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
-   "count": 29,
+   "intro": "Startup challenges and competitions currently accepting applications. 30 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 3 accept applications on a rolling basis; 25 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
+   "count": 30,
    "ids": [
     "undp-generali-msme-insurance-2026",
     "ieee-undp-genai-for-good-cities-2026",
@@ -1018,6 +1028,7 @@
     "create-ai-agents-championship-2026",
     "idex",
     "t-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "cognizant-open-agentic-web-challenge-2027",
     "south-summit-madrid-2027-startup-competition",
     "innovation-world-cup-18",
@@ -1095,8 +1106,8 @@
    "slug": "type-equity",
    "kind": "type",
    "title": "Equity investment programmes open now",
-   "intro": "Equity investment programmes currently accepting applications. 20 open opportunities right now: 20 accept applications on a rolling basis; the largest is Zero Shot Fund at up to ₹35.2 crore.",
-   "count": 20,
+   "intro": "Equity investment programmes currently accepting applications. 21 open opportunities right now: 21 accept applications on a rolling basis; the largest is Zero Shot Fund at up to ₹35.2 crore.",
+   "count": 21,
    "ids": [
     "zero-shot-fund",
     "dst-nqm-quantum-startup-support",
@@ -1116,6 +1127,7 @@
     "birac-seed-fund-venture-center",
     "chitkara-ciif-nidhi-ssp-seed-support",
     "c-camp-aim-seed-fund-co-investment",
+    "cie-iiith-seeding-launchpad",
     "100unicorns",
     "tamil-nadu-sc-st-startup-fund"
    ]
@@ -1163,8 +1175,8 @@
    "slug": "stage-idea",
    "kind": "stage",
    "title": "Funding for idea stage startups",
-   "intro": "Open calls that fit idea stage startups. 99 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 81 accept applications on a rolling basis; 73 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 99,
+   "intro": "Open calls that fit idea stage startups. 101 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 82 accept applications on a rolling basis; 74 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 101,
    "ids": [
     "ieee-undp-genai-for-good-cities-2026",
     "entrepreneur-first-bangalore-ai-infra-2027",
@@ -1177,6 +1189,7 @@
     "create-ai-agents-championship-2026",
     "azim-premji-social-startups-2027",
     "t-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "cognizant-open-agentic-web-challenge-2027",
     "alliance-dao-all20-crypto-accelerator",
     "developerweek-2027-hackathon",
@@ -1235,6 +1248,7 @@
     "punjab-startup-seed-grant",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "tides-iit-roorkee-tide-2-eir",
     "himachal-cm-startup-scheme-sustenance-allowance",
@@ -1271,8 +1285,8 @@
    "slug": "stage-prototype",
    "kind": "stage",
    "title": "Funding for prototype stage startups",
-   "intro": "Open calls that fit prototype stage startups. 176 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 145 accept applications on a rolling basis; 136 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 176,
+   "intro": "Open calls that fit prototype stage startups. 180 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 148 accept applications on a rolling basis; 138 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 180,
    "ids": [
     "ieee-undp-genai-for-good-cities-2026",
     "elevate-nxt-2026-27",
@@ -1289,6 +1303,7 @@
     "create-ai-agents-championship-2026",
     "idex",
     "t-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "cognizant-open-agentic-web-challenge-2027",
     "keeling-curve-prize-2027",
     "alliance-dao-all20-crypto-accelerator",
@@ -1386,6 +1401,7 @@
     "sikkim-startup-policy-2025-rnd-lab-subsidy",
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
+    "cie-iiith-seeding-launchpad",
     "chandigarh-startup-seed-mvp-grant",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
     "intercom-early-stage-program-93-off",
@@ -1406,6 +1422,7 @@
     "uttarakhand-startup-product-development-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "tides-iit-roorkee-tide-2-eir",
     "himachal-cm-startup-scheme-sustenance-allowance",
@@ -1449,15 +1466,16 @@
     "tides-iit-roorkee-tbi-incubation",
     "i-dapt-hub-iit-bhu-startup-incubation",
     "punjab-startup-stamp-duty-reimbursement",
-    "oil-india-sneh-startup-fund"
+    "oil-india-sneh-startup-fund",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "stage-mvp",
    "kind": "stage",
    "title": "Funding for MVP stage startups",
-   "intro": "Open calls that fit MVP stage startups. 225 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 189 accept applications on a rolling basis; 172 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 225,
+   "intro": "Open calls that fit MVP stage startups. 229 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 192 accept applications on a rolling basis; 174 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 229,
    "ids": [
     "undp-generali-msme-insurance-2026",
     "ieee-undp-genai-for-good-cities-2026",
@@ -1478,6 +1496,7 @@
     "create-ai-agents-championship-2026",
     "idex",
     "t-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "cognizant-open-agentic-web-challenge-2027",
     "keeling-curve-prize-2027",
     "alliance-dao-all20-crypto-accelerator",
@@ -1598,6 +1617,7 @@
     "goa-startup-rd-expense-reimbursement",
     "sikkim-startup-policy-2025-rnd-lab-subsidy",
     "punjab-startup-quality-certification-reimbursement",
+    "cie-iiith-seeding-launchpad",
     "mp-product-startup-training-reimbursement",
     "chandigarh-startup-seed-mvp-grant",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
@@ -1683,15 +1703,17 @@
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "stage-revenue",
    "kind": "stage",
    "title": "Funding for early-revenue startups",
-   "intro": "Open calls that fit early-revenue startups. 199 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 166 accept applications on a rolling basis; 159 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 199,
+   "intro": "Open calls that fit early-revenue startups. 202 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 168 accept applications on a rolling basis; 161 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 202,
    "ids": [
     "undp-generali-msme-insurance-2026",
     "elevate-nxt-2026-27",
@@ -1710,6 +1732,7 @@
     "champalimaud-vision-award-2027",
     "birac-pcp-fund-rolling-2026",
     "t-challenge-2027",
+    "apna-campus-tank-season-2-2026",
     "keeling-curve-prize-2027",
     "bayer-foundation-women-entrepreneurs-award-2027",
     "alliance-dao-all20-crypto-accelerator",
@@ -1891,15 +1914,17 @@
     "miller-center-accelerator-june-2027",
     "andhra-pradesh-startup-interest-subsidy",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "stage-growth",
    "kind": "stage",
    "title": "Funding for growth-stage startups",
-   "intro": "Open calls that fit growth-stage startups. 131 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 109 accept applications on a rolling basis; 114 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 131,
+   "intro": "Open calls that fit growth-stage startups. 134 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 111 accept applications on a rolling basis; 116 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 134,
    "ids": [
     "elevate-nxt-2026-27",
     "south-summit-brazil-2027-startup-competition",
@@ -1912,6 +1937,7 @@
     "appworks-accelerator-aw34",
     "champalimaud-vision-award-2027",
     "birac-pcp-fund-rolling-2026",
+    "apna-campus-tank-season-2-2026",
     "keeling-curve-prize-2027",
     "bayer-foundation-women-entrepreneurs-award-2027",
     "wef-technology-pioneers-2027",
@@ -2031,15 +2057,17 @@
     "modal-for-startups-gpu-credits",
     "miller-center-accelerator-june-2027",
     "andhra-pradesh-startup-interest-subsidy",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
    "slug": "government",
    "kind": "scope",
    "title": "Government startup schemes and grants in India",
-   "intro": "Central ministries, government agencies and state startup missions. 174 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 161 accept applications on a rolling basis; 149 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 174,
+   "intro": "Central ministries, government agencies and state startup missions. 175 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 162 accept applications on a rolling basis; 150 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 175,
    "ids": [
     "elevate-nxt-2026-27",
     "elevate-minorities-2026",
@@ -2167,6 +2195,7 @@
     "nagaland-ntiip-brand-building-assistance",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "tides-iit-roorkee-tide-2-eir",
     "himachal-cm-startup-scheme-sustenance-allowance",
     "tamil-nadu-startup-ipr-reimbursement",
@@ -2221,8 +2250,8 @@
    "slug": "india-national",
    "kind": "scope",
    "title": "Pan-India startup funding opportunities",
-   "intro": "Open to startups from any Indian state. 75 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 67 accept applications on a rolling basis; 42 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 75,
+   "intro": "Open to startups from any Indian state. 79 open opportunities right now: the next deadline is 10 December 2026 (UNDP–Generali MSME Insurance Innovation Challenge (India)); 70 accept applications on a rolling basis; 44 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 79,
    "ids": [
     "undp-generali-msme-insurance-2026",
     "entrepreneur-first-bangalore-ai-infra-2027",
@@ -2232,6 +2261,7 @@
     "idex",
     "azim-premji-social-startups-2027",
     "birac-pcp-fund-rolling-2026",
+    "apna-campus-tank-season-2-2026",
     "prip-call-2-pharma-medtech",
     "mcgs-msme-equipment-loan-guarantee",
     "agriculture-infrastructure-fund-3pct-subvention",
@@ -2280,11 +2310,13 @@
     "madeit-iiitdm-nidhi-prayas",
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
+    "cie-iiith-seeding-launchpad",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
     "cie-iiith-cv-labs-prototype-grant",
     "psg-step-meity-tide-2-eir-grant",
     "aic-nifie-iim-mumbai-incubation-seed",
     "dot-tdip-telecom-standards-support-startups",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "tides-iit-roorkee-tide-2-eir",
     "zoho-for-startups-credits",
     "aic-iiith-akash-acceleration-program",
@@ -2298,15 +2330,16 @@
     "wadhwani-liftoff-msme-growth",
     "i-dapt-hub-iit-bhu-startup-incubation",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india"
    ]
   },
   {
    "slug": "global-open-to-india",
    "kind": "scope",
    "title": "Global grants and challenges Indian startups can apply for",
-   "intro": "International calls that accept applications from India. 67 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 37 accept applications on a rolling basis; 55 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
-   "count": 67,
+   "intro": "International calls that accept applications from India. 68 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 38 accept applications on a rolling basis; 56 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
+   "count": 68,
    "ids": [
     "ieee-undp-genai-for-good-cities-2026",
     "south-summit-brazil-2027-startup-competition",
@@ -2374,7 +2407,8 @@
     "github-for-startups-enterprise-free",
     "linear-for-startups-business-plan-free",
     "modal-for-startups-gpu-credits",
-    "miller-center-accelerator-june-2027"
+    "miller-center-accelerator-june-2027",
+    "pinecone-startup-program"
    ]
   },
   {
@@ -2752,8 +2786,8 @@
    "slug": "sector-ai",
    "kind": "sector",
    "title": "Startup funding for AI and deep-tech",
-   "intro": "Open calls for AI and deep-tech startups. 102 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 80 accept applications on a rolling basis; 65 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 102,
+   "intro": "Open calls for AI and deep-tech startups. 105 open opportunities right now: the next deadline is 13 December 2026 (GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)); 83 accept applications on a rolling basis; 67 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 105,
    "ids": [
     "ieee-undp-genai-for-good-cities-2026",
     "entrepreneur-first-bangalore-ai-infra-2027",
@@ -2832,12 +2866,14 @@
     "cie-iiith-nidhi-prayas-prototype-grant",
     "sikkim-startup-policy-2025-rnd-lab-subsidy",
     "psg-step-nidhi-prayas-prototype-grant",
+    "cie-iiith-seeding-launchpad",
     "intercom-early-stage-program-93-off",
     "cie-iiith-cv-labs-prototype-grant",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
     "assam-asip-patent-reimbursement",
     "dot-tdip-telecom-standards-support-startups",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "elevenlabs-startup-grants",
     "sentry-for-startups-credits",
     "tides-iit-roorkee-tide-2-eir",
@@ -2856,7 +2892,8 @@
     "tides-iit-roorkee-tbi-incubation",
     "i-dapt-hub-iit-bhu-startup-incubation",
     "modal-for-startups-gpu-credits",
-    "oil-india-sneh-startup-fund"
+    "oil-india-sneh-startup-fund",
+    "pinecone-startup-program"
    ]
   },
   {
@@ -2909,8 +2946,8 @@
    "slug": "sector-health",
    "kind": "sector",
    "title": "Startup funding for healthtech, medtech and biotech",
-   "intro": "Open calls for healthtech, medtech and biotech startups. 43 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 30 accept applications on a rolling basis; 28 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 43,
+   "intro": "Open calls for healthtech, medtech and biotech startups. 44 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 31 accept applications on a rolling basis; 29 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 44,
    "ids": [
     "elevate-nxt-2026-27",
     "qnx-global-hackathon-2026",
@@ -2951,6 +2988,7 @@
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
     "karnataka-startup-quality-certification-reimbursement",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "tides-iit-roorkee-tide-2-eir",
     "manipur-startup-scheme-seed-grant",
     "wadhwani-liftoff-msme-growth",
@@ -3095,8 +3133,8 @@
    "slug": "sector-defence",
    "kind": "sector",
    "title": "Startup funding for defence and aerospace",
-   "intro": "Open calls for defence and aerospace startups. 9 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 6 accept applications on a rolling basis; 6 take no equity; the largest is DRDO Technology Development Fund (TDF) for Startups & MSMEs at up to ₹10 crore.",
-   "count": 9,
+   "intro": "Open calls for defence and aerospace startups. 10 open opportunities right now: the next deadline is 14 December 2026 (ELEVATE NxT 2026–27 (DeepTech)); 7 accept applications on a rolling basis; 7 take no equity; the largest is DRDO Technology Development Fund (TDF) for Startups & MSMEs at up to ₹10 crore.",
+   "count": 10,
    "ids": [
     "elevate-nxt-2026-27",
     "idex",
@@ -3105,6 +3143,7 @@
     "iima-ventures-jaivel-aerospace-defence-fund",
     "up-deeptech-enhanced-prototype-seed-grant",
     "tihan-iith-startup-proposals-autonomous-navigation",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "up-deeptech-royalty-rd-matching-grant",
     "i-dapt-hub-iit-bhu-startup-incubation"
    ]
@@ -3116,11 +3155,12 @@
    "week": "2026-W50",
    "from": "2026-12-07",
    "to": "2026-12-13",
-   "title": "30 new startup funding opportunities: week of 7 December 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 7 December 2026 and 13 December 2026. 30 of 30 are still open.",
-   "count": 30,
+   "title": "35 new startup funding opportunities: week of 7 December 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 7 December 2026 and 13 December 2026. 35 of 35 are still open.",
+   "count": 35,
    "ids": [
     "karnataka-urban-solutions-challenge-2026",
+    "apna-campus-tank-season-2-2026",
     "bayer-foundation-women-entrepreneurs-award-2027",
     "alliance-dao-all20-crypto-accelerator",
     "rajasthan-vishwakarma-yuva-udyami-protsahan-yojana",
@@ -3135,11 +3175,13 @@
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
     "punjab-startup-quality-certification-reimbursement",
+    "cie-iiith-seeding-launchpad",
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
     "psg-step-meity-tide-2-eir-grant",
     "karnataka-startup-quality-certification-reimbursement",
     "up-cm-yuva-interest-free-loan",
     "uttarakhand-mukhyamantri-swarojgar-yojana-2",
+    "ihub-hci-iit-mandi-cps-prayas-grant",
     "goa-startup-promotion-marketing-assistance",
     "goa-startup-trademark-reimbursement",
     "tides-iit-roorkee-tbi-incubation",
@@ -3149,7 +3191,9 @@
     "andhra-pradesh-startup-interest-subsidy",
     "punjab-startup-stamp-duty-reimbursement",
     "oil-india-sneh-startup-fund",
-    "nedfi-loan-existing-new-business"
+    "nedfi-loan-existing-new-business",
+    "hubspot-for-startups-bootstrap-india",
+    "pinecone-startup-program"
    ]
   },
   {
@@ -3422,11 +3466,10 @@
    "week": "2026-W45",
    "from": "2026-11-02",
    "to": "2026-11-08",
-   "title": "16 new startup funding opportunities: week of 2 November 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 2 November 2026 and 8 November 2026. 12 of 16 are still open.",
-   "count": 16,
+   "title": "15 new startup funding opportunities: week of 2 November 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 2 November 2026 and 8 November 2026. 12 of 15 are still open.",
+   "count": 15,
    "ids": [
-    "uplink-ai-plastics-value-chain-2026",
     "entrepreneur-first-bangalore-winter-2027",
     "d-prize-global-competition-2026",
     "nexa-lighthouse-asia-pacific-2026",

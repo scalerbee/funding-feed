@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -849,46 +849,6 @@
       "link": "https://aiforgood.itu.int/about-us/innovation-factory/",
       "note": "Applications run through ITU's Innovation Factory startup form and feed a series of monthly pitching sessions until May 2027, so apply early to get a slot (one listing names 23 November 2026 for the next intake). The pre-final is on 22 June 2027 and the Grand Finale on 24 June 2027 in Geneva — travel costs aren't stated. ITU warns it is not linked to any paid pitch-coaching services offering 'guaranteed' entry.",
       "added": "2026-11-06"
-    },
-    {
-      "id": "uplink-ai-plastics-value-chain-2026",
-      "title": "UpLink AI for Plastic Value Chain Transformation Challenge",
-      "org": "UpLink (World Economic Forum) with the WEF Circular Economy Transformation Initiative",
-      "type": "Challenge",
-      "amount": "Non-cash: UpLink Ventures recognition, WEF access & visibility",
-      "amountMax": 0,
-      "deadline": "2026-12-02",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Climate",
-        "Circular Economy",
-        "AI",
-        "Materials",
-        "Waste Management",
-        "Manufacturing"
-      ],
-      "equity": "No equity",
-      "summary": "The World Economic Forum's open-innovation platform is looking for early-stage ventures that use AI to fix the plastics value chain, from designing better materials and products to sorting, recovering and returning hard-to-recycle waste to industry. Selected teams join a 2027 UpLink cohort with access to WEF's plastics and circular-economy community.",
-      "eligibility": [
-        "Early-stage ventures with an AI-driven solution for some part of the plastics value chain; open globally, Indian startups included",
-        "Must choose one primary track: better material/product design, making recovered or alternative materials work in production, high-purity data-rich recovery, or turning hard-to-recycle waste into usable feedstock",
-        "Ventures already named UpLink Ventures in an earlier challenge are not eligible",
-        "Judged on solution quality, impact, scalability of the business model, traction signals and team"
-      ],
-      "benefits": [
-        "Recognition as an UpLink Venture of the World Economic Forum",
-        "Access to selected WEF and partner events, projects and communities, including the Plastics Technology and Innovation workstream",
-        "Visibility through WEF and UpLink channels — useful for corporate pilots and investor credibility",
-        "Chance to contribute a case study to WEF's Plastics and Technology report (planned for summer 2027)"
-      ],
-      "link": "https://uplink.weforum.org/systems-industries-ai-supply-chains-ai-for-plastics-value-chains-transformation",
-      "note": "Submissions close 2 December 2026 at 11:59 pm CET (about 4:29 am IST on 3 December). There is no cash prize — the value is WEF network access and visibility. Timeline: review Dec 2026–Feb 2027, pitch day March 2027, cohort announced April 2027, programme starts May 2027. No application fee is mentioned.",
-      "added": "2026-11-07"
     },
     {
       "id": "bihar-startup-seed-fund",
@@ -10536,6 +10496,200 @@
       "link": "https://www.nedfi.com/loan-for-existing-and-new-business/",
       "note": "This is a repayable loan, not a grant. Security required: first charge on the unit's fixed assets, hypothecation of current assets, personal guarantee of promoters, plus any extra collateral available. An upfront fee of 1% of the loan + GST applies. Keep KYC documents and business proof (trade licence, MOA/AOA, GST registration, ITR or partnership deed) ready; apply via the 'Apply Now' form on NEDFi's site or call 0361-222-2200. The headline 7% is a starting rate — your actual rate depends on NEDFi's appraisal.",
       "added": "2026-12-09"
+    },
+    {
+      "id": "apna-campus-tank-season-2-2026",
+      "title": "Campus Tank Season 2 (2026–27) — Pitch for a Share of a $15M Pledged Fund",
+      "org": "apna.co with Chandigarh University",
+      "type": "Challenge",
+      "amount": "Share of a US$15 million pledged investment pool",
+      "amountMax": 0,
+      "deadline": "2027-01-10",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Campus Tank is a nationwide, multi-round startup pitch contest run by job platform apna.co and Chandigarh University, where founders from idea stage up to Series A compete for investment from a US$15 million pledged pool. Season 2 runs from October 2026 to late February 2027, and the first round (idea submission) closes on 10 January 2027.",
+      "eligibility": [
+        "Open to founders from anywhere in India — you do not need to be from Chandigarh University or any particular college",
+        "The founder must be a graduate or currently studying for a graduation degree; no age limit is set",
+        "Any stage from a raw idea, prototype or MVP through pre-revenue or early traction, up to Series A",
+        "To actually receive investment, the startup must be (or become) a Private Limited Company, incorporated within the last 10 years, with annual revenue under ₹100 crore and DPIIT recognition held or applied for"
+      ],
+      "benefits": [
+        "Chance to raise pre-seed to Series A investment from a pledged fund of US$15 million",
+        "Multi-round pitching through to a final round in February 2027, with exposure to investors (Venture Catalysts is listed as an investment partner)",
+        "Free to enter — there is no application fee",
+        "Visibility on a national platform backed by apna.co and Chandigarh University"
+      ],
+      "link": "https://apna.co/contests/campus-tank-2025",
+      "note": "Idea Submission (round 1) closes 10 January 2027; later rounds run until 26 February 2027. Applying is free. The organisers do not publish a per-startup cheque size or equity terms, so treat the $15M as a pledged pool, not guaranteed funding, and clarify valuation/equity before accepting any offer. Unregistered teams can enter, but must incorporate as a Pvt Ltd and hold or apply for DPIIT recognition to receive money. The official page URL still says 2025 but shows the Season 2 (2026–27) details.",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ihub-hci-iit-mandi-cps-prayas-grant",
+      "title": "CPS-PRAYAS Prototype Grant at iHub & HCI Foundation, IIT Mandi (up to ₹5 Lakh)",
+      "org": "iHub and HCI Foundation, IIT Mandi (DST NM-ICPS Technology Innovation Hub), with IIT Mandi Catalyst",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh grant",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Human-Computer Interaction",
+        "Deeptech",
+        "Healthcare",
+        "Environment",
+        "IT",
+        "Defence"
+      ],
+      "equity": "No equity",
+      "summary": "IIT Mandi's Technology Innovation Hub for human-computer interaction gives individual innovators and very early startups a grant of up to ₹5 lakh to turn an HCI idea into a working prototype. Projects run for 6 to 18 months and are supported through the hub's incubator, IIT Mandi Catalyst.",
+      "eligibility": [
+        "Individual innovators with a technology idea, or startups still at the idea-to-prototype stage",
+        "The idea must solve a human-computer interaction problem — for example in healthcare, the environment, IT, or defence and security (the list is not exhaustive)",
+        "Startups already in the commercialisation phase are not eligible",
+        "Full-time students can apply, but need a No Objection Certificate from their institution confirming the IP will stay with the innovator"
+      ],
+      "benefits": [
+        "Grant of up to ₹5 lakh to build a prototype",
+        "Project window of 6 to 18 months",
+        "Mentoring and incubation support through IIT Mandi Catalyst and the iHub team",
+        "IP generated stays with the innovator (as stated for student applicants)"
+      ],
+      "link": "https://iitmandi.ac.in/TIH-HCI",
+      "note": "The hub's official page says CPS-PRAYAS applications are invited, with no closing date shown, but it does not post an online form — email tih@ihubiitmandi.in (phone +91 90154 58338) to get the current application format before preparing a proposal. The ₹5 lakh cap and 6–18 month duration come from the hub's own CPS-PRAYAS details document. Only HCI-focused ideas qualify; students must attach an NOC from their institute.",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cie-iiith-seeding-launchpad",
+      "title": "Seeding @ Launchpad — 6-Month Deep-Tech Incubation with ₹5–10 Lakh Seed at CIE IIIT Hyderabad",
+      "org": "Centre for Innovation & Entrepreneurship (CIE), IIIT Hyderabad",
+      "type": "Equity",
+      "amount": "₹5–10 lakh seed for 4% equity",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI/ML",
+        "Robotics",
+        "AR/VR",
+        "NLP"
+      ],
+      "equity": "Takes equity",
+      "summary": "CIE at IIIT Hyderabad runs Seeding @ Launchpad, a six-month incubation track for early deep-tech startups that comes with a seed cheque of roughly ₹5–10 lakh, sized by the selection panel according to how far the product has progressed. In return the incubator takes a 4% equity stake.",
+      "eligibility": [
+        "Startup must be based in India",
+        "At least one founder must be working on the venture full time",
+        "Product should be deep-tech — for example AI/ML, NLP, robotics or AR/VR",
+        "A basic MVP is preferred, though earlier teams with strong technology are considered",
+        "Shortlisted teams must pitch in person to a panel at IIIT Hyderabad"
+      ],
+      "benefits": [
+        "Seed funding of about ₹5–10 lakh, decided by the panel based on stage and technology",
+        "Six months of structured incubation: idea validation, competitive positioning, customer segmentation and early go-to-market planning",
+        "Hands-on help building the MVP and landing first pilot customers",
+        "Access to IIIT Hyderabad research labs for the technical side of the product",
+        "Introductions to mentors and investors, plus startup support services"
+      ],
+      "link": "https://cie.iiit.ac.in/ojas-seeding/",
+      "note": "Applications are taken through the F6S form linked on the CIE page; the page shows no closing date. Catches: CIE takes 4% equity for the seed money, selected startups must take at least one incubation seat at ₹4,500 per seat per month (seat rental is mandatory), and travel to the in-person pitch at IIIT Hyderabad is not reimbursed. Decisions usually come about a week after the pitch. Queries: incubation@iiith.org.",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "hubspot-for-startups-bootstrap-india",
+      "title": "HubSpot for Startups Bootstrap Program — 30% Off Paid Tools for Indian Startups",
+      "org": "HubSpot",
+      "type": "Grant",
+      "amount": "30% off HubSpot paid tools in year 1",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "B2B",
+        "B2C",
+        "Sales & Marketing Tech"
+      ],
+      "equity": "No equity",
+      "summary": "HubSpot's Bootstrap Program gives self-funded tech startups incorporated in India (and other eligible Asian countries) a 30% discount on HubSpot's paid CRM, marketing, sales and service tools for their first year, with no VC or accelerator backing required.",
+      "eligibility": [
+        "Company must be incorporated in an eligible Asian country — India is on the list",
+        "Founded within the last 5 years",
+        "Must be a technology company selling B2B, B2C or both — agencies are not eligible",
+        "Must NOT be backed by a VC, accelerator or incubator (VC/accelerator-backed startups should apply through HubSpot's partner route instead)",
+        "Small team (HubSpot caps headcount at up to 25 employees depending on region) and annual revenue below the limits on the form (top bracket listed is just under US$2 million)"
+      ],
+      "benefits": [
+        "30% off HubSpot's paid tools for the first year",
+        "Applies to newly purchased Hubs, and to upgrades of existing Starter plans to Professional or Enterprise",
+        "Joining the startup programme itself is free",
+        "Access to HubSpot for Startups resources and follow-up support from the programme team"
+      ],
+      "link": "https://www.hubspot.com/startups/asia",
+      "note": "Rolling — apply any time through the 'Apply Now' form, which asks for name, email, country, website, team size, founding year, industry and annual revenue; the HubSpot for Startups team then checks eligibility and contacts you. Catches: the discount can't be applied to paid HubSpot products you already own, and misstating eligibility can lead to the discount being withdrawn and clawed back. The page does not confirm what discount (if any) applies after year 1. Questions: hsfs@hubspot.com.",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pinecone-startup-program",
+      "title": "Pinecone Startup Program — Free Standard Tier, Pro Support & Usage Credits",
+      "org": "Pinecone Systems",
+      "type": "Grant",
+      "amount": "Free Standard tier + Pro Support + usage credits (amount not published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Vector Database",
+        "Developer Tools",
+        "SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "Pinecone, the vector-database company, runs a startup programme that gives early-stage AI teams free access to its Standard tier and Pro Support plus usage credits and discounts, useful for anyone building retrieval-augmented (RAG), search or recommendation products.",
+      "eligibility": [
+        "Startups with fewer than 100 employees",
+        "Funding stage of Series A or earlier",
+        "Open to startups worldwide, including India — no country restriction is stated",
+        "Should be building or planning a product that uses vector search (RAG, semantic search, recommendations, agents' memory etc.)"
+      ],
+      "benefits": [
+        "Free access to Pinecone's Standard tier",
+        "Pro Support, including a dedicated Slack channel with the Pinecone team",
+        "Standard-tier features such as deployment on any cloud/region, role-based access control, backups, bulk import and Prometheus metrics",
+        "Additional usage credits and discounts (amount decided case by case)"
+      ],
+      "link": "https://pinecone.io/startup-program",
+      "note": "Rolling — apply via the 'Join the Program' contact form on the official page; no deadline is listed. Pinecone does not publish the size of the credit grant or how long the free access lasts, so confirm both before committing your architecture (email startups@pinecone.io). Accelerator or VC partners may have separate partner terms.",
+      "added": "2026-12-10"
     }
   ],
   "archive": [
@@ -11789,6 +11943,46 @@
       "link": "https://biotoolsinnovator.org/apply/",
       "note": "Closes 1 Dec 2026; no closing time is published, so submit a few days early. No application fee, but accepted companies pay USD 15,000 (cash, two instalments, or a USD 50K SAFE) unless they win a scholarship or join VANGUARD.",
       "added": "2026-11-03"
+    },
+    {
+      "id": "uplink-ai-plastics-value-chain-2026",
+      "title": "UpLink AI for Plastic Value Chain Transformation Challenge",
+      "org": "UpLink (World Economic Forum) with the WEF Circular Economy Transformation Initiative",
+      "type": "Challenge",
+      "amount": "Non-cash: UpLink Ventures recognition, WEF access & visibility",
+      "amountMax": 0,
+      "deadline": "2026-12-02",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Climate",
+        "Circular Economy",
+        "AI",
+        "Materials",
+        "Waste Management",
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "The World Economic Forum's open-innovation platform is looking for early-stage ventures that use AI to fix the plastics value chain, from designing better materials and products to sorting, recovering and returning hard-to-recycle waste to industry. Selected teams join a 2027 UpLink cohort with access to WEF's plastics and circular-economy community.",
+      "eligibility": [
+        "Early-stage ventures with an AI-driven solution for some part of the plastics value chain; open globally, Indian startups included",
+        "Must choose one primary track: better material/product design, making recovered or alternative materials work in production, high-purity data-rich recovery, or turning hard-to-recycle waste into usable feedstock",
+        "Ventures already named UpLink Ventures in an earlier challenge are not eligible",
+        "Judged on solution quality, impact, scalability of the business model, traction signals and team"
+      ],
+      "benefits": [
+        "Recognition as an UpLink Venture of the World Economic Forum",
+        "Access to selected WEF and partner events, projects and communities, including the Plastics Technology and Innovation workstream",
+        "Visibility through WEF and UpLink channels — useful for corporate pilots and investor credibility",
+        "Chance to contribute a case study to WEF's Plastics and Technology report (planned for summer 2027)"
+      ],
+      "link": "https://uplink.weforum.org/systems-industries-ai-supply-chains-ai-for-plastics-value-chains-transformation",
+      "note": "Submissions close 2 December 2026 at 11:59 pm CET (about 4:29 am IST on 3 December). There is no cash prize — the value is WEF network access and visibility. Timeline: review Dec 2026–Feb 2027, pitch day March 2027, cohort announced April 2027, programme starts May 2027. No application fee is mentioned.",
+      "added": "2026-11-07"
     }
   ]
 }
