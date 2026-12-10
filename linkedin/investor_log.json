@@ -468,5 +468,33 @@
    "Whiteboard Capital",
    "PeerCapital"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "theme": "Indian B2B & deep-tech VCs",
+  "investors": [
+   "BoldCap",
+   "Capital 2B",
+   "YourNest Venture Capital",
+   "Unicorn India Ventures",
+   "Exfinity Venture Partners",
+   "Endiya Partners",
+   "Iron Pillar",
+   "Avataar Venture Partners"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "theme": "Government grants & funds",
+  "investors": [
+   "DST NIDHI-PRAYAS",
+   "Startup India Seed Fund",
+   "Kerala Startup Mission",
+   "TANSEED (StartupTN)",
+   "Karnataka ELEVATE",
+   "MeitY SAMRIDH",
+   "BIRAC (BIG & RDI Fund)",
+   "SIDBI Fund of Funds (FFS)"
+  ]
  }
 ]

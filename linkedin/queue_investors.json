@@ -1,192 +1,5 @@
 [
  {
-  "post_after": "2026-12-08T05:00:00Z",
-  "id": "2026-12-08-investors-edtech-skilling",
-  "preview": false,
-  "text": "PhysicsWallah became a unicorn on its very first institutional cheque: a $100M Series A in 2022 led by WestBridge and US edtech specialist GSV Ventures.\n\nEdtech money in India hasn't disappeared. It has moved to founders who can show real learning outcomes and sound unit economics.\n\nThis carousel lists 9 investors backing Indian edtech and skilling founders: student-founder fund gradCapital, early-stage players GSF, All In Capital and Pravega Ventures, global edtech specialists GSV and Owl Ventures, the Michael & Susan Dell Foundation, and two strategic buyers, Classplus and PhysicsWallah. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: edtech investors have already paid for growth bought with ads. Lead with completion rates, score or placement gains, and how fast you earn back what you spend to acquire a learner. Pitching a strategic like PW or Classplus? Show the new exam, region or learner segment you bring them.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #EdTech",
-  "document_title": "9 edtech & skilling investors that back Indian founders",
-  "carousel": {
-   "kicker": "Investor list · Edtech & skilling",
-   "title": "9 edtech & skilling investors that back Indian founders",
-   "subtitle": "Student funds, edtech specialists, impact capital and strategic buyers: stage, cheques and how to reach",
-   "investors": [
-    {
-     "name": "gradCapital",
-     "hq": "Bengaluru, India",
-     "type": "Student-founder VC",
-     "stage": "Pre-seed (college student teams)",
-     "cheque": "~$40K for ~4% (2023 report)",
-     "sectors": [
-      "Sector-agnostic",
-      "Student-built tech"
-     ],
-     "india_portfolio": [
-      "Stimuler",
-      "Zepto"
-     ],
-     "reach": "gradcapital.in",
-     "note": "Still in college? Its whole fund is for student founders; it backed English-learning app Stimuler."
-    },
-    {
-     "name": "GSF Accelerator",
-     "hq": "India",
-     "type": "Accelerator + angel network",
-     "stage": "Pre-seed to seed",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Edtech",
-      "Consumer tech",
-      "Deeptech"
-     ],
-     "india_portfolio": [
-      "Arivihan",
-      "Codingal"
-     ],
-     "reach": "gsfindia.com",
-     "note": "Its angels joined AI-tutoring startup Arivihan's rounds; useful for first-time founders who need a network."
-    },
-    {
-     "name": "All In Capital",
-     "hq": "Mumbai, India",
-     "type": "Pre-seed VC",
-     "stage": "Pre-seed & seed (leads rounds)",
-     "cheque": "₹3–5 Cr (Fund II target)",
-     "sectors": [
-      "Consumer tech",
-      "Fintech",
-      "Deeptech",
-      "Edtech"
-     ],
-     "india_portfolio": [
-      "NPrep",
-      "Magma",
-      "NewMe",
-      "PierSight"
-     ],
-     "reach": "allincapital.vc",
-     "note": "Only invests as lead, even at pre-seed. It led nursing-prep startup NPrep's 2025 round."
-    },
-    {
-     "name": "Pravega Ventures",
-     "hq": "India",
-     "type": "Early-stage VC",
-     "stage": "Seed to Series A",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Edu-finance",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "GyanDhan",
-      "Otto Money"
-     ],
-     "reach": "pravegavc.com",
-     "note": "Co-invested in GyanDhan's ₹50 Cr Series A with Classplus. A fit if you finance education."
-    },
-    {
-     "name": "GSV Ventures",
-     "hq": "Chicago, USA",
-     "type": "Edtech-specialist VC",
-     "stage": "Seed to growth",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Edtech",
-      "Workforce",
-      "AI learning"
-     ],
-     "india_portfolio": [
-      "PhysicsWallah",
-      "Classplus",
-      "LEAD"
-     ],
-     "reach": "gsv.ventures",
-     "note": "Co-led PhysicsWallah's first institutional round. Show learning outcomes and unit economics, not just users."
-    },
-    {
-     "name": "Owl Ventures",
-     "hq": "San Francisco, USA",
-     "type": "Edtech-specialist VC",
-     "stage": "Pre-seed to IPO",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Edtech",
-      "Workforce",
-      "AI learning"
-     ],
-     "india_portfolio": [
-      "Tetr College",
-      "Leap"
-     ],
-     "reach": "owlvc.com (Share Your Deck form)",
-     "note": "Co-led Tetr College's $18M round in 2025. Pitch with a global or cross-border angle."
-    },
-    {
-     "name": "Michael & Susan Dell Foundation",
-     "hq": "Austin, USA (India programme)",
-     "type": "Foundation: equity & debt",
-     "stage": "Early to growth",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "K-12",
-      "Skilling",
-      "Higher ed",
-      "Livelihoods"
-     ],
-     "india_portfolio": [
-      "Airblack",
-      "byteXL",
-      "ConveGenius",
-      "Vidyakul"
-     ],
-     "reach": "dell.org/apply",
-     "note": "Impact-first: lead with job or learning outcomes for low-income learners. Offers equity and debt."
-    },
-    {
-     "name": "Classplus",
-     "hq": "Noida, India",
-     "type": "Strategic (edtech company)",
-     "stage": "Strategic stakes, early to Series A",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Test prep",
-      "Creator-led edtech",
-      "Edu-finance"
-     ],
-     "india_portfolio": [
-      "Gyan Live",
-      "Abhinay Maths",
-      "GyanDhan",
-      "Testbook"
-     ],
-     "reach": "classplusapp.com",
-     "note": "Backs creator-led and regional test-prep players, and brings its platform and distribution with the money."
-    },
-    {
-     "name": "PhysicsWallah",
-     "hq": "Noida, India",
-     "type": "Strategic (listed edtech)",
-     "stage": "Minority & majority stakes",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Test prep",
-      "Civil services",
-      "Higher ed",
-      "Skilling"
-     ],
-     "india_portfolio": [
-      "Sarrthi IAS",
-      "Xylem Learning",
-      "Utkarsh Classes",
-      "College Vidya"
-     ],
-     "reach": "pw.live/investor-relations",
-     "note": "Buys stakes in profitable, offline-heavy prep brands, so treat it as a later partner or exit route."
-    }
-   ],
-   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-  }
- },
- {
   "post_after": "2026-12-08T10:00:00Z",
   "id": "2026-12-08-investors-spacetech-defence",
   "preview": false,
@@ -695,6 +508,355 @@
      ],
      "reach": "peercapital.in",
      "note": "Partners include Cloudnine Hospitals co-founder Rohit MA; co-led Karta AI's seed in 2026."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-10T05:00:00Z",
+  "id": "2026-12-10-investors-indian-b2b-deeptech-vcs",
+  "preview": false,
+  "text": "CloudSEK's first institutional cheque came from an Indian B2B fund, Exfinity Venture Partners. Its partial exit in 2026 returned roughly 13x.\n\nIndia's B2B and deep-tech funds get fewer headlines than consumer VCs, yet they sit behind enterprise names like Darwinbox, Uniphore, Amagi and Spendflo.\n\nThis carousel lists 8 of them in stage order: BoldCap and Capital 2B for pre-seed, YourNest and Unicorn India Ventures for IP-led hardware, Exfinity and Endiya for pre-Series A leads, and Iron Pillar and Avataar for when you are past Series A. Each slide has stage, cheque size where disclosed, Indian portfolio and the official way in.\n\nA practical tip: these investors test the technology before they read the deck. Lead with what is hard to copy (IP, chip design, proprietary data) and with proof from paying enterprise customers or signed pilots. Two of these funds now say openly that they skip thin AI-wrapper products.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #DeepTech",
+  "document_title": "8 B2B & deep-tech VCs that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Indian B2B & deep tech",
+   "title": "8 B2B & deep-tech VCs that back Indian founders",
+   "subtitle": "Indian funds for enterprise, AI and hard-tech founders, from pre-seed to growth: cheques, portfolio, how to reach",
+   "investors": [
+    {
+     "name": "BoldCap",
+     "hq": "India",
+     "type": "Early-stage B2B fund",
+     "stage": "Pre-seed & seed",
+     "cheque": "Not disclosed ($25M Fund II)",
+     "sectors": [
+      "AI-native B2B",
+      "SaaS",
+      "Agentic AI"
+     ],
+     "india_portfolio": [
+      "Spendflo",
+      "Testsigma",
+      "SpotDraft",
+      "Maximor"
+     ],
+     "reach": "boldcap.com",
+     "note": "Now prefers AI-native products over classic SaaS; bring a sharp global GTM story."
+    },
+    {
+     "name": "Capital 2B",
+     "hq": "New Delhi, India",
+     "type": "Early-stage tech VC",
+     "stage": "Pre-seed to Series A",
+     "cheque": "$200K–$3M (stated 2022)",
+     "sectors": [
+      "Deep tech",
+      "Enterprise apps",
+      "Dev tools",
+      "Fintech"
+     ],
+     "india_portfolio": [
+      "Beatoven.ai",
+      "Castler",
+      "Manastu Space",
+      "HyperNorm AI"
+     ],
+     "reach": "capital2b.com",
+     "note": "Likes products with real technology depth, software or hardware; show your tech edge early."
+    },
+    {
+     "name": "YourNest Venture Capital",
+     "hq": "India",
+     "type": "Deep-tech VC",
+     "stage": "Seed to pre-Series A",
+     "cheque": "Not disclosed (₹1,500 Cr Fund IV)",
+     "sectors": [
+      "Physical AI",
+      "Energy hardware",
+      "Space",
+      "Advanced materials"
+     ],
+     "india_portfolio": [
+      "Superfone",
+      "CargoFL",
+      "Contiinex",
+      "GroKalp H2CNT"
+     ],
+     "reach": "yournest.in",
+     "note": "Fund IV is for IP-led hardware; it has publicly said no to thin AI wrappers."
+    },
+    {
+     "name": "Unicorn India Ventures",
+     "hq": "India",
+     "type": "Deep-tech & B2B VC",
+     "stage": "Seed to pre-Series A",
+     "cheque": "₹10–15 Cr avg (Fund III)",
+     "sectors": [
+      "Semiconductors",
+      "Spacetech",
+      "AI infra",
+      "Cybersecurity"
+     ],
+     "india_portfolio": [
+      "Probus Smart Things",
+      "Deep Algorithm"
+     ],
+     "reach": "unicornivc.com",
+     "note": "Backs repeatedly: it led Probus's rounds in 2021, 2023 and 2025. Avoids AI-app SaaS."
+    },
+    {
+     "name": "Exfinity Venture Partners",
+     "hq": "India",
+     "type": "B2B frontier-tech VC",
+     "stage": "Early stage (follow-on to C)",
+     "cheque": "Not disclosed (10–20% stake)",
+     "sectors": [
+      "Semiconductors",
+      "Robotics",
+      "Enterprise AI",
+      "Climate"
+     ],
+     "india_portfolio": [
+      "CloudSEK",
+      "Pixis",
+      "Chara Technologies",
+      "Maieutic Semi"
+     ],
+     "reach": "exfinityventures.com",
+     "note": "Was CloudSEK's first institutional investor; its 2026 partial exit returned about 13x."
+    },
+    {
+     "name": "Endiya Partners",
+     "hq": "Hyderabad, India",
+     "type": "Early-stage VC",
+     "stage": "Pre-Series A lead",
+     "cheque": "₹20–25 Cr first round; ≤₹50 Cr",
+     "sectors": [
+      "AI & data",
+      "Security",
+      "Semiconductors",
+      "Healthcare"
+     ],
+     "india_portfolio": [
+      "Darwinbox",
+      "Zluri",
+      "SigTuple",
+      "Maieutic Semi"
+     ],
+     "reach": "endiya.com",
+     "note": "Often the first institutional cheque; leads pre-Series A and follows on at Series A."
+    },
+    {
+     "name": "Iron Pillar",
+     "hq": "Mumbai, India",
+     "type": "Growth-stage tech VC",
+     "stage": "Series B & C",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Cloud & SaaS",
+      "Cybersecurity",
+      "Climate tech",
+      "Consumer tech"
+     ],
+     "india_portfolio": [
+      "Uniphore",
+      "Servify",
+      "Chakr Innovation"
+     ],
+     "reach": "ironpillar.com",
+     "note": "For after Series A: led Chakr Innovation's $23M Series C in 2025."
+    },
+    {
+     "name": "Avataar Venture Partners",
+     "hq": "India",
+     "type": "B2B growth fund",
+     "stage": "Growth ($10M+ ARR)",
+     "cheque": "$10M–$50M",
+     "sectors": [
+      "B2B SaaS",
+      "Enterprise AI",
+      "IoT"
+     ],
+     "india_portfolio": [
+      "Amagi",
+      "Intangles",
+      "RateGain",
+      "Capillary"
+     ],
+     "reach": "avataar.vc",
+     "note": "Helps scale from about $10M to $100M+ ARR; led Intangles' $30M Series B in 2025."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-10T10:00:00Z",
+  "id": "2026-12-10-investors-government-grants-funds",
+  "preview": false,
+  "text": "On 1 December 2026, BIRAC signed ₹485 crore of funding agreements with five Indian biotech startups, including Sea6 Energy, String Bio and 4baseCare.\n\nGovernment money is often the first cheque an Indian founder can get, and much of it comes as grants, so you give up little or no equity.\n\nThis carousel covers 8 central and state options in stage order: DST NIDHI-PRAYAS for prototypes, the Startup India Seed Fund Scheme, Kerala Startup Mission, TANSEED, Karnataka ELEVATE, MeitY SAMRIDH, BIRAC, and SIDBI's Fund of Funds, which has backed about 160 VC funds. Each slide shows the amount, startups it has funded and where to apply.\n\nA practical tip: many schemes run through incubators or accelerators, so choose the incubator first. Get DPIIT recognition done early and keep track of the government support you take, because the Seed Fund Scheme excludes startups that already got more than ₹10 lakh from other schemes.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #StartupIndia",
+  "document_title": "8 government funds & grants that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Government funding",
+   "title": "8 government funds & grants that back Indian founders",
+   "subtitle": "Central and state schemes from prototype grant to fund-of-funds: amounts, who got funded, where to apply",
+   "investors": [
+    {
+     "name": "DST NIDHI-PRAYAS",
+     "hq": "Central govt (DST)",
+     "type": "Prototype grant",
+     "stage": "Idea / prototype",
+     "cheque": "Up to ₹10 lakh grant",
+     "sectors": [
+      "Hardware",
+      "Physical products",
+      "Deep tech"
+     ],
+     "india_portfolio": [
+      "Cradlewise",
+      "Skylark Drones",
+      "Astrome",
+      "Adiuvo Diagnostics"
+     ],
+     "reach": "nidhi.dst.gov.in (via DST-backed TBIs)",
+     "note": "Physical products only, not pure software; you must join a DST-backed incubator."
+    },
+    {
+     "name": "Startup India Seed Fund",
+     "hq": "Central govt (DPIIT)",
+     "type": "Grant + convertible/debt",
+     "stage": "Proof of concept to launch",
+     "cheque": "₹20L grant; up to ₹50L conv./debt",
+     "sectors": [
+      "Sector-agnostic"
+     ],
+     "india_portfolio": [
+      "Medvolt",
+      "Pavaka Energy",
+      "CrazyGoldFish"
+     ],
+     "reach": "seedfund.startupindia.gov.in",
+     "note": "DPIIT-recognised, under 2 years old, and under ₹10L of other govt support."
+    },
+    {
+     "name": "Kerala Startup Mission",
+     "hq": "Kerala govt",
+     "type": "Grants + seed loan",
+     "stage": "Idea to market",
+     "cheque": "Stage-wise grants; seed loan ≤₹15L",
+     "sectors": [
+      "Sector-agnostic",
+      "Women-led"
+     ],
+     "india_portfolio": [
+      "Hello AI Labs",
+      "Linsys Innovations",
+      "Varsya Eco Solutions"
+     ],
+     "reach": "startupmission.kerala.gov.in",
+     "note": "Idea, productisation and scale-up grants, plus a separate productisation grant for women-led startups."
+    },
+    {
+     "name": "TANSEED (StartupTN)",
+     "hq": "Tamil Nadu govt",
+     "type": "Equity-linked grant",
+     "stage": "Prototype to early revenue",
+     "cheque": "₹10L; ₹15L green/rural/women-led",
+     "sectors": [
+      "Sector-agnostic",
+      "Green tech",
+      "Rural impact"
+     ],
+     "india_portfolio": [
+      "IppoPay",
+      "Buyofuel",
+      "Kaigal.com"
+     ],
+     "reach": "startuptn.in",
+     "note": "StartupTN takes 3% equity; open to DPIIT-recognised startups registered in Tamil Nadu."
+    },
+    {
+     "name": "Karnataka ELEVATE",
+     "hq": "Karnataka govt",
+     "type": "Grant-in-aid",
+     "stage": "Early stage",
+     "cheque": "Up to ₹50 lakh grant",
+     "sectors": [
+      "Deep tech",
+      "AI",
+      "Agritech",
+      "Spacetech"
+     ],
+     "india_portfolio": [
+      "Ganesis Semiconductors",
+      "Prakashikam Space",
+      "XALES AI",
+      "Agribotic Systems"
+     ],
+     "reach": "missionstartupkarnataka.org",
+     "note": "196 startups won across 4 tracks in 2026, incl. Shakti (women) and Unnati (SC/ST)."
+    },
+    {
+     "name": "MeitY SAMRIDH",
+     "hq": "Central govt (MeitY)",
+     "type": "Accelerator + matching",
+     "stage": "Post-product, pre-scale",
+     "cheque": "Up to ₹40L matching funding",
+     "sectors": [
+      "SaaS",
+      "Fintech",
+      "Healthtech",
+      "Agritech"
+     ],
+     "india_portfolio": [
+      "Credit Siddhi",
+      "Vacus",
+      "Transport Simple",
+      "Origin Connect"
+     ],
+     "reach": "msh.meity.gov.in (via selected accelerators)",
+     "note": "Apply through one of 43 selected accelerators; matches money you raise privately."
+    },
+    {
+     "name": "BIRAC (BIG & RDI Fund)",
+     "hq": "Central govt (DBT)",
+     "type": "Grant + R&D financing",
+     "stage": "Idea to scale-up",
+     "cheque": "BIG ≤₹50L; RDI ₹5 Cr–₹200 Cr",
+     "sectors": [
+      "Biotech",
+      "Medtech",
+      "Diagnostics",
+      "Bio-energy"
+     ],
+     "india_portfolio": [
+      "4baseCare",
+      "String Bio",
+      "Sea6 Energy",
+      "In-Med Prognostics"
+     ],
+     "reach": "birac.nic.in",
+     "note": "BIG covers idea-stage biotech; the RDI Fund covers up to 50% of larger project costs."
+    },
+    {
+     "name": "SIDBI Fund of Funds (FFS)",
+     "hq": "Central govt (via SIDBI)",
+     "type": "Fund of funds",
+     "stage": "Seed to growth (via VCs)",
+     "cheque": "Invests via VC funds, not direct",
+     "sectors": [
+      "Sector-agnostic",
+      "AI",
+      "Deep tech"
+     ],
+     "india_portfolio": [
+      "Capria Ventures (fund)",
+      "247VC (fund)",
+      "Anicut Capital (fund)"
+     ],
+     "reach": "sidbi.in (pitch its backed VC funds)",
+     "note": "₹10,000 Cr corpus has backed ~160 VC funds and ~1,300 startups; FFS 2.0 is now live."
     }
    ],
    "cta_url": "scalerbee.com/TheFundGuy/contact.html"
