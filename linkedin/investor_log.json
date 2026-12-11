@@ -496,5 +496,34 @@
    "BIRAC (BIG & RDI Fund)",
    "SIDBI Fund of Funds (FFS)"
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "theme": "New Indian VC funds (2025–26)",
+  "investors": [
+   "Boundless Ventures",
+   "247VC",
+   "Sparrow Capital",
+   "Theia Ventures",
+   "Aeravti Ventures",
+   "Capital-A",
+   "Shastra VC",
+   "Finvolve",
+   "W Health Ventures"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "theme": "Bharat & next-billion investors",
+  "investors": [
+   "Upaya Social Ventures",
+   "1Crowd",
+   "Next Bharat Ventures",
+   "Capria Ventures (ex-Unitus)",
+   "Arkam Ventures",
+   "Caspian Debt",
+   "Incofin India Progress Fund",
+   "Lok Capital"
+  ]
  }
 ]

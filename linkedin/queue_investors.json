@@ -1,343 +1,5 @@
 [
  {
-  "post_after": "2026-12-08T10:00:00Z",
-  "id": "2026-12-08-investors-spacetech-defence",
-  "preview": false,
-  "text": "Skyroot became India's first spacetech unicorn in May 2026, in a round co-led by Sherpalo and Singapore's GIC.\n\nSpace and defence-tech is now one of India's busiest deeptech themes, and the money isn't only for late-stage companies.\n\nThis carousel lists 8 investors backing Indian spacetech and defence-tech founders: the Ministry of Defence's iDEX grants, early deeptech funds Piper Serica, pi Ventures, Ideaspring, Navam and Inflexor, the government-anchored Antariksh VC Fund, and 360 ONE's defence and space fund for later rounds. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: hardware takes longer and costs more, so these investors back milestones, not hype. Show your technology readiness level, test results, IP and a clear buyer, whether that's ISRO, the armed forces or commercial customers. A non-dilutive iDEX grant can fund your prototype before you raise equity.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SpaceTech",
-  "document_title": "8 spacetech & defence investors that back Indian founders",
-  "carousel": {
-   "kicker": "Investor list · Spacetech & defence",
-   "title": "8 spacetech & defence investors that back Indian founders",
-   "subtitle": "From iDEX grants to deeptech VCs and a defence-space fund: stage, cheques, portfolio and how to reach",
-   "investors": [
-    {
-     "name": "iDEX (Ministry of Defence)",
-     "hq": "New Delhi, India",
-     "type": "Govt grant (non-dilutive)",
-     "stage": "Prototype to pre-seed",
-     "cheque": "Grant: up to ₹1.5 Cr (SPARK)",
-     "sectors": [
-      "Defence electronics",
-      "Drones & counter-drone",
-      "Space awareness"
-     ],
-     "india_portfolio": [
-      "Optimized Electrotech",
-      "Constelli India"
-     ],
-     "reach": "idex.gov.in",
-     "note": "Win a forces' challenge, build the prototype with no dilution, and get a direct route to defence orders."
-    },
-    {
-     "name": "Piper Serica",
-     "hq": "Mumbai, India",
-     "type": "VC + SEBI angel fund",
-     "stage": "Pre-seed to Series B",
-     "cheque": "₹2.5–3 Cr (angel fund); ₹25–50 Cr (growth)",
-     "sectors": [
-      "Spacetech",
-      "Defence tech",
-      "Semiconductors",
-      "AI"
-     ],
-     "india_portfolio": [
-      "Astrogate Labs",
-      "Xovian Aerospace",
-      "Inbound Aerospace"
-     ],
-     "reach": "piperserica.com",
-     "note": "Led several 2025 pre-seed space rounds; its newer growth fund can follow on into Series A/B."
-    },
-    {
-     "name": "pi Ventures",
-     "hq": "Bengaluru, India",
-     "type": "Deeptech VC",
-     "stage": "Pre-seed to Series A",
-     "cheque": "$250K–2.5M (est.)",
-     "sectors": [
-      "Spacetech",
-      "Aerospace",
-      "AI",
-      "Deeptech"
-     ],
-     "india_portfolio": [
-      "Agnikul Cosmos",
-      "Orbitt Space",
-      "Aule Space"
-     ],
-     "reach": "piventures.in",
-     "note": "Backs hard science before revenue; lead with your tech edge and a clear path to scale."
-    },
-    {
-     "name": "Ideaspring Capital",
-     "hq": "Bengaluru, India",
-     "type": "Early-stage deeptech VC",
-     "stage": "Early stage (under $1M revenue)",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Defence",
-      "Drones & UAVs",
-      "Deeptech",
-      "AI"
-     ],
-     "india_portfolio": [
-      "BluJ Aero",
-      "Okulo Aerospace"
-     ],
-     "reach": "ideaspringcap.com/contact",
-     "note": "Has a dedicated defence portfolio; product-first Indian teams with their own IP fit best."
-    },
-    {
-     "name": "Navam Capital",
-     "hq": "Kolkata, India",
-     "type": "Deeptech VC",
-     "stage": "Seed to pre-Series A",
-     "cheque": "₹5–8 Cr first cheque",
-     "sectors": [
-      "Spacetech",
-      "Drone tech",
-      "Robotics",
-      "Semiconductors"
-     ],
-     "india_portfolio": [
-      "Agnikul Cosmos",
-      "GalaxEye",
-      "TechEagle",
-      "Vayudh"
-     ],
-     "reach": "navamcapital.com/contact",
-     "note": "Pitch via its contact form; drones and space are core themes of its ₹315 Cr maiden fund."
-    },
-    {
-     "name": "Inflexor Ventures",
-     "hq": "Mumbai, India",
-     "type": "Deeptech VC",
-     "stage": "Pre-Series A to Series A",
-     "cheque": "₹15–45 Cr initial (Fund III)",
-     "sectors": [
-      "Spacetech",
-      "Deeptech",
-      "Cybersecurity",
-      "Engineering"
-     ],
-     "india_portfolio": [
-      "Bellatrix Aerospace",
-      "CloudSEK",
-      "Atomberg"
-     ],
-     "reach": "inflexor.vc",
-     "note": "Likes high entry barriers; come with tech proof and early customer traction for a Series A."
-    },
-    {
-     "name": "Antariksh VC Fund",
-     "hq": "Mumbai, India (SIDBI VC)",
-     "type": "Govt-anchored space VC",
-     "stage": "TRL 4+ startups, all stages",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Satellites",
-      "Launch",
-      "Earth observation",
-      "Space infra"
-     ],
-     "india_portfolio": [
-      "Dhruva Space",
-      "SatSure"
-     ],
-     "reach": "sidbiventure.co.in",
-     "note": "IN-SPACe-anchored space fund run by SIDBI VC; fill its preliminary form once you reach TRL 4."
-    },
-    {
-     "name": "360 ONE Asset",
-     "hq": "Mumbai, India",
-     "type": "PE/VC (defence-space fund)",
-     "stage": "Series A to pre-IPO",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Defence",
-      "Spacetech",
-      "Defence electronics"
-     ],
-     "india_portfolio": [
-      "Digantara",
-      "Pixxel",
-      "CoreEL Technologies"
-     ],
-     "reach": "360.one",
-     "note": "Runs a ₹1,000 Cr defence and space fund; approach once you have orders and revenue."
-    }
-   ],
-   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-  }
- },
- {
-  "post_after": "2026-12-09T05:00:00Z",
-  "id": "2026-12-09-investors-proptech-construction",
-  "preview": false,
-  "text": "Indian proptech raised about $550 million in 2025, and Infra.Market's round alone took more than 30% of it.\n\nBig cheques grab the headlines. But there is real early-stage money for founders building in real estate and construction tech.\n\nThis carousel lists 8 investors that have backed Indian proptech and construction-tech startups recently: Brigade REAP, the accelerator run by Brigade Group; SucSEED Indovation, Arali Ventures and SenseAI Ventures at pre-seed and seed; and Anthill, Athera, Mela and Orios for bigger early rounds. Each slide covers stage, cheque size where disclosed, Indian portfolio and how to reach them.\n\nA practical tip: real estate is a slow, relationship-heavy market, so these investors want proof that developers, contractors or homebuyers actually use your product. Bring pilot data, a named customer or repeat site usage, not just a market-size slide. A developer-run accelerator is a smart first step for that.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #PropTech",
-  "document_title": "8 proptech investors that back Indian founders",
-  "carousel": {
-   "kicker": "Investor list · Proptech & construction tech",
-   "title": "8 proptech investors that back Indian founders",
-   "subtitle": "Real estate and construction-tech backers, from accelerator to Series A: cheques, portfolio and how to reach",
-   "investors": [
-    {
-     "name": "Brigade REAP",
-     "hq": "Bengaluru, India",
-     "type": "Developer-run accelerator",
-     "stage": "Early stage (16-week cohorts)",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Proptech",
-      "Construction tech",
-      "Urban tech"
-     ],
-     "india_portfolio": [
-      "TitleWize",
-      "Thekka CleanTech",
-      "RetailX",
-      "Buttermoney"
-     ],
-     "reach": "Apply via Brigade REAP's official site",
-     "note": "Run by Brigade Group, so you get pilots and feedback from a real developer, not just a cheque."
-    },
-    {
-     "name": "SucSEED Indovation Fund",
-     "hq": "Hyderabad, India",
-     "type": "SEBI angel fund",
-     "stage": "Pre-MVP to MVP; growth fund later",
-     "cheque": "Avg ₹1–2 Cr; up to ₹10 Cr over rounds",
-     "sectors": [
-      "Deeptech",
-      "Construction tech",
-      "Sector-agnostic"
-     ],
-     "india_portfolio": [
-      "Sitepace",
-      "Seekho",
-      "Suraasa"
-     ],
-     "reach": "SucSEED Indovation official website",
-     "note": "Led the seed round of Sitepace, an AI construction-site monitoring startup, in 2025."
-    },
-    {
-     "name": "Arali Ventures",
-     "hq": "India",
-     "type": "Early-stage VC",
-     "stage": "Pre-seed and seed",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Deeptech",
-      "AI",
-      "Robotics",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "Flo Mobility",
-      "Mannjal",
-      "Quash"
-     ],
-     "reach": "araliventures.in",
-     "note": "Co-led Flo Mobility's 2026 round; the startup builds robots for construction sites."
-    },
-    {
-     "name": "SenseAI Ventures",
-     "hq": "Gurugram, India",
-     "type": "AI-focused VC",
-     "stage": "Seed to pre-Series A",
-     "cheque": "Not disclosed (Fund I: ₹200 Cr)",
-     "sectors": [
-      "AI-first SaaS",
-      "Construction AI",
-      "Consumer AI"
-     ],
-     "india_portfolio": [
-      "Contineu",
-      "Monet Networks",
-      "Niveshi"
-     ],
-     "reach": "SenseAI Ventures official website",
-     "note": "Led Contineu's seed round; good fit if you apply AI to site progress, safety or planning."
-    },
-    {
-     "name": "Anthill Ventures",
-     "hq": "India",
-     "type": "VC + scale-up programme",
-     "stage": "Early stage",
-     "cheque": "Not disclosed",
-     "sectors": [
-      "Urban tech",
-      "Proptech",
-      "Health tech"
-     ],
-     "india_portfolio": [
-      "WeHouse",
-      "Settl"
-     ],
-     "reach": "anthillventures.com",
-     "note": "Backed home-construction startup WeHouse and co-living brand Settl in recent rounds."
-    },
-    {
-     "name": "Athera Venture Partners",
-     "hq": "India and US",
-     "type": "Early-stage VC (ex-Inventus)",
-     "stage": "Early stage",
-     "cheque": "₹5–45 Cr",
-     "sectors": [
-      "B2B tech",
-      "Consumer tech",
-      "SaaS"
-     ],
-     "india_portfolio": [
-      "Propsoch",
-      "LivSYT"
-     ],
-     "reach": "atheravp.com",
-     "note": "Co-led homebuyer advisory Propsoch's seed in 2026; earlier backed construction SaaS LivSYT."
-    },
-    {
-     "name": "Mela Ventures",
-     "hq": "Bengaluru, India",
-     "type": "B2B and deeptech VC",
-     "stage": "First institutional round",
-     "cheque": "$2–4M",
-     "sectors": [
-      "Deeptech",
-      "Enterprise tech",
-      "Climate tech"
-     ],
-     "india_portfolio": [
-      "Flo Mobility",
-      "GalaxEye",
-      "Mindgrove"
-     ],
-     "reach": "melaventures.in/submit-pitch/",
-     "note": "Founded by Mindtree co-founders; comes in once you have early revenue from B2B buyers."
-    },
-    {
-     "name": "Orios Venture Partners",
-     "hq": "India",
-     "type": "Early-stage VC",
-     "stage": "Early stage to growth",
-     "cheque": "Not disclosed; follow-ons $4–8M",
-     "sectors": [
-      "Proptech",
-      "Consumer",
-      "Fintech"
-     ],
-     "india_portfolio": [
-      "Truva",
-      "Country Delight",
-      "PharmEasy"
-     ],
-     "reach": "oriosvp.com",
-     "note": "Backed resale-homes platform Truva again in its $9M round, alongside Stellaris."
-    }
-   ],
-   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-  }
- },
- {
   "post_after": "2026-12-09T10:00:00Z",
   "id": "2026-12-09-investors-founder-led-funds",
   "preview": false,
@@ -857,6 +519,386 @@
      ],
      "reach": "sidbi.in (pitch its backed VC funds)",
      "note": "₹10,000 Cr corpus has backed ~160 VC funds and ~1,300 startups; FFS 2.0 is now live."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-11T05:00:00Z",
+  "id": "2026-12-11-investors-new-indian-vc-funds-2026",
+  "preview": false,
+  "text": "In 2026, Inc42 tracked 60 new funds for Indian startups worth about $10.2 billion, and over 73% of them target early-stage companies.\n\nNew funds matter for founders. A fund that has just closed has fresh capital, a partner team that needs to build a portfolio, and room to lead rounds.\n\nThis carousel covers 9 funds that raised or closed money in 2025–26, from pre-seed to growth: Boundless Ventures, 247VC, Sparrow Capital, Theia Ventures, Aeravti Ventures, Capital-A, Shastra VC, Finvolve and W Health Ventures. Each slide shows stage, cheque size, sectors, Indian portfolio companies and where to reach them.\n\nA practical tip: read the fund announcement before you pitch. It usually states the thesis, cheque size and number of planned investments. Show how your startup fits that thesis in the first two lines of your email, and ask for a warm intro through one of their portfolio founders.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #NewFunds",
+  "document_title": "9 newly raised VC funds that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · New funds 2025–26",
+   "title": "9 newly raised VC funds that back Indian founders",
+   "subtitle": "Fresh funds with money to deploy: stage, cheque size, portfolio and where to pitch",
+   "investors": [
+    {
+     "name": "Boundless Ventures",
+     "hq": "India",
+     "type": "AI-focused seed fund",
+     "stage": "Pre-seed & seed",
+     "cheque": "$500K–$1M first cheque (est.)",
+     "sectors": [
+      "Consumer AI",
+      "AI infra",
+      "Vertical AI",
+      "Hardware"
+     ],
+     "india_portfolio": [
+      "SuperHealth",
+      "Armatrix",
+      "PierSight",
+      "Knot"
+     ],
+     "reach": "boundlessvc.com",
+     "note": "₹200 Cr fund (Aug 2025) for AI-native Indian startups; aims to write the first institutional cheque."
+    },
+    {
+     "name": "247VC",
+     "hq": "Mumbai, India",
+     "type": "Seed VC fund",
+     "stage": "Seed",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Consumption",
+      "Deep tech",
+      "Enterprise tech",
+      "Industry 5.0"
+     ],
+     "india_portfolio": [
+      "Knight Fintech",
+      "EMO Energy",
+      "abCoffee",
+      "Stupa Sports Analytics"
+     ],
+     "reach": "247vc.in",
+     "note": "₹250 Cr India Fund I plans ~30 startups over 3 years, with money kept for follow-ons."
+    },
+    {
+     "name": "Sparrow Capital",
+     "hq": "Bengaluru, India",
+     "type": "Seed VC fund",
+     "stage": "Seed (leads or co-leads)",
+     "cheque": "$1M–$2M (Fund III)",
+     "sectors": [
+      "Sector-agnostic",
+      "Enterprise tech",
+      "Fintech",
+      "Consumer"
+     ],
+     "india_portfolio": [
+      "GoKwik",
+      "Apna Mart",
+      "e6data",
+      "Gushwork"
+     ],
+     "reach": "sparrowvc.com",
+     "note": "Closed ₹475 Cr Fund III in Jul 2026; cheques are up from $300K–500K earlier."
+    },
+    {
+     "name": "Theia Ventures",
+     "hq": "India",
+     "type": "Climate-tech seed fund",
+     "stage": "Pre-seed & seed",
+     "cheque": "$500K–$1M on average",
+     "sectors": [
+      "Energy transition",
+      "Green mobility",
+      "Materials",
+      "Decarbonisation"
+     ],
+     "india_portfolio": [
+      "Sarla Aviation",
+      "Exponent Energy",
+      "Climitra Carbon",
+      "Metastable Materials"
+     ],
+     "reach": "theiaventures.substack.com",
+     "note": "$30M Fund I anchored by BII; keeps about half the fund for follow-on rounds."
+    },
+    {
+     "name": "Aeravti Ventures",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC",
+     "stage": "Pre-seed to pre-Series A",
+     "cheque": "₹6–10 Cr initial cheque",
+     "sectors": [
+      "Agri & food",
+      "Life sciences",
+      "Adv. manufacturing",
+      "Energy"
+     ],
+     "india_portfolio": [
+      "Origin Fresh",
+      "East Ocyon"
+     ],
+     "reach": "aeravti.com",
+     "note": "₹300 Cr Fund II hit first close in Nov 2026; prefers to lead pre-seed and seed rounds."
+    },
+    {
+     "name": "Capital-A",
+     "hq": "Bengaluru, India",
+     "type": "Manufacturing & deeptech VC",
+     "stage": "Early stage",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Aerospace",
+      "Robotics",
+      "Energy transition",
+      "Industrial hardware"
+     ],
+     "india_portfolio": [
+      "Manastu Space",
+      "Agrileaf",
+      "Misochain",
+      "CraftifAI"
+     ],
+     "reach": "capital-a.in",
+     "note": "Fund II first close ₹160 Cr (Apr 2026); also looks at shop-floor digitisation for MSMEs."
+    },
+    {
+     "name": "Shastra VC",
+     "hq": "Bengaluru, India",
+     "type": "Deeptech VC (ex-Veda VC)",
+     "stage": "Pre-seed to Series A",
+     "cheque": "$500K–$3M",
+     "sectors": [
+      "AI",
+      "Climate",
+      "Space",
+      "Defence"
+     ],
+     "india_portfolio": [
+      "Simplismart",
+      "Alt Carbon",
+      "Sisir Radar",
+      "Avammune Therapeutics"
+     ],
+     "reach": "shastra.vc",
+     "note": "Launched a $100 Mn Fund III in May 2026; best fit for IP-led, science-heavy teams."
+    },
+    {
+     "name": "Finvolve",
+     "hq": "Gurugram, India",
+     "type": "Multi-stage VC",
+     "stage": "Pre-seed to growth",
+     "cheque": "~$1M average (reported)",
+     "sectors": [
+      "Defence & aerospace",
+      "Deeptech",
+      "Energy",
+      "Consumer"
+     ],
+     "india_portfolio": [
+      "Dozee",
+      "IG Defence",
+      "Satlabs",
+      "Zulu Defence"
+     ],
+     "reach": "finvolve.co",
+     "note": "New ₹250 Cr fund (₹90 Cr first close, Sep 2026); co-invests with India Accelerator."
+    },
+    {
+     "name": "W Health Ventures",
+     "hq": "Mumbai, India",
+     "type": "Healthcare venture builder",
+     "stage": "Idea stage to growth",
+     "cheque": "₹30–50 Cr typical",
+     "sectors": [
+      "Healthtech",
+      "Care delivery",
+      "Oncology",
+      "Diagnostics"
+     ],
+     "india_portfolio": [
+      "Everhope Oncology",
+      "BeatO",
+      "Mylo",
+      "BabyMD"
+     ],
+     "reach": "whealthventures.com",
+     "note": "Closed ₹700 Cr Fund II (Sep 2026); often co-builds, e.g. Everhope with Narayana Health."
+    }
+   ],
+   "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+  }
+ },
+ {
+  "post_after": "2026-12-11T10:00:00Z",
+  "id": "2026-12-11-investors-bharat-focused-investors",
+  "preview": false,
+  "text": "Suzuki, the parent of Maruti Suzuki, now runs a ₹2,000 crore fund just for startups serving rural and small-town India.\n\nIf you build for Bharat, a growing set of investors is looking for you. They include impact seed investors, \"middle India\" VCs and growth funds.\n\nThis carousel covers 8 of them, from earliest to latest stage: Upaya Social Ventures, 1Crowd, Next Bharat Ventures, Capria Ventures, Arkam Ventures, Caspian Debt, Incofin's India Progress Fund and Lok Capital. Each slide shows stage, cheque size, sectors, Indian portfolio companies and where to reach them.\n\nA practical tip: these investors want two sets of numbers, business and impact. Track from day one how many farmers, workers or households you serve and how their income or access changes. Include that next to revenue and unit economics in your deck. Many of these funds also want to see paying customers before they invest.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #Bharat",
+  "document_title": "8 Bharat-focused investors that back Indian founders",
+  "carousel": {
+   "kicker": "Investor list · Bharat-focused",
+   "title": "8 Bharat-focused investors that back Indian founders",
+   "subtitle": "Funds backing startups for rural, small-town and middle-income India, from seed to growth",
+   "investors": [
+    {
+     "name": "Upaya Social Ventures",
+     "hq": "USA, with India team",
+     "type": "Impact seed investor",
+     "stage": "Early stage, often 1st institution",
+     "cheque": "~$50K + advisory (est.)",
+     "sectors": [
+      "Agri",
+      "Circular economy",
+      "Rural manufacturing",
+      "Clean mobility"
+     ],
+     "india_portfolio": [
+      "ScrapUncle",
+      "Agrix",
+      "Accelero (eBik)",
+      "I Was A Sari"
+     ],
+     "reach": "upayasv.org",
+     "note": "Backs businesses that create jobs for people in extreme poverty; job data is what they track."
+    },
+    {
+     "name": "1Crowd",
+     "hq": "India",
+     "type": "Impact investor",
+     "stage": "Pre-seed to Series A",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Healthcare",
+      "Education",
+      "Access tech"
+     ],
+     "india_portfolio": [
+      "Rymo Technologies",
+      "VitusCare",
+      "Kreedo"
+     ],
+     "reach": "1crowd.co",
+     "note": "Backs tech that closes access and delivery gaps; recently active in healthcare deals."
+    },
+    {
+     "name": "Next Bharat Ventures",
+     "hq": "India (owned by Suzuki Motor)",
+     "type": "Impact VC",
+     "stage": "Revenue stage, early to growth",
+     "cheque": "$500K–$1M average (Fund II)",
+     "sectors": [
+      "Rural health",
+      "Mobility",
+      "Financial services",
+      "Agritech"
+     ],
+     "india_portfolio": [
+      "MeMeraki",
+      "Accelero (eBik)",
+      "Atypical Advantage"
+     ],
+     "reach": "nextbharat.ventures",
+     "note": "New ₹2,000 Cr fund (Jul 2026); invests only once you have product-market fit and revenue."
+    },
+    {
+     "name": "Capria Ventures (ex-Unitus)",
+     "hq": "Seattle & India",
+     "type": "Early-stage VC",
+     "stage": "Seed to pre-Series A",
+     "cheque": "₹10–15 Cr (Fund III)",
+     "sectors": [
+      "Vertical AI",
+      "HR tech",
+      "Fintech",
+      "Healthcare"
+     ],
+     "india_portfolio": [
+      "5C Network",
+      "Bandhoo",
+      "Wiffy",
+      "Nektar"
+     ],
+     "reach": "capria.vc",
+     "note": "Unitus merged into Capria in 2023; Fund III targets startups serving middle-income India."
+    },
+    {
+     "name": "Arkam Ventures",
+     "hq": "Bengaluru, India",
+     "type": "Early-stage VC",
+     "stage": "Pre-Series A to Series A",
+     "cheque": "$1M–$5M",
+     "sectors": [
+      "Fintech",
+      "SaaS & AI",
+      "Mobility",
+      "Manufacturing"
+     ],
+     "india_portfolio": [
+      "KreditBee",
+      "Jar",
+      "Smallcase",
+      "Ringg AI"
+     ],
+     "reach": "arkamvc.com",
+     "note": "Built on a 'Middle India' thesis: ~500 Mn people with family incomes of ₹3–20 lakh a year."
+    },
+    {
+     "name": "Caspian Debt",
+     "hq": "Hyderabad, India",
+     "type": "Impact debt fund",
+     "stage": "Early growth (revenue needed)",
+     "cheque": "Loans ₹50L–₹5 Cr (2021 data)",
+     "sectors": [
+      "Agri & food",
+      "Clean energy",
+      "Healthcare",
+      "Education"
+     ],
+     "india_portfolio": [
+      "Eggoz",
+      "Chakr Innovation",
+      "Samosa Singh"
+     ],
+     "reach": "caspian.in",
+     "note": "Debt, not equity: useful once you have revenue and want growth capital without dilution."
+    },
+    {
+     "name": "Incofin India Progress Fund",
+     "hq": "Belgium-based, India fund",
+     "type": "Impact equity fund",
+     "stage": "Growth",
+     "cheque": "Not disclosed",
+     "sectors": [
+      "Inclusive finance",
+      "Agri-food",
+      "Rural economy"
+     ],
+     "india_portfolio": [
+      "Sahyadri Farms",
+      "Khetika (SuperZop)",
+      "Unnati",
+      "Arthan Finance"
+     ],
+     "reach": "incofin.com",
+     "note": "Backed by BII, Proparco and BIO; looks for businesses that raise rural and farmer incomes."
+    },
+    {
+     "name": "Lok Capital",
+     "hq": "India",
+     "type": "Impact growth VC",
+     "stage": "Growth",
+     "cheque": "$8M–$25M average (Fund V)",
+     "sectors": [
+      "Financial inclusion",
+      "Climate",
+      "Agri",
+      "Mobility"
+     ],
+     "india_portfolio": [
+      "Moneyview",
+      "Akshayakalpa",
+      "Marut Drones",
+      "Henfruit"
+     ],
+     "reach": "lokcapital.com",
+     "note": "Fund V first close $130 Mn (Nov 2026); best fit once you have scale and clear impact data."
     }
    ],
    "cta_url": "scalerbee.com/TheFundGuy/contact.html"
