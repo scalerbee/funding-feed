@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -3379,42 +3379,6 @@
       "link": "https://www.venturecenter.co.in/funding/seed-investments/nidhi-sss",
       "note": "Standing seed fund with an application form on the official page; no deadline or cohort window is published. This is equity, not a grant: Venture Center takes a stake and a board nominee/observer seat, and expects bi-annual presentations to its seed fund committee plus annual financials. Requires physical residency in Pune for at least 3 months before investment. Contact: funding@venturecenter.co.in, +91-9156465104.",
       "added": "2026-11-24"
-    },
-    {
-      "id": "yourstory-build-with-gemini-voice-ai-hackathon-2026",
-      "title": "Build with Gemini – Shape What's Next (Voice AI Hackathon 2026)",
-      "org": "YourStory with Google Cloud India and Hack2skill",
-      "type": "Challenge",
-      "amount": "₹8 lakh prize pool (top prize ₹3 lakh)",
-      "amountMax": 300000,
-      "deadline": "2026-12-03",
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "AI",
-        "Voice AI",
-        "Developer Tools"
-      ],
-      "equity": "No equity",
-      "summary": "A national voice-AI hackathon run by YourStory on Google Cloud, where builders pitch and then prototype voice-first products using Gemini. Eight teams share an ₹8 lakh cash pool, and shortlisted teams also get Google Cloud credits.",
-      "eligibility": [
-        "Open to working professionals such as developers, AI/ML engineers, data scientists and technical founders",
-        "Enter alone or as a team of up to four people",
-        "Students and non-professionals cannot enter this edition",
-        "Register and submit an idea before the deadline to be considered for shortlisting"
-      ],
-      "benefits": [
-        "Winner receives ₹3 lakh; first runner-up ₹2 lakh; second runner-up ₹1.25 lakh",
-        "Five consolation awards of ₹35,000 each",
-        "US$100 in Google Cloud credits for each shortlisted team",
-        "Visibility through YourStory's coverage of the hackathon"
-      ],
-      "link": "https://yourstory.com/2026/11/hack2skill-yourstory-launches-voice-ai-hackathon-with-rs-8-lakh-prize-pool-in-collaboration-with-google-cloud-india",
-      "note": "Registration and idea submission close on 3 December 2026; the announcement gives no closing time, so submit by the end of 2 December IST to be safe. Registration runs through Hack2skill (the announcement does not print the direct link). It is a prize for individuals or teams, not company funding, and student teams are excluded.",
-      "added": "2026-11-25"
     },
     {
       "id": "xprize-accelerate-learning-core-track-2027",
@@ -10690,6 +10654,301 @@
       "link": "https://pinecone.io/startup-program",
       "note": "Rolling — apply via the 'Join the Program' contact form on the official page; no deadline is listed. Pinecone does not publish the size of the credit grant or how long the free access lasts, so confirm both before committing your architecture (email startups@pinecone.io). Accelerator or VC partners may have separate partner terms.",
       "added": "2026-12-10"
+    },
+    {
+      "id": "entrepreneur-first-london-spring-2027",
+      "title": "Entrepreneur First — London Spring 2027 Programme",
+      "org": "Entrepreneur First (EF)",
+      "type": "Equity",
+      "amount": "£6,000 stipend + up to $250K investment",
+      "amountMax": 22000000,
+      "deadline": "2027-01-10",
+      "region": "Global",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI",
+        "Any"
+      ],
+      "equity": "Takes equity",
+      "summary": "EF's London cohort lets individuals join before they have a co-founder or an idea. Members find a co-founder and build a company over roughly 24 weeks, starting in London in April 2027 and finishing in San Francisco. Teams that pass EF's investment committee get a first cheque of $125K for 8%, with a further optional $125K.",
+      "eligibility": [
+        "Individuals with strong technical or domain backgrounds; no team or idea is needed to apply",
+        "Open to applicants from any country who can relocate to London for the programme (EF says founders join from around the world)",
+        "Must commit full time to the cohort that starts in April 2027",
+        "Those needing a UK visa must get one themselves, although EF can often help with the paperwork"
+      ],
+      "benefits": [
+        "£6,000 'Talent Investment' paid when you sign your offer; it is not equity and is not repaid if no company is formed",
+        "$125K on a post-money SAFE for 8% if EF's investment committee backs your team",
+        "A further optional $125K on an uncapped MFN SAFE if you move to San Francisco for the LAUNCH phase and incorporate a Delaware C-corp",
+        "An India-incorporated company receives a local investment instrument instead of a SAFE",
+        "Help with finding a co-founder, plus mentoring and investor access"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "Apply at apply.joinef.com by 10 January 2027; the page gives no closing time or time zone. The programme starts in April 2027. Applicants must relocate to London for the 12-week FORM phase, and the LAUNCH phase is in San Francisco. Visa costs and logistics fall on the applicant, and the stipend depends on KYC checks and holding the right visa. EF takes equity: 8% for the first $125K. Indian founders can also apply to EF's Bangalore cohorts, which are already listed separately.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "fao-award-for-innovation-2027",
+      "title": "FAO Award for Innovation 2027",
+      "org": "Food and Agriculture Organization of the United Nations (FAO)",
+      "type": "Challenge",
+      "amount": "US$10,000 prize",
+      "amountMax": 880000,
+      "deadline": "2026-12-31",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Agriculture",
+        "Food",
+        "AgriTech",
+        "Climate"
+      ],
+      "equity": "No equity",
+      "summary": "This UN prize recognises one proven innovation in agrifood systems. The innovation can be technological, digital, social, financial, a policy or a business model, and it must show impact at more than one point in the supply chain. The winner gets US$10,000 and is honoured at the FAO Council in Rome in December 2027.",
+      "eligibility": [
+        "Open to private-sector entities (including startups), individuals, institutions, civil society, academic and research bodies, and international organisations; no country restriction is stated",
+        "Applicants who are not FAO Representatives or Directors must attach an endorsement letter or email from an FAO Representative or Director, for example the FAO Representation in India; applications without one are invalid",
+        "Nominees must be at least 18, and non-state nominees go through FAO due diligence",
+        "The innovation must already show impact beyond a single link in the agrifood chain, from smallholder producers to consumers"
+      ],
+      "benefits": [
+        "US$10,000 cash prize and an award scroll",
+        "Presentation at the 185th FAO Council session in Rome in December 2027",
+        "FAO pays travel costs for the winner's representative",
+        "International visibility through a UN agency award"
+      ],
+      "link": "https://www.fao.org/fao-awards/innovation/apply-now/en",
+      "note": "Nominations close on 31 December 2026; the page gives no time zone, so submit well before then. You need the nomination form with an executive summary, a detailed nomination covering sections i–xi (SDG contribution, life-cycle costs, planned use of the prize money, and evidence from non-FAO sources), an endorsement from an FAO Representative or Director, and acceptance of the terms. The endorsement is the main hurdle, so contact the FAO India office early. Only one winner is chosen from a shortlist of three. There is no fee.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "pladis-accelerator-programme-2027",
+      "title": "pladis Global Accelerator Programme (2nd edition, 2027 cohort)",
+      "org": "pladis (McVitie's / Ülker parent), with Yıldız Ventures",
+      "type": "Accelerator",
+      "amount": "Free programme, pilots possible (no cash)",
+      "amountMax": 0,
+      "deadline": "2027-01-15",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "FoodTech",
+        "Nutrition",
+        "Food Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "This free 12-week corporate accelerator from the global snacking company pladis runs from 8 March to 4 June 2027. Up to 12 food-tech startups get access to its R&D, procurement and manufacturing teams. This edition looks for whole-food and upcycled ingredients, gut health, fermentation and other minimal processing, and ways to cut sugar, fat and calories, including cocoa alternatives.",
+      "eligibility": [
+        "Food-tech startups from any country; trade-press coverage of the launch says the call is open worldwide",
+        "Must have at least a working MVP backed by scientific, technical or early commercial validation",
+        "Solution should fit a focus theme: whole-food or upcycled ingredients, gut health or personalised nutrition, minimal processing, or 'smart indulgence' (cutting sugar, fat or calories, improving texture, cocoa alternatives)"
+      ],
+      "benefits": [
+        "Free participation in a 12-week programme with pladis R&D, procurement, manufacturing and business teams",
+        "3 to 6 startups may go on to paid pilots or co-development projects (not guaranteed)",
+        "Possible separate investment review by Yıldız Ventures (discretionary)",
+        "Mentoring and industry network access through partners including Forward Fooding"
+      ],
+      "link": "https://pladisglobal.com/our-impact/pladis-accelerator-programme",
+      "note": "Applications close on 15 January 2027; no time zone is published. Shortlisting runs until 12 February, final selection is on 1 March 2027, and the programme runs from 8 March to 4 June 2027. This is not a grant: there is no stipend, cash or travel allowance, and pilots or investment are not guaranteed. No equity is taken for taking part. Contact: acceleration@pladisglobal.com. Details were confirmed from trade-press coverage of the launch; check the pladis page before applying.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karnataka-government-first-call-2-g2c-g2b-pilots",
+      "title": "Karnataka Government First — Call 2: G2C & G2B Solutions Track (Pilot Work Orders up to ₹25 Lakh)",
+      "org": "Department of Electronics, IT, BT and S&T, Government of Karnataka, implemented by Karnataka Innovation & Technology Society (KITS)",
+      "type": "Challenge",
+      "amount": "Paid pilot work order up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": "2026-12-22",
+      "region": "Karnataka",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "GovTech",
+        "Public Services",
+        "Urban Governance",
+        "Food & Civil Supplies",
+        "Home Affairs"
+      ],
+      "equity": "No equity",
+      "summary": "The second Government First call (opened 8 December 2026) has a track of eight problem statements set by Karnataka departments such as Home, Urban Development, Food and Civil Supplies and the Greater Bengaluru Authority. Startups whose solutions are picked get a paid work order of up to ₹25 lakh to pilot with the department.",
+      "eligibility": [
+        "Startup registered in Karnataka and registered with KITS",
+        "Under 10 years old (up to 20 years for deep-tech) with turnover not above ₹200 crore (₹300 crore for deep-tech) in any year",
+        "Private limited, OPC, LLP or registered partnership firm",
+        "Solution at Technology Readiness Level 7 or higher, i.e. already proven in a real operating environment",
+        "Proposal must answer one of the eight G2C/G2B problem statements in this call"
+      ],
+      "benefits": [
+        "Work order of up to ₹25 lakh, subject to committee approval",
+        "25% paid when the work order is issued, 75% after the department certifies completion",
+        "Live pilot with a state department and a path to becoming a government solution partner"
+      ],
+      "link": "https://eitbt.karnataka.gov.in/startup/public",
+      "note": "Applications close 5 pm on 22 December 2026. This is a separate track from the urban sustainability problem statements in the same call (listed separately as the Karnataka Urban Solutions Challenge). Eligibility points above follow the Government First rules used in the first call; confirm them against the Call 2 notice. Read the problem statements on the Startup Karnataka portal and register with KITS before applying. This is payment for a pilot, not a grant: 75% arrives only after the completion certificate. A first call in September–October 2026 picked eight startups, and later calls are expected roughly every quarter.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "tn-innovation-voucher-programme-ivp",
+      "title": "Tamil Nadu Innovation Voucher Programme (IVP) — Voucher A ₹3 Lakh / Voucher B ₹7 Lakh",
+      "org": "Government of Tamil Nadu — EDII-TN, offered through iTNT Hub's Tamil Nadu Technology Transfer & Commercialisation (TNTTFC) office and partner incubators",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh (Voucher A) + up to ₹7 lakh (Voucher B)",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Deep Tech",
+        "Hardware",
+        "Emerging Tech"
+      ],
+      "equity": "No equity",
+      "summary": "These state vouchers pay a knowledge partner (an institute or incubator) to help a Tamil Nadu MSME or startup build a prototype (Voucher A, up to ₹3 lakh) and then move it to pilots and market entry (Voucher B, up to ₹7 lakh).",
+      "eligibility": [
+        "Manufacturing MSME or product-focused startup registered and located in Tamil Nadu (pure service or trading firms are generally out of scope)",
+        "Willing to co-finance part of the innovation project as IVP rules require",
+        "Must work with an approved knowledge partner it has no prior contract with",
+        "CIBIL score of 750 or more where applicable"
+      ],
+      "benefits": [
+        "Voucher A: up to ₹3 lakh for proof of concept and prototype development",
+        "Voucher B: up to ₹7 lakh for commercialisation, such as pilot deployment and early market entry",
+        "Technical support from an institute or incubator knowledge partner",
+        "Non-repayable and equity-free"
+      ],
+      "link": "https://www.techtransfer.itnthub.tn.gov.in/seed-funding/",
+      "note": "Rolling. Send an Expression of Interest through the iTNT TNTTFC seed-funding page, or apply on EDII-TN's IVP portal (editn.in) or through a partner incubator, naming 'EDII – IVP' on its form. Have your Udyam/startup registration, a project proposal with budget and co-funding share, and a CIBIL report ready. The voucher money goes to the knowledge partner for the agreed work, not to you as cash. Some incubators quote older caps (₹2 lakh / ₹5 lakh), so confirm the current limit with your partner.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "ihub-gujarat-testing-validation-grant",
+      "title": "i-Hub Gujarat Testing & Validation Grant (up to ₹10 Lakh)",
+      "org": "i-Hub Gujarat (Student Startup & Innovation Hub), Education Department, Government of Gujarat, under SSIP 2.0",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Hardware",
+        "Healthcare",
+        "Deeptech",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "i-Hub Gujarat funds up to ₹10 lakh of a young founder's spending on quality testing, certification, field trials and user validation of a new product or service. Recognised bodies such as BIS, NABL and CDSCO, as well as internationally reputed certifiers, all qualify, and the work can run for up to two years.",
+      "eligibility": [
+        "Applicant (student, innovator, founder/co-founder, director or partner) must be 35 or younger",
+        "Must meet at least one of these: Gujarat-ROC-registered DPIIT startup, SSIP 2.0-eligible, a past SSIP 2.0 / Gujarat startup scheme / i-Hub beneficiary",
+        "Product or service must be ready for the proposed testing, with a team that has the relevant technical skills",
+        "Concept must look commercially viable and sustainable"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh for testing, certification, field-trial and validation costs",
+        "Paid in two tranches (70% then 30%)",
+        "Activities can run for up to 24 months; grant valid two years from disbursement"
+      ],
+      "link": "https://ihubgujarat.in/testing-validation-support",
+      "note": "Apply online from the scheme page after registering or logging in on the i-Hub portal. Submit a testing/validation plan covering the host lab or end users, objectives, method, timeline, budget and expected outcomes, and get any regulatory or ethics clearances before starting. A Scheme FAQ and Testing & Validation Manual can be downloaded from the page. No closing date is published, so treat it as rolling. Contact support@ihubgujarat.in or +91 70167 15809.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "ihub-gujarat-pilot-support-grant",
+      "title": "i-Hub Gujarat Pilot Support Grant (up to ₹10 Lakh)",
+      "org": "i-Hub Gujarat (Student Startup & Innovation Hub), Education Department, Government of Gujarat, under SSIP 2.0",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Any",
+        "GovTech",
+        "Hardware",
+        "Agritech"
+      ],
+      "equity": "No equity",
+      "summary": "This SSIP 2.0 grant gives up to ₹10 lakh so young founders can run a structured pilot or field demonstration of a working product with a real end user. The user can be a government department, company, PSU or academic institution.",
+      "eligibility": [
+        "Applicant must be 35 or younger (student, innovator, founder/co-founder, director or partner)",
+        "Must be SSIP 2.0-eligible, a Gujarat-ROC-registered DPIIT startup, or a past SSIP 2.0 / Gujarat startup scheme / i-Hub beneficiary",
+        "Product must be at least a working prototype or MVP that has passed lab or limited testing and is ready for field deployment",
+        "Needs a named pilot host or end user and any permissions or safety approvals the pilot requires"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh for pilot deployment, field trials and field validation",
+        "Released in two instalments (70% and 30%)",
+        "Pilot can last up to 24 months; grant valid two years from disbursement"
+      ],
+      "link": "https://ihubgujarat.in/piloting-support",
+      "note": "Register or log in on the i-Hub portal and apply from the scheme page. The proposal needs a pilot plan with host site, scope, methodology, timeline, budget, measurable outcomes and KPIs. A Pilot Support Manual and FAQ are on the page. No deadline is stated, so treat it as rolling. Contact support@ihubgujarat.in.",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "ihub-gujarat-ip-support-grant",
+      "title": "i-Hub Gujarat IP Support Grant (Patent, Trademark, Design Filing)",
+      "org": "i-Hub Gujarat (Student Startup & Innovation Hub), Education Department, Government of Gujarat, under SSIP 2.0",
+      "type": "Grant",
+      "amount": "Up to ₹1.5 lakh per international patent; overall IP support up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "i-Hub Gujarat covers the cost of filing patents, trademarks, copyrights, designs and other IP for young Gujarat innovators. Founders at any stage can apply, and filing goes through an empanelled IP facilitator.",
+      "eligibility": [
+        "Applicant must be 35 or younger (student, innovator, founder/co-founder, director or partner)",
+        "Must be SSIP 2.0-eligible, a Gujarat-ROC-registered DPIIT startup, or a past SSIP 2.0 / Gujarat startup scheme / i-Hub beneficiary",
+        "The IP must be original or distinctive for its category",
+        "Open at ideation, MVP, early or growth stage"
+      ],
+      "benefits": [
+        "Patent support up to ₹75,000 (India) or ₹1.5 lakh (abroad)",
+        "Trademark up to ₹12,500; international mark registration up to ₹50,000",
+        "Copyright ₹8,000, industrial design ₹9,000, plant variety ₹33,000, IC layout design ₹15,000",
+        "Overall IP support of up to ₹5 lakh per beneficiary"
+      ],
+      "link": "https://ihubgujarat.in/intellectual-property-support",
+      "note": "Choose a facilitator from the i-Hub/GKS empanelled list (PDF on the page), pay them directly, then apply for the grant. It is paid 70% up front and 30% after you use at least 70% of the first tranche and file a utilisation certificate, with a final UC once the IP process ends. Unused money must be returned within two years. The on-page Apply button was a placeholder when checked, so email ipfc@ihubgujarat.in for the current form. No deadline is stated.",
+      "added": "2026-12-11"
     }
   ],
   "archive": [
@@ -11983,6 +12242,42 @@
       "link": "https://uplink.weforum.org/systems-industries-ai-supply-chains-ai-for-plastics-value-chains-transformation",
       "note": "Submissions close 2 December 2026 at 11:59 pm CET (about 4:29 am IST on 3 December). There is no cash prize — the value is WEF network access and visibility. Timeline: review Dec 2026–Feb 2027, pitch day March 2027, cohort announced April 2027, programme starts May 2027. No application fee is mentioned.",
       "added": "2026-11-07"
+    },
+    {
+      "id": "yourstory-build-with-gemini-voice-ai-hackathon-2026",
+      "title": "Build with Gemini – Shape What's Next (Voice AI Hackathon 2026)",
+      "org": "YourStory with Google Cloud India and Hack2skill",
+      "type": "Challenge",
+      "amount": "₹8 lakh prize pool (top prize ₹3 lakh)",
+      "amountMax": 300000,
+      "deadline": "2026-12-03",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "AI",
+        "Voice AI",
+        "Developer Tools"
+      ],
+      "equity": "No equity",
+      "summary": "A national voice-AI hackathon run by YourStory on Google Cloud, where builders pitch and then prototype voice-first products using Gemini. Eight teams share an ₹8 lakh cash pool, and shortlisted teams also get Google Cloud credits.",
+      "eligibility": [
+        "Open to working professionals such as developers, AI/ML engineers, data scientists and technical founders",
+        "Enter alone or as a team of up to four people",
+        "Students and non-professionals cannot enter this edition",
+        "Register and submit an idea before the deadline to be considered for shortlisting"
+      ],
+      "benefits": [
+        "Winner receives ₹3 lakh; first runner-up ₹2 lakh; second runner-up ₹1.25 lakh",
+        "Five consolation awards of ₹35,000 each",
+        "US$100 in Google Cloud credits for each shortlisted team",
+        "Visibility through YourStory's coverage of the hackathon"
+      ],
+      "link": "https://yourstory.com/2026/11/hack2skill-yourstory-launches-voice-ai-hackathon-with-rs-8-lakh-prize-pool-in-collaboration-with-google-cloud-india",
+      "note": "Registration and idea submission close on 3 December 2026; the announcement gives no closing time, so submit by the end of 2 December IST to be safe. Registration runs through Hack2skill (the announcement does not print the direct link). It is a prize for individuals or teams, not company funding, and student teams are excluded.",
+      "added": "2026-11-25"
     }
   ]
 }
