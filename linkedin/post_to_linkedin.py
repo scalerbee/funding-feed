@@ -200,11 +200,13 @@ def due(item):
     return dt.datetime.fromisoformat(t.replace("Z", "+00:00")) <= now
 
 
-pending = [q for q in queue if q.get("id") not in done and due(q)]
-if not pending:
-    print("Nothing due in linkedin/queue.json; nothing to do.")
+sys.path.insert(0, HERE)
+from post_gate import next_post  # posting window + minimum gap between posts
+
+post, why = next_post(log, queue, now=now, force=os.environ.get("FORCE") == "1")
+if post is None:
+    print("Not posting this run:", why)
     sys.exit(0)
-post = sorted(pending, key=lambda q: q.get("post_after") or "")[0]
 print("Publishing", post["id"])
 PREVIEW = bool(post.get("preview")) or os.environ.get("PREVIEW_ONLY") == "1"
 

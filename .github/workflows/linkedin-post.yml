@@ -2,14 +2,16 @@ name: Post to LinkedIn
 
 on:
   schedule:
-    # IST: ~9:07 am, ~11:07 am, ~1:37 pm, ~4:07 pm, ~6:37 pm (GitHub may start a few minutes late)
-    # opportunity posts ~9, ~1:30, ~6:30; investor-list carousels ~11, ~4
-    - cron: "37 3 * * *"
-    - cron: "37 5 * * *"
-    - cron: "7 8 * * *"
-    - cron: "37 10 * * *"
-    - cron: "7 13 * * *"
+    # Every 15 min, 7:37 am - 9:22 pm IST. GitHub often starts scheduled runs hours late or skips
+    # them, so we check often and linkedin/post_gate.py decides: post only 8:30 am - 9 pm IST,
+    # at least 90 min after the previous post, earliest due queue item first.
+    - cron: "7,22,37,52 2-15 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Post the next due item now (ignore posting window and 90-min gap)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,15 +25,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check if a post is due
+        id: gate
+        env:
+          FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
+        run: python3 linkedin/post_gate.py
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.due == 'true'
         with:
           python-version: "3.12"
-      - run: pip install requests pillow playwright && python -m playwright install --with-deps chromium
+      - if: steps.gate.outputs.due == 'true'
+        run: pip install requests pillow playwright && python -m playwright install --with-deps chromium
       - name: Publish post
+        if: steps.gate.outputs.due == 'true'
         env:
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
         run: python linkedin/post_to_linkedin.py
       - name: Save record of published post
+        if: steps.gate.outputs.due == 'true'
         run: |
           if [ -n "$(git status --porcelain linkedin/)" ]; then
             git config user.name "scalerbee"
