@@ -525,5 +525,34 @@
    "Incofin India Progress Fund",
    "Lok Capital"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "theme": "Cybersecurity investors",
+  "investors": [
+   "PointOne Capital",
+   "DeVC",
+   "Neon Fund",
+   "8X Ventures",
+   "growX ventures",
+   "StartupXseed Ventures",
+   "MassMutual Ventures",
+   "Tanglin Venture Partners",
+   "Tenacity Ventures"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "theme": "Logistics & supply-chain investors",
+  "investors": [
+   "Mumbai Angels",
+   "Axilor Ventures",
+   "Mount Judi Ventures",
+   "IvyCap Ventures",
+   "Sorin Investments",
+   "Pavestone VC",
+   "NGP Capital",
+   "Tiger Global"
+  ]
  }
 ]
