@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -1883,45 +1883,6 @@
       "link": "https://www.dubaichamberdigital.com/en/create-ai-agents",
       "note": "Launched 7 Oct 2026; organisers say registration closes in December 2026 but have not published the exact day, so 31 Dec is a placeholder — submit early and check the site. The announcements do not mention entry fees or equity, and how the AED 1M award combines with the category grant is not spelled out. Sources: WAM announcement as carried by Khaleej Times and Gulf Today.",
       "added": "2026-11-20"
-    },
-    {
-      "id": "birac-femtech-call-2026",
-      "title": "BIRAC Call for Proposals under Femtech (2026)",
-      "org": "BIRAC (Biotechnology Industry Research Assistance Council), Department of Biotechnology",
-      "type": "Equity",
-      "amount": "Investment support — amount not disclosed",
-      "amountMax": 0,
-      "deadline": "2026-12-05",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Femtech",
-        "Healthcare",
-        "Biotech",
-        "Diagnostics",
-        "Digital health"
-      ],
-      "equity": "Varies",
-      "summary": "BIRAC has opened a dedicated call for women-led Indian startups building products for women's health — from menstrual and reproductive care to maternal health, gynaecological cancer diagnostics and menopause. Selected startups are offered investment support along with technology and market linkages through BIRAC's network.",
-      "eligibility": [
-        "DPIIT-recognised Indian startup registered as a private limited company or LLP",
-        "At least 51% of shares held by resident Indian citizens",
-        "A woman founder, co-founder or CXO must hold a key role in the company",
-        "Product must address women's health: reproductive, sexual or menstrual health; maternal and prenatal care; diagnostics and breast/gynaecological cancer; digital health, AI or mental health for women; or menopause and hormonal health",
-        "Early-stage through scale-up companies can apply"
-      ],
-      "benefits": [
-        "Investment support from BIRAC (instrument and size decided per proposal)",
-        "Technology and market linkages through BIRAC's ecosystem",
-        "Committee-led evaluation with feedback on technical merit"
-      ],
-      "link": "https://www.birac.nic.in/",
-      "note": "Extended: the BIRAC website now shows the last date as 5 December 2026, 5:30 PM IST (originally 23 Nov). Apply through the BIRAC portal and download the Femtech guidelines and flyer from the BIRAC homepage before starting.",
-      "added": "2026-11-21"
     },
     {
       "id": "ksum-bcdd-startup-grant",
@@ -4021,45 +3982,6 @@
       "link": "https://abif.iitkgp.ac.in/programs/incubation",
       "note": "Rolling — the programme page shows 'Applications open' with no deadline; apply at abif.iitkgp.ac.in/apply/incubation or email office@abif.iitkgp.ac.in. Selection does NOT guarantee a cash award. Fees and equity terms are not published — ask before signing. (ABIF's MeitY SAMRIDH accelerator is currently closed.)",
       "added": "2026-11-25"
-    },
-    {
-      "id": "digi-sapne-3-aic-smutbi-2026",
-      "title": "Digi-SAPNE 3.0 — North East Startup Acceleration Programme",
-      "org": "AIC-SMU Technology Business Incubation Foundation (AIC-SMUTBI), Sikkim Manipal University, with MeitY funding support",
-      "type": "Accelerator",
-      "amount": "Grants (official page says up to ₹80 lakh; the previous cohort paid ₹10 lakh per startup)",
-      "amountMax": 1000000,
-      "deadline": "2026-12-05",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Tourism",
-        "Agritech",
-        "AI",
-        "Sector-agnostic tech"
-      ],
-      "equity": "Not stated",
-      "summary": "The third cohort of a MeitY-backed acceleration programme run by AIC-SMUTBI for early-stage tech startups from India's eight North Eastern states. Selected startups get grant support plus growth, market-access and investor-connect tracks that end in a demo day.",
-      "eligibility": [
-        "Early-stage startups from the eight North Eastern states (Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura)",
-        "Tech-enabled, scalable ventures; this edition gives priority to tourism, agritech and AI",
-        "Ventures with some early traction are preferred (the previous edition targeted startups whose growth had stalled)",
-        "Registration as a Private Limited company is advised"
-      ],
-      "benefits": [
-        "Grant funding (the 2.0 cohort received ₹10 lakh per startup)",
-        "Growth-hack programme to refine strategy",
-        "Market-access programme",
-        "Mentorship, workshops and networking",
-        "Investors' meet and demo day"
-      ],
-      "link": "https://smutbi.com/digi-sapne/",
-      "note": "Applications open 1 Oct 2026 and close 5 Dec 2026. No closing time is stated, so submit by 23:59 IST on 4 Dec to be safe. Apply through the form on smutbi.accubate.app (linked from the official page); questions go to sapne@smutbi.com. The official page does not list detailed eligibility, required documents or equity terms. The '₹80 lakh' looks like the programme-wide pool: the 2.0 cohort gave 8 startups ₹10 lakh each (₹80 lakh in total), so amountMax is set conservatively at ₹10 lakh.",
-      "added": "2026-11-26"
     },
     {
       "id": "uttarakhand-startup-sustenance-allowance",
@@ -11304,6 +11226,357 @@
       "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Chhattisgarh_State_Report.pdf",
       "note": "Reimbursement is claimed after expenses with attorney/office fee receipts. Figures are from the IDP 2024-30 startup package recorded in the DPIIT 2026 ranking report; the 2025-30 startup policy and May 2026 rules route all startup incentives through a State-Level Startup Promotion Committee, so check whether the claim stage (filing vs grant) and rate have changed.",
       "added": "2026-12-12"
+    },
+    {
+      "id": "unity-fellowship-2027",
+      "title": "Unity Fellowship 2027 — US$50,000 Grants for Indie Game Teams",
+      "org": "Unity Technologies",
+      "type": "Grant",
+      "amount": "US$50,000 per team (10 teams)",
+      "amountMax": 4400000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Gaming",
+        "Media & Entertainment"
+      ],
+      "equity": "No equity",
+      "summary": "Unity is giving ten independent studios a one-off US$50,000 grant each to finish and ship a commercial game built in Unity. There is no recoup, revenue share or IP claim, and the money comes with a year of launch support from Unity.",
+      "eligibility": [
+        "Independent team (not majority-owned or controlled by a publisher or platform holder) building a commercial game in the Unity engine",
+        "Must have a playable build or demo; game should be roughly a year from launch in March 2027 and release commercially before 1 March 2028",
+        "Applicants 18+; Indian teams eligible (excluded: sanctioned territories, and Brazil, Italy and Quebec this cycle)",
+        "No company-registration or team-size requirement stated; projects that got Unity funding in the previous 12 months are ineligible",
+        "One application per project, in English (non-English game videos need English subtitles)"
+      ],
+      "benefits": [
+        "US$50,000 single payment in USD by wire after the grant agreement is signed",
+        "No recoupment, no revenue share, no IP claim and no milestone gates",
+        "Dedicated Unity programme partner, access to Unity experts and office hours",
+        "Showcase slots at Unity events plus pre-launch marketing and PR help, and publisher introductions"
+      ],
+      "link": "https://unity.com/fellowship",
+      "note": "Closes 18 Dec 2026, 5:00 PM US Eastern (3:30 AM IST on 19 Dec). Apply via Unity's grant platform with a gameplay video, playable build, development roadmap and a plan for using the funds. Results by end of Feb 2027; programme starts March 2027. Catches: recipients bear tax and bank fees, must show a Made with Unity logo, grant Unity a promotional licence over non-confidential materials, and may have to repay if they abandon the project or breach terms. Teams with a publisher may still apply but must disclose it.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "siddaganga-tbi-nidhi-itbi-ignition-grant-cohort-2",
+      "title": "DST NIDHI-iTBI Ignition Grant (2nd Cohort) — Siddaganga TBI, Tumkur",
+      "org": "Siddaganga Incubation Foundation, SIT Tumkur (under DST NIDHI-iTBI)",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": "2026-12-25",
+      "region": "Karnataka",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deep Tech",
+        "Science & Technology"
+      ],
+      "equity": "Not stated",
+      "summary": "Siddaganga's DST-backed inclusive TBI is taking a second batch of hardware and science-based innovators from smaller Karnataka towns, giving up to ₹5 lakh to turn an idea into a working physical prototype over 12–14 months.",
+      "eligibility": [
+        "Individual innovators: Indian citizens aged 18+ with valid proof of nationality",
+        "Startups: incorporated in India, at most 2 years old, ≥51% Indian ownership, annual turnover not above ₹25 lakh",
+        "Applicants from Tier-2/Tier-3 regions of Karnataka",
+        "Technology- or science-based physical product with a credible commercialisation route; pure software, e-commerce and service ideas are excluded"
+      ],
+      "benefits": [
+        "Seed/ignition grant of up to ₹5 lakh for prototype development",
+        "12–14 month supported project period at the incubator",
+        "Incubation, mentoring and lab/infrastructure access at SIT Tumkur"
+      ],
+      "link": "https://www.siddagangatbi.com/dst_nidhi_itbi.php",
+      "note": "Last date 25 Dec 2026 (no closing time published — submit by the evening of 24 Dec to be safe). Apply via the form on the incubator's NIDHI-iTBI page. Keep ready: ID/nationality proof, incorporation certificate and cap table if a startup, and a short prototype plan. Equity or incubation-fee terms are not published — confirm before signing. Details cross-checked on two listings (fundsforngos and startupgrantsindia); the official page could not be loaded during verification.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "entrepreneur-first-bangalore-winter-2027",
+      "title": "Entrepreneur First — Bangalore Winter 2027 Programme (final application round)",
+      "org": "Entrepreneur First (EF)",
+      "type": "Accelerator",
+      "amount": "₹3.6 lakh stipend + up to US$250,000 investment",
+      "amountMax": 22000000,
+      "deadline": "2027-01-04",
+      "region": "National",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Technology",
+        "AI",
+        "Deep Tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "EF's talent-first programme pays individuals a stipend to find a co-founder and idea in Bangalore over 12 weeks, then invests in the teams that form and moves them to San Francisco. The later selection rounds for the February 2027 cohort are still accepting applications.",
+      "eligibility": [
+        "Individuals apply alone — no company, idea or co-founder needed",
+        "Aimed at early-career outliers with exceptional technical or commercial track records",
+        "Must be able to work full time in person at EF's Bangalore office from February 2027 (relocation from anywhere is allowed; EF does not sponsor visas)",
+        "Must clear KYC screening and, if relevant, hold the right visa for the full programme"
+      ],
+      "benefits": [
+        "₹3,60,000 'Talent Investment' stipend on joining (10% TDS deducted), with no equity taken for it",
+        "US$125,000 for 8% via post-money SAFE (or CCPS if incorporated in India) if the Investment Committee backs your team",
+        "Optional further US$125,000 uncapped MFN SAFE for teams that relocate to San Francisco and incorporate as a Delaware C-corp",
+        "12-week FORM phase in Bangalore, then 12-week LAUNCH phase in San Francisco for funded teams"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "EF's application portal lists 4 Jan 2027 as the deadline for the Winter 2027 Bangalore cohort (the earlier 4 Dec 2026 date was only round 2 of 4); programme starts February 2027. Catches: the investment takes 8% equity; the second US$125k requires moving to SF and flipping to a Delaware C-corp; stipend is taxed at source; no visa sponsorship. Separate EF Bangalore AI Infra track closes 14 Dec 2026.",
+      "added": "2026-11-08"
+    },
+    {
+      "id": "dsir-prism-tocic-iit-guwahati",
+      "title": "DSIR PRISM Innovator Grants at TOCIC, IIT Guwahati (₹2 Lakh to ₹50 Lakh)",
+      "org": "TOCIC (Technology Opportunity, Commercialisation & Innovation Centre), IIT Guwahati, under DSIR's PRISM scheme",
+      "type": "Grant",
+      "amount": "Up to ₹2L (Phase I Cat I) / ₹20L (Phase I Cat II) / ₹50L (Phase II)",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Green Tech",
+        "Clean Energy",
+        "Smart Materials",
+        "Waste to Wealth",
+        "Affordable Healthcare",
+        "Water & Sanitation",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "IIT Guwahati's TOCIC is accepting proposals from individual innovators under DSIR's PRISM scheme. The grant pays for proof-of-concept work, working models, testing and patenting, and a later phase helps proven innovations scale up.",
+      "eligibility": [
+        "Phase I Category I (proof of concept, prototypes, models): any Indian citizen, including students",
+        "Phase I Category II (working model, process know-how, testing, patenting): any Indian citizen with an innovative idea",
+        "Phase II (scale-up): innovators who already completed PRISM, or who proved their concept with support from another government agency",
+        "Preferred areas: green tech, clean energy, industrially usable smart materials, waste to wealth, affordable healthcare, and water and sewage management. Other technology- or knowledge-intensive ideas are also considered"
+      ],
+      "benefits": [
+        "Category I: up to ₹2 lakh or 90% of project cost, whichever is lower, for projects costing up to ₹5 lakh",
+        "Category II: up to ₹20 lakh or 90% of project cost, whichever is lower, for projects costing ₹5–35 lakh",
+        "Phase II: up to ₹50 lakh, covering no more than 50% of a ₹35 lakh to ₹1 crore project, including patenting, design and trademark registration, and technology transfer",
+        "Mentoring and commercialisation help from IIT Guwahati's TOCIC, a DSIR-recognised centre"
+      ],
+      "link": "https://www.iitg.ac.in/tocic/call.html",
+      "note": "Download the Word-format guidelines and proposal form for your category from TOCIC's call page, fill them in, and submit them to TOCIC. Use the page's Contact Us link if you need the submission address. The call page has no closing date, so treat it as rolling. The grant is non-dilutive, but you co-fund the project: at least 10% in Phase I and at least 50% in Phase II. PRISM targets individual innovators, so check the guidelines if you apply as a company. IIT Guwahati's TOCIC is a separate host from Venture Center Pune's PRISM listing.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "yc-winter-2027",
+      "title": "Y Combinator Spring 2027 Batch (X27) — $500K Standard Deal",
+      "org": "Y Combinator",
+      "type": "Accelerator",
+      "amount": "US$500,000 (US$125K for 7% + US$375K uncapped MFN SAFE)",
+      "amountMax": 44000000,
+      "deadline": "2027-02-15",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Any",
+        "AI",
+        "SaaS",
+        "Fintech",
+        "Deep Tech",
+        "Consumer"
+      ],
+      "equity": "Takes equity",
+      "summary": "YC is taking applications for its Spring 2027 batch, which runs in person in San Francisco from March to June 2027. Every accepted company gets the same $500K investment, partner office hours, the YC alumni network and Demo Day in front of investors.",
+      "eligibility": [
+        "Founders from any country, including India-based teams, can apply; solo founders and idea-stage teams are considered",
+        "Company must be willing to take YC's standard deal (fixed 7% for the first $125K plus an uncapped MFN SAFE)",
+        "At least the core founding team should be able to attend the batch in San Francisco from March to June 2027",
+        "Late applications after the deadline are still reviewed, but YC gives no guarantee on response time"
+      ],
+      "benefits": [
+        "US$125,000 on a post-money SAFE for a fixed 7%, including any option pool",
+        "Further US$375,000 on an uncapped MFN SAFE that converts on the best terms of your next SAFE round",
+        "No fees and no milestone conditions attached to the money",
+        "More than US$12M in partner credits and deals (OpenAI, Anthropic, AWS and others)",
+        "Three months of group and one-to-one partner sessions ending in Demo Day"
+      ],
+      "link": "https://www.ycombinator.com/apply",
+      "note": "On-time deadline is 15 Feb 2027, 8:00 pm Pacific (about 9:30 am IST on 16 Feb). On-time applicants hear back by 5 Mar 2027. YC keeps a pro-rata right in later rounds. Indian founders often need to flip to a US (Delaware) parent company to take the investment, so budget time and legal cost for that.",
+      "added": "2026-10-31"
+    },
+    {
+      "id": "ef-hult-prize-2027",
+      "title": "EF Hult Prize 2027 — US$1M Seed Prize for Student Startups",
+      "org": "Hult Prize Foundation (with EF Education First)",
+      "type": "Challenge",
+      "amount": "Up to US$1,000,000 seed funding for the global winner",
+      "amountMax": 88000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Social Impact",
+        "SDGs",
+        "Climate",
+        "Health",
+        "Education",
+        "Any"
+      ],
+      "equity": "Takes equity",
+      "summary": "The world's largest student social-enterprise contest is open for the 2026–27 cycle: teams pick one UN Sustainable Development Goal and work up from campus or online qualifiers to national rounds, a summer incubator and London accelerator, and a September global final with a US$1M prize.",
+      "eligibility": [
+        "Team of 2–4 people, all enrolled full- or part-time in a degree programme of at least two years at a university or college",
+        "Every member must be 18 or older by 28 February 2027",
+        "For-profit or hybrid startups only; non-profits cannot enter",
+        "Listed team members must own at least 51% of the company and one of them must act as CEO",
+        "Teams at a university that hosts a local qualifier must compete through it unless Hult Prize agrees otherwise in writing"
+      ],
+      "benefits": [
+        "Up to US$1M seed funding for the global winner, paid in tranches",
+        "Up to 60 teams join a digital incubator (June–July) and up to 25 attend the global accelerator at Ashridge House near London (August)",
+        "Mentoring, national-level exposure and a global investor and alumni network",
+        "No entry fee"
+      ],
+      "link": "https://www.hultprize.org/apply-now",
+      "note": "Qualifiers run September to February. Each campus organiser sets its own deadline, so check your local event before February 2027. Nationals follow from March to May and the global final is in September 2027. The prize is not a plain grant: Hult Prize can take a warrant for 10% of fully diluted equity, ties payments to milestones and can withhold funds. Everything must be in English, and in-person rounds need the whole team to attend.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "peak-xv-surge-rolling",
+      "title": "Surge by Peak XV — Seed Investment of US$500K to US$5M (Rolling)",
+      "org": "Peak XV Partners (formerly Sequoia India & SEA)",
+      "type": "Equity",
+      "amount": "US$500K–US$5M seed equity",
+      "amountMax": 440000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Any",
+        "AI",
+        "Deep Tech",
+        "Fintech",
+        "Consumer",
+        "SaaS"
+      ],
+      "equity": "Takes equity",
+      "summary": "Surge is Peak XV's seed programme: it invests between US$500K and US$5M per company, then gives founders a dedicated investment advisor, 16-week goal-setting and a yearly 8-week immersion in San Francisco. Applications are reviewed year-round.",
+      "eligibility": [
+        "Founders at any stage can apply, including idea and pre-launch teams",
+        "Open to any sector; Surge has backed consumer brands and quantum computing as well as AI",
+        "No country restriction is stated; most cohorts are from India and Southeast Asia, and Peak XV has offices in India, Singapore, the UAE and the US",
+        "Co-investors are allowed and no exclusivity is required"
+      ],
+      "benefits": [
+        "US$500K–US$5M seed cheque, with follow-on capital in later rounds",
+        "A dedicated investment partner or advisor, plus specialist office hours on hiring, GTM, product, policy and finance",
+        "Annual 8-week immersion in San Francisco with visits to companies such as NVIDIA, OpenAI and Google",
+        "Lifetime access to the platform and the Surge alumni community; no board seat taken at the early stage"
+      ],
+      "link": "https://surge.peakxv.com/how-we-invest",
+      "note": "Rolling applications through surge.peakxv.com. Cohorts usually start each September, so applying in the first half of 2027 lines you up for the next one. Ownership and valuation are negotiated per deal and not published. This is a VC investment, not a grant.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "openai-for-startups-vc-credits",
+      "title": "OpenAI for Startups — API Credits & Rate-Limit Upgrades via Partner VCs",
+      "org": "OpenAI",
+      "type": "Grant",
+      "amount": "Free API credits (amount set case by case) + higher rate limits",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "SaaS",
+        "Developer Tools",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "OpenAI gives venture-backed startups API credits, higher rate limits, time with its solutions engineers and invitations to founder events. Access works through referral codes from OpenAI's partner VC firms.",
+      "eligibility": [
+        "Startup must be backed by a venture firm in OpenAI's partner network (Thrive, Sequoia, a16z, Kleiner Perkins and Conviction are named) and get a referral code from it",
+        "Needs an OpenAI Platform organisation (platform.openai.com) and a business email",
+        "Must describe the product and planned API use and give basic funding details; no pitch deck needed"
+      ],
+      "benefits": [
+        "Free OpenAI API credits; the amount is decided for each company",
+        "Rate-limit upgrades and sessions with OpenAI solutions engineers",
+        "A direct line to OpenAI's startup team and invitations to closed founder events",
+        "Build Hours, starter repos and cookbooks, which non-backed founders can also use"
+      ],
+      "link": "https://openai.com/startups",
+      "note": "Not open to bootstrapped teams: you need a referral code from a partner VC, so ask your investor first. Credit amounts are not published. Billing switches to standard rates automatically once credits run out, so set usage caps. Track your balance on the billing 'credit grants' page.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "razorpay-rize-founder-community",
+      "title": "Razorpay Rize — Free Founder Community with Partner Credits & Mentorship",
+      "org": "Razorpay",
+      "type": "Accelerator",
+      "amount": "Free; partner perks marketed as worth up to US$500K",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "D2C",
+        "E-commerce",
+        "Retail",
+        "Exports",
+        "Fintech"
+      ],
+      "equity": "No equity",
+      "summary": "Rize is Razorpay's free founder programme. It runs three tracks (Tech+, D2C+ and Xport+) and gives members a marketplace of 100+ partner deals (AWS, Notion, Canva and more), one-to-one mentoring, investor lists and events.",
+      "eligibility": [
+        "Rize Tech+: early-stage technology startups",
+        "Rize D2C+: early- or growth-stage founders in D2C, e-commerce or retail",
+        "Rize Xport+: founders based in India who sell or plan to sell abroad",
+        "Join by registering on the Rize dashboard; no cohort or deadline is listed"
+      ],
+      "benefits": [
+        "Marketplace of 100+ partner offers, including cloud and SaaS credits from AWS, Notion and Canva",
+        "One-to-one mentoring and knowledge sessions",
+        "Rize Vault resources, including investor lists, and a directory of 1,000+ founders",
+        "Razorpay payment-gateway offers plus networking events"
+      ],
+      "link": "https://razorpay.com/community-rize",
+      "note": "Rolling sign-up through the Rize dashboard. No cash funding and no equity taken. The US$500K figure is the combined headline value of partner deals. Each deal has its own conditions (new customers only, funding caps, expiry), so most startups will get far less in practice.",
+      "added": "2026-12-13"
     }
   ],
   "archive": [
@@ -11562,44 +11835,6 @@
       "link": "https://www.hitachi.com/en-eu/about/events/hitachi-startup-challenge-2026/",
       "note": "Closes 8 Nov 2026, 11:59 PM GMT.",
       "added": "2026-10-30"
-    },
-    {
-      "id": "yc-winter-2027",
-      "title": "Y Combinator Winter 2027 Batch",
-      "org": "Y Combinator",
-      "type": "Accelerator",
-      "amount": "US$500,000 investment (~₹4.4 Cr)",
-      "amountMax": 44000000,
-      "deadline": "2026-11-02",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Technology",
-        "Any sector"
-      ],
-      "equity": "Takes equity",
-      "summary": "YC's three-month Winter 2027 batch (January–March) in San Francisco, open to founders anywhere in the world, with a US$500K investment in every accepted company.",
-      "eligibility": [
-        "Startups from any country, including India — no US incorporation, visa or business licence needed to apply",
-        "Any stage, from idea to early revenue",
-        "Founders must be able to attend in person in San Francisco for the batch",
-        "One application per company; co-founders apply together"
-      ],
-      "benefits": [
-        "US$500,000 invested on acceptance",
-        "Three months of partner office hours and weekly in-person events",
-        "Demo Day access to a large investor audience",
-        "YC help with US incorporation and visas after acceptance",
-        "Lifetime access to the YC alumni network"
-      ],
-      "link": "https://www.ycombinator.com/apply/",
-      "note": "On-time deadline is 2 Nov 2026 at 8:00 PM Pacific — about 9:30 AM IST on 3 Nov. YC still reviews late applications but gives no fixed response date. Expect to relocate to San Francisco for the batch; no application fee.",
-      "added": "2026-10-31"
     },
     {
       "id": "kotak-bizlabs-iimcip-2026",
@@ -12635,42 +12870,6 @@
       "added": "2026-11-25"
     },
     {
-      "id": "entrepreneur-first-bangalore-winter-2027",
-      "title": "Entrepreneur First — Bangalore Winter 2027 Programme",
-      "org": "Entrepreneur First (EF)",
-      "type": "Accelerator",
-      "amount": "Up to $250K (~₹2.2 crore) pre-seed for selected companies",
-      "amountMax": 22000000,
-      "deadline": "2026-12-04",
-      "region": "National",
-      "stages": [
-        "Idea"
-      ],
-      "sectors": [
-        "Deep tech",
-        "AI",
-        "Sector agnostic"
-      ],
-      "equity": "Takes equity",
-      "summary": "EF's Bangalore programme recruits individual technical and entrepreneurial people before they have a co-founder or an idea, helps them form a team and a company over 14 weeks in Bangalore, then moves funded teams to San Francisco. The Winter 2027 cohort starts in February 2027 and 4 December 2026 is the cut-off for the next selection round.",
-      "eligibility": [
-        "Individuals apply, not companies: you do not need a co-founder or a startup idea",
-        "Aimed at early-career people with exceptional results relative to their peers, typically technical or commercial builders",
-        "Must be able to commit full-time and in person in Bangalore for the 14-week programme",
-        "Funded companies are expected to relocate and build from San Francisco after the Bangalore phase (EF may help with visas but does not provide them)",
-        "Existing co-founders can apply, but each person should submit their own application and mention the other"
-      ],
-      "benefits": [
-        "Structured co-founder matching and idea development alongside a cohort of other founders",
-        "Pre-seed investment for companies EF backs: reported terms are $125K on a post-money SAFE for 8%, plus an optional further $125K on an uncapped MFN SAFE",
-        "A further 3 months in San Francisco after the Bangalore phase for funded teams",
-        "Access to EF's global investor and alumni network"
-      ],
-      "link": "https://apply.joinef.com/",
-      "note": "Apply by 4 December 2026 for the next selection round for Winter 2027 (date updated on EF's application page) (programme starts February 2027). This is equity investment, not a grant, and only teams EF chooses to back receive money. Investment terms come from EF's published standard deal as reported by third parties; confirm the India terms at interview. Expect to relocate to San Francisco if funded.",
-      "added": "2026-11-08"
-    },
-    {
       "id": "birac-pcp-fund-rolling-2026",
       "title": "BIRAC Product Commercialization Program (PCP) Fund — Rolling Call",
       "org": "BIRAC (Biotechnology Industry Research Assistance Council), Department of Biotechnology",
@@ -12707,6 +12906,84 @@
       ],
       "link": "https://www.indiascienceandtechnology.gov.in/announcementsopportunity/birac-call-proposal-under-product-commercialization-program-fund",
       "note": "Closed: as of 12 Dec 2026 BIRAC's website says the PCP Fund call is currently closed and that it will announce when the call reopens. Apply through the online application form on the BIRAC website. Have your incorporation certificate, a CA/CS shareholding certificate with UDIN and evidence of TRL 7+ and regulatory status ready. Shortlisted applicants present and then go through technical and financial due diligence. Catches: you must fund at least 30% of the project cost yourself, and you repay BIRAC as a royalty within five years of completion (1.5x BIRAC's contribution if the product is commercialised, 1x if not). R&D, product modification and patent costs are not covered.",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "birac-femtech-call-2026",
+      "title": "BIRAC Call for Proposals under Femtech (2026)",
+      "org": "BIRAC (Biotechnology Industry Research Assistance Council), Department of Biotechnology",
+      "type": "Equity",
+      "amount": "Investment support — amount not disclosed",
+      "amountMax": 0,
+      "deadline": "2026-12-05",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Femtech",
+        "Healthcare",
+        "Biotech",
+        "Diagnostics",
+        "Digital health"
+      ],
+      "equity": "Varies",
+      "summary": "BIRAC has opened a dedicated call for women-led Indian startups building products for women's health — from menstrual and reproductive care to maternal health, gynaecological cancer diagnostics and menopause. Selected startups are offered investment support along with technology and market linkages through BIRAC's network.",
+      "eligibility": [
+        "DPIIT-recognised Indian startup registered as a private limited company or LLP",
+        "At least 51% of shares held by resident Indian citizens",
+        "A woman founder, co-founder or CXO must hold a key role in the company",
+        "Product must address women's health: reproductive, sexual or menstrual health; maternal and prenatal care; diagnostics and breast/gynaecological cancer; digital health, AI or mental health for women; or menopause and hormonal health",
+        "Early-stage through scale-up companies can apply"
+      ],
+      "benefits": [
+        "Investment support from BIRAC (instrument and size decided per proposal)",
+        "Technology and market linkages through BIRAC's ecosystem",
+        "Committee-led evaluation with feedback on technical merit"
+      ],
+      "link": "https://www.birac.nic.in/",
+      "note": "Extended: the BIRAC website now shows the last date as 5 December 2026, 5:30 PM IST (originally 23 Nov). Apply through the BIRAC portal and download the Femtech guidelines and flyer from the BIRAC homepage before starting.",
+      "added": "2026-11-21"
+    },
+    {
+      "id": "digi-sapne-3-aic-smutbi-2026",
+      "title": "Digi-SAPNE 3.0 — North East Startup Acceleration Programme",
+      "org": "AIC-SMU Technology Business Incubation Foundation (AIC-SMUTBI), Sikkim Manipal University, with MeitY funding support",
+      "type": "Accelerator",
+      "amount": "Grants (official page says up to ₹80 lakh; the previous cohort paid ₹10 lakh per startup)",
+      "amountMax": 1000000,
+      "deadline": "2026-12-05",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Tourism",
+        "Agritech",
+        "AI",
+        "Sector-agnostic tech"
+      ],
+      "equity": "Not stated",
+      "summary": "The third cohort of a MeitY-backed acceleration programme run by AIC-SMUTBI for early-stage tech startups from India's eight North Eastern states. Selected startups get grant support plus growth, market-access and investor-connect tracks that end in a demo day.",
+      "eligibility": [
+        "Early-stage startups from the eight North Eastern states (Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura)",
+        "Tech-enabled, scalable ventures; this edition gives priority to tourism, agritech and AI",
+        "Ventures with some early traction are preferred (the previous edition targeted startups whose growth had stalled)",
+        "Registration as a Private Limited company is advised"
+      ],
+      "benefits": [
+        "Grant funding (the 2.0 cohort received ₹10 lakh per startup)",
+        "Growth-hack programme to refine strategy",
+        "Market-access programme",
+        "Mentorship, workshops and networking",
+        "Investors' meet and demo day"
+      ],
+      "link": "https://smutbi.com/digi-sapne/",
+      "note": "Applications open 1 Oct 2026 and close 5 Dec 2026. No closing time is stated, so submit by 23:59 IST on 4 Dec to be safe. Apply through the form on smutbi.accubate.app (linked from the official page); questions go to sapne@smutbi.com. The official page does not list detailed eligibility, required documents or equity terms. The '₹80 lakh' looks like the programme-wide pool: the 2.0 cohort gave 8 startups ₹10 lakh each (₹80 lakh in total), so amountMax is set conservatively at ₹10 lakh.",
       "added": "2026-11-26"
     }
   ]
