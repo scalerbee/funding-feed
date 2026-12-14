@@ -583,5 +583,33 @@
       "ChrysCapital",
       "Kedaara Capital"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Sovereign wealth & pension funds",
+    "investors": [
+      "NIIF",
+      "Khazanah Nasional",
+      "Ontario Teachers' (TVG)",
+      "GIC",
+      "CPP Investments",
+      "CalPERS",
+      "NBIM (Norway oil fund)",
+      "Kuwait Investment Authority"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Hardware, robotics & manufacturing investors",
+    "investors": [
+      "Industrial47",
+      "Riceberg Ventures",
+      "BYT Capital",
+      "Bluehill.VC",
+      "Yali Capital",
+      "a99 (ex-Artha99)",
+      "Cactus Partners",
+      "ICICI Venture"
+    ]
   }
 ]

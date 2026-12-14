@@ -1462,5 +1462,341 @@
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
     }
+  },
+  {
+    "post_after": "2026-12-14T05:00:00Z",
+    "id": "2026-12-14-investors-sovereign-pension-funds",
+    "preview": false,
+    "text": "In October 2025, a US public pension fund, CalPERS, led Zepto's $450M round at a $7B valuation.\n\nSovereign wealth and pension funds now sit on the cap tables of Groww, CRED, Perfios, Skyroot and Ather. They rarely write the first cheque, but they decide who gets the big later ones.\n\nThis carousel covers 8 of them, from India's own NIIF to Singapore's GIC, Canada's Ontario Teachers' and CPP Investments, Norway's NBIM and Kuwait's KIA. Each slide shows stage, cheque examples, sectors, Indian portfolio companies and the official website.\n\nA practical tip: you won't pitch these funds at seed. They follow the VCs they already trust, and several are LPs in Indian and global VC funds. Your route to them is a clean cap table, audited numbers and institutional VCs who can bring them in when you reach late stage.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #SovereignFunds",
+    "document_title": "8 sovereign & pension funds that back Indian founders",
+    "carousel": {
+      "kicker": "Investor list · Sovereign & pension funds",
+      "title": "8 sovereign & pension funds that back Indian founders",
+      "subtitle": "Global and Indian state-backed money in Indian startups: stage, cheque examples, portfolio, reach",
+      "investors": [
+        {
+          "name": "NIIF",
+          "hq": "Mumbai, India",
+          "type": "Govt-anchored fund",
+          "stage": "Fund of funds + growth equity",
+          "cheque": "e.g. ₹600 Cr in Ather Energy (2024)",
+          "sectors": [
+            "Climate & EV",
+            "Infrastructure",
+            "Manufacturing",
+            "VC funds (FoF)"
+          ],
+          "india_portfolio": [
+            "Ather Energy",
+            "YourNest VC Fund III (FoF)",
+            "Lighthouse India Fund IV (FoF)"
+          ],
+          "reach": "niifindia.in",
+          "note": "Early founders meet NIIF money indirectly: its Fund of Funds backs Indian VCs."
+        },
+        {
+          "name": "Khazanah Nasional",
+          "hq": "Kuala Lumpur, Malaysia",
+          "type": "Sovereign wealth fund",
+          "stage": "Growth",
+          "cheque": "e.g. ~US$42M in Wow! Momo (2024)",
+          "sectors": [
+            "Consumer brands",
+            "Logistics"
+          ],
+          "india_portfolio": [
+            "Wow! Momo",
+            "Xpressbees"
+          ],
+          "reach": "khazanah.com.my",
+          "note": "A rare Southeast Asian sovereign backing Indian consumer and logistics firms."
+        },
+        {
+          "name": "Ontario Teachers' (TVG)",
+          "hq": "Toronto, Canada",
+          "type": "Pension fund",
+          "stage": "Late-stage venture & growth",
+          "cheque": "e.g. $80M in Perfios (2024)",
+          "sectors": [
+            "Fintech",
+            "Lending",
+            "Logistics"
+          ],
+          "india_portfolio": [
+            "Xpressbees",
+            "Perfios",
+            "Mintifi",
+            "Kogta Financial"
+          ],
+          "reach": "otpp.com",
+          "note": "Its venture arm TVG made Perfios a unicorn; India office since 2022."
+        },
+        {
+          "name": "GIC",
+          "hq": "Singapore",
+          "type": "Sovereign wealth fund",
+          "stage": "Growth to pre-IPO",
+          "cheque": "e.g. ~$200M led Groww round (2025)",
+          "sectors": [
+            "Fintech",
+            "Consumer internet",
+            "Spacetech"
+          ],
+          "india_portfolio": [
+            "Groww",
+            "CRED",
+            "Skyroot Aerospace",
+            "Leap India"
+          ],
+          "reach": "gic.com.sg",
+          "note": "Mumbai office since 2011; often invests via named subsidiaries, so check cap tables."
+        },
+        {
+          "name": "CPP Investments",
+          "hq": "Toronto, Canada",
+          "type": "Pension fund",
+          "stage": "Late stage / growth",
+          "cheque": "e.g. $425M led VerSe Innovation (2022)",
+          "sectors": [
+            "Consumer internet",
+            "Edtech",
+            "Insurtech"
+          ],
+          "india_portfolio": [
+            "VerSe (Dailyhunt)",
+            "Eruditus",
+            "Acko"
+          ],
+          "reach": "cppinvestments.com",
+          "note": "Has a Mumbai office; India book is over C$30bn, mostly listed and infra."
+        },
+        {
+          "name": "CalPERS",
+          "hq": "Sacramento, USA",
+          "type": "Public pension fund",
+          "stage": "Late stage / pre-IPO",
+          "cheque": "Led Zepto's $450M round (2025)",
+          "sectors": [
+            "Consumer internet",
+            "Quick commerce"
+          ],
+          "india_portfolio": [
+            "Zepto"
+          ],
+          "reach": "calpers.ca.gov",
+          "note": "Came in via VC ties: it was already an LP in funds run by Zepto's backers."
+        },
+        {
+          "name": "NBIM (Norway oil fund)",
+          "hq": "Oslo, Norway",
+          "type": "Sovereign wealth fund",
+          "stage": "IPO anchor / listed equity",
+          "cheque": "e.g. ₹160 Cr anchor in Groww IPO (2025)",
+          "sectors": [
+            "Listed new-age tech"
+          ],
+          "india_portfolio": [
+            "Groww",
+            "Lenskart",
+            "Urban Company",
+            "Shadowfax"
+          ],
+          "reach": "nbim.no",
+          "note": "Matters at IPO time: anchored 5 Indian new-age IPOs from Jan 2025 to Mar 2026."
+        },
+        {
+          "name": "Kuwait Investment Authority",
+          "hq": "Kuwait City, Kuwait",
+          "type": "Sovereign wealth fund",
+          "stage": "Listed equity / IPO anchor",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Listed tech",
+            "Financials",
+            "Manufacturing"
+          ],
+          "india_portfolio": [
+            "Zomato (Eternal)",
+            "Fractal Analytics"
+          ],
+          "reach": "kia.gov.kw",
+          "note": "Bought Zomato shares on market in 2023; an anchor in Fractal's 2026 IPO."
+        }
+      ],
+      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+    }
+  },
+  {
+    "post_after": "2026-12-14T10:00:00Z",
+    "id": "2026-12-14-investors-hardware-robotics",
+    "preview": false,
+    "text": "A Bengaluru startup's robots now move parts inside factories of Airbus, Hyundai and TVS. Ati Motors raised a $20M Series B in January 2025.\n\nIndian hardware and manufacturing startups are finally getting specialist investors: funds that understand prototypes, pilots with factories and longer sales cycles.\n\nThis carousel lists 8 of them, from pre-seed (Industrial47, Riceberg, BYT Capital) through seed and Series A (Bluehill.VC, Yali Capital) to later rounds (a99, Cactus Partners, ICICI Venture). Each slide shows stage, cheque size, sectors, Indian portfolio companies and the official way to reach them.\n\nA practical tip: hardware investors back proof, not decks. Bring a working prototype, one paid pilot or LOI from a real manufacturer, your bill of materials and a clear path to gross margin. Show what is patented or hard to copy.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #DeepTech",
+    "document_title": "8 hardware & robotics investors that back Indian founders",
+    "carousel": {
+      "kicker": "Investor list · Hardware & robotics",
+      "title": "8 hardware & robotics investors that back Indian founders",
+      "subtitle": "Pre-seed to growth funds for manufacturing, robotics and semiconductor startups",
+      "investors": [
+        {
+          "name": "Industrial47",
+          "hq": "Bengaluru, India",
+          "type": "Frontier-tech VC",
+          "stage": "Pre-seed",
+          "cheque": "$500K–1.5M",
+          "sectors": [
+            "National security",
+            "Space",
+            "Energy",
+            "Hardware"
+          ],
+          "india_portfolio": [
+            "Armory",
+            "Pranos Fusion",
+            "Digantara"
+          ],
+          "reach": "industrial47.com",
+          "note": "Pre-seed only; was the first institutional cheque into Pranos Fusion."
+        },
+        {
+          "name": "Riceberg Ventures",
+          "hq": "Adliswil, Switzerland",
+          "type": "Deep-tech VC",
+          "stage": "Early stage",
+          "cheque": "~$500K average (reported)",
+          "sectors": [
+            "Robotics",
+            "Semiconductors",
+            "Spacetech",
+            "Energy"
+          ],
+          "india_portfolio": [
+            "EtherealX",
+            "Manastu Space"
+          ],
+          "reach": "riceberg.vc",
+          "note": "A $20M fund backing deep tech across India, Europe and the US."
+        },
+        {
+          "name": "BYT Capital",
+          "hq": "Bengaluru, India",
+          "type": "Deep-tech VC",
+          "stage": "Early stage",
+          "cheque": "₹3–6 Cr (reported)",
+          "sectors": [
+            "Robotics",
+            "Spacetech",
+            "Clean energy",
+            "Life sciences"
+          ],
+          "india_portfolio": [
+            "Octobotics",
+            "Peptris",
+            "VyomIC"
+          ],
+          "reach": "bytcapital.in (Submit Pitch)",
+          "note": "₹180 Cr maiden fund; rolling pitch intake on its website."
+        },
+        {
+          "name": "Bluehill.VC",
+          "hq": "Chennai, India",
+          "type": "Deep-tech VC",
+          "stage": "Seed to Series A",
+          "cheque": "$1–2M avg first cheque",
+          "sectors": [
+            "Semiconductors",
+            "Manufacturing",
+            "Robotics",
+            "Defence"
+          ],
+          "india_portfolio": [
+            "Makr Microsystems",
+            "Sophrosyne",
+            "Zebu"
+          ],
+          "reach": "bluehill.vc",
+          "note": "₹400 Cr fund for IP-led startups; often the first institutional cheque."
+        },
+        {
+          "name": "Yali Capital",
+          "hq": "Bengaluru, India",
+          "type": "Deep-tech VC",
+          "stage": "Seed to Series A (+ late)",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Semiconductors",
+            "Robotics",
+            "Smart manufacturing",
+            "AI"
+          ],
+          "india_portfolio": [
+            "Perceptyne",
+            "C2i Semiconductors",
+            "4baseCare"
+          ],
+          "reach": "yali.vc",
+          "note": "₹893 Cr fund; about two-thirds goes to Seed and Series A."
+        },
+        {
+          "name": "a99 (ex-Artha99)",
+          "hq": "Chennai, India",
+          "type": "Manufacturing-focused VC",
+          "stage": "Pre-Series A to Series B",
+          "cheque": "$5–10M (Fund III, reported)",
+          "sectors": [
+            "Advanced manufacturing",
+            "Specialty chemicals",
+            "EV",
+            "Semiconductors"
+          ],
+          "india_portfolio": [
+            "Atomgrid",
+            "Raptee",
+            "Aditya Avartan"
+          ],
+          "reach": "a99.vc",
+          "note": "Backs suppliers and enablers to India's sunrise industries and factory digitisation."
+        },
+        {
+          "name": "Cactus Partners",
+          "hq": "Mumbai, India",
+          "type": "VC",
+          "stage": "Series A to B",
+          "cheque": "₹20–40 Cr first cheque (Fund I)",
+          "sectors": [
+            "Electronics mfg",
+            "Climate",
+            "B2B SaaS",
+            "Spacetech"
+          ],
+          "india_portfolio": [
+            "Brandworks Technologies",
+            "Indigrid",
+            "Bellatrix Aerospace"
+          ],
+          "reach": "cactuspartners.in (Contact us)",
+          "note": "Fund II plans to lead $6–10M rounds; contact form on its site."
+        },
+        {
+          "name": "ICICI Venture",
+          "hq": "Mumbai, India",
+          "type": "PE / VC",
+          "stage": "Series B and growth",
+          "cheque": "e.g. ₹100 Cr in Arteria (2025)",
+          "sectors": [
+            "Robotics",
+            "Enterprise tech",
+            "Consumer"
+          ],
+          "india_portfolio": [
+            "Unbox Robotics",
+            "Arteria Technologies",
+            "Innovist"
+          ],
+          "reach": "iciciventure.com",
+          "note": "Co-led Unbox Robotics' $28M Series B (Jan 2026); for scaling hardware firms."
+        }
+      ],
+      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+    }
   }
 ]
