@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -684,46 +684,6 @@
       "link": "https://azimpremjifoundation.org/who-we-are/how-we-are-organised/grants/social-startups-programme/",
       "note": "Applications close 31 Dec 2026. This is for founding a non-profit, not a for-profit startup. Selection: screening, document review, statement of purpose, online interview and in-person panel; results expected by Feb 2027. Focus themes include rural livelihoods, health, youth, disability, child welfare, Adivasi well-being and urban informal settlements.",
       "added": "2026-11-04"
-    },
-    {
-      "id": "d-prize-global-competition-2026",
-      "title": "D-Prize Global Competition 2026–27",
-      "org": "D-Prize (Global Distribution Fund)",
-      "type": "Grant",
-      "amount": "Up to US$20,000 seed grant",
-      "amountMax": 1760000,
-      "deadline": "2026-12-06",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Social Impact",
-        "Healthcare",
-        "Education",
-        "Agriculture",
-        "WASH",
-        "Poverty Alleviation"
-      ],
-      "equity": "No equity",
-      "summary": "D-Prize gives first-time social entrepreneurs seed money to launch a venture that delivers an already-proven poverty intervention — such as ORS for childhood diarrhoea, reading glasses, water filters or post-harvest support — to people who still lack it. You pick one of its listed challenges (or propose your own) and pitch a distribution model you can pilot quickly.",
-      "eligibility": [
-        "New ventures only: typically under 18 months of full-time operation and under US$30,000 raised",
-        "Existing organisations considered only if their core work is distributing an evidence-based poverty intervention",
-        "Must target one of D-Prize's challenge areas or a well-argued 'propose your own' intervention",
-        "Founders from low- and middle-income countries such as India are especially encouraged",
-        "Willing to run a pilot and then raise follow-on funding to scale"
-      ],
-      "benefits": [
-        "Up to US$20,000 to launch and pilot the venture",
-        "Ongoing guidance from the D-Prize team during the pilot",
-        "Credibility with follow-on funders after a successful pilot",
-        "Light first round — only a two-page concept note and CVs"
-      ],
-      "link": "https://d-prize.org/",
-      "note": "The regular round closed on 15 Nov 2026; the final extension round runs to 6 Dec 2026 at midnight Pacific Time (about 1:30 PM IST on 7 Dec), but you must first register for it on D-Prize's extension page. Round 1 needs a two-page concept note plus founder resumes; the top ~5% get two weeks to answer written questions, then interviews. Only around the top 1% of applicants are funded.",
-      "added": "2026-11-05"
     },
     {
       "id": "liveability-challenge-2027",
@@ -11577,6 +11537,264 @@
       "link": "https://razorpay.com/community-rize",
       "note": "Rolling sign-up through the Rize dashboard. No cash funding and no equity taken. The US$500K figure is the combined headline value of partner deals. Each deal has its own conditions (new customers only, funding caps, expiry), so most startups will get far less in practice.",
       "added": "2026-12-13"
+    },
+    {
+      "id": "tihan-iith-seed-support-system",
+      "title": "TiHAN Seed Support System (SSS) — up to ₹25 Lakh for Autonomous-Navigation Startups",
+      "org": "TiHAN Foundation, IIT Hyderabad (Technology Innovation Hub under DST NM-ICPS)",
+      "type": "Equity",
+      "amount": "Up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Autonomous Navigation",
+        "Drones/UAV",
+        "Robotics",
+        "IoT/CPS",
+        "Smart Mobility",
+        "Deeptech"
+      ],
+      "equity": "Varies",
+      "summary": "TiHAN, the autonomous-navigation Technology Innovation Hub at IIT Hyderabad, takes rolling proposals for seed support of up to ₹25 lakh over 12 months, with mentorship, for startups building unmanned ground, aerial or water-surface vehicle technology. Focus areas include AI/ML for navigation, V2X communication, edge computing, swarms and UAV/ROV control and power.",
+      "eligibility": [
+        "Indian company with at least 51% Indian ownership, registered under the Companies Act or meeting the DPIIT startup definition (you can apply before registering but must register if selected)",
+        "Must be incubated at a government-supported incubator or technology park",
+        "Needs a proven track record in the TiHAN thrust areas: autonomous navigation and its uses in agriculture, defence, disaster management, infrastructure, surveillance and environmental monitoring",
+        "Must submit proof of registration and balance sheets"
+      ],
+      "benefits": [
+        "Seed support of up to ₹25 lakh for a 12-month project",
+        "Mentorship from TiHAN/IIT Hyderabad",
+        "Access to the TiHAN autonomous-systems ecosystem and testbed network"
+      ],
+      "link": "https://tihan.iith.ac.in/callforSSS.html",
+      "note": "Rolling call with no closing date on the page. Write the proposal in TiHAN's Annexure-A format, convert it to PDF and submit it through the Google Form linked on the page, with registration proof and balance sheets attached. The page says only 'funding and mentorship' and doesn't state the instrument. DST seed-support funds are usually given as equity, convertible instruments or debt, so confirm the terms with office.tihan@iith.ac.in. This is separate from TiHAN's existing 'Call for Startup Proposals' listing.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "tihan-iith-eir-fellowship",
+      "title": "TiHAN Entrepreneur-in-Residence (EIR) Fellowship — ₹3 Lakh, 6 Months",
+      "org": "TiHAN Foundation, IIT Hyderabad (Technology Innovation Hub under DST NM-ICPS)",
+      "type": "Fellowship",
+      "amount": "₹3 lakh fellowship (6 months)",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Autonomous Navigation",
+        "Drones/UAV",
+        "Robotics",
+        "IoT/CPS",
+        "Smart Mobility",
+        "Deeptech"
+      ],
+      "equity": "No equity",
+      "summary": "TiHAN at IIT Hyderabad gives aspiring founders a ₹3 lakh fellowship to spend six months turning a scalable technology idea in autonomous navigation or unmanned systems into a venture. Applications are rolling.",
+      "eligibility": [
+        "Indian citizen with valid government ID",
+        "UG/PG/PhD graduate or current student, or a postdoctoral fellow",
+        "Relevant experience is mandatory",
+        "Must have a scalable tech-based business idea in TiHAN thrust areas such as autonomous ground/aerial/water vehicles, V2X, edge computing, swarms or UAV/ROV control"
+      ],
+      "benefits": [
+        "₹3 lakh fellowship over 6 months",
+        "Mentoring and ecosystem access at TiHAN, IIT Hyderabad"
+      ],
+      "link": "https://tihan.iith.ac.in/callforEIR.html",
+      "note": "Rolling, with no deadline listed. Write the proposal in the Annexure-A format and submit it as a PDF or PPT through the Microsoft Forms link on the page, with any registration proof or balance sheets you have. Contact office.tihan@iith.ac.in or +91-83310-40452.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "kdem-beyond-bengaluru-cluster-seed-fund",
+      "title": "Beyond Bengaluru Cluster Seed Fund (KDEM) — Equity for Startups Outside Bengaluru",
+      "org": "Karnataka Digital Economy Mission (KDEM), Government of Karnataka; fund managed by Karnataka Asset Management Company (KAMCO)",
+      "type": "Equity",
+      "amount": "Seed equity from a ₹75 crore SEBI Cat-I fund (ticket size not published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Karnataka",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "IT",
+        "Deep tech",
+        "Biotech",
+        "Semiconductors",
+        "Aerospace",
+        "Robotics",
+        "Clean tech",
+        "IoT",
+        "Mobility",
+        "Manufacturing"
+      ],
+      "equity": "Takes equity",
+      "summary": "A Karnataka-government-sponsored SEBI Category-I seed fund that invests early-stage risk capital in tech startups based in clusters outside Bengaluru — Mysuru, Hubballi-Dharwad-Belagavi and Mangaluru. The total corpus is ₹75 crore, including a ₹25 crore Mysuru cluster fund that also draws on financial institutions, VCs and angels.",
+      "eligibility": [
+        "Private limited company incorporated in Karnataka",
+        "Operating from a district outside Bengaluru Urban (focus on the Mysuru, Hubballi-Dharwad-Belagavi and Mangaluru clusters)",
+        "Technology or innovation-led business in a priority sector such as IT, deep tech, biotech, semiconductors, aerospace, robotics, clean tech, IoT, mobility or manufacturing",
+        "Prototype to early-revenue stage"
+      ],
+      "benefits": [
+        "Seed equity investment from a government-anchored fund",
+        "Connection to KDEM's Beyond Bengaluru cluster programmes and partner network",
+        "Co-investment alongside private VCs and angels in the cluster funds"
+      ],
+      "link": "https://karnatakadigital.in/beyond-bengaluru-cluster-seed-fund/",
+      "note": "Rolling: submit through KDEM's Beyond Bengaluru Cluster Seed Fund page. A DevelopmentAid listing dated Sep 2026 shows the call as open, but there is no fixed deadline. Ticket size is not published, so ask KDEM/KAMCO. This is equity, not a grant, and it excludes startups based in Bengaluru Urban.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "karnataka-startup-international-events-reimbursement",
+      "title": "Karnataka Startup Policy 2025-30 — International Event Participation Reimbursement (40%, up to ₹5 Lakh)",
+      "org": "Startup Karnataka / Karnataka Innovation & Technology Society (KITS), Dept. of Electronics, IT, BT and S&T, Government of Karnataka",
+      "type": "Grant",
+      "amount": "40% of costs, up to ₹5 lakh per startup per year",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Karnataka",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under the Karnataka Startup Policy 2025-30, startups registered with KITS can get back 40% of what they spend to exhibit at or attend international trade fairs and startup events, up to ₹5 lakh a year. For state-supported events, half the exhibiting cost is covered upfront.",
+      "eligibility": [
+        "Startup recognised under the Karnataka Startup Policy 2025-2030",
+        "Registered on the Startup Karnataka / KITS registration portal",
+        "Participating in an international event, or a state-supported event, for market access"
+      ],
+      "benefits": [
+        "Reimbursement of 40% of international event costs, capped at ₹5 lakh per startup per year",
+        "For state-supported events, 50% of the exhibiting cost provided upfront"
+      ],
+      "link": "https://eitbt.karnataka.gov.in/startup/public",
+      "note": "Rolling. Register with KITS first, then apply through the form on the Startup Karnataka portal and include proof of expenditure. KITS checks each claim against the policy. This pays back money already spent, not an advance, except for state-supported events. The figures are from the Karnataka Startup Policy 2025-30 as summarised by two independent startup-funding portals; check the exact form and cap on the Startup Karnataka portal.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "maharashtra-msins-quality-testing-certification",
+      "title": "MSInS Quality Testing & Certification Reimbursement",
+      "org": "Maharashtra State Innovation Society (MSInS), Government of Maharashtra",
+      "type": "Grant",
+      "amount": "Up to ₹2 lakh (80% of testing cost)",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Hardware",
+        "Manufacturing",
+        "Deeptech",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "MSInS pays back up to 80% of what an early-stage Maharashtra startup spends on product testing and certification at NABL-accredited or BIS-recognised labs, up to ₹2 lakh per startup. The state's 2025 startup policy says this cap will rise to ₹5 lakh.",
+      "eligibility": [
+        "DPIIT-recognised startup incorporated in Maharashtra and registered on the MSInS portal",
+        "Revenue has not crossed ₹1 crore in any financial year",
+        "Total funds raised are below ₹3 crore",
+        "Testing must be at a NABL-accredited, BIS-recognised or other government-recognised lab; routine QC tests and consultant fees are not covered"
+      ],
+      "benefits": [
+        "Reimbursement of up to 80% of eligible testing and certification charges, capped at ₹2 lakh",
+        "Payment by NEFT/RTGS, processed first-come-first-served, usually within about 30 days of approval"
+      ],
+      "link": "https://msins.in/assets/MSINS_Info-Flyers_English-D-I7b6l_.pdf",
+      "note": "Rolling reimbursement. Log in to your MSInS startup account at msins.in, choose Quality Testing under Financial Assistance, then upload your incorporation and DPIIT certificates, audited financials, the lab's NABL/BIS accreditation, the test certificate and the paid invoice. Claims were historically due within 3 months of the invoice date. MSInS's current flyer still says ₹2 lakh, while the 2025 policy (section 13.5) says up to ₹5 lakh, so confirm the live cap on the portal before you apply.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "maharashtra-cmegp-subsidised-loan",
+      "title": "Chief Minister Employment Generation Programme (CMEGP) — Subsidised Bank Loan up to ₹50 Lakh",
+      "org": "Directorate of Industries, Government of Maharashtra (via District Industries Centres / KVIB and partner banks)",
+      "type": "Debt",
+      "amount": "Projects up to ₹50 lakh; 15–35% capital subsidy",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Agri & Food Processing",
+        "EV / Mobility"
+      ],
+      "equity": "No equity",
+      "summary": "This Maharashtra scheme helps first-time entrepreneurs start new units with a bank loan plus a state capital subsidy. Manufacturing projects can cost up to ₹50 lakh, and service or agro-processing projects have a lower cap. The subsidy is 15–35% of project cost, depending on category and whether the unit is urban or rural.",
+      "eligibility": [
+        "Maharashtra resident (or domicile certificate if born outside the state), aged 18–45, with 5 years' relaxation for special categories",
+        "New units only, run as a proprietorship, partnership or registered SHG; existing units and units that already received certain government subsidies are excluded",
+        "Minimum education: 7th pass for projects of ₹10–25 lakh, 10th pass for projects above ₹25 lakh",
+        "One beneficiary per family (self and spouse); no income ceiling"
+      ],
+      "benefits": [
+        "Capital subsidy: general category 15% urban / 25% rural; special categories (SC/ST, women, ex-servicemen, differently abled and others) 25% urban / 35% rural",
+        "Own contribution of only 10% (general) or 5% (special category); the bank lends the rest as a term loan",
+        "Mandatory EDP (entrepreneurship) training before the loan is disbursed"
+      ],
+      "link": "https://maha-cmegp.gov.in",
+      "note": "Rolling, online only at maha-cmegp.gov.in; paper applications are not accepted. You need a photo, Aadhaar, birth/school-leaving or domicile certificate, education details, an undertaking and a project report. The DIC or KVIB scrutinises the application, then a bank sanctions the loan. The subsidy has a 3-year lock-in. Sources disagree on the service-sector cap (₹10 lakh per Bank of Maharashtra, ₹20 lakh per myScheme), so check the current notification.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "nidhi-prayas-ftbi-nit-rourkela",
+      "title": "NIDHI-PRAYAS Prototype Grant at FTBI, NIT Rourkela (up to ₹10 Lakh)",
+      "org": "Foundation for Technology & Business Incubation (FTBI), NIT Rourkela — DST NIDHI-PRAYAS centre",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Odisha",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deeptech",
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "FTBI at NIT Rourkela is a DST NIDHI-PRAYAS centre. Its incubator site lists an open call for innovators to get a grant of up to ₹10 lakh to turn an idea into a working physical prototype.",
+      "eligibility": [
+        "Indian innovators (individuals or teams) or early-stage startups with a physical/hardware idea that needs prototyping",
+        "Must join FTBI's pre-incubation or incubation for the project period",
+        "Under DST rules, pure software and pure academic research projects are generally excluded, and support is given only once per concept",
+        "Applicants who are employed or studying need an NOC from their institution"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh per innovator or startup for prototype development",
+        "Access to FTBI/NIT Rourkela labs, mentoring and an incubation pathway",
+        "FTBI also runs NIDHI-EIR, MeitY TIDE 2.0, MeitY GENESIS and an MCL Seed Fund"
+      ],
+      "link": "https://ftbi.nitrkl.ac.in/",
+      "note": "FTBI's site lists the NIDHI-PRAYAS call as open but gives no closing date. Dates on the site are inconsistent, so email ftbi@nitrkl.ac.in to confirm the current window and get the form. Have a prototype plan, budget and NOC ready.",
+      "added": "2026-12-14"
     }
   ],
   "archive": [
@@ -12985,6 +13203,46 @@
       "link": "https://smutbi.com/digi-sapne/",
       "note": "Applications open 1 Oct 2026 and close 5 Dec 2026. No closing time is stated, so submit by 23:59 IST on 4 Dec to be safe. Apply through the form on smutbi.accubate.app (linked from the official page); questions go to sapne@smutbi.com. The official page does not list detailed eligibility, required documents or equity terms. The '₹80 lakh' looks like the programme-wide pool: the 2.0 cohort gave 8 startups ₹10 lakh each (₹80 lakh in total), so amountMax is set conservatively at ₹10 lakh.",
       "added": "2026-11-26"
+    },
+    {
+      "id": "d-prize-global-competition-2026",
+      "title": "D-Prize Global Competition 2026–27",
+      "org": "D-Prize (Global Distribution Fund)",
+      "type": "Grant",
+      "amount": "Up to US$20,000 seed grant",
+      "amountMax": 1760000,
+      "deadline": "2026-12-06",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Healthcare",
+        "Education",
+        "Agriculture",
+        "WASH",
+        "Poverty Alleviation"
+      ],
+      "equity": "No equity",
+      "summary": "D-Prize gives first-time social entrepreneurs seed money to launch a venture that delivers an already-proven poverty intervention — such as ORS for childhood diarrhoea, reading glasses, water filters or post-harvest support — to people who still lack it. You pick one of its listed challenges (or propose your own) and pitch a distribution model you can pilot quickly.",
+      "eligibility": [
+        "New ventures only: typically under 18 months of full-time operation and under US$30,000 raised",
+        "Existing organisations considered only if their core work is distributing an evidence-based poverty intervention",
+        "Must target one of D-Prize's challenge areas or a well-argued 'propose your own' intervention",
+        "Founders from low- and middle-income countries such as India are especially encouraged",
+        "Willing to run a pilot and then raise follow-on funding to scale"
+      ],
+      "benefits": [
+        "Up to US$20,000 to launch and pilot the venture",
+        "Ongoing guidance from the D-Prize team during the pilot",
+        "Credibility with follow-on funders after a successful pilot",
+        "Light first round — only a two-page concept note and CVs"
+      ],
+      "link": "https://d-prize.org/",
+      "note": "The regular round closed on 15 Nov 2026; the final extension round runs to 6 Dec 2026 at midnight Pacific Time (about 1:30 PM IST on 7 Dec), but you must first register for it on D-Prize's extension page. Round 1 needs a two-page concept note plus founder resumes; the top ~5% get two weeks to answer written questions, then interviews. Only around the top 1% of applicants are funded.",
+      "added": "2026-11-05"
     }
   ]
 }
