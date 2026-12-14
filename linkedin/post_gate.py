@@ -35,12 +35,35 @@ def load():
     return log, queue
 
 
+def closed_ids(today):
+    """Queue ids whose opportunity in data.json has closed (archived, or deadline before today IST)."""
+    path = os.path.join(HERE, "..", "data.json")
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return set()
+    shut = {i["id"] for i in data.get("archive", [])}
+    shut |= {i["id"] for i in data.get("items", []) if i.get("deadline") and i["deadline"] < today}
+    return shut
+
+
+def is_closed(q, shut):
+    qid = q.get("id") or ""
+    return len(qid) > 11 and qid[11:] in shut  # ids look like YYYY-MM-DD-<item id>
+
+
+def pending_all(log, queue, now):
+    """Unposted, still-open queue items (due or not yet due)."""
+    done = {e.get("id") for e in log}
+    shut = closed_ids(now.astimezone(IST).date().isoformat())
+    return [q for q in queue if q.get("id") not in done and not is_closed(q, shut)]
+
+
 def next_post(log, queue, now=None, force=False):
     """Return (item or None, reason)."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    done = {e.get("id") for e in log}
-    pending = [q for q in queue if q.get("id") not in done
-               and (not q.get("post_after") or _ts(q["post_after"]) <= now)]
+    pending = [q for q in pending_all(log, queue, now)
+               if not q.get("post_after") or _ts(q["post_after"]) <= now]
     if not pending:
         return None, "nothing due"
     item = sorted(pending, key=lambda q: q.get("post_after") or "")[0]
@@ -59,6 +82,8 @@ def next_post(log, queue, now=None, force=False):
 
 if __name__ == "__main__":
     log, queue = load()
+    if "--any-pending" in sys.argv:  # exit 0 if anything is still waiting to be posted (now or later)
+        sys.exit(0 if pending_all(log, queue, dt.datetime.now(dt.timezone.utc)) else 1)
     item, why = next_post(log, queue, force=os.environ.get("FORCE") == "1")
     print(("POST " + item["id"] + " — " if item else "SKIP — ") + why)
     out = os.environ.get("GITHUB_OUTPUT")

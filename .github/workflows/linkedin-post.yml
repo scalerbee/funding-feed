@@ -1,11 +1,19 @@
 name: Post to LinkedIn
 
+# GitHub's cron is unreliable for this repo (runs start hours late or are dropped: only 1 run on
+# some days), so each run now stays alive for up to ~5h15m, checking every 15 min and posting
+# whenever linkedin/post_gate.py allows (8:30 am - 9 pm IST, 90 min apart, earliest due item first,
+# never a post for an opportunity that has closed). Before it times out it re-dispatches itself
+# while anything is still queued, so the chain keeps going without the cron. The cron and the
+# push trigger (queue updated) only restart the chain if it ever stops.
 on:
   schedule:
-    # Every 15 min, 7:37 am - 9:22 pm IST. GitHub often starts scheduled runs hours late or skips
-    # them, so we check often and linkedin/post_gate.py decides: post only 8:30 am - 9 pm IST,
-    # at least 90 min after the previous post, earliest due queue item first.
-    - cron: "7,22,37,52 2-15 * * *"
+    - cron: "7 */2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "linkedin/queue.json"
+      - "linkedin/queue_investors.json"
   workflow_dispatch:
     inputs:
       force:
@@ -15,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: linkedin-post
@@ -23,33 +32,46 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Check if a post is due
-        id: gate
-        env:
-          FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
-        run: python3 linkedin/post_gate.py
+      - name: Anything queued?
+        id: any
+        run: |
+          if python3 linkedin/post_gate.py --any-pending; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "Queue empty"; echo "go=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.due == 'true'
+        if: steps.any.outputs.go == 'true'
         with:
           python-version: "3.12"
-      - if: steps.gate.outputs.due == 'true'
+      - if: steps.any.outputs.go == 'true'
         run: pip install requests pillow playwright && python -m playwright install --with-deps chromium
-      - name: Publish post
-        if: steps.gate.outputs.due == 'true'
+      - name: Post loop
+        if: steps.any.outputs.go == 'true'
         env:
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
-          FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
-        run: python linkedin/post_to_linkedin.py
-      - name: Save record of published post
-        if: steps.gate.outputs.due == 'true'
+          FORCE_FIRST: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
         run: |
-          if [ -n "$(git status --porcelain linkedin/)" ]; then
-            git config user.name "scalerbee"
-            git config user.email "scalerbee@users.noreply.github.com"
-            git add -A linkedin/
-            git commit -m "LinkedIn: save post record/image"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          git config user.name "scalerbee"
+          git config user.email "scalerbee@users.noreply.github.com"
+          stop=$(( $(date +%s) + 5*3600 + 15*60 ))
+          FORCE="$FORCE_FIRST"
+          while [ "$(date +%s)" -lt "$stop" ]; do
+            git pull -q --rebase origin main || true
+            if FORCE="$FORCE" python3 linkedin/post_gate.py | tee /dev/stderr | grep -q '^POST'; then
+              FORCE="$FORCE" python linkedin/post_to_linkedin.py || { echo "ERROR: post_to_linkedin.py failed - stopping so it is visible"; exit 1; }
+              if [ -n "$(git status --porcelain linkedin/)" ]; then
+                git add -A linkedin/
+                git commit -q -m "LinkedIn: save post record/image"
+                for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+              fi
+            fi
+            FORCE=0
+            python3 linkedin/post_gate.py --any-pending || { echo "Queue empty - stopping"; exit 0; }
+            sleep 900
+          done
+          echo "chain=true" >> "$GITHUB_ENV"
+      - name: Continue the chain
+        if: env.chain == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run linkedin-post.yml --ref main -R "$GITHUB_REPOSITORY"
