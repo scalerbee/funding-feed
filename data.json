@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -1766,44 +1766,6 @@
       ],
       "link": "https://appworks.tw/accelerator-faq/",
       "note": "Two rounds: first round closes 29 Nov 2026, final round closes 27 Dec 2026 — earlier applicants have a better admission chance. AppWorks does not commit to investing; fundraising is discussed separately. Expect travel to Taipei for in-person sessions.",
-      "added": "2026-11-18"
-    },
-    {
-      "id": "magic-aimm-2026",
-      "title": "AIMM 2026 — AI for Manufacturing and Mankind Challenge",
-      "org": "MAGIC (Marathwada Accelerator for Growth and Incubation Council), Chhatrapati Sambhajinagar",
-      "type": "Challenge",
-      "amount": "₹7 lakh total cash prizes",
-      "amountMax": 700000,
-      "deadline": "2026-12-07",
-      "region": "National",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "AI",
-        "Manufacturing",
-        "Industry 4.0",
-        "Social Impact"
-      ],
-      "equity": "No equity",
-      "summary": "The eighth edition of MAGIC's national AI innovation contest, with ₹7 lakh in cash prizes for AI solutions to industrial and social problems. It has two tracks — MVP/proof-of-concept ideas and revenue-generating products — and winners can also get seed-funding support and incubation at MAGIC.",
-      "eligibility": [
-        "Open nationally to startups, new entrepreneurs, MSMEs, students and research teams",
-        "Solution must use AI to solve a manufacturing, industrial or societal problem",
-        "Category 1: concepts at MVP stage with a working proof of concept",
-        "Category 2: AI products already in the market and generating revenue"
-      ],
-      "benefits": [
-        "Share of ₹7 lakh total cash prizes",
-        "Seed-funding support for eligible winning innovations",
-        "Incubation opportunity with MAGIC, Chhatrapati Sambhajinagar",
-        "Exposure to MAGIC's industry network in the Marathwada manufacturing cluster"
-      ],
-      "link": "https://tinyurl.com/AIMM2026",
-      "note": "Applications close 7 Dec 2026 (closing time not published — submit a day early). The organiser's application link is the short link above; prize split per category and the finale date had not been published at launch, so check the form for details. Pick the right category: idea-stage entries must already show a proof of concept.",
       "added": "2026-11-18"
     },
     {
@@ -10983,74 +10945,6 @@
       "added": "2026-12-12"
     },
     {
-      "id": "assam-asip-ideation-grant",
-      "title": "Assam Startup & Incubation Policy 2025-30 – Ideation Grant (up to ₹10 Lakh)",
-      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
-      "type": "Grant",
-      "amount": "Up to ₹10 lakh",
-      "amountMax": 1000000,
-      "deadline": null,
-      "region": "Assam",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Sector-agnostic"
-      ],
-      "equity": "No equity",
-      "summary": "A first-stage grant under Assam's 2025-30 startup policy to test a concept and build a proof-of-concept prototype. It is the entry rung of the policy's funding ladder, followed by the prototype development grant and the state seed fund.",
-      "eligibility": [
-        "Private limited company (including OPC), LLP or registered partnership, incorporated no more than 10 years before applying",
-        "DPIIT-recognised, or meeting the policy's own startup definition; turnover never above ₹100 crore in any past financial year",
-        "Registered in Assam, or registered elsewhere but employing (or committing to employ) at least 25% of its qualified workforce from Assam",
-        "Must show genuine innovation; entities formed by splitting or restructuring an existing business are excluded"
-      ],
-      "benefits": [
-        "Non-dilutive grant of up to ₹10 lakh for concept validation and a proof-of-concept prototype",
-        "Pathway to the Prototype Development Grant (up to ₹20 lakh / ₹40 lakh deep-tech) and the Assam Startup Seed Fund",
-        "20% of the overall policy fund is set aside for women, tribal and rural entrepreneurs"
-      ],
-      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
-      "note": "Claims go through the Assam Startup portal (MASI single window) once the startup is recognised there. The policy says DIIS will issue separate operational guidelines with forms and detailed criteria, and all incentives are subject to the department's budget, so check the portal for the current form before applying. Older 'Idea2POC ₹5 lakh' figures on some state pages come from the superseded MASI-era policy.",
-      "added": "2026-12-12"
-    },
-    {
-      "id": "assam-asip-prototype-development-grant",
-      "title": "Assam Startup & Incubation Policy 2025-30 – Prototype Development Grant (up to ₹20 Lakh; ₹40 Lakh Deep-Tech)",
-      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
-      "type": "Grant",
-      "amount": "Up to ₹20 lakh (₹40 lakh for deep-tech)",
-      "amountMax": 4000000,
-      "deadline": null,
-      "region": "Assam",
-      "stages": [
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "Sector-agnostic",
-        "Deep tech"
-      ],
-      "equity": "No equity",
-      "summary": "Second-stage grant under Assam's 2025-30 policy that pays for materials, testing and iteration needed to turn a validated prototype into a minimum viable product. Deep-tech ventures can receive double the general cap.",
-      "eligibility": [
-        "Startup meeting the ASIP 2025-30 definition: company/LLP/partnership up to 10 years old with turnover not exceeding ₹100 crore",
-        "DPIIT-recognised (or meeting the policy definition) and registered in Assam, or with at least 25% of qualified staff from Assam",
-        "Should have a validated concept or proof of concept ready to move toward an MVP",
-        "Deep-tech classification needed to access the higher ₹40 lakh ceiling"
-      ],
-      "benefits": [
-        "Grant of up to ₹20 lakh for general and tech startups",
-        "Grant of up to ₹40 lakh for deep-tech startups",
-        "Covers MVP-building costs such as materials, testing and validation",
-        "Women, tribal and rural founders benefit from a 20% reservation of the policy fund"
-      ],
-      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
-      "note": "Apply through the Assam Startup (MASI) portal after state recognition. Detailed guidelines and application forms are issued separately by DIIS and disbursal is limited by the annual budget allocation, so confirm the current call/form on the portal. Expect milestone-linked evaluation by the state's nodal agency.",
-      "added": "2026-12-12"
-    },
-    {
       "id": "assam-startup-seed-fund-equity",
       "title": "Assam Startup Seed Fund – Seed Equity up to ₹50 Lakh (ASIP 2025-30)",
       "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
@@ -11795,6 +11689,331 @@
       "link": "https://ftbi.nitrkl.ac.in/",
       "note": "FTBI's site lists the NIDHI-PRAYAS call as open but gives no closing date. Dates on the site are inconsistent, so email ftbi@nitrkl.ac.in to confirm the current window and get the form. Have a prototype plan, budget and NOC ready.",
       "added": "2026-12-14"
+    },
+    {
+      "id": "vcf-sc-scheduled-caste-entrepreneurs",
+      "title": "Venture Capital Fund for Scheduled Castes (VCF-SC) — Concessional Growth Capital from ₹10 Lakh to ₹15 Crore",
+      "org": "Ministry of Social Justice & Empowerment, managed by IFCI Venture Capital Funds Ltd",
+      "type": "Debt",
+      "amount": "₹10 lakh – ₹15 crore",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Allied sectors",
+        "Deep tech"
+      ],
+      "equity": "Varies",
+      "summary": "A ₹750 crore government-backed fund that finances companies majority-owned and run by Scheduled Caste founders, mostly through low-coupon convertible debentures, preference shares or equity. Incubator-selected tech startups with first-time SC founders can also get incubation-stage funding.",
+      "eligibility": [
+        "At least 51% of the company must be held by SC entrepreneurs who also control management; for women-led firms, the SC woman must hold 51% and be Managing Director",
+        "SC majority ownership must have existed for the last 6 months (requests up to ₹50 lakh) or 12 months (above ₹50 lakh); a successor to an earlier SC-run proprietorship, partnership or LLP can qualify",
+        "Project must be in manufacturing, services or allied sectors and the money must create assets",
+        "New tech companies with first-time SC founders qualify if they have incubator backing, a patent or copyright, or a Government of India sanction",
+        "Proof of SC status is required"
+      ],
+      "benefits": [
+        "Funding of ₹10 lakh to ₹15 crore, covering up to 75% of project cost for amounts up to ₹5 crore and up to 50% above that",
+        "Concessional rate of about 4% a year, or 3.75% for women and Divyang SC entrepreneurs (per IFCI's 2024 terms)",
+        "Tenure of up to 10 years, with a repayment moratorium of up to 36 months",
+        "Up to 20% of the assistance can go to working capital gap funding",
+        "Incubator-selected innovative ideas can get an average of ₹10 lakh a year for three years"
+      ],
+      "link": "https://www.vcfsc.in/eligibility.html",
+      "note": "Rolling; no deadline. Apply online through the VCF-SC portal (register at foa.vcfsc.in); the contact is funds@ifciventure.com. The rate, tenure and ₹10 lakh floor come from a July 2024 IFCI/DICCI presentation, not the live eligibility page, so confirm them with IFCI Venture. Security usually means a charge on project assets, a pledge of 26–51% of promoter shares and personal guarantees. The investment committee typically decides in 2–4 months.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vcf-bc-backward-classes-entrepreneurs",
+      "title": "Venture Capital Fund for Backward Classes (VCF-BC) — Concessional Funding from ₹20 Lakh to ₹15 Crore",
+      "org": "Ministry of Social Justice & Empowerment, managed by IFCI Venture Capital Funds Ltd",
+      "type": "Debt",
+      "amount": "₹20 lakh – ₹15 crore",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Allied sectors"
+      ],
+      "equity": "Varies",
+      "summary": "A government fund that provides concessional, mostly debt-like capital to companies majority-owned and controlled by Backward Classes (OBC) entrepreneurs. Startups can qualify under the scheme guidelines.",
+      "eligibility": [
+        "At least 51% of the company must be held by Backward Classes entrepreneurs who also control management",
+        "BC majority ownership must have existed for 6 months (requests below ₹50 lakh) or 12 months (above ₹50 lakh); a successor to an earlier BC-run proprietorship, partnership, OPC or LLP can qualify",
+        "Project must be in manufacturing, services or allied sectors, and the funds must create assets",
+        "Proof of BC status is required; women and disabled BC entrepreneurs get preference"
+      ],
+      "benefits": [
+        "Funding of ₹20 lakh to ₹15 crore, covering up to 75% of project cost for amounts up to ₹5 crore and up to 50% above that",
+        "Concessional rate of about 6% a year, or 5.75% for women and Divyang BC entrepreneurs (per IFCI's 2024 terms)",
+        "Tenure of up to 10 years, with a moratorium of up to 36 months"
+      ],
+      "link": "https://www.vcfsc.in/vcfbc/eligibility.html",
+      "note": "Rolling; no deadline. Apply online through the VCF portal or email fundsbc@ifciventure.com. The amount range and rate come from a July 2024 IFCI/DICCI presentation rather than the live eligibility page, so confirm them. Expect a charge on assets, a pledge of promoter shares and personal guarantees.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "msme-zed-certification-subsidy",
+      "title": "MSME Sustainable (ZED) Certification — Up to 80–90% Subsidy on Bronze, Silver & Gold Certification",
+      "org": "Ministry of MSME, implemented by the Quality Council of India",
+      "type": "Grant",
+      "amount": "Up to 80–90% of the ₹10,000–₹90,000 certification cost",
+      "amountMax": 81000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "A central scheme that pays most of the cost for manufacturing MSMEs, including manufacturing startups, to earn Zero Defect Zero Effect quality and sustainability certification at Bronze, Silver or Gold level. It also offers support for testing, handholding and technology upgrades.",
+      "eligibility": [
+        "Must be a manufacturing micro, small or medium enterprise",
+        "Must be registered on the Udyam portal",
+        "Subsidy rates depend on size: 80% for micro, 60% for small, 50% for medium enterprises",
+        "An extra 10% subsidy applies to women- or SC/ST-owned units and to units in the North East, Himalayan, LWE, island or aspirational districts"
+      ],
+      "benefits": [
+        "Certification costs of ₹10,000 (Bronze), ₹40,000 (Silver) and ₹90,000 (Gold), most of it covered by the subsidy",
+        "A ₹10,000 joining reward on taking the ZED pledge, which effectively makes Bronze free",
+        "An extra 5% subsidy for units in SFURTI or MSE-CDP clusters",
+        "Further support for testing and product certification, handholding and technology upgradation"
+      ],
+      "link": "https://dcmsme.gov.in/CLCS_TUS_Scheme/ZED_Scheme/Scheme_Guidelines.aspx",
+      "note": "Rolling; apply at zed.msme.gov.in. Open to manufacturing units only, not service businesses. The official guideline page does not give an end date or rupee caps for the handholding and tech-upgradation support. It is a subsidy on certification costs, not working capital.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "nagaland-ntiip-quality-certification-reimbursement",
+      "title": "Nagaland NTIIP 2025 – Quality Certification Reimbursement (50%, up to ₹1 Lakh; ZED 100%)",
+      "org": "Department of Industries & Commerce, Government of Nagaland",
+      "type": "Grant",
+      "amount": "50% of cost up to ₹1 lakh; ZED certification 100%",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food Processing",
+        "Agri & Allied",
+        "Services",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Under Nagaland's 2025 trade and industrial policy, new units in the state, including startups, can get half their quality-certification cost back, up to ₹1 lakh. ZED certification is reimbursed in full across all three levels.",
+      "eligibility": [
+        "A new enterprise in Nagaland registered on or after 8 May 2025, with its own new GSTIN. It must not be a split, relocation or reopening of an older business.",
+        "Must hold Udyam registration under the MSMED Act.",
+        "Must have at least 5 employees on payroll, at least half of them indigenous inhabitants of Nagaland.",
+        "The certificate must come from a recognised body. Eligible certifications include ISO 9001/14001/22000/45001, HACCP, GMP, CE, BIS, FSSAI, AGMARK, Halal and organic (NPOP/NOP)."
+      ],
+      "benefits": [
+        "Half of the certification cost reimbursed, capped at ₹1 lakh per unit",
+        "Full reimbursement of ZED certification costs (all three stages)"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "First register the unit under NTIIP 2025 with the District Industries Centre (DIC) and get a Registration Certificate. Then claim on Form 7.0 with the Form 7.1 checklist: the certificate, the certification body's invoice and proof of payment. Claims go through the DIC, district and state screening committees. The policy runs 5 years and its guidelines took effect on 8 May 2025. The department has not yet published the online portal's address. The policy does not define startups separately, so they must meet the general MSME/new-unit tests. Payouts depend on the budget.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "nagaland-ntiip-women-entrepreneur-capital-subsidy",
+      "title": "Nagaland NTIIP 2025 – Capital Subsidy for Women Entrepreneurs (10%, up to ₹10 Lakh)",
+      "org": "Department of Industries & Commerce, Government of Nagaland",
+      "type": "Grant",
+      "amount": "10% of plant & machinery, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food Processing",
+        "Agri & Allied",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "New Nagaland units where women own at least 60% can get a 10% capital subsidy on new plant and machinery, capped at ₹10 lakh. Women also have 25% of the state's soft-loan allocation set aside for them.",
+      "eligibility": [
+        "At least 60% owned by a woman or women entrepreneurs from Nagaland",
+        "Must invest in new (not second-hand) plant and machinery",
+        "Must be a new unit registered on or after 8 May 2025 with Udyam registration and its own new GSTIN",
+        "Must have at least 5 employees, at least half of them indigenous inhabitants of Nagaland"
+      ],
+      "benefits": [
+        "One-time subsidy of 10% of plant and machinery cost, capped at ₹10 lakh",
+        "Priority for plots in state Industrial Estates and Parks",
+        "Access to the 25% of soft-loan funds reserved for women"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "Register under NTIIP 2025 at the DIC first. Then apply on Form 11.0 with its checklist, which needs machinery invoices, a CA certificate and a notarised affidavit. The policy runs 5 years and its guidelines took effect on 8 May 2025. The subsidy is for capital assets only, not working capital or services. The portal address has not been published yet, so apply through the General Manager of the DIC.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "nagaland-ntiip-soft-loan-new-units",
+      "title": "Nagaland NTIIP 2025 – 6% Soft Loan for New Units in Thrust Sectors (up to ₹1 Crore)",
+      "org": "Department of Industries & Commerce, Government of Nagaland (via nominated banks/FIs)",
+      "type": "Debt",
+      "amount": "6% p.a.; up to ₹20 lakh (micro) / ₹1 crore (small)",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food Processing",
+        "Agri & Allied",
+        "Tech-oriented startups",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "New units in Nagaland's thrust sectors, which include startups, can borrow for plant and machinery at a concessional 6% a year. The cap is ₹20 lakh for micro units and ₹1 crore for small units.",
+      "eligibility": [
+        "A new unit in a sector the policy lists as a thrust area. Startups and tech-oriented startups are among them.",
+        "Located in Nagaland, with Udyam registration and a new GSTIN, registered on or after 8 May 2025",
+        "Must have at least 5 employees, at least half of them indigenous inhabitants of Nagaland",
+        "Shares of the allocation are reserved: 25% for women, 5% for persons with disabilities and 5% for green-technology units"
+      ],
+      "benefits": [
+        "Loans for plant and machinery at 6% a year",
+        "Up to ₹20 lakh for micro units and up to ₹1 crore for small units"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "Apply directly to the nominated bank or financial institution named in the policy. The policy runs 5 years from 2025. It does not set out repayment tenure or moratorium, so ask the lender. A unit with this loan cannot also claim the policy's separate 5% interest subvention on the same borrowing.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "nagaland-ntiip-trade-fair-market-development",
+      "title": "Nagaland NTIIP 2025 – Trade Fair Participation Support (50%, up to ₹50,000/event)",
+      "org": "Department of Industries & Commerce, Government of Nagaland",
+      "type": "Grant",
+      "amount": "50% of stall rent/fee, up to ₹50,000 per event, 2 events/yr",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Nagaland",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Handloom & Handicrafts",
+        "Food Processing",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "New Nagaland units can recover half the stall rent or participation fee for domestic trade fairs and exhibitions held outside the state. The cap is ₹50,000 per event, for up to two events a year.",
+      "eligibility": [
+        "A new unit registered under NTIIP 2025 (on or after 8 May 2025), with Udyam registration and a new GSTIN",
+        "The fair or exhibition must be in India but outside Nagaland",
+        "Not available if another state scheme already pays for the same event",
+        "Must have at least 5 employees, at least half of them indigenous inhabitants of Nagaland"
+      ],
+      "benefits": [
+        "Half of the stall rent or participation fee reimbursed",
+        "Up to ₹50,000 per event, for up to 2 events a year (₹1 lakh a year at most)"
+      ],
+      "link": "https://industry.nagaland.gov.in/wp-content/uploads/2026/08/NTIIP.pdf_compressed.pdf",
+      "note": "Claim after the event on Forms 6.0 and 6.1 through the DIC, with receipts for stall or fee payments and proof of participation. Total central and state support cannot exceed what was actually spent. Overseas fairs are not covered. This is separate from NTIIP's brand-building assistance. The policy runs 5 years from 2025.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-inclusive-employment-incentive",
+      "title": "Sikkim Start-up Policy 2025 – Employment Incentive for Hiring Women, Transgender Persons & PwDs (₹2 Lakh/yr)",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "₹2 lakh/year for up to 5 years (+50% if rural)",
+      "amountMax": 1500000,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Sikkim startups whose wage workforce is at least half women, transgender persons or persons with disabilities get ₹2 lakh a year for up to five years. Startups outside municipal limits get 50% more.",
+      "eligibility": [
+        "Recognised under Sikkim's policy: either DPIIT-recognised with at least 51% held by people of Sikkim origin, or meeting the state's own startup tests",
+        "Must employ at least 30 people",
+        "At least half the wage workforce must be women, transgender persons or persons with disabilities",
+        "Incorporated within the last 10 years (15 for biotech), with turnover no more than ₹100 crore in any year"
+      ],
+      "benefits": [
+        "₹2 lakh a year for up to 5 years",
+        "An extra 50% under the rural development add-on for startups outside municipal corporation limits"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "Sikkim's 2025 startup policy was notified on 10 November 2025 (Gazette No. 421) and runs 5 years. Startups get recognised through the Sikkim SPARK portal, which issues a Spark ID. The 30-employee minimum puts this out of reach for most early-stage startups. Detailed implementation guidelines are still to be issued, so ask the department how to claim before counting on it. A separate ₹1 lakh/yr incentive applies when at least 80% of the workforce are Sikkim citizens.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "sikkim-startup-policy-2025-plant-machinery-subsidy",
+      "title": "Sikkim Start-up Policy 2025 – 30% Capital Subsidy on Plant & Machinery for Sustainable Startups",
+      "org": "Commerce & Industries Department, Government of Sikkim",
+      "type": "Grant",
+      "amount": "30% of plant & machinery cost (no cap stated)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Sikkim",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sustainability",
+        "Recycling",
+        "Agri & Allied",
+        "Food Processing",
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "Recognised Sikkim startups that use local resources, reuse or recycle materials, or build sustainable products in the state can get 30% of their plant and machinery cost as a capital subsidy.",
+      "eligibility": [
+        "A Sikkim-recognised startup with at least 51% held by people of Sikkim origin who have a Certificate of Identification",
+        "The business must use local resources, reuse or recycling, or sustainable innovation within Sikkim",
+        "Incorporated within 10 years (15 for biotech), with turnover no more than ₹100 crore, and not formed by splitting or reconstructing an existing business",
+        "Must be a private limited company, OPC, registered partnership or LLP"
+      ],
+      "benefits": [
+        "A capital subsidy of 30% on eligible plant and machinery"
+      ],
+      "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
+      "note": "Policy notified on 10 November 2025 and valid for 5 years. Startups must be recognised via the Sikkim SPARK portal. The notification sets no rupee cap, and the department's guidelines or SOP, which are still pending, may add one. This is separate from the existing R&D-lab subsidy (50%, up to ₹10 lakh). Claims are expected after the purchase has been verified.",
+      "added": "2026-12-15"
     }
   ],
   "archive": [
@@ -13243,6 +13462,112 @@
       "link": "https://d-prize.org/",
       "note": "The regular round closed on 15 Nov 2026; the final extension round runs to 6 Dec 2026 at midnight Pacific Time (about 1:30 PM IST on 7 Dec), but you must first register for it on D-Prize's extension page. Round 1 needs a two-page concept note plus founder resumes; the top ~5% get two weeks to answer written questions, then interviews. Only around the top 1% of applicants are funded.",
       "added": "2026-11-05"
+    },
+    {
+      "id": "assam-asip-ideation-grant",
+      "title": "Assam Startup & Incubation Policy 2025-30 – Ideation Grant (up to ₹10 Lakh)",
+      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2026-10-03",
+      "region": "Assam",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A first-stage grant under Assam's 2025-30 startup policy to test a concept and build a proof-of-concept prototype. It is the entry rung of the policy's funding ladder, followed by the prototype development grant and the state seed fund.",
+      "eligibility": [
+        "Private limited company (including OPC), LLP or registered partnership, incorporated no more than 10 years before applying",
+        "DPIIT-recognised, or meeting the policy's own startup definition; turnover never above ₹100 crore in any past financial year",
+        "Registered in Assam, or registered elsewhere but employing (or committing to employ) at least 25% of its qualified workforce from Assam",
+        "Must show genuine innovation; entities formed by splitting or restructuring an existing business are excluded"
+      ],
+      "benefits": [
+        "Non-dilutive grant of up to ₹10 lakh for concept validation and a proof-of-concept prototype",
+        "Pathway to the Prototype Development Grant (up to ₹20 lakh / ₹40 lakh deep-tech) and the Assam Startup Seed Fund",
+        "20% of the overall policy fund is set aside for women, tribal and rural entrepreneurs"
+      ],
+      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
+      "note": "The 2026 call under the Assam Startup policy ran 4 September to 3 October 2026 and is now closed (checked 15 Dec 2026 on the DIIS Assam page). This support is offered through periodic calls, not rolling intake — watch assamstartup.org for the next call. Claims go through the Assam Startup portal (MASI single window) once the startup is recognised there. The policy says DIIS will issue separate operational guidelines with forms and detailed criteria, and all incentives are subject to the department's budget, so check the portal for the current form before applying. Older 'Idea2POC ₹5 lakh' figures on some state pages come from the superseded MASI-era policy.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "assam-asip-prototype-development-grant",
+      "title": "Assam Startup & Incubation Policy 2025-30 – Prototype Development Grant (up to ₹20 Lakh; ₹40 Lakh Deep-Tech)",
+      "org": "Department of Innovation, Incubation & Startups (DIIS), Government of Assam",
+      "type": "Grant",
+      "amount": "Up to ₹20 lakh (₹40 lakh for deep-tech)",
+      "amountMax": 4000000,
+      "deadline": "2026-10-03",
+      "region": "Assam",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Deep tech"
+      ],
+      "equity": "No equity",
+      "summary": "Second-stage grant under Assam's 2025-30 policy that pays for materials, testing and iteration needed to turn a validated prototype into a minimum viable product. Deep-tech ventures can receive double the general cap.",
+      "eligibility": [
+        "Startup meeting the ASIP 2025-30 definition: company/LLP/partnership up to 10 years old with turnover not exceeding ₹100 crore",
+        "DPIIT-recognised (or meeting the policy definition) and registered in Assam, or with at least 25% of qualified staff from Assam",
+        "Should have a validated concept or proof of concept ready to move toward an MVP",
+        "Deep-tech classification needed to access the higher ₹40 lakh ceiling"
+      ],
+      "benefits": [
+        "Grant of up to ₹20 lakh for general and tech startups",
+        "Grant of up to ₹40 lakh for deep-tech startups",
+        "Covers MVP-building costs such as materials, testing and validation",
+        "Women, tribal and rural founders benefit from a 20% reservation of the policy fund"
+      ],
+      "link": "https://diis.assam.gov.in/scheme-page/assam-startup-and-incubation-policy-2025-30-0",
+      "note": "The 2026 call under the Assam Startup policy ran 4 September to 3 October 2026 and is now closed (checked 15 Dec 2026 on the DIIS Assam page). This support is offered through periodic calls, not rolling intake — watch assamstartup.org for the next call. Apply through the Assam Startup (MASI) portal after state recognition. Detailed guidelines and application forms are issued separately by DIIS and disbursal is limited by the annual budget allocation, so confirm the current call/form on the portal. Expect milestone-linked evaluation by the state's nodal agency.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "magic-aimm-2026",
+      "title": "AIMM 2026 — AI for Manufacturing and Mankind Challenge",
+      "org": "MAGIC (Marathwada Accelerator for Growth and Incubation Council), Chhatrapati Sambhajinagar",
+      "type": "Challenge",
+      "amount": "₹7 lakh total cash prizes",
+      "amountMax": 700000,
+      "deadline": "2026-12-07",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "AI",
+        "Manufacturing",
+        "Industry 4.0",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "The eighth edition of MAGIC's national AI innovation contest, with ₹7 lakh in cash prizes for AI solutions to industrial and social problems. It has two tracks — MVP/proof-of-concept ideas and revenue-generating products — and winners can also get seed-funding support and incubation at MAGIC.",
+      "eligibility": [
+        "Open nationally to startups, new entrepreneurs, MSMEs, students and research teams",
+        "Solution must use AI to solve a manufacturing, industrial or societal problem",
+        "Category 1: concepts at MVP stage with a working proof of concept",
+        "Category 2: AI products already in the market and generating revenue"
+      ],
+      "benefits": [
+        "Share of ₹7 lakh total cash prizes",
+        "Seed-funding support for eligible winning innovations",
+        "Incubation opportunity with MAGIC, Chhatrapati Sambhajinagar",
+        "Exposure to MAGIC's industry network in the Marathwada manufacturing cluster"
+      ],
+      "link": "https://tinyurl.com/AIMM2026",
+      "note": "Applications close 7 Dec 2026 (closing time not published — submit a day early). The organiser's application link is the short link above; prize split per category and the finale date had not been published at launch, so check the form for details. Pick the right category: idea-stage entries must already show a proof of concept.",
+      "added": "2026-11-18"
     }
   ]
 }
