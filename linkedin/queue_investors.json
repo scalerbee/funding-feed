@@ -1,354 +1,5 @@
 [
   {
-    "post_after": "2026-12-10T05:00:00Z",
-    "id": "2026-12-10-investors-indian-b2b-deeptech-vcs",
-    "preview": false,
-    "text": "CloudSEK's first institutional cheque came from an Indian B2B fund, Exfinity Venture Partners. Its partial exit in 2026 returned roughly 13x.\n\nIndia's B2B and deep-tech funds get fewer headlines than consumer VCs, yet they sit behind enterprise names like Darwinbox, Uniphore, Amagi and Spendflo.\n\nThis carousel lists 8 of them in stage order: BoldCap and Capital 2B for pre-seed, YourNest and Unicorn India Ventures for IP-led hardware, Exfinity and Endiya for pre-Series A leads, and Iron Pillar and Avataar for when you are past Series A. Each slide has stage, cheque size where disclosed, Indian portfolio and the official way in.\n\nA practical tip: these investors test the technology before they read the deck. Lead with what is hard to copy (IP, chip design, proprietary data) and with proof from paying enterprise customers or signed pilots. Two of these funds now say openly that they skip thin AI-wrapper products.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #DeepTech",
-    "document_title": "8 B2B & deep-tech VCs that back Indian founders",
-    "carousel": {
-      "kicker": "Investor list · Indian B2B & deep tech",
-      "title": "8 B2B & deep-tech VCs that back Indian founders",
-      "subtitle": "Indian funds for enterprise, AI and hard-tech founders, from pre-seed to growth: cheques, portfolio, how to reach",
-      "investors": [
-        {
-          "name": "BoldCap",
-          "hq": "India",
-          "type": "Early-stage B2B fund",
-          "stage": "Pre-seed & seed",
-          "cheque": "Not disclosed ($25M Fund II)",
-          "sectors": [
-            "AI-native B2B",
-            "SaaS",
-            "Agentic AI"
-          ],
-          "india_portfolio": [
-            "Spendflo",
-            "Testsigma",
-            "SpotDraft",
-            "Maximor"
-          ],
-          "reach": "boldcap.com",
-          "note": "Now prefers AI-native products over classic SaaS; bring a sharp global GTM story."
-        },
-        {
-          "name": "Capital 2B",
-          "hq": "New Delhi, India",
-          "type": "Early-stage tech VC",
-          "stage": "Pre-seed to Series A",
-          "cheque": "$200K–$3M (stated 2022)",
-          "sectors": [
-            "Deep tech",
-            "Enterprise apps",
-            "Dev tools",
-            "Fintech"
-          ],
-          "india_portfolio": [
-            "Beatoven.ai",
-            "Castler",
-            "Manastu Space",
-            "HyperNorm AI"
-          ],
-          "reach": "capital2b.com",
-          "note": "Likes products with real technology depth, software or hardware; show your tech edge early."
-        },
-        {
-          "name": "YourNest Venture Capital",
-          "hq": "India",
-          "type": "Deep-tech VC",
-          "stage": "Seed to pre-Series A",
-          "cheque": "Not disclosed (₹1,500 Cr Fund IV)",
-          "sectors": [
-            "Physical AI",
-            "Energy hardware",
-            "Space",
-            "Advanced materials"
-          ],
-          "india_portfolio": [
-            "Superfone",
-            "CargoFL",
-            "Contiinex",
-            "GroKalp H2CNT"
-          ],
-          "reach": "yournest.in",
-          "note": "Fund IV is for IP-led hardware; it has publicly said no to thin AI wrappers."
-        },
-        {
-          "name": "Unicorn India Ventures",
-          "hq": "India",
-          "type": "Deep-tech & B2B VC",
-          "stage": "Seed to pre-Series A",
-          "cheque": "₹10–15 Cr avg (Fund III)",
-          "sectors": [
-            "Semiconductors",
-            "Spacetech",
-            "AI infra",
-            "Cybersecurity"
-          ],
-          "india_portfolio": [
-            "Probus Smart Things",
-            "Deep Algorithm"
-          ],
-          "reach": "unicornivc.com",
-          "note": "Backs repeatedly: it led Probus's rounds in 2021, 2023 and 2025. Avoids AI-app SaaS."
-        },
-        {
-          "name": "Exfinity Venture Partners",
-          "hq": "India",
-          "type": "B2B frontier-tech VC",
-          "stage": "Early stage (follow-on to C)",
-          "cheque": "Not disclosed (10–20% stake)",
-          "sectors": [
-            "Semiconductors",
-            "Robotics",
-            "Enterprise AI",
-            "Climate"
-          ],
-          "india_portfolio": [
-            "CloudSEK",
-            "Pixis",
-            "Chara Technologies",
-            "Maieutic Semi"
-          ],
-          "reach": "exfinityventures.com",
-          "note": "Was CloudSEK's first institutional investor; its 2026 partial exit returned about 13x."
-        },
-        {
-          "name": "Endiya Partners",
-          "hq": "Hyderabad, India",
-          "type": "Early-stage VC",
-          "stage": "Pre-Series A lead",
-          "cheque": "₹20–25 Cr first round; ≤₹50 Cr",
-          "sectors": [
-            "AI & data",
-            "Security",
-            "Semiconductors",
-            "Healthcare"
-          ],
-          "india_portfolio": [
-            "Darwinbox",
-            "Zluri",
-            "SigTuple",
-            "Maieutic Semi"
-          ],
-          "reach": "endiya.com",
-          "note": "Often the first institutional cheque; leads pre-Series A and follows on at Series A."
-        },
-        {
-          "name": "Iron Pillar",
-          "hq": "Mumbai, India",
-          "type": "Growth-stage tech VC",
-          "stage": "Series B & C",
-          "cheque": "Not disclosed",
-          "sectors": [
-            "Cloud & SaaS",
-            "Cybersecurity",
-            "Climate tech",
-            "Consumer tech"
-          ],
-          "india_portfolio": [
-            "Uniphore",
-            "Servify",
-            "Chakr Innovation"
-          ],
-          "reach": "ironpillar.com",
-          "note": "For after Series A: led Chakr Innovation's $23M Series C in 2025."
-        },
-        {
-          "name": "Avataar Venture Partners",
-          "hq": "India",
-          "type": "B2B growth fund",
-          "stage": "Growth ($10M+ ARR)",
-          "cheque": "$10M–$50M",
-          "sectors": [
-            "B2B SaaS",
-            "Enterprise AI",
-            "IoT"
-          ],
-          "india_portfolio": [
-            "Amagi",
-            "Intangles",
-            "RateGain",
-            "Capillary"
-          ],
-          "reach": "avataar.vc",
-          "note": "Helps scale from about $10M to $100M+ ARR; led Intangles' $30M Series B in 2025."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
-  },
-  {
-    "post_after": "2026-12-10T10:00:00Z",
-    "id": "2026-12-10-investors-government-grants-funds",
-    "preview": false,
-    "text": "On 1 December 2026, BIRAC signed ₹485 crore of funding agreements with five Indian biotech startups, including Sea6 Energy, String Bio and 4baseCare.\n\nGovernment money is often the first cheque an Indian founder can get, and much of it comes as grants, so you give up little or no equity.\n\nThis carousel covers 8 central and state options in stage order: DST NIDHI-PRAYAS for prototypes, the Startup India Seed Fund Scheme, Kerala Startup Mission, TANSEED, Karnataka ELEVATE, MeitY SAMRIDH, BIRAC, and SIDBI's Fund of Funds, which has backed about 160 VC funds. Each slide shows the amount, startups it has funded and where to apply.\n\nA practical tip: many schemes run through incubators or accelerators, so choose the incubator first. Get DPIIT recognition done early and keep track of the government support you take, because the Seed Fund Scheme excludes startups that already got more than ₹10 lakh from other schemes.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #StartupIndia",
-    "document_title": "8 government funds & grants that back Indian founders",
-    "carousel": {
-      "kicker": "Investor list · Government funding",
-      "title": "8 government funds & grants that back Indian founders",
-      "subtitle": "Central and state schemes from prototype grant to fund-of-funds: amounts, who got funded, where to apply",
-      "investors": [
-        {
-          "name": "DST NIDHI-PRAYAS",
-          "hq": "Central govt (DST)",
-          "type": "Prototype grant",
-          "stage": "Idea / prototype",
-          "cheque": "Up to ₹10 lakh grant",
-          "sectors": [
-            "Hardware",
-            "Physical products",
-            "Deep tech"
-          ],
-          "india_portfolio": [
-            "Cradlewise",
-            "Skylark Drones",
-            "Astrome",
-            "Adiuvo Diagnostics"
-          ],
-          "reach": "nidhi.dst.gov.in (via DST-backed TBIs)",
-          "note": "Physical products only, not pure software; you must join a DST-backed incubator."
-        },
-        {
-          "name": "Startup India Seed Fund",
-          "hq": "Central govt (DPIIT)",
-          "type": "Grant + convertible/debt",
-          "stage": "Proof of concept to launch",
-          "cheque": "₹20L grant; up to ₹50L conv./debt",
-          "sectors": [
-            "Sector-agnostic"
-          ],
-          "india_portfolio": [
-            "Medvolt",
-            "Pavaka Energy",
-            "CrazyGoldFish"
-          ],
-          "reach": "seedfund.startupindia.gov.in",
-          "note": "DPIIT-recognised, under 2 years old, and under ₹10L of other govt support."
-        },
-        {
-          "name": "Kerala Startup Mission",
-          "hq": "Kerala govt",
-          "type": "Grants + seed loan",
-          "stage": "Idea to market",
-          "cheque": "Stage-wise grants; seed loan ≤₹15L",
-          "sectors": [
-            "Sector-agnostic",
-            "Women-led"
-          ],
-          "india_portfolio": [
-            "Hello AI Labs",
-            "Linsys Innovations",
-            "Varsya Eco Solutions"
-          ],
-          "reach": "startupmission.kerala.gov.in",
-          "note": "Idea, productisation and scale-up grants, plus a separate productisation grant for women-led startups."
-        },
-        {
-          "name": "TANSEED (StartupTN)",
-          "hq": "Tamil Nadu govt",
-          "type": "Equity-linked grant",
-          "stage": "Prototype to early revenue",
-          "cheque": "₹10L; ₹15L green/rural/women-led",
-          "sectors": [
-            "Sector-agnostic",
-            "Green tech",
-            "Rural impact"
-          ],
-          "india_portfolio": [
-            "IppoPay",
-            "Buyofuel",
-            "Kaigal.com"
-          ],
-          "reach": "startuptn.in",
-          "note": "StartupTN takes 3% equity; open to DPIIT-recognised startups registered in Tamil Nadu."
-        },
-        {
-          "name": "Karnataka ELEVATE",
-          "hq": "Karnataka govt",
-          "type": "Grant-in-aid",
-          "stage": "Early stage",
-          "cheque": "Up to ₹50 lakh grant",
-          "sectors": [
-            "Deep tech",
-            "AI",
-            "Agritech",
-            "Spacetech"
-          ],
-          "india_portfolio": [
-            "Ganesis Semiconductors",
-            "Prakashikam Space",
-            "XALES AI",
-            "Agribotic Systems"
-          ],
-          "reach": "missionstartupkarnataka.org",
-          "note": "196 startups won across 4 tracks in 2026, incl. Shakti (women) and Unnati (SC/ST)."
-        },
-        {
-          "name": "MeitY SAMRIDH",
-          "hq": "Central govt (MeitY)",
-          "type": "Accelerator + matching",
-          "stage": "Post-product, pre-scale",
-          "cheque": "Up to ₹40L matching funding",
-          "sectors": [
-            "SaaS",
-            "Fintech",
-            "Healthtech",
-            "Agritech"
-          ],
-          "india_portfolio": [
-            "Credit Siddhi",
-            "Vacus",
-            "Transport Simple",
-            "Origin Connect"
-          ],
-          "reach": "msh.meity.gov.in (via selected accelerators)",
-          "note": "Apply through one of 43 selected accelerators; matches money you raise privately."
-        },
-        {
-          "name": "BIRAC (BIG & RDI Fund)",
-          "hq": "Central govt (DBT)",
-          "type": "Grant + R&D financing",
-          "stage": "Idea to scale-up",
-          "cheque": "BIG ≤₹50L; RDI ₹5 Cr–₹200 Cr",
-          "sectors": [
-            "Biotech",
-            "Medtech",
-            "Diagnostics",
-            "Bio-energy"
-          ],
-          "india_portfolio": [
-            "4baseCare",
-            "String Bio",
-            "Sea6 Energy",
-            "In-Med Prognostics"
-          ],
-          "reach": "birac.nic.in",
-          "note": "BIG covers idea-stage biotech; the RDI Fund covers up to 50% of larger project costs."
-        },
-        {
-          "name": "SIDBI Fund of Funds (FFS)",
-          "hq": "Central govt (via SIDBI)",
-          "type": "Fund of funds",
-          "stage": "Seed to growth (via VCs)",
-          "cheque": "Invests via VC funds, not direct",
-          "sectors": [
-            "Sector-agnostic",
-            "AI",
-            "Deep tech"
-          ],
-          "india_portfolio": [
-            "Capria Ventures (fund)",
-            "247VC (fund)",
-            "Anicut Capital (fund)"
-          ],
-          "reach": "sidbi.in (pitch its backed VC funds)",
-          "note": "₹10,000 Cr corpus has backed ~160 VC funds and ~1,300 startups; FFS 2.0 is now live."
-        }
-      ],
-      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
-    }
-  },
-  {
     "post_after": "2026-12-11T05:00:00Z",
     "id": "2026-12-11-investors-new-indian-vc-funds-2026",
     "preview": false,
@@ -1794,6 +1445,186 @@
           ],
           "reach": "iciciventure.com",
           "note": "Co-led Unbox Robotics' $28M Series B (Jan 2026); for scaling hardware firms."
+        }
+      ],
+      "cta_url": "scalerbee.com/TheFundGuy/contact.html"
+    }
+  },
+  {
+    "post_after": "2026-12-15T05:00:00Z",
+    "id": "2026-12-15-investors-india-accelerators",
+    "preview": false,
+    "text": "Kotak Mahindra Bank will give a revenue-stage startup a grant of up to ₹30 lakh, and take zero equity.\n\nThat is Kotak BizLabs, and it is one of several Indian accelerator programmes most founders never look at. Some give non-dilutive grants, some write equity cheques, and some open the door to a paid pilot with a large corporate.\n\nThis carousel lists 8 of them, from grant-led hubs (i-Hub Gujarat) and seed accelerators (India Accelerator, Expert Dojo, JITO Incubation Centre, Marwari Catalysts) to later programmes (T-Hub, Kotak BizLabs, Panasonic Ignition). Each slide shows stage, cheque or grant size, sectors, Indian startups that went through it and the official place to apply.\n\nA practical tip: treat an accelerator like an investor. Check the equity it takes, the cohort timeline and who its demo day actually brings in. Apply to the one whose network matches your next milestone, whether that is a first customer, a pilot or a seed round.\n\nSave this for your next raise.\n\nIf you are looking to raise funds and need an expert, reach out to us below:\nhttps://scalerbee.com/TheFundGuy/contact.html\n\n#StartupFunding #Investors #IndianStartups #VentureCapital #TheFundGuy #Accelerators",
+    "document_title": "8 accelerators in India that back Indian founders",
+    "carousel": {
+      "kicker": "Investor list · Accelerators in India",
+      "title": "8 accelerators in India that back Indian founders",
+      "subtitle": "Grant, equity and pilot programmes for pre-seed to early-revenue startups, with how to apply",
+      "investors": [
+        {
+          "name": "i-Hub Gujarat",
+          "hq": "Ahmedabad, India",
+          "type": "State-backed innovation hub",
+          "stage": "Prototype to early market",
+          "cheque": "Grants, up to ₹10L per scheme",
+          "sectors": [
+            "Sector-agnostic",
+            "Space & defence",
+            "AI/ML",
+            "Healthtech"
+          ],
+          "india_portfolio": [
+            "Crear Electronics",
+            "PlasJuvant Techno Health",
+            "A&D Superfoods"
+          ],
+          "reach": "ihubgujarat.in/startup-acceleration",
+          "note": "Non-dilutive grants for Gujarat startups; TattvaX runs a 90-day track to demo day."
+        },
+        {
+          "name": "India Accelerator",
+          "hq": "Gurugram, India",
+          "type": "Accelerator, invests equity",
+          "stage": "Pre-seed to seed",
+          "cheque": "Not disclosed ($8–10M pool for Cohort'25)",
+          "sectors": [
+            "Defence",
+            "AI",
+            "Mobility",
+            "Consumer"
+          ],
+          "india_portfolio": [
+            "Lawyered",
+            "Matter",
+            "STAGE",
+            "Ethereal Machines"
+          ],
+          "reach": "indiaaccelerator.co",
+          "note": "Leaning hard into defence and deep tech; has a follow-on fund for later rounds."
+        },
+        {
+          "name": "Expert Dojo (India cohort)",
+          "hq": "California, US · Bengaluru",
+          "type": "Accelerator, invests equity",
+          "stage": "Pre-seed to seed",
+          "cheque": "$100K (cohort); fund writes $50K–1M",
+          "sectors": [
+            "AI",
+            "B2B SaaS",
+            "Fintech",
+            "EV"
+          ],
+          "india_portfolio": [
+            "BHIVE",
+            "Zippee",
+            "Mugafi",
+            "Cloudworx"
+          ],
+          "reach": "expertdojo.com",
+          "note": "US-based VC with a dedicated India cohort; useful if you plan to sell in the US."
+        },
+        {
+          "name": "JITO Incubation Centre (JIIF)",
+          "hq": "Mumbai, India",
+          "type": "Incubator, invests equity",
+          "stage": "Pre-seed and seed",
+          "cheque": "Up to ₹1 Cr for selected startups",
+          "sectors": [
+            "Sector-agnostic",
+            "AI & deep tech",
+            "Consumer/D2C",
+            "Fintech"
+          ],
+          "india_portfolio": [
+            "11ZA",
+            "DefenceForge",
+            "SellerSetu",
+            "BatX"
+          ],
+          "reach": "jitojiif.com",
+          "note": "12-week cohorts with access to the JITO business network and its angels."
+        },
+        {
+          "name": "Marwari Catalysts (Thrive)",
+          "hq": "Jodhpur, India",
+          "type": "Accelerator + Cat-I AIF",
+          "stage": "Early stage",
+          "cheque": "₹25L–1 Cr (reported)",
+          "sectors": [
+            "Sector-agnostic",
+            "Healthcare",
+            "AI",
+            "Legal tech"
+          ],
+          "india_portfolio": [
+            "Elara IVF",
+            "Tvara",
+            "Rhett",
+            "InteliQuant AI"
+          ],
+          "reach": "marwaricatalysts.com",
+          "note": "Built for founders outside the metros; Thrive 9.0 was an all-women-led cohort."
+        },
+        {
+          "name": "T-Hub",
+          "hq": "Hyderabad, India",
+          "type": "State-backed innovation hub",
+          "stage": "MVP to market-ready",
+          "cheque": "Not disclosed",
+          "sectors": [
+            "Deep tech",
+            "AI",
+            "Healthtech",
+            "Energy & space"
+          ],
+          "india_portfolio": [
+            "Vecros",
+            "Kritsnam",
+            "Sanyark Space",
+            "Indika AI"
+          ],
+          "reach": "t-hub.co",
+          "note": "Runs many tracks; pick one (Deep Tech Fellowship, LAB32, Lab2Market) that fits."
+        },
+        {
+          "name": "Kotak BizLabs",
+          "hq": "Mumbai, India (with T-Hub)",
+          "type": "Equity-free CSR accelerator",
+          "stage": "Revenue-stage, DPIIT-registered",
+          "cheque": "Grant up to ₹30L, no equity",
+          "sectors": [
+            "Climate & cleantech",
+            "Agritech",
+            "Healthtech",
+            "Fintech"
+          ],
+          "india_portfolio": [
+            "Pradivya AI",
+            "Lifespark Technologies",
+            "SabjiKothi"
+          ],
+          "reach": "kotak.bank.in (Kotak BizLabs page)",
+          "note": "6-month programme; you keep full ownership. Season 3 closed Oct 2026, watch for S4."
+        },
+        {
+          "name": "Panasonic Ignition",
+          "hq": "New Delhi, India",
+          "type": "Corporate accelerator",
+          "stage": "Early to mid stage",
+          "cheque": "Not disclosed; pilots with Panasonic",
+          "sectors": [
+            "Smart home",
+            "Energy",
+            "Wellness",
+            "Safety"
+          ],
+          "india_portfolio": [
+            "Red Health",
+            "Respirer Living Sciences",
+            "Biomoneta"
+          ],
+          "reach": "ignition.in.panasonic.com",
+          "note": "Run with Beyond Next Ventures; winners co-create or run paid pilots with Panasonic."
         }
       ],
       "cta_url": "scalerbee.com/TheFundGuy/contact.html"
