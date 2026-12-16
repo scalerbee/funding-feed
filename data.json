@@ -12157,6 +12157,878 @@
       "link": "https://www.assemblyai.com/startups",
       "note": "No closing date stated. Short application covering product, stage and backers; no pitch deck needed. The credit value, country rules and equity terms are not stated. Credits, not cash.",
       "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-seed-fund-assistance",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Seed Fund Assistance (up to ₹10 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh grant",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A state grant that helps startups with a validated proof of concept build their minimum viable product. It is routed through state-recognised incubators.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "At least 3 months spent in a state-recognised incubator, plus that incubator's recommendation",
+        "Proof of concept already validated"
+      ],
+      "benefits": [
+        "Grant of up to ₹10 lakh for building an MVP",
+        "No repayment mentioned"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "The incubator recommendation is compulsory, so join one first. Money cannot be used for land or construction, and SSIP 2025 beneficiaries are excluded. Any later fixed-capital subsidy is adjusted against this grant. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-interest-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Interest Subsidy on Loans up to ₹50 Lakh",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "Interest reimbursed (up to 10% rate) on loans up to ₹50 lakh, 5 years",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Chhattisgarh bears the interest cost of recognised startups on loans of up to ₹50 lakh for five years. It suits startups using bank credit for equipment or working capital.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Loan of up to ₹50 lakh taken by the recognised startup"
+      ],
+      "benefits": [
+        "Interest subsidy for up to five years",
+        "Covers loans up to ₹50 lakh, at a maximum interest rate of 10%"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "The state portal says 100% of interest is covered, while news reports of the cabinet approval said 75%; confirm the rate before borrowing. This is a subsidy on a loan you must still get sanctioned by a bank. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-event-participation-reimbursement",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Event Participation Reimbursement",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "50% of costs; ₹2 lakh/yr (national), ₹3 lakh/yr (international)",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Half the cost of taking a Chhattisgarh startup to national and international startup events is paid back by the state.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "At most two founders, directors or partners can be claimed for"
+      ],
+      "benefits": [
+        "50% reimbursement, up to ₹2 lakh a year for national events (maximum three events)",
+        "50% reimbursement, up to ₹3 lakh a year for international events"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Pay first and claim later. Only public transport and economy airfare count, and the Startup Chhattisgarh logo must be displayed at the event. Keep tickets, invoices and photos. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-online-advertising-reimbursement",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Online Advertising Reimbursement (up to ₹3 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh per startup",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Refunds digital ad spending by recognised Chhattisgarh startups on major platforms, which helps early consumer and SaaS brands acquire their first customers.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Ad spend on Meta, YouTube, LinkedIn, Microsoft or Google Ads"
+      ],
+      "benefits": [
+        "Reimbursement of up to ₹3 lakh per startup",
+        "Can be claimed twice during the policy period"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Keep platform receipts, invoices and bank statements, as all three are required. Spend first, claim later. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-fundraising-incentive",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Fundraising Incentive (20%, up to ₹10 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "20% of funds raised, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time cash incentive for Chhattisgarh startups that close a round with a SEBI-registered fund.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Investment received from a SEBI-registered AIF or venture capital fund; grants and angel money do not count"
+      ],
+      "benefits": [
+        "20% of the amount raised, up to ₹10 lakh",
+        "Comes on top of the investor's money"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Apply within 6 months of receiving the investment. Available only once in a startup's life, so time the claim carefully. Keep the investment agreement and bank credit proof. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-fixed-capital-investment-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Fixed Capital Investment Subsidy (up to ₹35 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "Up to 35% of fixed capital, max ₹35 lakh",
+      "amountMax": 3500000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Hardware",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A capital subsidy for recognised startups investing in fixed assets in Chhattisgarh, most useful for hardware, food processing and manufacturing startups.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Fixed capital investment made in the Chhattisgarh unit"
+      ],
+      "benefits": [
+        "Up to 35% of fixed capital investment",
+        "Maximum ₹35 lakh"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Seed fund or rent subsidy already taken is adjusted against this amount, so it does not fully stack. Check which assets count in the state's Startup Incentive Manual. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-technology-purchase-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Technology Purchase Subsidy (50%, up to ₹10 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Shares the cost when a Chhattisgarh startup buys or licenses technology from a government research institution.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Technology bought from a government research institution"
+      ],
+      "benefits": [
+        "50% of the purchase cost",
+        "Maximum ₹10 lakh"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Technology bought from private vendors does not qualify. Keep the transfer agreement and payment proof. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-employment-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Employment Subsidy (up to ₹6,000/month per Employee)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "₹6,000/month per woman, ₹5,000/month per man, up to 5 years",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Monthly wage support for startups that build a local team in Chhattisgarh, with a higher rate for women employees.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "More than 10 employees on the startup's own rolls",
+        "Employees must be domiciled in Chhattisgarh"
+      ],
+      "benefits": [
+        "₹6,000 per month for each eligible woman employee",
+        "₹5,000 per month for each eligible male employee",
+        "Payable for up to five years"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Contract and outsourced staff are unlikely to count because on-roll employment is required. Keep domicile certificates, appointment letters and salary payment records. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-special-category-employment-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Inclusive Hiring Subsidy (40% of Salary, up to ₹5 Lakh/Year)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "40% of net salary, up to ₹5 lakh/year for 5 years",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Pays part of the salary when a Chhattisgarh startup gives permanent jobs to differently abled people, retired Agniveers or surrendered Naxalites from the state.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Permanent employees from Chhattisgarh who are differently abled, retired Agniveers or surrendered Naxalites"
+      ],
+      "benefits": [
+        "40% of net salary",
+        "Up to ₹5 lakh a year, for up to five years"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Only permanent hires qualify. Keep category certificates, appointment letters and bank salary proof. The maximum shown is five years at the full annual cap. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-project-report-subsidy",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Project Report Subsidy (up to ₹5 Lakh)",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "1% of approved fixed capital, up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Covers part of the cost of preparing a project report for startups setting up a unit with fixed capital investment in Chhattisgarh.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "Project with fixed capital investment approved by the state"
+      ],
+      "benefits": [
+        "1% of approved fixed capital investment",
+        "Maximum ₹5 lakh"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "Because it is 1% of approved investment, the full ₹5 lakh needs a ₹5 crore project; small projects get far less. Startups more than 51% owned by a woman or special-category founder get an extra 10% on subsidies. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "chhattisgarh-startup-stamp-duty-exemption",
+      "title": "Chhattisgarh Startup Policy 2025-30 – Stamp Duty Exemption on Land, Lease and Term Loans",
+      "org": "Department of Commerce & Industries, Government of Chhattisgarh",
+      "type": "Grant",
+      "amount": "100% stamp duty exemption",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Chhattisgarh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Waives stamp duty when a recognised startup buys or leases land in Chhattisgarh or signs term-loan papers.",
+      "eligibility": [
+        "DPIIT-recognised startup with its registered office and operations in Chhattisgarh",
+        "Incorporated within the last 10 years, with turnover up to ₹100 crore",
+        "Not formed by splitting or reconstructing an existing business, and not a copy of a conventional business",
+        "Not in an industry on the state's ineligible list",
+        "For leased land, a lease of at least 11 years"
+      ],
+      "benefits": [
+        "100% exemption on deeds for purchased land or land leased for 11 years or more",
+        "Exemption on term-loan documents for up to three years"
+      ],
+      "link": "https://invest.cg.gov.in/startup",
+      "note": "This is a saving, not cash. Get the exemption approved before registering the deed or loan papers. No closing date; the policy period is 2025-30. Register on the state single-window portal (swsportal.cgstate.gov.in), then apply through its startup login. Help: invest-support@cg.gov.in or 0771-3101500.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-proof-of-concept-seed",
+      "title": "Arunachal Pradesh Startup Policy – Proof of Concept Seed (up to ₹10 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Seed support from Arunachal Pradesh's Innovation Fund for startups proving that their idea works.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Startup at the proof-of-concept stage"
+      ],
+      "benefits": [
+        "Up to ₹10 lakh for proof of concept",
+        "Part of the state's Stage 2 Innovation Fund"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "DPIIT's 2026 state ranking report mentions a higher ₹20 lakh figure; the state's own page says ₹10 lakh, which is used here. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-scale-up-grant",
+      "title": "Arunachal Pradesh Startup Policy – Scale-up Grant (up to ₹25 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Growth-stage support from the state's Infrastructure Fund for Arunachal startups ready to expand. A digital upscaling subsidy is offered as the alternative.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Startup at the scale-up stage"
+      ],
+      "benefits": [
+        "Scale-up grant of up to ₹25 lakh",
+        "Or a digital upscaling subsidy of up to ₹10 lakh instead"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "You can take only one of the two: the scale-up grant or the digital subsidy. DPIIT's 2026 report mentions ₹50 lakh, but the state's own page says ₹25 lakh. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-rnd-incentive",
+      "title": "Arunachal Pradesh Startup Policy – R&D Incentive (up to ₹5 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "50% of R&D capital cost, up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Reimburses half of what an Arunachal startup spends on research and development assets.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Capital spending on research and development"
+      ],
+      "benefits": [
+        "50% of R&D capital cost",
+        "Maximum ₹5 lakh"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "Reimbursement, so you pay first; keep invoices. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-quality-certification-subsidy",
+      "title": "Arunachal Pradesh Startup Policy – Quality Certification Subsidy (up to ₹5 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Food processing",
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Helps Arunachal startups pay for product or process quality certification, useful for food, handicraft and manufacturing brands selling outside the state.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Spending on quality certification"
+      ],
+      "benefits": [
+        "Subsidy of up to ₹5 lakh for quality certification"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "The percentage covered is not stated on the state page. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-rental-subsidy",
+      "title": "Arunachal Pradesh Startup Policy – Rental Subsidy (up to ₹1 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "Up to ₹1 lakh",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "A domicile incentive, paid as a rental subsidy, for startups based in Arunachal Pradesh. A small separate subsidy rewards hiring women and differently abled staff.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Startup working from rented premises"
+      ],
+      "benefits": [
+        "Rental subsidy of up to ₹1 lakh",
+        "Separate one-time subsidy of up to ₹40,000 for employing women and differently abled people"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "Keep the rent agreement and payment proof. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "arunachal-startup-patent-reimbursement",
+      "title": "Arunachal Pradesh Startup Policy – Patent Cost Support (up to ₹1 Lakh)",
+      "org": "Arunachal Pradesh Innovation and Investment Park (APIIP), Government of Arunachal Pradesh",
+      "type": "Grant",
+      "amount": "₹10,000 (Indian) / ₹1 lakh (international) per patent",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Arunachal Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Pays back part of the cost of protecting an invention in India or abroad for startups in Arunachal Pradesh.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Incorporated or registered in Arunachal Pradesh, or registered with the GST Commissionerate there",
+        "Must meet the conditions in the Arunachal Pradesh Startup Policy",
+        "Patent cost borne by the startup"
+      ],
+      "benefits": [
+        "Up to ₹10,000 for an Indian patent",
+        "Up to ₹1 lakh for an international patent"
+      ],
+      "link": "https://www.startup.arunachal.gov.in/schemes-benefits",
+      "note": "The Indian-patent amount is small; also check the central SIPP scheme for facilitator and filing-fee support. No closing date is published; the state policy runs five years from 20 June 2022, so it ends around June 2027. Register on the state startup portal and confirm the current claim process with APIIP before spending, because the benefits page lists amounts without detailed conditions.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "telangana-startup-sgst-reimbursement",
+      "title": "Startup Telangana – SGST Reimbursement for 3 Years",
+      "org": "Telangana Innovation Cell, ITE&C Department, Government of Telangana",
+      "type": "Grant",
+      "amount": "100% of SGST paid, for 3 years",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Refunds the state share of GST paid by young Telangana startups during their first three years.",
+      "eligibility": [
+        "Startup recognised by the Government of Telangana on the state startup portal",
+        "Within three years of incorporation",
+        "Annual turnover of up to ₹1 crore"
+      ],
+      "benefits": [
+        "100% reimbursement of state GST",
+        "Available for three years from incorporation"
+      ],
+      "link": "https://startup.telangana.gov.in/funding-incentives/",
+      "note": "Claim within six months of each half-year: by 31 March for the first half and 30 September for the second. Claims above ₹2 lakh need net-tax details certified by the Commercial Tax authorities (Form-A). The page shows no closing date for the scheme. Apply through the Startup Telangana portal sign-in; payment depends on approval and the year's budget.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "telangana-startup-international-marketing-reimbursement",
+      "title": "Startup Telangana – International Trade Show Reimbursement (up to ₹5 Lakh)",
+      "org": "Telangana Innovation Cell, ITE&C Department, Government of Telangana",
+      "type": "Grant",
+      "amount": "30% of costs, up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Covers part of the cost of exhibiting at trade shows abroad for Telangana startups in their first three years.",
+      "eligibility": [
+        "Startup recognised by the Government of Telangana on the state startup portal",
+        "Within the first three years of the company",
+        "Endorsement from a state-supported incubator (Annexure VI)"
+      ],
+      "benefits": [
+        "30% of yearly international trade-show marketing costs, up to ₹5 lakh",
+        "Counts economy airfare, hotel under USD 200 a night, stall fee up to 9 sq m, and local travel and food up to USD 100 a day"
+      ],
+      "link": "https://startup.telangana.gov.in/funding-incentives/",
+      "note": "Maximum two international events a year. Claim within six months of the trip and keep every bill. The page shows no closing date for the scheme. Apply through the Startup Telangana portal sign-in; payment depends on approval and the year's budget.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "telangana-startup-recruitment-assistance",
+      "title": "Startup Telangana – Recruitment Assistance (₹10,000 per Employee)",
+      "org": "Telangana Innovation Cell, ITE&C Department, Government of Telangana",
+      "type": "Grant",
+      "amount": "₹10,000 per employee",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time hiring incentive for new Telangana startups building their first team.",
+      "eligibility": [
+        "Startup recognised by the Government of Telangana on the state startup portal",
+        "In the first year of commercial operations, or with at least 50% of employees from Telangana",
+        "Employees must have completed at least 8 months of service"
+      ],
+      "benefits": [
+        "₹10,000 for each eligible employee in the first year"
+      ],
+      "link": "https://startup.telangana.gov.in/funding-incentives/",
+      "note": "Keep appointment letters and promoter-certified proof of domicile for each employee. The page shows no closing date for the scheme. Apply through the Startup Telangana portal sign-in; payment depends on approval and the year's budget.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "telangana-startup-performance-growth-grant",
+      "title": "Startup Telangana – Performance Grant (5% of Turnover, up to ₹10 Lakh)",
+      "org": "Telangana Innovation Cell, ITE&C Department, Government of Telangana",
+      "type": "Grant",
+      "amount": "5% of turnover, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A cash grant linked to turnover for Telangana startups that are growing steadily in their first three years.",
+      "eligibility": [
+        "Startup recognised by the Government of Telangana on the state startup portal",
+        "Within three years of incorporation",
+        "15% year-on-year growth shown in audited accounts"
+      ],
+      "benefits": [
+        "Grant equal to 5% of annual turnover",
+        "Maximum ₹10 lakh"
+      ],
+      "link": "https://startup.telangana.gov.in/funding-incentives/",
+      "note": "Apply within nine months of the end of the financial year, using Annexure VI and audited accounts. The page shows no closing date for the scheme. Apply through the Startup Telangana portal sign-in; payment depends on approval and the year's budget.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "jharkhand-startup-sustenance-allowance",
+      "title": "Jharkhand Startup Policy 2023 – Monthly Founder Stipend (₹15,000 per Member)",
+      "org": "Atal Bihari Vajpayee Innovation Lab (ABVIL), Department of IT & e-Governance, Government of Jharkhand",
+      "type": "Grant",
+      "amount": "₹15,000/month per member, up to 3 members, 12 months",
+      "amountMax": 540000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "A monthly stipend that lets founders in Jharkhand work on a selected idea for a year.",
+      "eligibility": [
+        "Individual or group with an innovative idea, or a startup registered in Jharkhand",
+        "Startup under 7 years old (10 for biotech)",
+        "Turnover not above ₹25 crore",
+        "Selected by the State Evaluation Board",
+        "Founders are expected to work full time on the startup"
+      ],
+      "benefits": [
+        "₹15,000 per month for each member",
+        "Up to three members per startup, for 12 months (up to ₹5.4 lakh in all)"
+      ],
+      "link": "https://abvil.jharkhand.gov.in/",
+      "note": "Some older government pages still show ₹5,000 a month from the previous policy. Rolling, with no closing date; ideas are submitted online on the ABVIL portal. The policy was approved in December 2023 for five years. Amounts here come from published summaries and news reports of the policy, so match them with the policy PDF on the ABVIL site before applying.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "jharkhand-startup-prototype-funding",
+      "title": "Jharkhand Startup Policy 2023 – Prototype Funding (up to ₹10 Lakh)",
+      "org": "Atal Bihari Vajpayee Innovation Lab (ABVIL), Department of IT & e-Governance, Government of Jharkhand",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Need-based funding for selected Jharkhand startups to build a prototype and set up initially.",
+      "eligibility": [
+        "Individual or group with an innovative idea, or a startup registered in Jharkhand",
+        "Startup under 7 years old (10 for biotech)",
+        "Turnover not above ₹25 crore",
+        "Selected by the State Evaluation Board",
+        "Idea already cleared at the Board's earlier stage"
+      ],
+      "benefits": [
+        "Up to ₹10 lakh for prototype and initial set-up",
+        "Separate from the monthly founder stipend"
+      ],
+      "link": "https://abvil.jharkhand.gov.in/",
+      "note": "Being selected for the programme does not guarantee the grant. Rolling, with no closing date; ideas are submitted online on the ABVIL portal. The policy was approved in December 2023 for five years. Amounts here come from published summaries and news reports of the policy, so match them with the policy PDF on the ABVIL site before applying.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "jharkhand-startup-scale-up-grant",
+      "title": "Jharkhand Startup Policy 2023 – One-time Scale-up Grant (up to ₹10 Lakh)",
+      "org": "Atal Bihari Vajpayee Innovation Lab (ABVIL), Department of IT & e-Governance, Government of Jharkhand",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh, one-time",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "A one-time grant to help Jharkhand startups expand once their prototype is ready.",
+      "eligibility": [
+        "Individual or group with an innovative idea, or a startup registered in Jharkhand",
+        "Startup under 7 years old (10 for biotech)",
+        "Turnover not above ₹25 crore",
+        "Selected by the State Evaluation Board",
+        "Prototype-stage milestones met, with at least three months since finishing that stage"
+      ],
+      "benefits": [
+        "One-time grant of up to ₹10 lakh",
+        "Follows the stipend and prototype support"
+      ],
+      "link": "https://abvil.jharkhand.gov.in/",
+      "note": "Meant for startups already supported at the prototype stage, not for new applicants. Rolling, with no closing date; ideas are submitted online on the ABVIL portal. The policy was approved in December 2023 for five years. Amounts here come from published summaries and news reports of the policy, so match them with the policy PDF on the ABVIL site before applying.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "ic-iit-patna-genesis-pilot-funding",
+      "title": "MeitY GENESIS Pilot Funding at IC IIT Patna (up to ₹40 Lakh)",
+      "org": "Incubation Centre IIT Patna (MeitY GENESIS)",
+      "type": "Grant",
+      "amount": "Up to ₹40 lakh",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Electronics",
+        "AI",
+        "IoT",
+        "Deep tech"
+      ],
+      "equity": "Not stated",
+      "summary": "Funds a paid pilot between a tech startup and a larger company, through IIT Patna's incubation centre under MeitY's GENESIS scheme.",
+      "eligibility": [
+        "DPIIT-registered startup in an ICT-related field, with a full-time founder",
+        "MVP or working prototype and a workable business plan",
+        "Pilot work order or purchase order from an eligible corporate, PSU or unicorn",
+        "The corporate partner needs turnover of at least ₹75 crore and at least 5 years of operations"
+      ],
+      "benefits": [
+        "Pilot funding of up to ₹40 lakh",
+        "Incubation support from IC IIT Patna"
+      ],
+      "link": "https://iciitp.com/index.php/genesis-2/",
+      "note": "You need the pilot or purchase order in hand before applying. Whether equity is taken is not stated. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "ic-iit-patna-genesis-matching-investment",
+      "title": "MeitY GENESIS Matching Investment at IC IIT Patna (up to ₹50 Lakh)",
+      "org": "Incubation Centre IIT Patna (MeitY GENESIS)",
+      "type": "Equity",
+      "amount": "1:1 match, up to ₹50 lakh",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Bihar",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Electronics",
+        "AI",
+        "IoT",
+        "Deep tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "Matches money a tech startup has raised from outside investors, rupee for rupee, through IIT Patna's incubation centre under MeitY's GENESIS scheme.",
+      "eligibility": [
+        "Private limited company with at least 51% Indian ownership and a valid DPIIT certificate",
+        "Based in a Tier II or Tier III city",
+        "Market-ready tech product, preferably already earning revenue",
+        "No earlier support under TIDE 2.0 scale-up or SAMRIDH, and no ongoing legal disputes"
+      ],
+      "benefits": [
+        "1:1 match of external funds raised, up to ₹50 lakh",
+        "Incubation support from IC IIT Patna"
+      ],
+      "link": "https://iciitp.com/index.php/genesis-2/",
+      "note": "The money comes as equity, so expect dilution. Government grants do not count as external funds raised. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547.",
+      "added": "2026-12-16"
     }
   ],
   "archive": [
