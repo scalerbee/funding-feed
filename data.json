@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -462,7 +462,7 @@
         "Equity / grant in select calls"
       ],
       "link": "https://tdb.gov.in/",
-      "note": "Rolling applications plus periodic calls.",
+      "note": "Rolling applications plus periodic calls. The India–Finland 2026 call closed on 30 September 2026, so check tdb.gov.in for any newer call before preparing a bilateral proposal.",
       "added": "2026-10-30"
     },
     {
@@ -4978,41 +4978,6 @@
       "link": "https://500.co/founders/flagship",
       "note": "Rolling: the current batch runs 30 Nov 2026 – 9 Apr 2027, so new applications are considered for the following batch. Requires US relocation (Indian founders need suitable visas). Equity/SAFE terms are not published on the page; confirm before accepting.",
       "added": "2026-11-27"
-    },
-    {
-      "id": "nexa-lighthouse-asia-pacific-2026",
-      "title": "Nexa Lighthouse — Climate & Health Innovation Call (Asia-Pacific), Deadline Extended",
-      "org": "Grand Challenges Canada and AVPN, with funding partners including the Novo Nordisk Foundation, Bayer Foundation, India Health Fund, Sanofi Foundation and Temasek Foundation",
-      "type": "Grant",
-      "amount": "US$250K – US$2M per innovation",
-      "amountMax": 176000000,
-      "deadline": "2026-12-08",
-      "region": "Global",
-      "stages": [
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "HealthTech",
-        "ClimateTech",
-        "Public Health"
-      ],
-      "equity": "Varies",
-      "summary": "Grand Challenges Canada has pushed back the deadline for Nexa Lighthouse, its Transition-to-Scale call for proven innovations in Asia and the Pacific that help health systems cope with climate-driven risks: extreme heat, poor air quality and mosquito-borne diseases such as dengue and malaria.",
-      "eligibility": [
-        "Organisations incorporated in, and implementing in, an eligible Asia-Pacific country (the country list is in Appendix B of the funding document; India Health Fund is a funding partner)",
-        "The innovation must already be proven and ready to expand. Untested ideas are not funded.",
-        "Must fit one of two themes: climate-informed early warning and monitoring (heat, air quality, changing mosquito ecology) or climate-responsive patient care for those conditions",
-        "Proposals are accepted only through GCC's Fluxx portal"
-      ],
-      "benefits": [
-        "Transition-to-Scale funding of roughly US$250,000 to US$2 million per innovation, sized to its maturity",
-        "Support and network access from Grand Challenges Canada, AVPN and corporate and philanthropic funders across Asia",
-        "A route to scale across several Asia-Pacific health systems"
-      ],
-      "link": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
-      "note": "Reopened: the deadline is extended to 8 Dec 2026, 2:00 pm ET (12:30 am IST on 9 Dec). Submissions go through gcc.fluxx.io only. Before applying, read the funding document for the country list, the form of funding (grant or other instrument) and the Stage 1 questions.",
-      "added": "2026-11-06"
     },
     {
       "id": "unicef-venture-fund-open-source-frontier-tech-2027",
@@ -12014,6 +11979,184 @@
       "link": "https://industries.sikkim.gov.in/circulardoc/circulardoc-HBrVZ9CRo66PlXKpcvgoOqaHHTMcECe6NFsvsQHq.pdf",
       "note": "Policy notified on 10 November 2025 and valid for 5 years. Startups must be recognised via the Sikkim SPARK portal. The notification sets no rupee cap, and the department's guidelines or SOP, which are still pending, may add one. This is separate from the existing R&D-lab subsidy (50%, up to ₹10 lakh). Claims are expected after the purchase has been verified.",
       "added": "2026-12-15"
+    },
+    {
+      "id": "iimcip-maruti-suzuki-nurture-cohort-5",
+      "title": "Maruti Suzuki Nurture, Cohort 5 — Paid Proof of Concept for MVP-Stage Startups",
+      "org": "IIM Calcutta Innovation Park (IIMCIP) with Maruti Suzuki India",
+      "type": "Accelerator",
+      "amount": "Paid proof of concept + cash rewards (amounts not stated)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Mobility",
+        "Automotive"
+      ],
+      "equity": "Not stated",
+      "summary": "A programme of about six months, run by IIM Calcutta's incubator with Maruti Suzuki, for startups that already have a working MVP. Selected teams can earn a paid proof of concept with the carmaker, plus cash rewards and mentoring.",
+      "eligibility": [
+        "Startup registered in India, or with an office in India",
+        "Applicant must be a resident of India",
+        "At least a Minimum Viable Product ready"
+      ],
+      "benefits": [
+        "Paid proof-of-concept opportunity",
+        "Cash rewards (amount not stated)",
+        "Visit to a Maruti Suzuki factory",
+        "Mentorship and industry access"
+      ],
+      "link": "https://iimcip.org/nurture-cohort/",
+      "note": "No participation fee. The official page has an Apply Now button but no closing date, so the window could shut without notice; confirm with IIMCIP before preparing an application. Cash reward size, PoC value, equity terms and required documents are not stated.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "ajvc-pre-seed-fund-india",
+      "title": "ajvc Pre-Seed Fund — ₹1.5 Crore for 9%",
+      "org": "A Junior VC (ajvc)",
+      "type": "Equity",
+      "amount": "₹1.5 crore for 9% equity",
+      "amountMax": 15000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "A pre-seed fund for Indian founders that writes one standard cheque of ₹1.5 crore for a 9% stake. Founders apply through an online form at any time, and an idea is enough to apply.",
+      "eligibility": [
+        "Indian company or team raising pre-seed capital; overseas incorporation (e.g. Singapore or US) considered only as an exception",
+        "No earlier funding round larger than ₹1 crore; early revenue is fine",
+        "Solo founders can apply, as can people still studying or employed, but the work must become full-time once accepted",
+        "A registered company is not needed to apply, but is needed before money is released"
+      ],
+      "benefits": [
+        "₹1.5 crore investment on standard terms",
+        "Reply on next steps promised within 2 days of applying",
+        "Help with incorporation after acceptance",
+        "No relocation: one in-person meetup in Pune"
+      ],
+      "link": "https://ajuniorvc.com/faq",
+      "note": "Rolling: companies are funded as they are accepted, not in batches. Apply through the form linked as ajuniorvc.com/apply. The FAQ mentions no fees. This is an equity sale, not a grant.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "sidbi-speed-equipment-loan-msme",
+      "title": "SIDBI SPEED — Machinery Loan up to ₹1 Crore for MSMEs with 3+ Years of Operations",
+      "org": "Small Industries Development Bank of India (SIDBI)",
+      "type": "Debt",
+      "amount": "Up to ₹1 crore for new SIDBI customers",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "MSME"
+      ],
+      "equity": "No equity",
+      "summary": "A SIDBI term loan for established MSMEs buying new machinery, covering up to 100% of the machine's cost within the cap. Repayment runs 2 to 5 years.",
+      "eligibility": [
+        "MSME with at least 3 years of operations",
+        "Stable sales and cash profits over the past 2 years",
+        "New SIDBI customers must buy from a manufacturer that has an agreement with SIDBI",
+        "New machines for the existing line of business only; second-hand or refurbished equipment does not qualify"
+      ],
+      "benefits": [
+        "Finance for up to 100% of machinery cost, within the cap",
+        "Tenure of 2 to 5 years, including a 3 to 6 month moratorium",
+        "Higher cap of ₹2 crore listed for existing SIDBI customers"
+      ],
+      "link": "https://www.sidbi.in/blog/sidbi-financing-msme",
+      "note": "No closing date stated. Not for new startups: 3 years of operations required. Loan caps and tenure come from the Andhra Pradesh MSME portal (undated), not the SIDBI page, which says terms change. Interest rate not stated; collateral may be asked for depending on loan size. Confirm current terms with SIDBI (0522-2288546) before applying.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "deepgram-startup-program-credits",
+      "title": "Deepgram Startup Program — Up to $100,000 in Voice AI Credits",
+      "org": "Deepgram",
+      "type": "Grant",
+      "amount": "Up to $100,000 in credits (direct applicants start at $1,000)",
+      "amountMax": 8800000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Voice AI",
+        "SaaS"
+      ],
+      "equity": "Not stated",
+      "summary": "API credits for startups building voice products on Deepgram. Direct applicants begin with $1,000 and can move to higher tiers, up to $100,000 over 12 months, as usage grows.",
+      "eligibility": [
+        "AI builder or early-stage startup",
+        "Already in production or launching within 6 months",
+        "Agencies and consultants building for clients are excluded",
+        "Startups with more than $10M raised are reviewed case by case; existing customers can apply"
+      ],
+      "benefits": [
+        "$1,000 starting credit for direct applicants, with usage-based upgrades",
+        "Up to $100,000 in credits over 12 months",
+        "Accepted credits reach the console in 24 to 48 hours"
+      ],
+      "link": "https://deepgram.com/startup-program",
+      "note": "No closing date stated; reviews take about a week. Credits, not cash, and each grant expires 12 months after issue. $100,000 is the ceiling, not the usual starting award. Country rules and equity terms are not stated on the page.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "assemblyai-startup-program-credits",
+      "title": "AssemblyAI Startup Program — 12 Months of Recurring Voice AI Credits",
+      "org": "AssemblyAI",
+      "type": "Grant",
+      "amount": "12 months of recurring credits (value not stated)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Voice AI",
+        "SaaS"
+      ],
+      "equity": "Not stated",
+      "summary": "Recurring API credits for a year for startups whose core product runs on speech or audio. It covers AssemblyAI's main voice products, including speech-to-text.",
+      "eligibility": [
+        "Pre-seed to Series A; bootstrapped teams welcome",
+        "Speech or audio must be central to the product",
+        "In production or launching within 6 months"
+      ],
+      "benefits": [
+        "12 months of recurring free credits",
+        "Decision within a week, or 48 hours for portfolio companies of partner VCs and accelerators",
+        "Approved credits reach the console within 48 hours"
+      ],
+      "link": "https://www.assemblyai.com/startups",
+      "note": "No closing date stated. Short application covering product, stage and backers; no pitch deck needed. The credit value, country rules and equity terms are not stated. Credits, not cash.",
+      "added": "2026-12-16"
     }
   ],
   "archive": [
@@ -13568,6 +13711,41 @@
       "link": "https://tinyurl.com/AIMM2026",
       "note": "Applications close 7 Dec 2026 (closing time not published — submit a day early). The organiser's application link is the short link above; prize split per category and the finale date had not been published at launch, so check the form for details. Pick the right category: idea-stage entries must already show a proof of concept.",
       "added": "2026-11-18"
+    },
+    {
+      "id": "nexa-lighthouse-asia-pacific-2026",
+      "title": "Nexa Lighthouse — Climate & Health Innovation Call (Asia-Pacific), Deadline Extended",
+      "org": "Grand Challenges Canada and AVPN, with funding partners including the Novo Nordisk Foundation, Bayer Foundation, India Health Fund, Sanofi Foundation and Temasek Foundation",
+      "type": "Grant",
+      "amount": "US$250K – US$2M per innovation",
+      "amountMax": 176000000,
+      "deadline": "2026-12-08",
+      "region": "Global",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "HealthTech",
+        "ClimateTech",
+        "Public Health"
+      ],
+      "equity": "Varies",
+      "summary": "Grand Challenges Canada has pushed back the deadline for Nexa Lighthouse, its Transition-to-Scale call for proven innovations in Asia and the Pacific that help health systems cope with climate-driven risks: extreme heat, poor air quality and mosquito-borne diseases such as dengue and malaria.",
+      "eligibility": [
+        "Organisations incorporated in, and implementing in, an eligible Asia-Pacific country (the country list is in Appendix B of the funding document; India Health Fund is a funding partner)",
+        "The innovation must already be proven and ready to expand. Untested ideas are not funded.",
+        "Must fit one of two themes: climate-informed early warning and monitoring (heat, air quality, changing mosquito ecology) or climate-responsive patient care for those conditions",
+        "Proposals are accepted only through GCC's Fluxx portal"
+      ],
+      "benefits": [
+        "Transition-to-Scale funding of roughly US$250,000 to US$2 million per innovation, sized to its maturity",
+        "Support and network access from Grand Challenges Canada, AVPN and corporate and philanthropic funders across Asia",
+        "A route to scale across several Asia-Pacific health systems"
+      ],
+      "link": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
+      "note": "Reopened: the deadline is extended to 8 Dec 2026, 2:00 pm ET (12:30 am IST on 9 Dec). Submissions go through gcc.fluxx.io only. Before applying, read the funding document for the country list, the form of funding (grant or other instrument) and the Stage 1 questions.",
+      "added": "2026-11-06"
     }
   ]
 }
