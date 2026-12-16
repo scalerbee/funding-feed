@@ -13029,6 +13029,271 @@
       "link": "https://iciitp.com/index.php/genesis-2/",
       "note": "The money comes as equity, so expect dilution. Government grants do not count as external funds raised. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547.",
       "added": "2026-12-16"
+    },
+    {
+      "id": "venturise-2027-karnataka-global-startup-challenge",
+      "title": "VentuRISE 2027 Global Startup Challenge (US$300,000 prize pool)",
+      "org": "Government of Karnataka with TiE Bangalore",
+      "type": "Challenge",
+      "amount": "Share of US$300,000 prize pool",
+      "amountMax": 26400000,
+      "deadline": "2026-12-31",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Electronics",
+        "Aerospace",
+        "Defence",
+        "Mobility",
+        "Clean tech"
+      ],
+      "equity": "Not stated",
+      "summary": "Karnataka's global startup contest for hardware-heavy companies in electronics manufacturing, aerospace and defence, and auto or clean mobility. Finalists pitch at Bangalore Palace during Global Investors Meet 2027, and winners share US$300,000.",
+      "eligibility": [
+        "Startups from any country, including India-registered companies selling to global markets",
+        "At least a working prototype",
+        "Product fits one of three tracks: electronics system design and manufacturing, aerospace and defence, or auto and clean mobility",
+        "Existing customers, pilots or partner talks make an application stronger"
+      ],
+      "benefits": [
+        "Share of a US$300,000 prize pool",
+        "Pitch on stage to investors, industry leaders and the Government of Karnataka",
+        "A place in the showcase cohort at Global Investors Meet, 20-22 April 2027"
+      ],
+      "link": "https://bangalore.tie.org/venturise.php",
+      "note": "Apply by 31 December 2026 through the F6S link on the TiE Bangalore page; no closing hour is given, so do not leave it to the last evening. Screening runs 10 January to 15 February 2027, then a jury round, with the showcase cohort named in early March. The page does not show how the prize pool is split, and US$300,000 is the total, not the prize per startup.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "founders-inc-frontier-1-2027",
+      "title": "Founders, Inc. Frontier I: 9-Week San Francisco Programme (up to US$200K)",
+      "org": "Founders, Inc.",
+      "type": "Accelerator",
+      "amount": "Up to US$200,000 investment + credits",
+      "amountMax": 17600000,
+      "deadline": "2026-12-20",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Hardware",
+        "AI",
+        "Robotics"
+      ],
+      "equity": "Not stated",
+      "summary": "A nine-week, in-person programme in San Francisco for 25 technical teams building frontier technology such as robotics, new hardware and foundation models, with up to US$200,000 invested per team.",
+      "eligibility": [
+        "Technical founders building frontier technology",
+        "Very early, niche or unusually ambitious ideas are welcome",
+        "Able to work from the San Francisco campus from 21 January to 2 April 2027",
+        "Indian founders need to arrange their own right to enter and work in the US for that period"
+      ],
+      "benefits": [
+        "Up to US$200,000 in funding per team",
+        "More than US$2 million in partner credits and perks",
+        "Campus workspace and hardware labs",
+        "Demo Day in front of investors"
+      ],
+      "link": "https://f.inc/",
+      "note": "Applications close 20 December 2026; decisions come on 15 January and the programme starts on 21 January 2027. The site does not state the equity terms. This is an investment, not a grant, so ask for the stake and instrument before accepting. The gap between decision and start is under a week, which is very tight if you do not already hold a suitable US visa.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "div-fund-global-innovation-grants-rolling",
+      "title": "DIV Fund Innovation Grants: Pilot to Scale (up to US$4 million)",
+      "org": "DIV Fund (Development Innovation Ventures)",
+      "type": "Grant",
+      "amount": "Pilot up to US$300K; testing up to US$1M; scale up to US$4M",
+      "amountMax": 352000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Social impact",
+        "Health",
+        "Education",
+        "Agriculture",
+        "Climate"
+      ],
+      "equity": "Not stated",
+      "summary": "Staged grants for proven ideas that improve lives in low- and middle-income countries. Startups, private firms and nonprofits can enter at the pilot, testing or scaling stage depending on how much evidence they already have.",
+      "eligibility": [
+        "Legally incorporated organisation: startup, company, social enterprise, nonprofit, university or consortium",
+        "Innovation serves people in low, lower-middle or upper-middle income countries",
+        "Past the prototype stage and already tested or used in a real-world setting",
+        "Individuals and government agencies cannot receive the money directly",
+        "Basic research, fixed infrastructure and standalone monitoring platforms are excluded"
+      ],
+      "benefits": [
+        "Stage 1 pilot: up to US$300,000",
+        "Stage 2 test and position for scale: up to US$1 million",
+        "Stage 3 scale: up to US$4 million",
+        "Milestone-based payments, with grants running for up to five years"
+      ],
+      "link": "https://www.div.fund/apply",
+      "note": "Rolling: the fund says it takes applications all year and its decision panels meet several times a year. Read the Request for Proposals first, then apply on the online portal. Review takes several months, plus about a month of due diligence, so this is not quick cash. Strong evidence of impact and cost-effectiveness matters more than a polished pitch.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "antariksh-venture-capital-fund-sidbi-space-startups",
+      "title": "Antariksh Venture Capital Fund for Indian Space Startups",
+      "org": "SIDBI Venture Capital with IN-SPACe",
+      "type": "Equity",
+      "amount": "Equity; amount per startup not published",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Space",
+        "Deep tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "A government-anchored venture fund that invests only in Indian space companies whose technology has at least been validated in the lab (TRL 4 or higher). It had ₹1,005 crore committed at its first close.",
+      "eligibility": [
+        "Indian company working in the space sector",
+        "Technology at readiness level (TRL) 4 or above",
+        "Clear fit with the Indian Space Policy 2023 and the fund's mission",
+        "Experienced founding team, commercial potential and a credible exit path for the investor"
+      ],
+      "benefits": [
+        "Equity or convertible investment from a dedicated space fund",
+        "IN-SPACe, the national space promotion body, is the anchor investor"
+      ],
+      "link": "https://sidbiventure.co.in/antariksh_venture_capital_fund.html",
+      "note": "Rolling: the fund is listed under SIDBI Venture's active funds with a preliminary application form on the same page and no closing date. Questions: antarikshvcf@sidbiventure.co.in. This is venture money, so expect due diligence, dilution and a multi-month process. The page does not give a minimum or maximum cheque size.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "sri-fund-self-reliant-india-msme-growth-equity",
+      "title": "Self-Reliant India (SRI) Fund: Growth Equity for MSMEs",
+      "org": "Ministry of MSME via NSIC Venture Capital Fund Ltd (NVCFL)",
+      "type": "Equity",
+      "amount": "Equity or quasi-equity; amount set by each fund",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "All sectors"
+      ],
+      "equity": "Takes equity",
+      "summary": "Growth capital for MSMEs that want to expand without more bank debt. The government puts ₹10,000 crore into private 'daughter funds', which add their own money and invest in MSMEs as equity or quasi-equity.",
+      "eligibility": [
+        "Business qualifies as an MSME under the MSMED Act",
+        "Viable, with positive growth; the last three years' growth rate is considered",
+        "Business plan shows positive fund flow and room to scale",
+        "Not a nonprofit, NBFC, microfinance company, self-help group or other financial intermediary"
+      ],
+      "benefits": [
+        "Equity or quasi-equity growth capital instead of a loan",
+        "Help to grow beyond the MSME bracket, including towards a stock exchange listing",
+        "Access to a panel of SEBI-registered funds backed by the government"
+      ],
+      "link": "https://dcmsme.gov.in/CLCS_TUS_Scheme/SRI_Fund/Scheme_Guidelines.aspx",
+      "note": "No closing date. You do not apply to the ministry for money: register interest on NVCFL's MSME form (nvcfl.co.in/Home/InterestAsMSME) or contact the empanelled daughter funds listed on nvcfl.co.in directly. Each fund picks its own companies and cheque size. Keep three years of audited accounts and a growth plan ready. It suits businesses already earning, not idea-stage startups.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "meity-genesis-tier-2-3-startup-support",
+      "title": "MeitY GENESIS: Funding for Tier II and III Tech Startups (up to ₹1 Crore)",
+      "org": "MeitY Startup Hub, Ministry of Electronics & IT",
+      "type": "Grant",
+      "amount": "₹10 lakh to ₹1 crore, depending on component",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Electronics",
+        "AI",
+        "IoT",
+        "Cybersecurity",
+        "Deep tech"
+      ],
+      "equity": "Varies",
+      "summary": "The electronics ministry's ₹490 crore scheme for tech startups outside the big metros. Support runs from about ₹10 lakh to ₹1 crore and is delivered through partner incubators across the country.",
+      "eligibility": [
+        "Tech startup in electronics, IT, ICT or deep tech",
+        "Based in a Tier II or Tier III city",
+        "Partner incubators set the paperwork; IC IIT Patna, for example, asks for a DPIIT certificate and at least 51% Indian ownership",
+        "Each component has its own stage and past-funding limits, so check them with the incubator"
+      ],
+      "benefits": [
+        "Support from ₹10 lakh to ₹1 crore depending on the component",
+        "Incubation and mentoring through a partner incubator",
+        "Pilot funding and matching investment components for startups with a ready product"
+      ],
+      "link": "https://msh.meity.gov.in/schemes/genesis",
+      "note": "The government's June 2026 startup schemes playbook says GENESIS takes applications all year. The Entrepreneur-in-Residence part runs in separate rounds and its third round closed on 3 September 2026. Matching investment is given as equity. Contact a GENESIS partner incubator near you first to confirm which component is being evaluated now; IC IIT Patna's two components are listed separately on this site.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "meghalaya-cm-elevate-entrepreneur-subsidy",
+      "title": "CM Elevate Meghalaya: 35-75% Project Subsidy for Entrepreneurs",
+      "org": "Government of Meghalaya (PRIME Meghalaya)",
+      "type": "Grant",
+      "amount": "35% to 75% of project cost",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Tourism",
+        "Agriculture",
+        "Livestock",
+        "Retail",
+        "Sports",
+        "Textiles"
+      ],
+      "equity": "No equity",
+      "summary": "Meghalaya pays 35% to 75% of the project cost for residents starting or expanding a business, linked to a bank loan. It covers 15 sectors, from homestays, piggery and warehouses to 'any business venture', and aims to back 20,000 entrepreneurs in five years.",
+      "eligibility": [
+        "Permanent resident of Meghalaya, generally aged 18 to 58",
+        "Eligible for a bank loan and not a defaulter",
+        "Individuals, self-help groups and businesses can apply; one member per family",
+        "Project falls in one of the 15 listed sectors, which include an open 'any business venture' category"
+      ],
+      "benefits": [
+        "Subsidy of 35% to 75% of project cost, depending on the sector",
+        "Open to tourism, farming, livestock, weaving, cinema, sports and general business projects",
+        "Guidance from PRIME hubs in the districts"
+      ],
+      "link": "https://primemeghalaya.com/cm-elevate",
+      "note": "No closing date is published; applications go through the MeghalayaOne portal (meghalayaone.gov.in). The state was still sanctioning projects in October 2026, but it had received over 30,000 applications and approved about 4,500, so expect a wait. The official page gives only the overall 35-75% range. Confirm the exact rate, the cap and whether your sector is taking applications at your nearest PRIME hub before spending. Keep Aadhaar, residence proof, bank details and land papers ready.",
+      "added": "2026-12-16"
     }
   ],
   "archive": [
