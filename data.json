@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "undp-generali-msme-insurance-2026",
@@ -126,8 +126,8 @@
         "Grant up to ₹50 lakh over ~18 months",
         "Mentoring by BIG partners"
       ],
-      "link": "https://birac.nic.in/",
-      "note": "BIG runs as dated calls, usually two a year; no call is open as of 24 Nov 2026 and the next one is awaited. Watch BIRAC's call-for-proposals page and prepare your proposal in advance.",
+      "link": "https://birac.nic.in/cfp.php",
+      "note": "BIG runs as dated calls, usually two a year. No BIG call is listed on BIRAC's call-for-proposals page as of 17 Dec 2026, so treat this as one to prepare for. BIRAC's SBIRI, BIPP and PACE calls are open until 31 January 2027 and are listed separately on this site.",
       "added": "2026-10-30"
     },
     {
@@ -221,7 +221,7 @@
         "Up to ₹15 lakh per idea"
       ],
       "link": "https://innovative.msme.gov.in/",
-      "note": "Rolling via the MSME Innovative portal.",
+      "note": "Ideas are invited in rounds, not all year. The latest, MSME Idea Hackathon 6.0, took entries from 27 June to 14 July 2026 and we have not found a new round as of 17 Dec 2026. Watch the MSME Innovative portal and line up an approved Host Institute in advance.",
       "added": "2026-10-30"
     },
     {
@@ -462,7 +462,7 @@
         "Equity / grant in select calls"
       ],
       "link": "https://tdb.gov.in/",
-      "note": "Rolling applications plus periodic calls. The India–Finland 2026 call closed on 30 September 2026, so check tdb.gov.in for any newer call before preparing a bilateral proposal.",
+      "note": "Rolling applications plus periodic calls. The India–Finland 2026 call closed on 30 September 2026, so check tdb.gov.in for any newer call before preparing a bilateral proposal. TDB's separate call under the Research, Development and Innovation (RDI) scheme was closed to new applications on 30 September 2026.",
       "added": "2026-10-30"
     },
     {
@@ -522,8 +522,8 @@
       "benefits": [
         "USD 1M–4M cheque"
       ],
-      "link": "https://sabapplier.com/fundingAlerts/zero-shot-fund",
-      "note": "Rolling. Link is a listing page — find the fund's own apply form.",
+      "link": "https://zeroshotfund.com/",
+      "note": "Rolling. Use the 'Get in touch' link on the fund's website; it asks for the idea, not a pitch deck. The site does not list eligible countries.",
       "added": "2026-10-30"
     },
     {
@@ -1851,7 +1851,7 @@
       "type": "Grant",
       "amount": "Up to ₹1 crore grant-in-aid",
       "amountMax": 10000000,
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-21",
       "region": "Karnataka",
       "stages": [
         "Prototype",
@@ -1883,7 +1883,7 @@
         "Incubation and mentoring linkages through Karnataka's government-backed startup network"
       ],
       "link": "https://elevate.startupkarnataka.in/",
-      "note": "Window opened 13 Oct 2026; the official portal now shows the last date as 14 Dec 2026, 5:00 PM IST (launch-day press coverage said 13 Nov, so the window appears extended). Apply only on the ELEVATE portal; you may also apply to ELEVATE Minorities if eligible. Helpline: startupcell@karnataka.gov.in / 080-22231007.",
+      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Apply only on the ELEVATE portal; you may also apply to ELEVATE Minorities if eligible. Helpline: startupcell@karnataka.gov.in / 080-22231007.",
       "added": "2026-10-30"
     },
     {
@@ -1893,7 +1893,7 @@
       "type": "Grant",
       "amount": "Up to ₹50 lakh one-time grant",
       "amountMax": 5000000,
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-21",
       "region": "Karnataka",
       "stages": [
         "Idea",
@@ -1918,7 +1918,7 @@
         "Subsidised incubation and mentoring through Karnataka government-backed incubators"
       ],
       "link": "https://elevate.startupkarnataka.in/",
-      "note": "Last date per the official portal: 14 Dec 2026, 5:00 PM IST (originally announced as 13 Nov). Selection includes an in-person pitch where the majority-holding minority director/partner must attend. Keep a CA-certified shareholding pattern and the digital RD-numbered certificate ready.",
+      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Selection includes an in-person pitch where the majority-holding minority director/partner must attend. Keep a CA-certified shareholding pattern and the digital RD-numbered certificate ready.",
       "added": "2026-10-30"
     },
     {
@@ -12992,7 +12992,7 @@
         "Incubation support from IC IIT Patna"
       ],
       "link": "https://iciitp.com/index.php/genesis-2/",
-      "note": "You need the pilot or purchase order in hand before applying. Whether equity is taken is not stated. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547.",
+      "note": "You need the pilot or purchase order in hand before applying. Whether equity is taken is not stated. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547. Caution (17 Dec 2026): another GENESIS centre, NIT Rourkela, lists the last dates of the national 2.0 rounds as 30 October 2026 for pilot funding and 24 September 2026 for matching investment. IIT Patna's page still shows an apply link but no date, so email the incubator before preparing an application.",
       "added": "2026-12-16"
     },
     {
@@ -13027,7 +13027,7 @@
         "Incubation support from IC IIT Patna"
       ],
       "link": "https://iciitp.com/index.php/genesis-2/",
-      "note": "The money comes as equity, so expect dilution. Government grants do not count as external funds raised. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547.",
+      "note": "The money comes as equity, so expect dilution. Government grants do not count as external funds raised. The centre's page has a live apply link and no closing date (the deadline field is blank), so check the current evaluation round first: iciitp@iitp.ac.in or 0611-523-3547. Caution (17 Dec 2026): another GENESIS centre, NIT Rourkela, lists the last dates of the national 2.0 rounds as 30 October 2026 for pilot funding and 24 September 2026 for matching investment. IIT Patna's page still shows an apply link but no date, so email the incubator before preparing an application.",
       "added": "2026-12-16"
     },
     {
@@ -13251,7 +13251,7 @@
         "Pilot funding and matching investment components for startups with a ready product"
       ],
       "link": "https://msh.meity.gov.in/schemes/genesis",
-      "note": "The government's June 2026 startup schemes playbook says GENESIS takes applications all year. The Entrepreneur-in-Residence part runs in separate rounds and its third round closed on 3 September 2026. Matching investment is given as equity. Contact a GENESIS partner incubator near you first to confirm which component is being evaluated now; IC IIT Patna's two components are listed separately on this site.",
+      "note": "The government's June 2026 startup schemes playbook says GENESIS takes applications all year. The Entrepreneur-in-Residence part runs in separate rounds and its third round closed on 3 September 2026. Matching investment is given as equity. Contact a GENESIS partner incubator near you first to confirm which component is being evaluated now; IC IIT Patna's two components are listed separately on this site. Caution (17 Dec 2026): another GENESIS centre, NIT Rourkela, lists the last dates of the national 2.0 rounds as 30 October 2026 for pilot funding and 24 September 2026 for matching investment.",
       "added": "2026-12-16"
     },
     {
@@ -13294,6 +13294,764 @@
       "link": "https://primemeghalaya.com/cm-elevate",
       "note": "No closing date is published; applications go through the MeghalayaOne portal (meghalayaone.gov.in). The state was still sanctioning projects in October 2026, but it had received over 30,000 applications and approved about 4,500, so expect a wait. The official page gives only the overall 35-75% range. Confirm the exact rate, the cap and whether your sector is taking applications at your nearest PRIME hub before spending. Keep Aadhaar, residence proof, bank details and land papers ready.",
       "added": "2026-12-16"
+    },
+    {
+      "id": "bits-pilani-keystone-deeptech-cohort-2027",
+      "title": "Keystone Deeptech Cohort at BITS Pilani Startup Hub, Bengaluru",
+      "org": "BITS Pilani Startup Hub, Bengaluru",
+      "type": "Accelerator",
+      "amount": "No cash funding stated; build and lab support",
+      "amountMax": 0,
+      "deadline": "2026-12-24",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Defence",
+        "Medtech",
+        "Quantum",
+        "Space",
+        "Biotech"
+      ],
+      "equity": "Not stated",
+      "summary": "A six-month programme in Bengaluru for up to five deeptech startups that already have a working prototype. The aim is to reach a product that a contract manufacturer will build, with a pilot batch made during the programme.",
+      "eligibility": [
+        "At least one founder is a BITS Pilani alumnus or alumna with a meaningful equity stake",
+        "At least one founder works on the startup full-time",
+        "Past the idea stage, with a prototype that has been measured and recently improved",
+        "Can name a customer or procurement route and a path through regulation"
+      ],
+      "benefits": [
+        "Expert mentors and hiring support",
+        "Quality checks plus access to regulatory and test labs, including TÜV",
+        "Preferential contract-manufacturing rates and introductions to manufacturers such as Kaynes",
+        "Help with raising capital and going to market"
+      ],
+      "link": "https://bitsblrhub.bits-pilani.ac.in/keystone",
+      "note": "Submit by 24 December 2026; no closing time is given, so do not wait for the last evening. You need a twelve-section written application, a deck, a 90-second video of the prototype working and a test report if you have one. Interviews and a panel follow, results are due in mid-January 2027 and the cohort starts in late January. Founders must be in Bengaluru for gate reviews and workshops. The programme takes no IP. The page states no grant, fee or equity terms, so ask connect.blr@bits-pilani.ac.in before accepting.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "bits-pilani-vitalize-health-cohort-2027",
+      "title": "Vitalize Health Startup Cohort at BITS Pilani Startup Hub, Bengaluru",
+      "org": "BITS Pilani Startup Hub, Bengaluru",
+      "type": "Accelerator",
+      "amount": "No cash funding stated; coaching and introductions",
+      "amountMax": 0,
+      "deadline": "2026-12-24",
+      "region": "National",
+      "stages": [
+        "MVP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "equity": "Not stated",
+      "summary": "A three-month, in-person cohort in Bengaluru for health startups with a BITS Pilani graduate among the founders. It is for teams with an early product or a live pilot, not for ideas on paper.",
+      "eligibility": [
+        "At least one founder is a BITS Pilani alumnus or alumna with meaningful equity",
+        "Early product or active pilot already in place; idea-stage teams are not accepted",
+        "Solves a clear healthcare problem for a defined group of people",
+        "Founders can commit to all three months"
+      ],
+      "benefits": [
+        "A cohort coach plus a one-to-one coach",
+        "Access to an expert and founder network",
+        "Introductions to partners, pilots and investors, with no guarantee of investment",
+        "Possible workspace, interns and cloud credits"
+      ],
+      "link": "https://bitsblrhub.bits-pilani.ac.in/vitalize",
+      "note": "Submit by 24 December 2026; no closing time is given. A pitch deck or startup overview is required (PDF up to 15 MB, or a link); an evidence document and a video of up to 90 seconds are optional. Interviews are in early January 2027, results in mid-January and the cohort starts in late January. Founders should be ready to take part in person in Bengaluru. IP stays with the startup. No funding, fee or equity terms are published; any terms will come in the offer, so read it closely.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "icar-ivri-samriddhi-agri-startup-cohort-9",
+      "title": "SAMRIDDHI Agri-Startup Seed Grant at ICAR-IVRI Bareilly, 9th Cohort (up to ₹25 Lakh)",
+      "org": "ICAR-Indian Veterinary Research Institute (IVRI) Agri-Business Incubator, under RKVY-RAFTAAR",
+      "type": "Grant",
+      "amount": "Up to ₹25 Lakh",
+      "amountMax": 2500000,
+      "deadline": "2027-01-16",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agritech",
+        "Animal husbandry",
+        "Livestock",
+        "Allied agriculture"
+      ],
+      "equity": "No equity",
+      "summary": "Seed-stage incubation at the veterinary research institute in Izatnagar, Bareilly, for agriculture and animal-science startups that already have a minimum viable product. Selected incubatees can receive a government grant of up to ₹25 Lakh to scale and commercialise.",
+      "eligibility": [
+        "Registered legal entity in India that meets the DPIIT startup definition",
+        "Product, service or business model already at minimum viable product stage",
+        "Must join as an incubatee first; the incubation committee recommends funding on performance",
+        "Indian subsidiaries of foreign or multinational companies are not eligible",
+        "A startup already given this seed support once cannot take it again at any RKVY agribusiness incubator"
+      ],
+      "benefits": [
+        "Grant-in-aid of up to ₹25 Lakh",
+        "Mentorship through the institute's Pashu Vigyan incubator"
+      ],
+      "link": "https://ivri.nic.in/Rabi/applynow.aspx",
+      "note": "Last date is 16 January 2027; the closing time is not stated. Being selected for incubation does not guarantee the grant. Applications are online only, through the institute's apply page. Fees, the document list and the instalment pattern are not stated on the pages we read, so check the programme guideline linked there. The date comes from the Uttar Pradesh government's StartinUP portal; the institute's own page was slow to show the new cohort, so confirm it there before applying.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "icar-ivri-navodaya-agripreneurship-cohort-9",
+      "title": "NAVODAYA Agripreneurship Orientation at ICAR-IVRI Bareilly, 9th Cohort (Stipend + up to ₹5 Lakh)",
+      "org": "ICAR-Indian Veterinary Research Institute (IVRI) Agri-Business Incubator, under RKVY-RAFTAAR",
+      "type": "Grant",
+      "amount": "₹10,000/month stipend during training, plus a grant of up to ₹5 Lakh if selected",
+      "amountMax": 500000,
+      "deadline": "2027-01-16",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Agritech",
+        "Animal husbandry",
+        "Livestock",
+        "Allied agriculture"
+      ],
+      "equity": "No equity",
+      "summary": "An orientation programme for students, young people, farmers and women with an early idea in animal science or allied agriculture. Trainees get a ₹10,000 monthly stipend and can be selected for a pre-seed grant of up to ₹5 Lakh.",
+      "eligibility": [
+        "Indian citizen",
+        "One innovative technology, service or business-platform idea that improves efficiency in agriculture or allied sectors",
+        "A business idea with market fit, a proof of concept or a prototype is needed before funds are recommended",
+        "Must meet the DPIIT startup definition before any grant money is released"
+      ],
+      "benefits": [
+        "₹10,000 per month stipend during training",
+        "Grant-in-aid of up to ₹5 Lakh on selection",
+        "Mentorship to turn the idea into a prototype or product"
+      ],
+      "link": "https://ivri.nic.in/Rabi/applynow.aspx",
+      "note": "Last date is 16 January 2027; the closing time is not stated. The grant is a second step after training and is not automatic. Applications are online only, through the institute's apply page. Training length, fees and the document list are not stated on the pages we read, so check the programme guideline linked there. The date comes from the Uttar Pradesh government's StartinUP portal; the institute's own page was slow to show the new cohort, so confirm it there before applying.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "birac-i4-sbiri-bipp-call-january-2027",
+      "title": "BIRAC i4 Call (SBIRI and BIPP): Biotech R&D Grants for Companies",
+      "org": "BIRAC (Department of Biotechnology)",
+      "type": "Grant",
+      "amount": "Up to ₹50 Lakh fully funded for first-time startups; cost-shared above that",
+      "amountMax": 5000000,
+      "deadline": "2027-01-31",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Biotech",
+        "Healthcare",
+        "MedTech",
+        "Diagnostics",
+        "Agriculture",
+        "Industrial biotech"
+      ],
+      "equity": "No equity",
+      "summary": "BIRAC's industry R&D call is open until 31 January 2027. SBIRI backs earlier biotech projects (up to technology readiness level 6) and BIPP backs later ones (level 7 and above), with a one-time grant of up to ₹50 Lakh for eligible first-time startups and cost sharing on bigger budgets.",
+      "eligibility": [
+        "Company under the Companies Act 2013 or an LLP, applying alone or with a university, national lab or non-profit research body",
+        "At least 51% of shares held by Indian citizens with Indian passports (PIO and OCI holders do not count); for an LLP, at least half the partners must be Indian citizens",
+        "Adequate in-house facilities, or incubation at a recognised incubator",
+        "SBIRI needs proof-of-principle data and BIPP needs proof-of-concept data; plain ideas without preliminary data are not supported",
+        "The one-time ₹50 Lakh grant is for companies under 10 years old that have never had a BIRAC grant"
+      ],
+      "benefits": [
+        "Budget under ₹50 Lakh: BIRAC can cover up to 100% for an eligible first-time startup",
+        "Larger budgets: ₹50 Lakh plus a share of the remaining cost",
+        "No ceiling on total project cost",
+        "New intellectual property stays with the grant recipients"
+      ],
+      "link": "https://birac.nic.in/cfp.php",
+      "note": "Closes 31 January 2027, 5:30 PM; opened 15 December 2026. Apply online through the BIRAC call page. This is not free money in the long run: BIRAC's April 2025 guidelines ask for a royalty of 5% of yearly net sales until the grant amount is paid back. Companies that had a BIRAC grant before, or are over 10 years old, must fund at least 30% themselves under those guidelines. The share BIRAC pays above ₹50 Lakh may have changed for this round, so read the current request for proposals before making your budget. Money comes in milestone instalments, you must put in your own share before each one, and the last is a reimbursement.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "birac-pace-air-crs-call-january-2027",
+      "title": "BIRAC PACE Call (AIR and CRS): Academia-Led Biotech Grants with Company Partners",
+      "org": "BIRAC (Department of Biotechnology)",
+      "type": "Grant",
+      "amount": "Up to ₹50 Lakh (AIR); no ceiling stated for CRS",
+      "amountMax": 5000000,
+      "deadline": "2027-01-31",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Biotech",
+        "Healthcare",
+        "MedTech",
+        "Diagnostics",
+        "Agriculture"
+      ],
+      "equity": "No equity",
+      "summary": "BIRAC's grant for turning lab research into usable products, open until 31 January 2027. The lead applicant must be an academic or research institution. Under the Contract Research Scheme (CRS) a company partner is compulsory and also receives funding to validate the technology, so it suits startups working with a university.",
+      "eligibility": [
+        "Lead applicant must be an academic or research institution; a startup cannot lead",
+        "AIR: the lead researcher needs a completed outside-funded project of at least 3 years in the area, plus a lead-author paper or filed patent, and proof-of-principle data; a company partner is optional",
+        "CRS: the institution must already have a proven concept, and a company partner is compulsory",
+        "CRS company partner: at least 51% held by Indian citizens with Indian passports, or half the partners for an LLP, with in-house facilities or incubation at a recognised facility",
+        "CRS company partner gives a commitment letter on taking the technology to market"
+      ],
+      "benefits": [
+        "AIR: grant of up to ₹50 Lakh in total for up to 24 months",
+        "CRS: grants to both the institution and the company partner, with no funding ceiling or fixed time limit on BIRAC's scheme page",
+        "CRS company partner gets first right to commercialise the new intellectual property"
+      ],
+      "link": "https://birac.nic.in/cfp.php",
+      "note": "Closes 31 January 2027, 5:30 PM; opened 15 December 2026. Startups can join only as the industry partner, so agree roles with your institute first. Under CRS the institution owns the intellectual property. Equipment and other one-time costs are capped at 10% of an AIR grant. For company-led projects, see BIRAC's SBIRI and BIPP call, which closes at the same time.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "earthon-greenovation-safe-food-challenge-2026",
+      "title": "Greenovation Safe Food Challenge: ₹20 Lakh Prize Pool for Food and Farm Startups",
+      "org": "EarthON Foundation with Greenovation Hub and SwitchON Foundation",
+      "type": "Challenge",
+      "amount": "₹20 Lakh cash prize pool, shared across two tracks",
+      "amountMax": 2000000,
+      "deadline": "2026-12-26",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Agriculture",
+        "Food safety",
+        "AgriTech",
+        "Supply chain",
+        "Climate"
+      ],
+      "equity": "Varies",
+      "summary": "A challenge for solutions that make Indian food safer, from healthier soil and fewer chemicals to food testing and traceable supply chains. Startups and farmer producer companies compete in separate tracks for a shared ₹20 Lakh cash pool, with possible follow-on funding.",
+      "eligibility": [
+        "Startup track: registered startup, SME or social enterprise less than 10 years old",
+        "Startup track: full-time founders and a solution that is at least a prototype, pilot-tested or ready for market",
+        "Farmer track: registered farmer producer company, farmer producer organisation or eligible farmer-owned body, running for at least two years with active members",
+        "Solution fits a focus area: soil and regenerative farming, food safety and testing, traceability and post-harvest, or farmer-led and digital services"
+      ],
+      "benefits": [
+        "Share of a ₹20 Lakh cash prize pool across both tracks",
+        "Possible follow-on funding of up to ₹4 crore for startups, after due diligence",
+        "Possible debt of up to ₹25 Lakh for farmer producer companies",
+        "Residential bootcamp for shortlisted teams"
+      ],
+      "link": "https://earthonfoundation.org/greenovation-safe-food-challenge/",
+      "note": "Closes 26 December 2026; no closing time is stated. Shortlisting is planned for 28 January 2027 and the bootcamp dates are not announced. Startups apply through F6S and farmer bodies through a Google Form, both linked from the challenge page. The page carries two different F6S links, so check you are on the Safe Food form. The ₹4 crore is possible investment, not prize money, and its terms are not published. Any fee or document list is not stated.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "deshpande-startups-we-build-2027",
+      "title": "WE-Build: ₹5 Lakh Grants for Women Co-Founded Startups Outside the Metros",
+      "org": "Deshpande Startups, with Aatmic Philanthropy and Avendus Capital",
+      "type": "Accelerator",
+      "amount": "₹5 Lakh grant for each of 5 startups",
+      "amountMax": 500000,
+      "deadline": "2027-03-13",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector agnostic",
+        "Women entrepreneurship"
+      ],
+      "equity": "No equity",
+      "summary": "A free residency programme for startups with a woman co-founder working outside India's eight big metros. Selected teams attend a one-week residency in Hubballi or Nizamabad, the best 20 return for a second one in April 2027, and five of those get ₹5 Lakh each with no equity taken.",
+      "eligibility": [
+        "At least one woman co-founder with a real stake who helps run the startup",
+        "Based in non-metro India; Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Kolkata, Pune and Ahmedabad are excluded",
+        "Has a working prototype, up to early revenue; idea-stage and well-established startups are excluded",
+        "Founders aged 18 or older; students can apply",
+        "Company registration is not required"
+      ],
+      "benefits": [
+        "₹5 Lakh equity-free grant for five startups after the Build Residency",
+        "One-week Validate Residency with customer calls, market visits and a jury presentation",
+        "Top 20 attend the Build Residency in Hubballi, 12-16 April 2027, and get a month of workspace and lab access",
+        "No programme fee, and shared stay is provided"
+      ],
+      "link": "https://deshpandestartups.org/we-build/",
+      "note": "Four cut-offs: 9 January 2027 (Hubballi), 13 February (Hubballi), 27 February (Nizamabad) and 13 March 2027 (Nizamabad). Applications are reviewed on a rolling basis and you choose your top two residencies. Travel to Hubballi or Nizamabad is at your own cost. You need startup and founder details and a two-minute founder video; a website or pitch deck is optional. Most participants will not get cash: only five startups receive the grant, and it is paid after the April residency.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "iit-madras-coers-road-safety-hackathon-2027",
+      "title": "Road Safety Hackathon 2027: ₹6 Lakh Prize Pool",
+      "org": "Centre of Excellence for Road Safety (CoERS), IIT Madras",
+      "type": "Challenge",
+      "amount": "₹6 Lakh prize pool; ₹1 Lakh first prize in each of 3 themes",
+      "amountMax": 100000,
+      "deadline": "2026-12-20",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Road safety",
+        "Mobility",
+        "Emergency care",
+        "AI",
+        "Hardware"
+      ],
+      "equity": "Not stated",
+      "summary": "A free hackathon from IIT Madras for working ideas that cut road deaths. The three themes are safer speeds on rural roads and highways, protecting two-wheeler riders and pedestrians, and faster emergency care after a crash. Each theme has ₹2 Lakh in prizes.",
+      "eligibility": [
+        "Open to students, startups, companies, working professionals and researchers",
+        "Teams of 1 to 4 people, and each person can join only one team",
+        "Entry must include a proof of concept in software or hardware, not just an idea",
+        "Work must be original, with datasets, models and libraries credited"
+      ],
+      "benefits": [
+        "₹1 Lakh first, ₹60,000 second and ₹40,000 third prize in each theme",
+        "Winners honoured at the PanIIT Odisha Summit in Bhubaneswar on 9 January 2027",
+        "No registration or participation fee"
+      ],
+      "link": "https://coers.iitm.ac.in/road-safety-hackathon-2027/",
+      "note": "Submissions close 20 December 2026; no closing time is stated, so submit early. You need the idea form, a project repository with a README, a pitch deck (ideally 10 slides or fewer) and a demo video of up to 2 minutes. Shortlist on 28 December 2026, with online presentations in the first week of January. The number of winners may change with the entries received. Who owns the intellectual property is not stated. Questions: events@rbg.iitm.ac.in.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "startupbootcamp-india-sprint2frontier-2027",
+      "title": "SBC Sprint2Frontier 2027: Deep-Tech and Defence Accelerator, Ahmedabad",
+      "org": "Startupbootcamp India",
+      "type": "Accelerator",
+      "amount": "Up to ₹5 crore in strategic funding (terms not published)",
+      "amountMax": 0,
+      "deadline": "2026-12-31",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Defence",
+        "Aerospace",
+        "Climate",
+        "AI"
+      ],
+      "equity": "Varies",
+      "summary": "A 12-week accelerator in Ahmedabad for startups that have not yet raised a Series A and already have tested technology. It covers deep tech, defence and aerospace, climate and AI, and advertises up to ₹5 crore in strategic funding.",
+      "eligibility": [
+        "Pre-Series A startup",
+        "Tested or proven technology, ideally above technology readiness level 6",
+        "At least two committed team members must take part",
+        "Pilots or early paying customers help but are not required",
+        "Bootstrapped, angel-funded and institution-funded startups can all apply"
+      ],
+      "benefits": [
+        "Access to up to ₹5 crore in strategic funding, as advertised by the organiser",
+        "12-week accelerator ending in a demo day",
+        "No cost to apply"
+      ],
+      "link": "https://www.startupbootcamp.in/programs/sbc-sprint-2-launch-acceleration-program-2027",
+      "note": "Closes 31 December 2026; no closing time is stated. The programme runs in Ahmedabad from 1 February to 31 May 2027. Equity terms vary by cohort and are shared during the application, so get them in writing. The page does not say who provides the ₹5 crore, how many startups get it, or whether that figure is per startup. Only applying is stated to be free; ask about any programme fee. The form asks for founder and startup details, with a pitch deck link optional.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "icreate-lighter-than-air-challenge-2027",
+      "title": "iCreate Lighter Than Air Challenge: ₹2 Crore Pool for Balloon and Airship Tech",
+      "org": "iCreate (International Centre for Entrepreneurship and Technology), Ahmedabad",
+      "type": "Challenge",
+      "amount": "Funding pool of up to ₹2 crore, plus support worth about ₹6 Lakh per team",
+      "amountMax": 20000000,
+      "deadline": "2027-01-17",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Aerospace",
+        "Defence",
+        "Advanced materials",
+        "Deep tech"
+      ],
+      "equity": "Not stated",
+      "summary": "A challenge for teams building high-altitude balloons, tethered balloons, envelope materials and payload systems. Twenty teams get a residential prototype programme at iCreate and can then pitch for a share of a pool of up to ₹2 crore.",
+      "eligibility": [
+        "Startups, innovators, academics and researchers can apply",
+        "Must have a working prototype or proof of concept backed by research; theory-only proposals are not accepted",
+        "Project fits one of four themes: high-altitude balloons, envelope materials and aerogel composites, tethered balloons (kytoons), or buoyancy and payload engineering"
+      ],
+      "benefits": [
+        "Chance to pitch for a share of a pool of up to ₹2 crore",
+        "Residential prototype support worth about ₹6 Lakh per team, covering labs, rapid prototyping, software, parts sourcing and mentoring",
+        "Possible paid pilots with industry and government bodies",
+        "Option to continue into iCreate incubation"
+      ],
+      "link": "https://icreate.org.in/program_listing/lighter-than-air-challenge/",
+      "note": "The page says applications close on 17 January 2027, but its FAQ still describes the dates as awaiting confirmation, so check before you plan around it; no closing time is stated. The ₹2 crore is a pool you can pitch for, not a guaranteed award, and equity terms are not published. Prepare a team profile and chosen theme, a summary of the supporting research, proof of the working prototype (photos, video or test data) and a route to market. The programme is residential at iCreate near Ahmedabad.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "uidai-aadhaar-vc-idathon-2-2026",
+      "title": "UIDAI Aadhaar VC ID'athon 2.0: ₹19 Lakh in Prizes",
+      "org": "Unique Identification Authority of India (UIDAI)",
+      "type": "Challenge",
+      "amount": "₹5 Lakh top prize; ₹19 Lakh in total",
+      "amountMax": 500000,
+      "deadline": "2026-12-20",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Digital identity",
+        "GovTech",
+        "FinTech",
+        "AI",
+        "Cybersecurity"
+      ],
+      "equity": "Not stated",
+      "summary": "UIDAI's second innovation contest for new uses of Aadhaar Verifiable Credentials, the digitally signed proofs a person can share from the Aadhaar wallet. Nine teams share ₹19 Lakh, and use of agentic AI is encouraged.",
+      "eligibility": [
+        "Company incorporated under the Companies Act 2013, or an organisation regulated by RBI, SEBI, IRDAI or a similar body",
+        "Teams of 2 to 4 members",
+        "Students can take part only through an eligible registered startup"
+      ],
+      "benefits": [
+        "₹5 Lakh for the winning team",
+        "₹3 Lakh each for three first runners-up",
+        "₹1 Lakh each for five second runners-up",
+        "UIDAI mentoring and a test environment for shortlisted teams"
+      ],
+      "link": "https://sandbox.uidai.gov.in/ideathonPage",
+      "note": "Applications close on 20 December 2026 according to event listings; the government's press release does not print a date, so confirm the date and closing time on the UIDAI sandbox portal today. Shortlisted teams are told by 24 December, build a prototype until 20 January 2027 and present on 28 January 2027. They prepare a demo video and a 6 to 8 slide presentation. The press release invites startups, enterprises and innovators based in India, while the detailed rules reported elsewhere ask for a registered company or regulated body.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "ftbi-nit-rourkela-tex-ramps-startup-grant",
+      "title": "Tex-RAMPS Textile Startup Grant at FTBI, NIT Rourkela",
+      "org": "Foundation for Technology & Business Incubation (FTBI), NIT Rourkela, under the Ministry of Textiles",
+      "type": "Grant",
+      "amount": "Grant amount not stated; startup pays 10% of project cost",
+      "amountMax": 0,
+      "deadline": "2026-12-31",
+      "region": "Odisha",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Textiles",
+        "Apparel",
+        "Handloom",
+        "Handicrafts",
+        "Sustainability"
+      ],
+      "equity": "Not stated",
+      "summary": "Seed grants for textile startups under the Ministry of Textiles' Tex-RAMPS scheme, with NIT Rourkela's incubator taking applications until 31 December 2026. Projects normally run up to 12 months and money is released as milestones are met.",
+      "eligibility": [
+        "DPIIT-recognised startup set up as a private limited company, LLP or registered partnership",
+        "Incorporated at least 2 and not more than 5 years before applying",
+        "At least 51% held by Indian promoters",
+        "Has not received more than ₹10 Lakh from other central or state schemes, with some exclusions",
+        "Working on a technology or innovation in textiles, apparel or a related area"
+      ],
+      "benefits": [
+        "Milestone-based seed grant towards the project",
+        "Workspace, mentoring, and finance, HR and legal help from the incubator",
+        "The scheme rules bar incubators from charging startups a fee"
+      ],
+      "link": "https://www.ftbi-nitrkl.org/",
+      "note": "Closes 31 December 2026; no closing time is stated. No per-startup grant limit is published, so ask FTBI (ftbi@nitrkl.ac.in) before preparing a budget. The startup must fund 10% of the project cost, and land or building costs do not count. FTBI's programme is aimed at Odisha, Jharkhand and Chhattisgarh; startups elsewhere should check first. Expect to need the application form, incorporation and DPIIT certificates, audited accounts and a detailed project report. Confirm whether to apply online or by email.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "earth-prize-2027",
+      "title": "The Earth Prize 2027 — US$10,000 for School Students' Environmental Ideas",
+      "org": "The Earth Prize",
+      "type": "Challenge",
+      "amount": "US$10,000 (about ₹8.8 Lakh) for each of 7 regional winners; US$500 for each of 35 Scholar teams",
+      "amountMax": 880000,
+      "deadline": "2027-01-10",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Climate",
+        "Environment",
+        "Sustainability",
+        "Student innovation"
+      ],
+      "equity": "No equity",
+      "summary": "A free worldwide contest for school students aged 13 to 19 with an idea that tackles an environmental problem. Seven regional winners each get US$10,000 to put their project into action, and 35 shortlisted teams get US$500 each.",
+      "eligibility": [
+        "Aged 13 to 19 at the time of the competition",
+        "In secondary education, including homeschooling; college and university students cannot enter",
+        "Enter alone or in a team of up to five",
+        "No geographic restrictions, so students in India can take part",
+        "Minors need a parent's or guardian's consent at registration; a teacher is helpful but not required"
+      ],
+      "benefits": [
+        "US$10,000 for each of seven regional winners, paid in two instalments",
+        "US$500 for each of 35 Scholar teams",
+        "A further US$500 each for 12 Mentors of the Month",
+        "One global winner picked by public vote from the seven regional winners"
+      ],
+      "link": "https://www.theearthprize.org/2027",
+      "note": "Two dates matter: register by 10 January 2027, then submit by 31 January 2027, 12:00 noon CET (4:30 pm IST). The entry is the 'Earth Prize Blueprint', which ends with a video pitch. Entry is free at every stage. Scholars are announced on 3 March 2027 and regional winners between 3 and 9 May. The second half of a regional prize is released only after the team shows early results.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sosv-sf-deep-tech-bio-investment",
+      "title": "SOSV SF (Home of IndieBio) — Up to US$550K First Investment for Deep-Tech and Bio Startups",
+      "org": "SOSV",
+      "type": "Equity",
+      "amount": "Up to US$550,000 (about ₹4.84 Crore) initial funding",
+      "amountMax": 48400000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Biotech",
+        "Healthcare",
+        "Foodtech",
+        "Biomanufacturing",
+        "Agritech",
+        "Physical AI",
+        "Industrial"
+      ],
+      "equity": "Takes equity",
+      "summary": "SOSV's San Francisco programme, where the IndieBio accelerator began, makes a first investment of up to US$550,000 in early deep-tech and life-science startups. Applications are reviewed all year, and founders need not live in San Francisco full time.",
+      "eligibility": [
+        "Founders from any country can apply",
+        "At least two co-founders; a solo founder can apply but must add a co-founder before funding",
+        "A well-developed idea with the technology worked out at least in principle",
+        "Earlier VC, angel or grant money is not a bar"
+      ],
+      "benefits": [
+        "Initial funding of up to US$550,000",
+        "A dedicated team of 3 to 4 investors with weekly meetings, in person or on Zoom",
+        "Access to a 25,000 sq ft San Francisco site with lab space",
+        "Help with visa and legal questions once accepted"
+      ],
+      "link": "https://sosv.com/programs/sosv-sf",
+      "note": "No closing date; applications are reviewed on a rolling basis and lead to an interview and a place in the next cohort. The programme page does not state the ownership SOSV takes, and its FAQ says the terms are not negotiable, so ask for them before you commit. After the first investment you must attend at least two week-long bootcamps in person, so plan for a US visa. SOSV recommends having a US-incorporated company.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "hax-sosv-hard-tech-pre-seed",
+      "title": "HAX (SOSV) — Pre-Seed Investment for Hard-Tech Startups (US$250K, up to US$550K)",
+      "org": "HAX, SOSV",
+      "type": "Equity",
+      "amount": "US$250,000 first investment per the FAQ; up to US$550,000 (about ₹4.84 Crore) per the programme page",
+      "amountMax": 22000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Hardware",
+        "Climate tech",
+        "Healthcare",
+        "Industrial",
+        "Deep tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "HAX backs very early hardware and hard-tech companies in climate, healthcare and industry, adding two or three teams a month. It pairs pre-seed money with a six-month residency in Newark, USA, and has engineering and manufacturing experts in Pune.",
+      "eligibility": [
+        "Founders from any country can apply, according to parent fund SOSV",
+        "Pre-seed or seed-stage hard-tech company",
+        "Strong engineering team; successful applicants commonly have a working prototype",
+        "At least two co-founders by the time of funding"
+      ],
+      "benefits": [
+        "Pre-seed investment, with possible follow-on money from SOSV",
+        "Six-month residency with a 35,000 sq ft facility in Newark, New Jersey",
+        "Engineering, design, supply-chain and manufacturing support, including teams in Pune and Shenzhen"
+      ],
+      "link": "https://hax.co/program/",
+      "note": "No closing date; HAX invests on a rolling basis. Its own pages differ on the amount: the programme page says up to US$550,000, while the FAQ describes US$250,000, made up of US$150,000 cash and US$100,000 of in-kind support. Confirm the current offer in writing. The investment is a SAFE that fixes HAX's ownership share, but the percentage is not published. SOSV says HAX needs in-person participation, so allow for a US visa, and it recommends a US-incorporated company.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "solana-foundation-grants-rolling",
+      "title": "Solana Foundation Grants — Milestone Funding for Open-Source Solana Projects",
+      "org": "Solana Foundation",
+      "type": "Grant",
+      "amount": "Not stated; set by your milestone budget",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Web3",
+        "Blockchain",
+        "Developer tools",
+        "Open source"
+      ],
+      "equity": "Varies",
+      "summary": "The Solana Foundation funds projects that act as a public good for its blockchain, such as open-source tools or free community resources. Money is released against milestones, and the decision takes about three weeks after a one-week first review.",
+      "eligibility": [
+        "Project must be a public good for Solana, through open-source work or a useful free offering",
+        "Mainly commercial projects do not usually qualify for a standard grant and are pointed to convertible grants",
+        "Needs a clear budget tied to milestones"
+      ],
+      "benefits": [
+        "Milestone-based grants for public goods",
+        "Convertible grants for public-good projects with a commercial side",
+        "Separate Superteam microgrants of under US$10,000 for early builders in emerging markets, with India named"
+      ],
+      "link": "https://solana.com/grants",
+      "note": "Applications are reviewed on a rolling basis with no closing date shown. Prepare a short project overview, an explanation of the public benefit and a budget with milestones. Some applicants get an expert call, and approved teams sign a grant agreement. The Foundation publishes no grant size or country list. A convertible grant is not the same as a plain grant, so read its terms before signing.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "stpi-electropreneur-park-bhubaneswar-ocp-9",
+      "title": "STPI Electropreneur Park Bhubaneswar — Open Challenge Programme 9.0 for Electronics Startups",
+      "org": "Electropreneur Park Bhubaneswar, Software Technology Parks of India (STPI)",
+      "type": "Grant",
+      "amount": "Seed grant up to ₹5 Lakh, plus possible equity investment",
+      "amountMax": 500000,
+      "deadline": "2027-01-03",
+      "region": "Odisha",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Electronics",
+        "Hardware",
+        "ESDM",
+        "IoT"
+      ],
+      "equity": "Takes equity",
+      "summary": "The ninth intake of STPI's electronics incubator in Bhubaneswar, for founders building products in electronics system design and manufacturing. Selected startups can get a seed grant of up to ₹5 Lakh and may be considered for further investment through the park's INVE model.",
+      "eligibility": [
+        "New or existing startup working on electronics system design and manufacturing (ESDM)",
+        "Current and graduated Electropreneur Park startups can also apply",
+        "Academicians, researchers and individual entrepreneurs can apply, but must register a private limited company if selected",
+        "New startups must join the incubation programme to be considered for investment"
+      ],
+      "benefits": [
+        "Seed grant of up to ₹5 Lakh under the incubation programme",
+        "Possible extra investment through the INVE model",
+        "Incubation at an STPI electronics centre"
+      ],
+      "link": "https://epbbsr.stpi.in/",
+      "note": "Applications run from 1 December 2026 to 3 January 2027; no closing time is stated. The seed grant comes with incubation, and new incubatees are reported to give equity for both incubation and investment, with no percentage published, so ask for the terms first. Reports differ on the investment size (up to ₹10 Lakh in one, up to ₹10 Lakh including the grant in another). Apply through the Sayuj contest page for OCP 9.0 (sayuj.net/apply-contest/OCP9).",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "zoom-ai-launchpad-startup-credits",
+      "title": "Zoom AI Launchpad — Up to US$150K in AI Credits for Startups",
+      "org": "Zoom",
+      "type": "Grant",
+      "amount": "Up to US$150,000 (about ₹1.32 crore) in Zoom AI Services credits",
+      "amountMax": 13200000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Voice AI",
+        "SaaS",
+        "Developer tools"
+      ],
+      "equity": "No equity",
+      "summary": "Zoom's credit programme for startups whose product is built around speech, language or conversational AI. Accepted startups get up to US$150,000 in credits for Zoom AI Services, valid for up to 12 months, without giving up equity.",
+      "eligibility": [
+        "Startup building software with speech, language or conversational AI at its core",
+        "Judged on product, team, technical approach, traction and how you plan to use Zoom AI Services",
+        "Only a limited number of startups are accepted"
+      ],
+      "benefits": [
+        "Up to US$150,000 in Zoom AI Services credits across three tiers",
+        "Credits can be used for up to 12 months",
+        "No equity taken"
+      ],
+      "link": "https://news.zoom.com/zoom-ai-launchpad/",
+      "note": "Opened on 10 November 2026 and reviewed on a rolling basis, with no closing date given. These are credits, not cash, and US$150,000 is the top tier, so most startups should expect less. Zoom's announcement does not list eligible countries, so confirm that Indian companies qualify. Apply at zoom.ai/ai-launchpad.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "hello-tomorrow-challenge-2027",
+      "title": "Hello Tomorrow Global Challenge 2026–27",
+      "org": "Hello Tomorrow",
+      "type": "Challenge",
+      "amount": "€200K equity investment for the grand winner + in-kind prizes",
+      "amountMax": 19000000,
+      "deadline": "2027-01-04",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "DeepTech",
+        "Climate",
+        "Biotech",
+        "Technology"
+      ],
+      "equity": "Varies",
+      "summary": "Free-to-enter global deep-tech competition with 12 tracks; around 800 startups become Deep Tech Pioneers, about 90 finalists pitch at the Amsterdam summit in June 2027, and the winner pitch carries a €200K investment from DeepBright Ventures.",
+      "eligibility": [
+        "Deep-tech startups built on new technology, a scientific discovery or complex engineering",
+        "Stage: proof of concept or prototype up to Series B",
+        "Team of at least two people",
+        "Not a subsidiary or spin-off of an existing company",
+        "Market application expected within 15 years; incorporation not needed to apply"
+      ],
+      "benefits": [
+        "Deep Tech Pioneer status and Investor Day meetings with 300+ VCs and CVCs",
+        "Finalists pitch for a €200K investment from DeepBright Ventures",
+        "Track-winner coaching and investor, partner and customer introductions",
+        "Corporate-track pitching slots and prizes"
+      ],
+      "link": "https://hello-tomorrow.org/global-challenge/",
+      "note": "Deadline now shown as 4 January 2027, 23:59 CET (4:29 AM IST on 5 January); it was earlier 30 November 2026. The organiser's open-calls page says applications are open, but the challenge page also carries an 'applications are closed' message beside its countdown, so check that the form opens before preparing your entry. Entry is free; only the grand prize involves equity. Travel and accommodation for the Amsterdam summit in June 2027 are not covered, and the prize is paid only once the startup is incorporated.",
+      "added": "2026-10-31"
     }
   ],
   "archive": [
@@ -14149,46 +14907,6 @@
       ],
       "link": "https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-first-in-world-challenge-grants-2026-last-date-november-30-2026-17-30-hrs",
       "note": "Submit only on the ICMR e-PMS portal (epms.icmr.org.in) by 30 Nov 2026, 5:30 PM IST; results expected 31 Dec 2026. Incomplete proposals are rejected before review. Selected teams must later provide an institutional undertaking, ethics (IEC) approval where relevant, and bank details.",
-      "added": "2026-10-31"
-    },
-    {
-      "id": "hello-tomorrow-challenge-2027",
-      "title": "Hello Tomorrow Global Challenge 2026–27",
-      "org": "Hello Tomorrow",
-      "type": "Challenge",
-      "amount": "€200K investment for the top pitch + in-kind prizes",
-      "amountMax": 19000000,
-      "deadline": "2026-11-30",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "DeepTech",
-        "Climate",
-        "Biotech",
-        "Technology"
-      ],
-      "equity": "Varies",
-      "summary": "Free-to-enter global deep-tech competition with 12 tracks; around 800 startups become Deep Tech Pioneers, about 90 finalists pitch at the Amsterdam summit in June 2027, and the winner pitch carries a €200K investment from DeepBright Ventures.",
-      "eligibility": [
-        "Deep-tech startups built on new technology, a scientific discovery or complex engineering",
-        "Stage: proof of concept or prototype up to Series B",
-        "Team of at least two people",
-        "Not a subsidiary or spin-off of an existing company",
-        "Market application expected within 15 years; incorporation not needed to apply"
-      ],
-      "benefits": [
-        "Deep Tech Pioneer status and Investor Day meetings with 300+ VCs and CVCs",
-        "Finalists pitch for a €200K investment from DeepBright Ventures",
-        "Track-winner coaching and investor, partner and customer introductions",
-        "Corporate-track pitching slots and prizes"
-      ],
-      "link": "https://hello-tomorrow.org/faq-global-challenge/",
-      "note": "Applications close 30 Nov 2026 and are free. Pioneers are notified late Jan–early Feb 2027; finalists in mid-March. Summit tickets need a refundable €99 deposit, and travel and accommodation to Amsterdam are not covered. Prize funds are only paid once the startup is incorporated.",
       "added": "2026-10-31"
     },
     {
