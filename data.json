@@ -14052,6 +14052,620 @@
       "link": "https://hello-tomorrow.org/global-challenge/",
       "note": "Deadline now shown as 4 January 2027, 23:59 CET (4:29 AM IST on 5 January); it was earlier 30 November 2026. The organiser's open-calls page says applications are open, but the challenge page also carries an 'applications are closed' message beside its countdown, so check that the form opens before preparing your entry. Entry is free; only the grand prize involves equity. Travel and accommodation for the Amsterdam summit in June 2027 are not covered, and the prize is paid only once the startup is incorporated.",
       "added": "2026-10-31"
+    },
+    {
+      "id": "andaman-startup-monthly-allowance",
+      "title": "Andaman & Nicobar Startup Monthly Allowance (₹15,000–₹20,000 for a Year)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "₹15,000/month for 12 months (₹20,000 for priority founders)",
+      "amountMax": 240000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "The Andaman & Nicobar Administration pays recognised island startups ₹15,000 a month for one year. The rate is ₹20,000 a month where women, transgender, SC/ST, SEBC or disabled founders own at least half the company.",
+      "eligibility": [
+        "Recognised startup (DPIIT recognition) in the Andaman & Nicobar Islands",
+        "Aimed at the idea and prototype stage",
+        "For the higher rate, women, transgender, SC/ST, SEBC or disabled founders must hold at least 50% equity",
+        "Can be claimed only once"
+      ],
+      "benefits": [
+        "₹15,000 a month for one year (₹1.8 lakh in all)",
+        "₹20,000 a month for priority founders (₹2.4 lakh in all)",
+        "First six months paid to the startup's bank account"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Apply online. A fund utilisation report is due 15 days before the six-month mark; later payments depend on it. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-growth-grant",
+      "title": "Andaman & Nicobar Startup Growth Grant (up to ₹3 Lakh)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh, one-time",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A one-time grant of up to ₹3 lakh that helps Andaman & Nicobar startups develop their product or service once they have a minimum viable product.",
+      "eligibility": [
+        "DPIIT-recognised startup in the Andaman & Nicobar Islands",
+        "At the minimum viable product (MVP) stage",
+        "Money must go into developing the product or service"
+      ],
+      "benefits": [
+        "One-time grant of up to ₹3 lakh",
+        "Separate from the monthly founder allowance and marketing assistance"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "The portal does not list the exact documents or the selection steps for this grant, so call the helpdesk first. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-marketing-assistance",
+      "title": "Andaman & Nicobar Startup Marketing Assistance (up to ₹3 Lakh)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh, one-time",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Andaman & Nicobar startups that already earn about ₹50,000 a month can get up to ₹3 lakh once for marketing and publicity, with half of it paid in advance.",
+      "eligibility": [
+        "Startup operating in the Andaman & Nicobar Islands",
+        "Revenue run rate of ₹50,000 a month over the last six months",
+        "Marketing plan submitted online in the prescribed format"
+      ],
+      "benefits": [
+        "One-time grant of up to ₹3 lakh",
+        "50% paid in advance on approval, the rest reimbursed",
+        "Travel costs covered up to ₹5,000, and return flights up to ₹15,000"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Keep bills for everything you spend, because the second half is paid as a reimbursement. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-incubation-rent-subsidy",
+      "title": "Andaman & Nicobar Incubator & Co-working Rent Subsidy (50%, up to ₹5,000/Month)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "50% of rent, up to ₹5,000/month for 1 year",
+      "amountMax": 60000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "The Administration pays half the monthly rent of an incubator or co-working seat for up to a year, capped at ₹5,000 a month. The space can be anywhere in India, not only on the islands.",
+      "eligibility": [
+        "Startup recognised under the Andaman & Nicobar startup policy",
+        "Working from an incubator or co-working space in India",
+        "Incubation letter from the space"
+      ],
+      "benefits": [
+        "50% of monthly rent back, up to ₹5,000 a month",
+        "Support for up to one year (up to ₹60,000 in all)"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Submit the prescribed form with your incubation letter. A utilisation certificate is due within one month of each payment. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-patent-reimbursement",
+      "title": "Andaman & Nicobar Startup Patent, Trademark & Copyright Reimbursement",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "Filing and prosecution costs reimbursed",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "DPIIT-recognised startups on the islands can claim back what they spend on filing and prosecuting patents, trademarks and copyrights, in India or abroad.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Operating in the Andaman & Nicobar Islands",
+        "Patent, trademark or copyright application already filed",
+        "Payment receipt for the filing"
+      ],
+      "benefits": [
+        "Filing and prosecution costs reimbursed",
+        "Covers both national and international applications",
+        "Covers trademarks and copyrights as well as patents"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Submit the online form with your application number and payment receipt. The portal does not state a rupee cap, so ask for the limit before you file abroad. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-gst-reimbursement",
+      "title": "Andaman & Nicobar Startup GST Reimbursement (up to ₹3 Lakh a Year)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "Up to ₹3 lakh/year for 3 years",
+      "amountMax": 900000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Startups selling goods from the Andaman & Nicobar Islands can claim back the UT share of GST they pay, up to ₹3 lakh a year for any three years.",
+      "eligibility": [
+        "Startup incorporated in the Andaman & Nicobar Islands",
+        "Incorporated there for 12 months before the claim, or committed to stay 12 months after it",
+        "Valid DPIIT recognition certificate",
+        "GST paid on the sale of goods"
+      ],
+      "benefits": [
+        "Refund of UT GST paid on sales, up to ₹3 lakh a year",
+        "Any three years within the validity of the DPIIT certificate (up to ₹9 lakh in all)"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Covers goods, not services. Claims are annual, so file after your yearly GST returns are done. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-power-subsidy",
+      "title": "Andaman & Nicobar Startup Power Subsidy (50%, up to ₹5 Lakh a Year)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "50% of power bills, up to ₹5 lakh/year for 3 years",
+      "amountMax": 1500000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Startups with an office in the Andaman & Nicobar Islands get half their electricity cost back for three years, up to ₹5 lakh a year.",
+      "eligibility": [
+        "Startup recognised under the Andaman & Nicobar startup policy",
+        "Office in the Andaman & Nicobar Islands",
+        "Electricity bills paid digitally"
+      ],
+      "benefits": [
+        "50% of power costs reimbursed, up to ₹5 lakh a year",
+        "Available for three years (up to ₹15 lakh in all)"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Bills are submitted every quarter. Cash payments do not count. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "andaman-startup-digital-technology-subsidy",
+      "title": "Andaman & Nicobar Startup Computer & Software Subsidy (50%, up to ₹1 Lakh)",
+      "org": "Directorate of Industries, Andaman & Nicobar Administration",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹1 lakh per startup",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Andaman & Nicobar Islands",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Half the cost of computers, related hardware and software is refunded to Andaman & Nicobar startups, up to ₹1 lakh per startup.",
+      "eligibility": [
+        "Startup incorporated in the Andaman & Nicobar Islands",
+        "Incorporated there for 12 months before the claim, or committed to stay 12 months after it",
+        "Purchase billed to a founder, co-founder or director",
+        "Paid digitally"
+      ],
+      "benefits": [
+        "50% of spending on computers, hardware and relevant software",
+        "Up to ₹1 lakh per startup"
+      ],
+      "link": "https://as.and.nic.in/startupindia/",
+      "note": "Keep the bills and submit a utilisation report with the claim. Rolling: the official portal shows no closing date. The parent policy is titled 2018–2023, but the benefit is still listed on the portal and in the 2026 Startup India state ranking report, so confirm it is being paid before you spend. Helpdesk: Directorate of Industries, Port Blair, 03192-231517.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-lease-rent-reimbursement",
+      "title": "Meghalaya Startup Lease Rent Reimbursement (50%, up to ₹2 Lakh a Year)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "50% of rent, up to ₹2 lakh/year for 5 years",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Meghalaya refunds half the office rent of approved startups for five years, up to ₹2 lakh a year. Rent paid to an incubator or co-working space can also count.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "50% of lease rent back, up to ₹2 lakh a year",
+        "Available for five years (up to ₹10 lakh in all)",
+        "Incubator and co-working charges may be included"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "Keep the registered lease deed and rent receipts. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-patent-reimbursement",
+      "title": "Meghalaya Startup Patent Reimbursement (₹2 Lakh India / ₹5 Lakh Foreign)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "Up to ₹2 lakh (Indian) or ₹5 lakh (international) per patent",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Approved Meghalaya startups get the full cost of a patent back, up to ₹2 lakh for an Indian patent and ₹5 lakh for an international one. Most of it is paid soon after filing.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "100% of actual cost, including filing, attorney, search and maintenance fees",
+        "Up to ₹2 lakh for a domestic patent, ₹5 lakh for an international one",
+        "75% paid after filing, 25% after the patent is granted"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "You pay first and claim later, so keep attorney invoices and filing receipts. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-sgst-reimbursement",
+      "title": "Meghalaya Startup SGST Reimbursement (up to ₹7 Lakh a Year)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "Up to ₹7 lakh/year for 5 years",
+      "amountMax": 3500000,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Startups selling goods in Meghalaya can claim back the State GST they pay every year for five years, up to ₹7 lakh a year.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "State GST paid on sales of goods refunded, up to ₹7 lakh a year",
+        "Available for five years (up to ₹35 lakh in all)"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "The policy text covers sales of goods, so service startups should check first. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-power-subsidy",
+      "title": "Meghalaya Startup Power Subsidy (50%, up to ₹10 Lakh a Year)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "50% of power cost, up to ₹10 lakh/year for 5 years",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Meghalaya covers half the electricity cost of approved startups for five years, up to ₹10 lakh a year. It suits units with machines, cold storage or labs the most.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "50% subsidy on power, up to ₹10 lakh a year",
+        "Available for five years (up to ₹50 lakh in all)"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "Keep electricity bills in the startup's name. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-digital-upgradation-subsidy",
+      "title": "Meghalaya Startup Computer & Software Subsidy (50%, up to ₹2 Lakh)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹2 lakh per startup",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Approved Meghalaya startups get back half of what they spend on computers, related hardware and software, up to ₹2 lakh.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "50% of capital spending on computers, hardware and relevant software",
+        "Up to ₹2 lakh per startup"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "Get approved as a startup before you buy, and keep itemised bills. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "meghalaya-startup-stamp-duty-reimbursement",
+      "title": "Meghalaya Startup Stamp Duty Reimbursement (100% on First Deed)",
+      "org": "Commerce & Industries Department, Government of Meghalaya",
+      "type": "Grant",
+      "amount": "100% of stamp duty and registration fees on the first deed",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Meghalaya",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "When an approved Meghalaya startup signs its first sale or lease deed, the state refunds the full stamp duty, registration fee or land conversion fee.",
+      "eligibility": [
+        "Recognised by Startup India, or registered in Meghalaya with at least 60% of qualified staff from the state",
+        "Not more than 7 years old (10 for biotech)",
+        "Annual turnover never above ₹25 crore",
+        "Approved as a startup by the Meghalaya Startup Council, through an empanelled incubator, mentor institute or industry house"
+      ],
+      "benefits": [
+        "100% of stamp duty refunded",
+        "Registration and conversion fees also covered",
+        "Applies to the first sale or lease deed"
+      ],
+      "link": "https://megindustry.gov.in/policy/Meghalaya_Startup_Policy_2018.pdf",
+      "note": "Only the first transaction counts, so use it on your largest property deal. How to apply: an empanelled incubator or mentor institute recommends you, the Startup Council approves you as a startup, then you send the claim to the Task Force Committee. Rolling, with no closing date. The 2018 policy was set for five years or as long as the state decides; the 2026 Startup India state ranking report still lists it. The state said in 2025 that it is preparing a new startup policy, so confirm the current terms with the Directorate of Commerce & Industries, Shillong.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "himachal-rajiv-gandhi-swarozgar-startup-yojana",
+      "title": "Himachal Rajiv Gandhi Swarozgar Startup Yojana — 25–35% Subsidy (50% on E-Vehicles)",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Grant",
+      "amount": "25%–35% of plant & machinery cost (on up to ₹60 lakh); 50% on e-vehicles",
+      "amountMax": 2100000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Electric Vehicles",
+        "Healthcare",
+        "Fisheries"
+      ],
+      "equity": "No equity",
+      "summary": "Himachal residents starting a new business get 25% to 35% of their plant and machinery cost as a subsidy, on investment of up to ₹60 lakh. E-taxis, e-trucks and e-buses get 50%.",
+      "eligibility": [
+        "Himachal Pradesh resident aged 18 to 45 (5 years extra for women)",
+        "New (greenfield) business with total project cost up to ₹1 crore, including working capital",
+        "One beneficiary per family",
+        "Udyam registration, and production started within two years of the first loan instalment",
+        "E-taxi applicants have extra age, income and driving-experience conditions"
+      ],
+      "benefits": [
+        "25% subsidy for general applicants, 30% for SC/ST, 35% for women-led businesses and persons with disabilities",
+        "5% interest subsidy for three years on loans up to ₹60 lakh (not on e-vehicles)",
+        "50% subsidy on e-taxi, e-truck, e-bus and e-tempo traveller purchases",
+        "CGTMSE guarantee fee refunded and stamp duty at 3%"
+      ],
+      "link": "https://rgssy.com/",
+      "note": "Rolling: the 2023 scheme runs until the state says otherwise. Apply online; the District Industries Centre, your bank and a district committee then review it. Keep ready a project report, employment exchange registration (X-10 card) and proof of residence. The subsidy is tied to a bank loan, so check loan eligibility first. Confirm current terms with your District Industries Centre.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "himachal-startup-land-stamp-duty-concession",
+      "title": "Himachal Startup Land at 50% Rate & 3% Stamp Duty",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Grant",
+      "amount": "50% off industrial land rates; stamp duty at 3%",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Startups approved under Himachal's CM Startup scheme get industrial land at half the government rate in Category B and C areas, and pay only 3% stamp duty on sale and lease deeds.",
+      "eligibility": [
+        "Startup or innovation unit approved under the HP CM Startup/Innovation Projects scheme",
+        "Setting up in Himachal Pradesh",
+        "For the land concession, plot must be in a Category B or C industrial area",
+        "Product or service ready for commercial launch"
+      ],
+      "benefits": [
+        "Industrial land at 50% of the rate fixed by the Department of Industries",
+        "Stamp duty at 3% on conveyance and lease deeds",
+        "Lower pollution-board consent fees: 25% off for green and 10% off for orange category units, once notified"
+      ],
+      "link": "https://emerginghimachal.hp.gov.in/startup/about/incentive-procedure/",
+      "note": "Rolling, with no closing date. This is a cost concession, not cash. After commercialisation, apply through the Emerging Himachal single-window portal. Plot availability differs by district, so ask the Department of Industries before planning around it.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "west-bengal-bhabishyat-credit-card",
+      "title": "West Bengal Bhabishyat Credit Card — Collateral-Free Loan for Projects up to ₹5 Lakh",
+      "org": "Department of MSME & Textiles, Government of West Bengal",
+      "type": "Debt",
+      "amount": "Projects up to ₹5 lakh; subsidy of 10% (max ₹25,000)",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "West Bengal",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "West Bengal residents can borrow for a small business project of up to ₹5 lakh without collateral. The state adds a margin-money subsidy of up to ₹25,000 and brings the interest down to 4% a year.",
+      "eligibility": [
+        "Indian citizen living in West Bengal for at least 10 years",
+        "Age 18 to 55 on the state website (some banks still show 18 to 45)",
+        "One person per family (self and spouse)",
+        "Manufacturing, service, trading or farm-based business",
+        "Not a government employee or a bank defaulter"
+      ],
+      "benefits": [
+        "Bank loan of up to ₹4.75 lakh with no collateral or guarantor",
+        "State margin-money subsidy of 10% of project cost, up to ₹25,000",
+        "Interest of 4% a year for the borrower",
+        "Loan covered by CGTMSE and state guarantee"
+      ],
+      "link": "https://bccs.wb.gov.in/",
+      "note": "Rolling: the scheme is valid until 31 March 2028 unless the state changes it. Apply online; a local committee screens the application and the bank takes the final decision. Keep Aadhaar, proof of residence, Udyam registration and a project report ready. The 4% rate applies only while the loan is not in default. The state has announced a separate Banglar Udyam card that has not opened yet, so avoid agents selling early registration for it.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sharjah-industrial-ai-accelerator-2027",
+      "title": "Sharjah Advanced Industrial AI Accelerator 2027 (US$100,000 Prizes)",
+      "org": "Sharjah Research Technology and Innovation Park (SPARK), UAE",
+      "type": "Accelerator",
+      "amount": "US$50,000 / US$30,000 / US$20,000 for the top three",
+      "amountMax": 4400000,
+      "deadline": "2027-05-24",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Manufacturing",
+        "Robotics",
+        "Mobility",
+        "Healthcare",
+        "Climate",
+        "AgriTech"
+      ],
+      "equity": "Not stated",
+      "summary": "Sharjah's innovation park is inviting industrial AI companies from any country to an accelerator with a US$100,000 prize pool, test facilities and a route into the UAE market.",
+      "eligibility": [
+        "Startups, research spin-outs and AI-enabled industrial companies from any country",
+        "Working industrial AI product, tested prototype or deployable technology",
+        "Evidence of customers, pilots or technical validation",
+        "Team able to support deployment in the UAE"
+      ],
+      "benefits": [
+        "US$50,000 for first place, US$30,000 for second, US$20,000 for third",
+        "Industrial testbeds, labs and prototyping facilities",
+        "Mentorship, investor connections and business set-up support",
+        "Possible pilots with UAE partners"
+      ],
+      "link": "https://srtip-25355024.hs-sites-eu1.com/2026-sharjah-advanced-industrial-ai-accelerator",
+      "note": "Deadline listings differ by a day (24 or 25 May 2027), so apply by 24 May. The published details do not mention equity, visa or travel support; ask the organiser before you accept a place.",
+      "added": "2026-12-17"
     }
   ],
   "archive": [
