@@ -1,41 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
-    {
-      "id": "undp-generali-msme-insurance-2026",
-      "title": "UNDP–Generali MSME Insurance Innovation Challenge (India)",
-      "org": "UNDP India & Generali Central",
-      "type": "Challenge",
-      "amount": "Up to US$40,000 (~₹35 lakh) each, max 3 winners",
-      "amountMax": 3520000,
-      "deadline": "2026-12-10",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Fintech",
-        "Insurtech"
-      ],
-      "equity": "No equity",
-      "summary": "UNDP India and Generali Central are funding up to three insurance solutions that make cover affordable and relevant for Indian MSMEs, their workers and gig workers. It is aimed at existing solutions with traction, not fresh ideas; winners get up to US$40,000 each to develop or scale.",
-      "eligibility": [
-        "Existing solutions with demonstrated traction (not idea-stage concepts)",
-        "Solution must strengthen MSME resilience — e.g. health, disability, life, business-interruption, asset-loss or liability cover",
-        "Priority areas: affordable cover for MSMEs and employees, tech-enabled or embedded insurance, new distribution channels, and products for gig workers",
-        "Solutions that advance young entrepreneurs and women are prioritised",
-        "Full criteria are in the challenge FAQ linked from the UNDP call page"
-      ],
-      "benefits": [
-        "Award of up to US$40,000 per winning solution to develop or scale it",
-        "Up to three winners, announced February 2027",
-        "Access to UNDP and Generali Central expertise and networks"
-      ],
-      "link": "https://www.undp.org/india/news/call-applications-undp-generali-msme-insurance-innovation-challenge-india",
-      "note": "Applications close 10 December 2026 via the online form linked as 'Apply here' on the UNDP call page (closing time not stated). Read the FAQ for formal eligibility before applying; the applicant webinar (27 Oct) has already happened. Earlier reports cited 20 Nov — the official page now shows 10 Dec.",
-      "added": "2026-10-30"
-    },
     {
       "id": "nidhi-prayas",
       "title": "NIDHI-PRAYAS",
@@ -14666,6 +14631,198 @@
       "link": "https://srtip-25355024.hs-sites-eu1.com/2026-sharjah-advanced-industrial-ai-accelerator",
       "note": "Deadline listings differ by a day (24 or 25 May 2027), so apply by 24 May. The published details do not mention equity, visa or travel support; ask the organiser before you accept a place.",
       "added": "2026-12-17"
+    },
+    {
+      "id": "stpi-finglobe-open-challenge-3",
+      "title": "FinGlobe Open Challenge Program 3.0 — FinTech Incubation at GIFT City",
+      "org": "FinGlobe Centre of Entrepreneurship, STPI (GIFT City), with Gujarat DST",
+      "type": "Challenge",
+      "amount": "Seed support (amount not published) + incubation",
+      "amountMax": 0,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "FinTech",
+        "BFSI",
+        "RegTech",
+        "Payments",
+        "Lending",
+        "DeepTech"
+      ],
+      "equity": "Takes equity",
+      "summary": "STPI's fintech centre at GIFT City is selecting Indian startups for its third open challenge, offering incubation, sandbox and API access, mentoring and milestone-linked seed support. Two categories: core financial technology (banking, payments, lending, trading, remittance) and customised fintech applications in areas such as RegTech, EduTech, MediTech and other emerging tech.",
+      "eligibility": [
+        "Registered in India as a private limited company, registered partnership firm or LLP",
+        "Building a tech product, service, prototype or proof of concept in financial services or allied domains",
+        "Must fit one of the two challenge categories (core FinTech, or customised FinTech/emerging-tech solutions)",
+        "Selected startups must agree to give STPI incubation equity (1–3%)"
+      ],
+      "benefits": [
+        "Seed funding tied to milestones and committee approval (amount not stated publicly)",
+        "Incubation space at the GIFT City centre, subject to availability and STPI norms",
+        "Access to banking sandbox, payment gateway and API partners",
+        "Mentoring, investor introductions and networking through STPI's ecosystem"
+      ],
+      "link": "https://finglobe.stpi.in",
+      "note": "Closes 25 Dec 2026 (date from two listings; the official site shows the OCP 3.0 'Apply Now' link via the Sayuj portal but no date — confirm before applying). STPI takes up to 3% equity based on valuation, funding raised and revenue. Physical space is charged per STPI norms. Queries: finglobe@stpi.in.",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "commonwealth-youth-awards-2027",
+      "title": "Commonwealth Youth Awards 2027 — Up to £8,000 for Young Changemakers (15–29)",
+      "org": "Commonwealth Secretariat",
+      "type": "Grant",
+      "amount": "£1,000 per finalist; +£2,000 regional winner; +£5,000 overall winner",
+      "amountMax": 890000,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Climate",
+        "Education",
+        "Health",
+        "Livelihoods",
+        "Governance"
+      ],
+      "equity": "No equity",
+      "summary": "Annual cash awards from the Commonwealth Secretariat for 15–29-year-olds who have spent at least a year running or contributing to development work — including social ventures — that advances the SDGs. Twenty finalists across five regions (India competes in the Asia category) win cash, with a top prize for the Commonwealth Young Person of the Year.",
+      "eligibility": [
+        "Citizen of one of the 56 Commonwealth member countries (India qualifies)",
+        "Aged 15 to 29",
+        "At least 12 months of development work, paid or voluntary",
+        "Work must show measurable impact on at least one SDG and one resilience pillar (democratic, economic, environmental or social)",
+        "You can apply yourself or be nominated by someone else"
+      ],
+      "benefits": [
+        "£1,000 cash, a trophy and a certificate for each of 20 finalists",
+        "Extra £2,000 for each of five regional winners (Asia is one region)",
+        "Extra £5,000 for the overall Commonwealth Young Person of the Year",
+        "Visibility and introductions to partners, networks and possible investors through the Secretariat"
+      ],
+      "link": "https://thecommonwealth.org/news/nominations-2027-commonwealth-youth-awards-open",
+      "note": "Closes 31 January 2027 at 23:59 GMT (5:29 AM IST on 1 February). Submit through the Secretariat's awards portal, commonwealth-youthexcellence.awardsplatform.com. This is an individual award for impact already achieved, not startup capital. Entries are judged on impact, sustainability and innovation. Free to enter. The max figure is the overall winner's combined £8,000, converted at about US$1.27 per pound and ₹88 per dollar.",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "manipur-startup-stamp-duty-reimbursement",
+      "title": "Startup Manipur Scheme 2.0 – 100% Stamp Duty & Registration Fee Reimbursement",
+      "org": "Planning Department, Government of Manipur (Startup Manipur)",
+      "type": "Grant",
+      "amount": "100% of stamp duty / registration / conversion fee on first deed",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Manipur",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Manipur repays startups the full stamp duty, registration fee or land-conversion charge they pay on their first sale or lease deed for business premises. It is one of the fiscal incentives in the Startup Manipur 2.0 policy (2022, five-year term).",
+      "eligibility": [
+        "Startup recognised under the Startup Manipur 2.0 policy (DPIIT or state recognition)",
+        "At least one promoter domiciled in Manipur; owner aged over 18",
+        "Covers only the first transaction (sale or lease deed) for the startup's premises"
+      ],
+      "benefits": [
+        "Full (100%) reimbursement of stamp duty paid",
+        "Registration and conversion fees on the deed also reimbursed",
+        "Can be combined with Startup Manipur seed grants, revenue-stage finance and patent reimbursement"
+      ],
+      "link": "https://apply.startupmanipur.in",
+      "note": "Apply online at apply.startupmanipur.in (sign-in required). Keep the registered deed, stamp-duty receipts, the startup's registration certificate and the promoter's Aadhaar/PAN. The policy runs for five years from 2022, so it is expected to lapse around 2027. The state may make completing incubation mandatory from a date it will notify.",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "mizoram-hand-holding-fund-senhri-red-vanda",
+      "title": "Mizoram Hand Holding Fund (Senhri Investment Fund) — State-Anchored VC, up to ₹5 Crore",
+      "org": "Red Vanda Partners (fund manager), anchored by Mizoram Startup Mission, Government of Mizoram",
+      "type": "Equity",
+      "amount": "Up to ₹5 crore per company (incl. follow-ons)",
+      "amountMax": 50000000,
+      "deadline": null,
+      "region": "Mizoram",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "SaaS",
+        "Consumer",
+        "Agriculture",
+        "Fintech",
+        "Deep tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "The first scheme of a SEBI-registered Category I AIF that grew out of Mizoram's Bana Kaih (hand-holding) initiative. The state committed ₹20 crore to the ₹100 crore target corpus, and the fund reached first close on 2 December 2026. It backs scalable companies from the Northeast and Tier 2/3 towns, plus tech and SaaS startups from anywhere in India.",
+      "eligibility": [
+        "Scalable businesses from the Northeast or Tier 2/3 cities, or technology/SaaS companies from anywhere in India",
+        "Incorporated company that can take institutional equity (pure services firms and traditional SMEs are out of scope for the manager)",
+        "Pre-seed to Series A stage; in tech deals the fund prefers to co-invest alongside an established lead investor",
+        "Sector-agnostic"
+      ],
+      "benefits": [
+        "Equity investment of up to ₹5 crore per company, follow-on rounds included",
+        "Help beyond capital: introductions to buyers, distribution partners and co-investors",
+        "Teams based in Aizawl and New Delhi"
+      ],
+      "link": "https://www.redvanda.vc/pitch",
+      "note": "Rolling. Pitch through Red Vanda's 'Pitch Us' page or email info@redvanda.vc. This is a commercial VC fund that the state anchors, not a grant. The government called the Bana Kaih VC fund an investment, not charity. Corpus and first-close details come from news reports (YourStory, 10 Dec 2026). The manager's pitch page could not be fetched directly, so check the terms with the fund before pitching.",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "nsrcel-launchpad-31-iim-bangalore",
+      "title": "NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)",
+      "org": "NSRCEL, IIM Bangalore",
+      "type": "Accelerator",
+      "amount": "Up to ₹5 lakh grant (top 2 ventures) + free pre-incubation",
+      "amountMax": 500000,
+      "deadline": "2027-01-02",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Launchpad is IIM Bangalore's flagship programme for pre-revenue founders: an online foundation phase that turns an idea into a tested business case, followed by hybrid incubation at NSRCEL for the ventures that progress. It is free, and the two strongest startups in the cohort can win grants of up to ₹5 lakh each.",
+      "eligibility": [
+        "Founders at idea, prototype or MVP stage who have not yet earned revenue",
+        "Any sector; applicants from anywhere in India",
+        "Solo founders are accepted",
+        "One idea per applicant"
+      ],
+      "benefits": [
+        "No programme fee",
+        "Four-month online foundation phase with a mentor-led review at the end",
+        "Hybrid incubation at NSRCEL, IIM Bangalore for ventures selected to continue",
+        "Two in-person bootcamps of 2–3 days in Bengaluru",
+        "Grants of up to ₹5 lakh for the top 2 startups",
+        "Startup kit with partner credits and discounts"
+      ],
+      "link": "https://nsrcel.org/launchpad",
+      "note": "The NSRCEL Launchpad page shows applications open through its Accubate form; the 2 January 2027 (11:30 PM IST) closing date comes from a listing, not the official page, so apply early. Budget for travel to Bengaluru for the two bootcamps. The ₹5 lakh grant goes only to the top two ventures, not every participant.",
+      "added": "2026-12-18"
     }
   ],
   "archive": [
@@ -16215,6 +16372,41 @@
       "link": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
       "note": "Reopened: the deadline is extended to 8 Dec 2026, 2:00 pm ET (12:30 am IST on 9 Dec). Submissions go through gcc.fluxx.io only. Before applying, read the funding document for the country list, the form of funding (grant or other instrument) and the Stage 1 questions.",
       "added": "2026-11-06"
+    },
+    {
+      "id": "undp-generali-msme-insurance-2026",
+      "title": "UNDP–Generali MSME Insurance Innovation Challenge (India)",
+      "org": "UNDP India & Generali Central",
+      "type": "Challenge",
+      "amount": "Up to US$40,000 (~₹35 lakh) each, max 3 winners",
+      "amountMax": 3520000,
+      "deadline": "2026-12-10",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Fintech",
+        "Insurtech"
+      ],
+      "equity": "No equity",
+      "summary": "UNDP India and Generali Central are funding up to three insurance solutions that make cover affordable and relevant for Indian MSMEs, their workers and gig workers. It is aimed at existing solutions with traction, not fresh ideas; winners get up to US$40,000 each to develop or scale.",
+      "eligibility": [
+        "Existing solutions with demonstrated traction (not idea-stage concepts)",
+        "Solution must strengthen MSME resilience — e.g. health, disability, life, business-interruption, asset-loss or liability cover",
+        "Priority areas: affordable cover for MSMEs and employees, tech-enabled or embedded insurance, new distribution channels, and products for gig workers",
+        "Solutions that advance young entrepreneurs and women are prioritised",
+        "Full criteria are in the challenge FAQ linked from the UNDP call page"
+      ],
+      "benefits": [
+        "Award of up to US$40,000 per winning solution to develop or scale it",
+        "Up to three winners, announced February 2027",
+        "Access to UNDP and Generali Central expertise and networks"
+      ],
+      "link": "https://www.undp.org/india/news/call-applications-undp-generali-msme-insurance-innovation-challenge-india",
+      "note": "Applications close 10 December 2026 via the online form linked as 'Apply here' on the UNDP call page (closing time not stated). Read the FAQ for formal eligibility before applying; the applicant webinar (27 Oct) has already happened. Earlier reports cited 20 Nov — the official page now shows 10 Dec.",
+      "added": "2026-10-30"
     }
   ]
 }
