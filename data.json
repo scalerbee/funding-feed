@@ -14933,6 +14933,198 @@
       "link": "https://nlnet.nl/propose/",
       "note": "Closes 3 January 2027 at 12:00 noon CET (4:30 pm IST). Fill in the short online form in English, confirm your email address and give a budget breakdown; attachments are optional. NLnet wants proposals written by people, and any use of generative AI must be disclosed with the prompts and outputs. The European link is the main hurdle for an India-only team.",
       "added": "2026-12-21"
+    },
+    {
+      "id": "massrobotics-physical-ai-fellowship-spring-2027",
+      "title": "MassRobotics Physical AI Fellowship (Spring 2027) — Up to $200K AWS Credits for Robotics Startups",
+      "org": "MassRobotics, with Amazon Web Services (AWS) and NVIDIA",
+      "type": "Accelerator",
+      "amount": "Up to $200,000 in AWS credits + technical support (no cash)",
+      "amountMax": 17600000,
+      "deadline": "2027-01-29",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Robotics",
+        "AI",
+        "Deep Tech",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "An eight-week virtual fellowship for startups building robots, embodied AI or other intelligent physical systems, run by MassRobotics with AWS and NVIDIA. Fellows get up to $200,000 in AWS credits plus direct technical help from AWS and NVIDIA engineers; applications are open to startups worldwide.",
+      "eligibility": [
+        "Startups working on robotics, embodied AI or intelligent physical systems, from any country",
+        "Product already launched in the market",
+        "Existing AWS customer, and an NVIDIA Inception member or willing to join",
+        "Real model-optimisation needs in physical or edge AI (fine-tuning, reinforcement learning, distillation or quantisation)",
+        "Strong institutional backing or strategic early-stage investment",
+        "Willing to act as a public reference and join industry events"
+      ],
+      "benefits": [
+        "Up to $200,000 (about ₹1.76 crore) in AWS credits",
+        "Weekly sessions with AWS scientists and solutions architects",
+        "NVIDIA robotics software, Isaac and Cosmos access, Deep Learning Institute courses and 1:1 mentoring",
+        "Access to MassRobotics prototyping and testing facilities and its investor and customer network",
+        "Joint promotion by AWS, NVIDIA and MassRobotics, plus a showcase at the Robotics Summit & Expo in Boston (2–3 June 2027)"
+      ],
+      "link": "https://massrobotics.org/physical-ai-fellowship-supported-by-aws-nvidia-and-massrobotics/",
+      "note": "Applications close 29 January 2027 (no closing time given, so submit by 28 January IST to be safe). The programme runs virtually from 5 April to 8 June 2027. There is no cash grant — the value is in cloud credits and expert support — and the product must already be on the market.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "entrepreneurs-first-bangalore-2027",
+      "title": "Entrepreneurs First Bangalore 2027 — ₹3.6 Lakh Equity-Free Stipend + Up to $250K for Solo Founders",
+      "org": "Entrepreneurs First (EF)",
+      "type": "Accelerator",
+      "amount": "₹3.6 lakh equity-free stipend; up to $250,000 investment",
+      "amountMax": 22000000,
+      "deadline": "2027-01-20",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Technology",
+        "AI"
+      ],
+      "equity": "Takes equity",
+      "summary": "EF selects individuals — before they have a co-founder or even an idea — and helps them find a co-founder and start a company over 14 weeks in Bangalore, followed by three months in San Francisco. Everyone accepted gets a ₹3.6 lakh living stipend that never has to be repaid; teams that EF backs can get up to $250,000.",
+      "eligibility": [
+        "Individuals based in India; no company, co-founder or idea needed",
+        "Early-career people with standout achievements in tech, research or building things",
+        "Must relocate to Bangalore for the 12-week FORM phase",
+        "Applicants are assessed as individuals, not as teams"
+      ],
+      "benefits": [
+        "₹3,60,000 Talent Investment on joining (10% TDS deducted), equity-free and non-repayable",
+        "Structured co-founder matching and company-building support",
+        "$125,000 from EF on a post-money SAFE for 8% equity after the Investment Committee",
+        "Optional further $125,000 (uncapped MFN SAFE) for teams that move to San Francisco and incorporate as a Delaware C-corp",
+        "Last three months of the programme in San Francisco"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "Three Bangalore intakes are open: Winter 2027 (starts February, apply by 4 January 2027), Summer 2027 (starts May, apply by 11 January 2027) and AI Infra 2027 (starts February, apply by 20 January 2027). The listed date is the last of these, so pick your cohort and apply by its own date. The stipend is free, but EF's investment takes 8% equity. No programme fee is mentioned.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "bevisioneers-mercedes-benz-fellowship-2027",
+      "title": "beVisioneers: The Mercedes-Benz Fellowship 2027 — Up to €15,000 for Young Eco-Innovators (Age 18–28)",
+      "org": "beVisioneers (run by The DO School, funded by Mercedes-Benz)",
+      "type": "Fellowship",
+      "amount": "Up to €15,000 project scholarship + stipend in Year 2",
+      "amountMax": 1550000,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Climate",
+        "Sustainability",
+        "Environment",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "A two-year, part-time hybrid fellowship for 18–28-year-olds with a planet-positive project or strong idea, open to residents of India and several other countries. Fellows get training, mentoring and coaching in the first year and can win project scholarships of up to €15,000, with a living stipend in the second year.",
+      "eligibility": [
+        "Aged 18 to 28 on 31 January 2027",
+        "Living in an eligible country, including India, for more than nine months of each fellowship year and running the project there",
+        "An existing project or a strong idea with a positive environmental impact",
+        "Good English",
+        "Neither you nor a parent or guardian works for Mercedes-Benz"
+      ],
+      "benefits": [
+        "Project scholarships of up to €15,000 (about ₹15.5 lakh) at the end of Year 1",
+        "Cost-of-living stipend and further project scholarships in Year 2 (Acceleration Year)",
+        "Innovation training, mentoring and venture coaching",
+        "Local hub gatherings and covered travel to key programme events such as regional summits",
+        "Needs-based support such as a laptop or internet allowance"
+      ],
+      "link": "https://applications.bevisioneers.world/courses/course/11-bevisioneers-mercedes-benz-fellowship",
+      "note": "Deadline is 31 January 2027, 23:59:59 CET (4:29 AM IST on 1 February). Year 1 needs at least 24 hours a month. The €15,000 is not automatic — project scholarships are awarded at the end of Year 1. Free to apply; no equity.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "solo-founders-program-sf-2027",
+      "title": "Solo Founders Program (San Francisco, Feb 2027 Cohort) — $100K for Solo Tech Founders",
+      "org": "Solo Founders",
+      "type": "Accelerator",
+      "amount": "$100,000 investment (uncapped MFN SAFE) + 2.5% equity",
+      "amountMax": 8800000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Technology",
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "A three-month, fully in-person accelerator in San Francisco only for companies with a single founder. Each selected founder gets $100,000 on an uncapped MFN SAFE, and the programme takes 2.5% equity to participate; there is no fee.",
+      "eligibility": [
+        "Solo founders building a technology company, from any country",
+        "Full-time on the company or ready to go full-time",
+        "Any stage from pre-launch to post-revenue; previous fundraising, other accelerators and pivots are allowed",
+        "Able to be in San Francisco for all three months"
+      ],
+      "benefits": [
+        "$100,000 investment on an uncapped MFN SAFE",
+        "Three-month in-person programme with a small cohort of about a dozen solo founders",
+        "No programme fee",
+        "Optional housing near the office (private room about $1,500/month)"
+      ],
+      "link": "https://solofounders.com/program",
+      "note": "Applications are reviewed on a rolling basis for the cohort starting February 2027 — the site only says 'apply by Feb. 2027', so apply in January. The programme does not sponsor visas; Indian founders must arrange their own US visa (they will discuss options at interview). 2.5% equity is taken on top of the SAFE.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "madeit-iiitdm-nidhi-eir-fellowship",
+      "title": "NIDHI-EIR Fellowship at MaDeIT, IIITDM Kancheepuram — Up to ₹30,000/Month for 12 Months",
+      "org": "MaDeIT Innovation Foundation, IIITDM Kancheepuram (under DST NIDHI-EIR)",
+      "type": "Fellowship",
+      "amount": "₹10,000–₹30,000 per month for 12 months (up to ₹3.6 lakh)",
+      "amountMax": 360000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Technology",
+        "Hardware",
+        "Electronics",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "MaDeIT, the incubator at IIITDM Kancheepuram near Chennai, offers DST's NIDHI Entrepreneur-in-Residence fellowship: a monthly living allowance of up to ₹30,000 for a year so a budding founder can work full time on a technology business idea. Applications are taken through an always-open form.",
+      "eligibility": [
+        "Indian citizen with a technology-based business idea, including fresh graduates",
+        "Must work full time on one idea and not hold another salary or fellowship during the support",
+        "Not a promoter or more than 10% shareholder of another company, and not a past NIDHI-EIR recipient",
+        "Must stay registered with the MaDeIT incubator for the whole fellowship"
+      ],
+      "benefits": [
+        "Monthly fellowship of ₹10,000 to ₹30,000 for 12 months",
+        "Pre-incubation/incubation at MaDeIT, IIITDM Kancheepuram",
+        "Mentoring and access to institute labs and design/manufacturing facilities",
+        "Downloadable business plan template and NIDHI-EIR guidelines to prepare the application"
+      ],
+      "link": "https://www.madeit.iiitdm.ac.in/home/eir",
+      "note": "No closing date is shown; the 'Apply Now' Google Form is the route. Keep a business plan (use MaDeIT's template) and identity proof ready. The money is personal living support only — it cannot be spent on product development or hiring — and you cannot take NIDHI-PRAYAS at the same time. Contact: incubation_madeit@iiitdm.ac.in, 9962608335.",
+      "added": "2026-12-21"
     }
   ],
   "archive": [
