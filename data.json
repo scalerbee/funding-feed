@@ -15304,6 +15304,611 @@
       "link": "http://5g6gcoe.siicincubator.com/program.php",
       "note": "Date not confirmed by SIIC: 27 December 2026 comes from a listing site, which says other SIIC pages have shown 30 and 31 December. Use the earlier date, and confirm with SIIC because its official page could not be read. No closing time is given.",
       "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-capital-subsidy",
+      "title": "Jharkhand MSME Capital Subsidy — 30–40% of Fixed Investment (CPIS)",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "30–40% of fixed capital investment, up to ₹15 crore",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Jharkhand pays back part of what a new unit spends on plant, machinery and other fixed assets: 40% for micro, 35% for small and 30% for medium enterprises.",
+      "eligibility": [
+        "Extra 5% only for Jharkhand-resident women, SC/ST and differently-abled entrepreneurs",
+        "Land with clear title and pollution clearances in place",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "40% (micro), 35% (small) or 30% (medium) of fixed capital investment",
+        "Additional 5% for women, SC/ST and differently-abled founders resident in Jharkhand",
+        "Paid in two halves: year 1 and year 3"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "The ₹15 crore ceiling realistically matters only for medium units; one published summary table shows a lower micro cap, so check the figure for your size. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-interest-subsidy",
+      "title": "Jharkhand MSME Interest Subsidy — 5% a Year for 5 Years",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "5% a year for 5 years; cap ₹25 lakh (micro), ₹1 crore (small), ₹2 crore (medium)",
+      "amountMax": 20000000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Cuts the cost of a term loan for units starting production in Jharkhand by reimbursing 5% interest a year for five years.",
+      "eligibility": [
+        "Loan from a bank or public financial institution, repaid on time",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "5% interest support every year for five years from commercial production",
+        "Ceiling of ₹25 lakh for micro, ₹1 crore for small and ₹2 crore for medium units"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "Published summaries do not say clearly whether the caps are yearly or total, so confirm before you build them into projections. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-quality-certification",
+      "title": "Jharkhand Quality Certification Reimbursement — 100%, up to ₹25 Lakh",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "100% of cost, up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Full reimbursement of BIS, ISO and other recognised quality certifications for Jharkhand units, with a top-up on ZED certification.",
+      "eligibility": [
+        "Certificate from a recognised body, such as BIS or ISO",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "100% of certification cost back, up to ₹25 lakh in all",
+        "More than one certification can be claimed during the policy period",
+        "ZED top-up equal to 20% (micro), 30% (small) or 25% (medium) of expenses"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "This is a reimbursement: pay first, then claim with invoices and the certificate. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-patent-reimbursement",
+      "title": "Jharkhand MSME Patent Reimbursement — 50%, up to ₹25 Lakh per Patent",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹25 lakh per patent",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "DeepTech",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Jharkhand refunds half of what an MSME spends on getting a patent, with part of the money available at the filing stage.",
+      "eligibility": [
+        "Patent expenditure made by the Jharkhand unit itself",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "50% of patent expenditure, up to ₹25 lakh for each patent",
+        "Up to ₹10 lakh of that can be paid for filing, attorney and tracking costs",
+        "Balance after the patent is accepted"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "Keep attorney bills, filing receipts and the acceptance letter. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-trademark-reimbursement",
+      "title": "Jharkhand Trademark Registration Reimbursement — 100%, up to ₹3 Lakh",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "100% of cost, up to ₹3 lakh",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Covers the full cost of registering a trademark for micro, small and medium units based in Jharkhand.",
+      "eligibility": [
+        "Trademark registered in the name of the Jharkhand unit",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "100% of trademark registration cost refunded",
+        "Ceiling of ₹3 lakh"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "This is a reimbursement: keep the registration certificate and fee receipts. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-export-fair-support",
+      "title": "Jharkhand Export Fair Support — 75% of Stall Cost, up to ₹4 Lakh per Fair",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "75% of stall charges, up to ₹4 lakh per fair, plus airfare support",
+      "amountMax": 450000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Export",
+        "Manufacturing",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Helps Jharkhand exporters exhibit at overseas trade fairs by paying most of the stall charge and part of the economy airfare.",
+      "eligibility": [
+        "Exporter registered with the District Industries Centre or JIADA",
+        "Not claiming a similar Government of India scheme for the same event",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "75% of stall charges, up to ₹4 lakh per fair",
+        "75% of economy airfare, up to ₹50,000 for two persons per unit per year"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "Apply at least 45 days before the fair. The state sets aside only ₹2 crore a year, first come, first served. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-msme-erp-ict-subsidy",
+      "title": "Jharkhand ERP & ICT Subsidy for MSMEs — 75%, up to ₹5 Lakh",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "75% of cost: up to ₹1 lakh for ERP, up to ₹5 lakh for ICT",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "SaaS",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Pays for three-quarters of the cost when a Jharkhand MSME adopts ERP software or other ICT systems.",
+      "eligibility": [
+        "Solution bought from a CMMI Level 3 firm, as reported in a published guide to the policy",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "75% of ERP cost, up to ₹1 lakh",
+        "75% of ICT solution cost, up to ₹5 lakh"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "Check the vendor's CMMI status before you sign the contract. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jharkhand-sme-exchange-listing-support",
+      "title": "Jharkhand SME Exchange Listing Support — 20%, up to ₹10 Lakh",
+      "org": "Department of Industries, Government of Jharkhand (Jharkhand MSME Promotion Policy 2023)",
+      "type": "Grant",
+      "amount": "20% of the cost of raising capital, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Jharkhand",
+      "stages": [
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "One-time refund of part of the listing expense for Jharkhand companies that raise money through an SME stock exchange.",
+      "eligibility": [
+        "Company has already raised equity through an SME Exchange",
+        "Micro, small or medium unit located and registered in Jharkhand",
+        "Commercial production starts within the policy period, 1 April 2023 to 31 March 2028",
+        "Udyam registration plus registration with the state MSME Directorate",
+        "Excluded sectors such as saw mills, tobacco, petrol pumps and alcohol processing cannot claim"
+      ],
+      "benefits": [
+        "20% of the expense of raising capital through an SME Exchange",
+        "One-time support of up to ₹10 lakh"
+      ],
+      "link": "https://industry.jharkhand.gov.in/",
+      "note": "Paid only after the equity is actually raised. Get a Date of Commercial Production certificate first (Udyam registration does not replace it), then claim through the state single-window portal. No fixed closing date, but the policy ends on 31 March 2028. Units already drawing another government incentive scheme may be refused, so confirm with your District Industries Centre before spending.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "maharashtra-msme-interest-subsidy",
+      "title": "Maharashtra MSME Interest Subsidy — up to 5% a Year (Policy 2025)",
+      "org": "Industries Department, Government of Maharashtra (Industries, Investment and Services Policy 2025)",
+      "type": "Grant",
+      "amount": "Up to 5% a year, capped at ₹1 crore",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Maharashtra's 2025 industrial policy lowers loan costs for eligible MSMEs by covering up to 5% of annual interest.",
+      "eligibility": [
+        "MSME unit in Maharashtra: plant and machinery up to ₹125 crore under this policy",
+        "Business must itself pay at least 5% of the payable interest",
+        "At least 80% of direct employees must be local"
+      ],
+      "benefits": [
+        "Interest support of up to 5% a year",
+        "Ceiling of ₹1 crore a year"
+      ],
+      "link": "https://maitri.maharashtra.gov.in/policies/",
+      "note": "Keep your loan sanction letter and interest certificates. The policy runs from 31 December 2025 to 30 December 2030. Benefits depend on your taluka group and on new or expansion unit status, so ask your District Industries Centre which category applies before you invest.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "maharashtra-msme-technology-upgradation",
+      "title": "Maharashtra MSME Technology Upgradation Subsidy — 50%, up to ₹25 Lakh",
+      "org": "Industries Department, Government of Maharashtra (Industries, Investment and Services Policy 2025)",
+      "type": "Grant",
+      "amount": "50% of additional equipment cost, up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Refunds half the cost of additional capital equipment when a Maharashtra MSME modernises its technology.",
+      "eligibility": [
+        "MSME unit in Maharashtra: plant and machinery up to ₹125 crore under this policy",
+        "Spending is on additional capital equipment for technology upgradation",
+        "At least 80% of direct employees must be local"
+      ],
+      "benefits": [
+        "50% subsidy on additional capital equipment",
+        "Up to ₹25 lakh, spread over five years"
+      ],
+      "link": "https://maitri.maharashtra.gov.in/policies/",
+      "note": "Working capital and routine replacement are not described as covered. The policy runs from 31 December 2025 to 30 December 2030. Benefits depend on your taluka group and on new or expansion unit status, so ask your District Industries Centre which category applies before you invest.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "maharashtra-sme-listing-support",
+      "title": "Maharashtra SME Exchange Listing Support — 50%, up to ₹5 Lakh",
+      "org": "Industries Department, Government of Maharashtra (Industries, Investment and Services Policy 2025)",
+      "type": "Grant",
+      "amount": "50% of listing cost, up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Pays half the listing expense for Maharashtra MSMEs that go public on an SME stock exchange.",
+      "eligibility": [
+        "MSME unit in Maharashtra: plant and machinery up to ₹125 crore under this policy",
+        "Company lists on an SME stock exchange",
+        "Listing expenses certified by a chartered accountant"
+      ],
+      "benefits": [
+        "50% of SME exchange listing expenses",
+        "Up to ₹5 lakh"
+      ],
+      "link": "https://maitri.maharashtra.gov.in/policies/",
+      "note": "You need a CA certificate of the actual cost. The policy runs from 31 December 2025 to 30 December 2030. Benefits depend on your taluka group and on new or expansion unit status, so ask your District Industries Centre which category applies before you invest.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "maharashtra-msme-epf-reimbursement",
+      "title": "Maharashtra EPF Reimbursement for New Units — 50% for 5 Years",
+      "org": "Industries Department, Government of Maharashtra (Industries, Investment and Services Policy 2025)",
+      "type": "Grant",
+      "amount": "50% of employer PF contribution for 5 years, up to ₹5 crore per unit",
+      "amountMax": 50000000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Employers in Maharashtra's less-developed talukas get back half of their own provident fund contribution for five years.",
+      "eligibility": [
+        "Eligible manufacturing MSME in Maharashtra",
+        "Unit located in a Group D, D+ or less-developed area",
+        "Must meet the policy's job-creation test relative to investment",
+        "At least 80% of direct employees must be local"
+      ],
+      "benefits": [
+        "50% of the employer's PF contribution for eligible staff",
+        "Five years from the start of operations",
+        "Ceiling of ₹5 crore per MSME unit"
+      ],
+      "link": "https://maitri.maharashtra.gov.in/policies/",
+      "note": "Units in Mumbai, Pune and other developed (Group A and B) areas do not qualify for this one. The policy runs from 31 December 2025 to 30 December 2030. Benefits depend on your taluka group and on new or expansion unit status, so ask your District Industries Centre which category applies before you invest.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "delhi-collateral-free-loan-guarantee",
+      "title": "Delhi Collateral-Free Loan Scheme — up to ₹10 Crore with 95% Guarantee",
+      "org": "Government of NCT of Delhi with CGTMSE",
+      "type": "Debt",
+      "amount": "Loans up to ₹10 crore without collateral",
+      "amountMax": 100000000,
+      "deadline": null,
+      "region": "Delhi",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "Retail",
+        "Manufacturing",
+        "Education",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Delhi tops up the central CGTMSE guarantee so that banks can lend up to ₹10 crore to small businesses without asking for property or other security.",
+      "eligibility": [
+        "New or existing micro or small enterprise in Delhi",
+        "Manufacturing, services, retail, education or skill-training business",
+        "Loan must be approved by a lender that works with CGTMSE",
+        "First-time entrepreneurs and women-led enterprises get added support"
+      ],
+      "benefits": [
+        "Bank loan of up to ₹10 crore without collateral",
+        "CGTMSE guarantees 75–90% and Delhi government adds the rest, up to 95% in total",
+        "Backed by a dedicated ₹50 crore state fund"
+      ],
+      "link": "https://www.cgtmse.in/",
+      "note": "This is a loan, not a grant, and must be repaid. Rolling, with no closing date announced. Launched in January 2026; there is no separate Delhi application portal in the announcements, so ask your bank for a CGTMSE-covered loan with the Delhi top-up. The bank still decides on your credit record and project.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "jk-jkregp-rural-employment-subsidy",
+      "title": "JKREGP — 35% Subsidy on Projects up to ₹25 Lakh in Jammu & Kashmir",
+      "org": "J&K Khadi and Village Industries Board (J&K KVIB)",
+      "type": "Grant",
+      "amount": "35% margin-money subsidy on projects up to ₹25 lakh",
+      "amountMax": 875000,
+      "deadline": null,
+      "region": "Jammu & Kashmir",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Rural",
+        "Manufacturing",
+        "Agriculture",
+        "Services"
+      ],
+      "equity": "No equity",
+      "summary": "Bank-loan-linked subsidy for people starting a small enterprise in Jammu & Kashmir: you bring 5%, the government pays 35% and the bank lends the rest.",
+      "eligibility": [
+        "Resident of Jammu & Kashmir, in an eligible rural area",
+        "Age 18 to 40, as listed by the Kulgam district office",
+        "Project ceiling rises with education, from matric to postgraduate",
+        "Bank must agree to finance the project"
+      ],
+      "benefits": [
+        "35% of project cost as government subsidy",
+        "Only 5% own contribution",
+        "Project ceiling: ₹25 lakh manufacturing and agriculture, ₹10 lakh services and trading, ₹20 lakh rural transport"
+      ],
+      "link": "https://jkkvib.org.in/welcome/about",
+      "note": "Ongoing scheme with no closing date published. Apply through your district J&K KVIB office, where a task force screens applications. Confirm the age limit, current-year funds and documents with that office first. The rest of the project cost is a bank loan you must repay.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "mizoram-bana-kaih-3",
+      "title": "Mizoram Bana Kaih 3.0 — Interest-Free Loans up to ₹50 Lakh",
+      "org": "Planning & Programme Implementation Department, Government of Mizoram",
+      "type": "Debt",
+      "amount": "Loans up to ₹50 lakh with 100% interest subsidy",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Mizoram",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agriculture",
+        "Manufacturing",
+        "Services",
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "Mizoram's flagship handholding scheme helps residents start or grow a business with a partner-bank loan on which the state pays the interest and arranges the guarantee.",
+      "eligibility": [
+        "Permanent resident of Mizoram, aged 18 to 60 for loans",
+        "Not a full-time government employee",
+        "Full-time, feasible livelihood or business project",
+        "CIBIL score of at least 700 if you have a credit history",
+        "Societies, SHGs, FPOs and firms majority-owned by eligible residents can also apply"
+      ],
+      "benefits": [
+        "Bank loan of up to ₹50 lakh with 100% interest support if repaid on time",
+        "State-backed guarantee: up to ₹50 lakh for manufacturing, ₹20 lakh for services, ₹10 lakh for livestock or petty trade",
+        "Mandatory training and market linkage",
+        "Special grant route for some people who cannot get a loan"
+      ],
+      "link": "https://handholding.mizoram.gov.in/",
+      "note": "Listed as open in September 2026 with no closing date published. Register on the handholding portal; helpline 8119019900. The principal must be repaid, and for farming and allied work interest support is limited to ₹2 lakh. Applicants go through selection, so check the current intake before preparing papers.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "sine-iitb-titanium",
+      "title": "SINE IIT Bombay Titanium — ₹50 Lakh to Commercialise IIT Bombay Research",
+      "org": "SINE (Society for Innovation & Entrepreneurship), IIT Bombay",
+      "type": "Grant",
+      "amount": "₹50 lakh, released in milestones",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "DeepTech",
+        "All sectors"
+      ],
+      "equity": "Not stated",
+      "summary": "An 18-month programme that turns intellectual property created at IIT Bombay into companies by pairing researchers with business co-founders and milestone funding.",
+      "eligibility": [
+        "Technology or IP must originate from IIT Bombay",
+        "Researchers can bring their IP",
+        "Business co-founders and mentors from outside can join to build around that IP",
+        "Any sector"
+      ],
+      "benefits": [
+        "₹50 lakh released across five milestones, from team formation to first deployment",
+        "Incubation at SINE",
+        "Matching with vetted co-founders, mentors and domain experts",
+        "Technology and commercial readiness assessment"
+      ],
+      "link": "https://sineiitb.org/programs/titanium-ip-2-ipo",
+      "note": "Open all year on a rolling basis. The catch: your own outside IP does not qualify, but you can apply as a business co-founder for an IIT Bombay technology. The page does not state equity terms, so ask SINE before joining.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "100x-vc-first-cheque",
+      "title": "100X.VC First Cheque — ₹1.25 Crore via iSAFE Notes",
+      "org": "100X.VC",
+      "type": "Equity",
+      "amount": "₹1.25 crore for 15% of future equity",
+      "amountMax": 12500000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "All sectors"
+      ],
+      "equity": "Takes equity",
+      "summary": "Early-stage Indian investor that writes a standard ₹1.25 crore first cheque through iSAFE notes, with applications open all year.",
+      "eligibility": [
+        "Founders building a startup from India",
+        "Looking to raise their first cheque",
+        "Based anywhere in the country",
+        "Any stage is considered"
+      ],
+      "benefits": [
+        "₹1.25 crore investment per startup",
+        "Invested through iSAFE notes"
+      ],
+      "link": "https://www.100x.vc/apply",
+      "note": "Rolling applications through the online form. This is an investment, not a grant: the note converts into 15% of future equity, so compare that dilution with other offers and read the iSAFE terms with a lawyer.",
+      "added": "2026-12-21"
     }
   ],
   "archive": [
