@@ -15125,6 +15125,185 @@
       "link": "https://www.madeit.iiitdm.ac.in/home/eir",
       "note": "No closing date is shown; the 'Apply Now' Google Form is the route. Keep a business plan (use MaDeIT's template) and identity proof ready. The money is personal living support only — it cannot be spent on product development or hiring — and you cannot take NIDHI-PRAYAS at the same time. Contact: incubation_madeit@iiitdm.ac.in, 9962608335.",
       "added": "2026-12-21"
+    },
+    {
+      "id": "the-pitch-by-deel-2027-new-delhi",
+      "title": "The Pitch 2027 by Deel — New Delhi Regional Final, US$50,000 Investment per Regional Winner",
+      "org": "Deel",
+      "type": "Equity",
+      "amount": "US$50,000 investment per regional winner; up to US$1M at the global final",
+      "amountMax": 88000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "Deel's global startup pitch contest adds New Delhi as a regional final for 2027. Up to 100 regional winners worldwide get a US$50,000 investment each, and up to 10 global champions may be offered US$1 million.",
+      "eligibility": [
+        "Founder of a pre-seed, seed or Series A startup",
+        "Any country and any industry",
+        "Applicant must be 18 or older with authority to sign for the company",
+        "Company must be a registered legal entity (the earlier edition's page allowed incorporation before the competition)",
+        "Must pitch in person at the chosen regional final, and at the global final if selected"
+      ],
+      "benefits": [
+        "US$50,000 investment for each regional winner that signs",
+        "Up to US$1 million offered to global champions, by third-party investors",
+        "Free to apply and take part",
+        "Credits and discounts from partner companies for applicants"
+      ],
+      "link": "https://www.deel.com/the-pitch-by-deel/",
+      "note": "The early-bird waitlist runs from 16 December 2026 to 3 January 2027, and applications open on 4 January. The New Delhi event date and closing date are not published yet. Entries are reviewed in the order received, so apply early. The money is an investment, not a grant: the terms describe a SAFE with a 20% discount to the next priced round, or a local equivalent, and investment papers must be signed within four months of the regional event. Those terms do not name the edition, so re-read them before applying. The global final is on 3 May.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "kiic-coimbatore-nidhi-itbi-ignition-grant-2-december-2026",
+      "title": "KIIC Coimbatore DST NIDHI-iTBI Ignition Grant 2.0 — up to ₹10 Lakh for Prototypes",
+      "org": "Karpagam Innovation & Incubation Council (KIIC), Coimbatore, supported by DST-NIDHI",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2026-12-23",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Basic sciences",
+        "Social innovation"
+      ],
+      "equity": "Not stated",
+      "summary": "Prototype funding from Karpagam's incubator in Coimbatore for health and basic science ideas. Students, faculty, working professionals and young startups can apply.",
+      "eligibility": [
+        "Individuals, students, faculty members and working professionals",
+        "Startups less than two years from incorporation",
+        "Idea in health or basic sciences that can become a prototype"
+      ],
+      "benefits": [
+        "Up to ₹10 lakh to build a prototype"
+      ],
+      "link": "https://kiic.in/",
+      "note": "Date not confirmed by KIIC: the 23 December 2026 closing date comes from a listing site. KIIC's own page describes the grant but shows only the June 2025 post, so contact KIIC before you apply. No closing time is given. The form reportedly asks for the idea in KIIC's PPT template and details of earlier incubation or government funding.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "iiti-drishti-disha-4-healthtech-startups-2026",
+      "title": "DISHA 4.0 at IIT Indore — Support for Digital Healthcare Startups",
+      "org": "IITI DRISHTI CPS Foundation, IIT Indore",
+      "type": "Grant",
+      "amount": "Amount not stated for this round",
+      "amountMax": 0,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Healthtech",
+        "Digital health",
+        "Medtech"
+      ],
+      "equity": "Not stated",
+      "summary": "IIT Indore's technology hub supports digital healthcare startups that already have a proven concept, with funding, pilot support and mentoring. A separate track covers faculty members planning a spin-off.",
+      "eligibility": [
+        "Private limited company incorporated in India with DPIIT recognition",
+        "Technology readiness level 3 or above, in digital healthcare or a related area",
+        "At least 51% of shares held by Indian citizens; PIO and OCI holders do not count",
+        "Commercialisation plan, and able to work with the hub's CHARAK-DT platform"
+      ],
+      "benefits": [
+        "Funding support (amount not published for this round)",
+        "Help with patents and product pilots",
+        "Mentoring"
+      ],
+      "link": "https://drishticps.org/",
+      "note": "Date not confirmed by the organiser: 25 December 2026 comes from a listing site, and the official site could not be read, so check there first. No closing time is given. The earlier DISHA 2.0 guidelines offered up to ₹25 lakh, ₹50 lakh or ₹2 crore by stage in return for 1–5% equity; ask whether similar terms apply now.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "aic-seed-iiser-pune-aim-seed-fund-2026",
+      "title": "AIC-SEED IISER Pune AIM Seed Fund 2026 — up to ₹12.5 Lakh",
+      "org": "AIC-SEED (AIC IISER Pune Seed Foundation)",
+      "type": "Equity",
+      "amount": "Up to ₹12.5 lakh",
+      "amountMax": 1250000,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Medtech",
+        "Biotech",
+        "Pharma",
+        "Deep tech",
+        "Quantum"
+      ],
+      "equity": "Takes equity",
+      "summary": "Reported seed investment of up to ₹12.5 lakh for science-led startups through IISER Pune's incubator. Applicants are asked to show that a private investor is also willing to invest.",
+      "eligibility": [
+        "Registered company with a CIN and DPIIT number",
+        "Working in healthcare, medtech, biotech, pharma, deep tech or quantum",
+        "Letter of intent or term sheet from a private investor for FY 2026-27"
+      ],
+      "benefits": [
+        "Seed investment of up to ₹12.5 lakh",
+        "Incubation, mentoring and investor introductions"
+      ],
+      "link": "https://seedforstartup.in/calls-opportunities/",
+      "note": "Confirm this call with AIC-SEED before preparing anything. It comes from a listing site; AIC-SEED's own calls page, checked on 21 December 2026, does not show it and describes seed funding as 'coming soon'. The listing also gives two dates, 25 December in the announcement and 30 December on the form, so treat 25 December as the last day. Keep your CIN, DPIIT number, pitch deck and investor letter ready.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "siic-iit-kanpur-5g-6g-coe-cohort-2",
+      "title": "IIT Kanpur 5G/6G Centre of Excellence, Cohort 2 — up to ₹6 Lakh",
+      "org": "Startup Incubation and Innovation Centre (SIIC), IIT Kanpur",
+      "type": "Grant",
+      "amount": "Fellowship up to ₹4 lakh or MVP grant up to ₹6 lakh",
+      "amountMax": 600000,
+      "deadline": "2026-12-27",
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Telecom",
+        "5G/6G",
+        "IoT",
+        "AI"
+      ],
+      "equity": "Not stated",
+      "summary": "Support for 5G and 6G ideas through IIT Kanpur's telecom centre. Idea-stage founders can seek a fellowship of up to ₹4 lakh, and teams with a working prototype can seek a grant of up to ₹6 lakh.",
+      "eligibility": [
+        "Working on 5G, 5G+ or 6G solutions, including edge, IoT or AI uses",
+        "Startups should be incorporated in Uttar Pradesh",
+        "Fellowship applicants without a company must register one in Uttar Pradesh within 60 days of sanction",
+        "Fellowship needs a concept note; the MVP grant needs a working prototype"
+      ],
+      "benefits": [
+        "Entrepreneur-in-Residence fellowship of up to ₹4 lakh",
+        "MVP grant of up to ₹6 lakh",
+        "The centre has 5G baseband units, RF development boards, AI/ML servers and test chambers"
+      ],
+      "link": "http://5g6gcoe.siicincubator.com/program.php",
+      "note": "Date not confirmed by SIIC: 27 December 2026 comes from a listing site, which says other SIIC pages have shown 30 and 31 December. Use the earlier date, and confirm with SIIC because its official page could not be read. No closing time is given.",
+      "added": "2026-12-21"
     }
   ],
   "archive": [
