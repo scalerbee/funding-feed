@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "items": [
     {
       "id": "nidhi-prayas",
@@ -26,7 +26,7 @@
         "Apply through a PRAYAS centre (incubator)"
       ],
       "benefits": [
-        "Up to ₹10 lakh for prototyping",
+        "Up to ₹20 lakh for prototyping (up to ₹40 lakh for deep tech at Advance PRAYAS centres)",
         "Incubator lab and mentoring access"
       ],
       "link": "https://nidhi.dst.gov.in/prayas2-0/",
@@ -61,38 +61,6 @@
       ],
       "link": "https://nidhi.dst.gov.in/nidhissp/",
       "note": "DST now calls this the NIDHI Seed Support Program (NIDHI-SSP). Apply through your DST-backed incubator; each TBI runs its own window.",
-      "added": "2026-10-30"
-    },
-    {
-      "id": "birac-big",
-      "title": "BIRAC Biotechnology Ignition Grant (BIG)",
-      "org": "BIRAC (Dept of Biotechnology)",
-      "type": "Grant",
-      "amount": "Up to ₹50 lakh",
-      "amountMax": 5000000,
-      "deadline": null,
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Biotech",
-        "Healthtech",
-        "Agritech"
-      ],
-      "equity": "No equity",
-      "summary": "BIRAC's flagship early-stage grant to take biotech ideas to proof-of-concept, managed through partner bio-incubators.",
-      "eligibility": [
-        "Biotech / life-science innovation",
-        "Individuals or startups (DPIIT/company as per call)"
-      ],
-      "benefits": [
-        "Grant up to ₹50 lakh over ~18 months",
-        "Mentoring by BIG partners"
-      ],
-      "link": "https://birac.nic.in/cfp.php",
-      "note": "BIG runs as dated calls, usually two a year. No BIG call is listed on BIRAC's call-for-proposals page as of 17 Dec 2026, so treat this as one to prepare for. BIRAC's SBIRI, BIPP and PACE calls are open until 31 January 2027 and are listed separately on this site.",
       "added": "2026-10-30"
     },
     {
@@ -6435,44 +6403,6 @@
       "link": "https://www.startup.goa.gov.in/StartupIncentives",
       "note": "Rolling. Annual quota: 100 co-working, 50 incubator and 50 accelerator seats. Documents: Goa address proof, space agreement, cancelled cheque from a Goa bank account. Discretionary, not an entitlement.",
       "added": "2026-11-30"
-    },
-    {
-      "id": "ieee-undp-genai-for-good-cities-2026",
-      "title": "GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)",
-      "org": "IEEE Humanitarian Technologies with UNDP (Istanbul Regional Hub)",
-      "type": "Challenge",
-      "amount": "US$10,000 prototype grant + up to US$30,000 pilot funding",
-      "amountMax": 3520000,
-      "deadline": "2026-12-13",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "AI",
-        "GovTech",
-        "Urban Mobility",
-        "Energy Efficiency",
-        "Climate"
-      ],
-      "equity": "No equity",
-      "summary": "Open-source generative AI challenge for three city problems set by UNDP partner municipalities: a multilingual transit-planning assistant for Pristina, an energy-efficiency investment adviser for Rivne and a green-cadastre data tool for Skopje. Nine teams get US$10,000 each to prototype, and up to three move on to city pilots with up to US$30,000 more.",
-      "eligibility": [
-        "Open to teams of technologists and innovators worldwide; Indian residents can apply",
-        "Teams apply as informal groups of at least two people aged 18 or over, so founders enter as individuals rather than as a registered company",
-        "The application has two parts: a technical assessment and a narrative proposal",
-        "Code you build has to be released under an open-source licence"
-      ],
-      "benefits": [
-        "US$10,000 (about ₹8.8 lakh) for each of nine teams picked to build a prototype",
-        "Up to US$30,000 (about ₹26.4 lakh) more for up to three teams chosen to pilot with a city",
-        "A real deployment partner: a municipal government in the Western Balkans or Ukraine"
-      ],
-      "link": "https://www.undp.org/index%2Ephp/node/613176",
-      "note": "UNDP's announcement of 5 Nov 2026 gives 13 Dec 2026 as the deadline. A secondary listing says it closes at 11:59 PM US Eastern on 13 Dec, which is 10:29 AM IST on 14 Dec, so Indian applicants should finish by the evening of 13 Dec IST. The problems are about European cities, not Indian ones. The pilot money depends on a separate agreement with the city. Apply through IEEE HT's GenAI for Good page (ieeeht.org/get-involved/funding-opportunities/genai-for-good/).",
-      "added": "2026-12-01"
     },
     {
       "id": "up-startup-patent-quality-certification-reimbursement",
@@ -14823,6 +14753,186 @@
       "link": "https://nsrcel.org/launchpad",
       "note": "The NSRCEL Launchpad page shows applications open through its Accubate form; the 2 January 2027 (11:30 PM IST) closing date comes from a listing, not the official page, so apply early. Budget for travel to Bengaluru for the two bootcamps. The ₹5 lakh grant goes only to the top two ventures, not every participant.",
       "added": "2026-12-18"
+    },
+    {
+      "id": "rajasthan-msme-2024-technology-acquisition-assistance",
+      "title": "Rajasthan Technology & Software Purchase Reimbursement for Small Units — 50%, up to ₹5 Lakh",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (Rajasthan MSME Policy 2024)",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹5 lakh per unit",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "Manufacturing",
+        "Technology upgrade"
+      ],
+      "equity": "No equity",
+      "summary": "Rajasthan pays back half of what a micro or small enterprise spends on new production technology or software, up to ₹5 lakh, once an engineer certifies that the unit's performance has improved. It is a one-time benefit under the state's MSME Policy 2024.",
+      "eligibility": [
+        "Micro or small enterprise located in Rajasthan with a valid Udyam registration",
+        "Technology or software must relate to the unit's own production or manufacturing process",
+        "A Chartered Engineer must certify at least one gain: production rate up 10%, cycle time down 5%, rejections down 2.5% or waste down 10%",
+        "Technology must already be bought and in use when you apply",
+        "Unit must be in commercial production when the money is released; closed units are not eligible"
+      ],
+      "benefits": [
+        "One-time reimbursement of up to 50% of the technology or software cost",
+        "Maximum ₹5 lakh per unit, paid into the enterprise's bank account"
+      ],
+      "link": "https://www.myscheme.gov.in/schemes/taa",
+      "note": "The policy runs until 31 March 2029; no annual closing date is stated. You spend first and claim later, so plan the cash. Apply offline: submit the Annexure 3.1 form to the General Manager of your District Industries & Commerce Centre. Keep the invoice, payment proof, CA certificate, Chartered Engineer's certificate, plant and machinery list, stamp-paper undertaking, PAN and cancelled cheque. If you buy several similar machines, only one counts.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "rajasthan-msme-2024-quality-certification-ipr-assistance",
+      "title": "Rajasthan Quality Certification & IPR Reimbursement for Small Units — 50%, up to ₹3 Lakh",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (Rajasthan MSME Policy 2024)",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹3 lakh per unit",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "Quality certification",
+        "Intellectual property"
+      ],
+      "equity": "No equity",
+      "summary": "Micro and small enterprises in Rajasthan can recover half the cost of getting a quality certification or intellectual property right, up to ₹3 lakh. It is a one-time reimbursement under the MSME Policy 2024.",
+      "eligibility": [
+        "Existing micro or small enterprise in Rajasthan with a Udyam registration certificate",
+        "Certification must relate to the enterprise's own product or process",
+        "Apply within 12 months of getting the certification",
+        "Must be in commercial production when the money is released",
+        "One application per enterprise"
+      ],
+      "benefits": [
+        "Up to 50% of certification and IPR costs, capped at ₹3 lakh",
+        "Covers documentation and consultancy, testing and calibration, and accreditation, licence and application fees"
+      ],
+      "link": "https://www.myscheme.gov.in/schemes/afqe",
+      "note": "The policy runs until 31 March 2029. The 12-month clock starts when the certificate is issued, and you get only one application, so choose your costliest eligible certification. Apply offline with the Annexure 4.1 form at your District Industries & Commerce Centre. Documents include Udyam and entity registration, the certificate, bills and payment proof, a recent sale bill, PAN, cancelled cheque, stamp-paper declaration and a CA-certified expense statement.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "rajasthan-msme-2024-trade-fair-assistance",
+      "title": "Rajasthan Trade Fair Support for MSMEs — 75% of Stall Rent, up to ₹1.5 Lakh per Event",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (Rajasthan MSME Policy 2024)",
+      "type": "Grant",
+      "amount": "75% of stall rent, up to ₹1.5 lakh per event, plus travel for two",
+      "amountMax": 150000,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "Marketing",
+        "Exports"
+      ],
+      "equity": "No equity",
+      "summary": "Rajasthan reimburses most of the stall rent, plus travel for two people, when a local MSME exhibits at an approved fair in the state, elsewhere in India or abroad. The cap rises from ₹37,500 per event inside Rajasthan to ₹1.5 lakh overseas.",
+      "eligibility": [
+        "MSME in Rajasthan with a valid Udyam registration",
+        "Fair must be sponsored or approved by a government body, or approved by an Export Promotion Council under the Ministry of Commerce",
+        "The department selects units on product profile and fit with the fair",
+        "Units that have not used the scheme before get preference"
+      ],
+      "benefits": [
+        "Within Rajasthan: 75% of stall rent up to ₹37,500 per event, up to 3 events a year",
+        "Other Indian states: 75% up to ₹1,12,500 per event, up to 2 events a year",
+        "Abroad: 75% up to ₹1,50,000 per event, 1 event a year",
+        "Actual travel fare for two people: 3-AC train or AC bus in India, economy air fare abroad"
+      ],
+      "link": "https://www.myscheme.gov.in/schemes/samsmemd",
+      "note": "The policy runs until 31 March 2029. Claim within 6 months of the event, offline, with the Annexure 5.1 form at your District Industries & Commerce Centre. After claiming in a category you cannot claim the same category for the next two financial years. Check that the event is approved before booking. Keep the organiser's stall invoice, tickets, payment proof, photos of the entrance and your stall, and for foreign events the visa, boarding pass and passport stamps.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "rajasthan-msme-2024-additional-interest-subsidy",
+      "title": "Rajasthan Extra Interest Subsidy for MSMEs — up to 2% on Top of RIPS 2024, Plus Guarantee Fee Refund",
+      "org": "Department of Industries & Commerce, Government of Rajasthan (Rajasthan MSME Policy 2024)",
+      "type": "Debt",
+      "amount": "Extra 0.5–2% interest subsidy + 100% CGTMSE fee refund",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Rajasthan",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "Manufacturing",
+        "Women entrepreneurship",
+        "SC/ST entrepreneurship"
+      ],
+      "equity": "No equity",
+      "summary": "A top-up for Rajasthan MSMEs that already have interest support approved under RIPS 2024: up to 2 percentage points more on term loans, plus a refund of credit guarantee fees on collateral-free loans. It is meant for women, SC/ST and young founders, ODOP units and less-developed areas.",
+      "eligibility": [
+        "Interest subvention already approved under RIPS 2024",
+        "Must also fit one category: One District One Product unit, SC/ST-owned, women-owned, a new enterprise by a founder aged 18 to 45 (loan up to ₹10 crore), or a new or expanding MSME in a RIPS Area Category 3 location",
+        "Enterprise must be in Rajasthan with a Udyam registration",
+        "Fee refund applies only to collateral-free CGTMSE term loans below ₹5 crore for plant, machinery or equipment"
+      ],
+      "benefits": [
+        "2% extra on loans up to ₹5 crore, on top of 6% under RIPS",
+        "1% extra on loans of ₹5–10 crore, on top of 4%",
+        "0.5% extra on loans of ₹10–50 crore, on top of 3%",
+        "100% refund of annual CGTMSE guarantee fees for up to 7 years"
+      ],
+      "link": "https://www.myscheme.gov.in/schemes/saisoarracgf",
+      "note": "The scheme runs until 31 March 2029. Apply within 6 months of your RIPS 2024 approval, offline, with the Annexure 1.1 form: to the District Industries & Commerce Centre for loans up to ₹10 crore, or to the Commissioner, Industries & Commerce above that. This is not a loan; you need the bank loan and RIPS approval first. After approval, claims are made each quarter with a CA certificate and are paid only once that quarter's RIPS subsidy has been released.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "nlnet-open-source-grants-january-2027",
+      "title": "NLnet Open-Source Technology Grants (January 2027 round)",
+      "org": "NLnet Foundation (Netherlands)",
+      "type": "Grant",
+      "amount": "€5,000 to €50,000 for a first grant",
+      "amountMax": 5000000,
+      "deadline": "2027-01-03",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Open Source",
+        "Internet Infrastructure",
+        "Software",
+        "Hardware"
+      ],
+      "equity": "Not stated",
+      "summary": "NLnet funds technical work on open-source software, hardware and content. The Restack and CodeSupply funds are taking proposals until 3 January 2027, but Indian applicants must show a European link where the fund uses EU money.",
+      "eligibility": [
+        "Individuals, companies, non-profits, universities and informal groups can apply",
+        "The form accepts any country of residence",
+        "EU-supported funds need a European dimension; applicants from outside must explain how their project meets this",
+        "All results must be released under open licences"
+      ],
+      "benefits": [
+        "First grant of between €5,000 and €50,000",
+        "Money goes mainly towards technical development"
+      ],
+      "link": "https://nlnet.nl/propose/",
+      "note": "Closes 3 January 2027 at 12:00 noon CET (4:30 pm IST). Fill in the short online form in English, confirm your email address and give a budget breakdown; attachments are optional. NLnet wants proposals written by people, and any use of generative AI must be disclosed with the prompts and outputs. The European link is the main hurdle for an India-only team.",
+      "added": "2026-12-21"
     }
   ],
   "archive": [
@@ -16407,6 +16517,76 @@
       "link": "https://www.undp.org/india/news/call-applications-undp-generali-msme-insurance-innovation-challenge-india",
       "note": "Applications close 10 December 2026 via the online form linked as 'Apply here' on the UNDP call page (closing time not stated). Read the FAQ for formal eligibility before applying; the applicant webinar (27 Oct) has already happened. Earlier reports cited 20 Nov — the official page now shows 10 Dec.",
       "added": "2026-10-30"
+    },
+    {
+      "id": "birac-big",
+      "title": "BIRAC Biotechnology Ignition Grant (BIG)",
+      "org": "BIRAC (Dept of Biotechnology)",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh",
+      "amountMax": 5000000,
+      "deadline": "2026-12-21",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Biotech",
+        "Healthtech",
+        "Agritech"
+      ],
+      "equity": "No equity",
+      "summary": "BIRAC's flagship early-stage grant to take biotech ideas to proof-of-concept, managed through partner bio-incubators.",
+      "eligibility": [
+        "Biotech / life-science innovation",
+        "Individuals or startups (DPIIT/company as per call)"
+      ],
+      "benefits": [
+        "Grant up to ₹50 lakh over ~18 months",
+        "Mentoring by BIG partners"
+      ],
+      "link": "https://birac.nic.in/cfp.php",
+      "note": "No BIG call is open. BIRAC's call page, checked on 21 December 2026, shows the 25th call (1–30 November 2025) as the most recent one. BIG runs as dated calls, so use the time to prepare. BIRAC's SBIRI, BIPP and PACE calls are open until 31 January 2027, 5:30 PM, and are listed separately on this site.",
+      "added": "2026-10-30"
+    },
+    {
+      "id": "ieee-undp-genai-for-good-cities-2026",
+      "title": "GenAI for Good Challenge — Cities Edition (Prototype + Pilot Grants)",
+      "org": "IEEE Humanitarian Technologies with UNDP (Istanbul Regional Hub)",
+      "type": "Challenge",
+      "amount": "US$10,000 prototype grant + up to US$30,000 pilot funding",
+      "amountMax": 3520000,
+      "deadline": "2026-12-13",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "GovTech",
+        "Urban Mobility",
+        "Energy Efficiency",
+        "Climate"
+      ],
+      "equity": "No equity",
+      "summary": "Open-source generative AI challenge for three city problems set by UNDP partner municipalities: a multilingual transit-planning assistant for Pristina, an energy-efficiency investment adviser for Rivne and a green-cadastre data tool for Skopje. Nine teams get US$10,000 each to prototype, and up to three move on to city pilots with up to US$30,000 more.",
+      "eligibility": [
+        "Open to teams of technologists and innovators worldwide; Indian residents can apply",
+        "Teams apply as informal groups of at least two people aged 18 or over, so founders enter as individuals rather than as a registered company",
+        "The application has two parts: a technical assessment and a narrative proposal",
+        "Code you build has to be released under an open-source licence"
+      ],
+      "benefits": [
+        "US$10,000 (about ₹8.8 lakh) for each of nine teams picked to build a prototype",
+        "Up to US$30,000 (about ₹26.4 lakh) more for up to three teams chosen to pilot with a city",
+        "A real deployment partner: a municipal government in the Western Balkans or Ukraine"
+      ],
+      "link": "https://www.undp.org/index%2Ephp/node/613176",
+      "note": "UNDP's announcement of 5 Nov 2026 gives 13 Dec 2026 as the deadline. A secondary listing says it closes at 11:59 PM US Eastern on 13 Dec, which is 10:29 AM IST on 14 Dec, so Indian applicants should finish by the evening of 13 Dec IST. The problems are about European cities, not Indian ones. The pilot money depends on a separate agreement with the city. Apply through IEEE HT's GenAI for Good page (ieeeht.org/get-involved/funding-opportunities/genai-for-good/).",
+      "added": "2026-12-01"
     }
   ]
 }
