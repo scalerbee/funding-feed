@@ -1,6 +1,667 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "climafii-alliance-india-cohort-3-2027",
+      "title": "ClimaFii Alliance India Cohort 3 — US$70,000 Interest-Free Loan for Clean-Energy Enterprises Serving Micro-Entrepreneurs",
+      "org": "Upaya Social Ventures (India partner of the ClimaFii Alliance, with Accion and Shell Foundation)",
+      "type": "Debt",
+      "amount": "US$70,000 interest-free loan (~₹61.6 lakh)",
+      "amountMax": 6160000,
+      "deadline": "2027-01-15",
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Clean Energy",
+        "Climate",
+        "Agriculture",
+        "Waste & Circular Economy",
+        "Mobility",
+        "Bioenergy",
+        "Livelihoods"
+      ],
+      "equity": "No equity",
+      "summary": "A ten-month programme for India-based, impact-first businesses that sell, distribute or finance clean-energy products used by micro-entrepreneurs, giving each selected company a no-interest loan of US$70,000 plus hands-on support. Upaya may separately invest in up to three participants.",
+      "eligibility": [
+        "For-profit company registered and operating in India, at a mid-growth stage",
+        "Makes, distributes, aggregates, imports or retails clean-energy solutions for micro-entrepreneurs (buy-back arrangements are a plus)",
+        "Able to reach roughly 3,000–5,000 micro-entrepreneurs and create dignified jobs or livelihoods",
+        "Preference for low-income states/districts and for women founders, women-heavy teams or women micro-entrepreneur customers",
+        "Must commit to the full ten-month programme"
+      ],
+      "benefits": [
+        "US$70,000 no-interest loan on business-friendly terms",
+        "Investment-readiness guidance and access to expert advisers",
+        "Impact measurement support and market linkages",
+        "End-user financing and insurance links through Accion's climate resilience initiative",
+        "Help reaching follow-on funding; possible equity, debt or impact-linked investment from Upaya for up to 3 firms"
+      ],
+      "link": "https://www.upayasv.org/climafii-alliance",
+      "note": "Applications close 15 January 2027 (no closing time given); apply via the F6S form linked from Upaya's page. This is a repayable loan, not a grant. Required documents are not listed publicly. Third cohort was announced by Accion on 17 Dec 2026, which also mentioned catalytic funding of US$55,000–70,000.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "mit-solve-sanofi-climate-health-resilience-youth-2027",
+      "title": "MIT Solve × Sanofi Foundation Climate-Health Resilience for Youth Challenge — US$325,000 Pool (India & Brazil)",
+      "org": "MIT Solve with the Sanofi Foundation",
+      "type": "Challenge",
+      "amount": "US$325,000 pool shared by up to 6 teams (about 3 from India)",
+      "amountMax": 0,
+      "deadline": "2027-01-20",
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Health",
+        "Climate",
+        "Youth",
+        "Social Impact"
+      ],
+      "equity": "No equity",
+      "summary": "An open call for youth-led solutions that protect children's and young people's health from climate change or make health systems in India and Brazil more climate-resilient. Up to six winners (roughly three per country) share US$325,000 and get MIT Solve and Sanofi Foundation support.",
+      "eligibility": [
+        "Team must be youth-led or youth-driven (young people aged 15–24 in leadership roles); the formal team lead must be 18 or older",
+        "Based in and led by innovators from India and/or Brazil (outside teams operating there are allowed but not preferred)",
+        "Solution must be at pilot (with a clear scale plan), growth (preferred) or scale stage; concept and prototype stages are not eligible",
+        "Registered non-profits are preferred, but for-profit and hybrid entities can apply",
+        "Excluded: government-led projects, mitigation-only work (e.g. CO2 reduction, clean cooking fuels), clinical/basic research, construction or vehicle purchases"
+      ],
+      "benefits": [
+        "Share of a US$325,000 prize pool (per-team amounts not stated)",
+        "One-on-one check-ins for feedback and problem-solving",
+        "Entry into the Sanofi Foundation grantee network for peer learning",
+        "Backing from the MIT Solve community"
+      ],
+      "link": "https://solve.mit.edu/challenges/climate-health-resilience-for-youth",
+      "note": "Closes 20 January 2027 at 12:00 pm EST (10:30 pm IST). Applications must be in English, submitted on the Solve platform; applicants must own rights to any background IP included. Finalists notified 4 Mar 2027, interviews 6 Apr 2027, winners announced 5 May 2027. No fee mentioned. amountMax left at 0 because the per-team split is not published.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "semicon-2-0-commercial-chip-design-support",
+      "title": "Semicon 2.0 Design Pillar — 50% Co-funding up to ₹15 Crore for Commercial Chip & IP Design",
+      "org": "India Semiconductor Mission (ISM), Ministry of Electronics & IT",
+      "type": "Grant",
+      "amount": "50% of project cost, up to ₹15 crore per application",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Electronics",
+        "Deep Tech",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "Under Pillar 1 (Design) of the ₹1.27 lakh crore Semicon 2.0 programme, startups and MSMEs designing their own semiconductor IP cores, chips or SoCs for commercial markets can get milestone-linked support covering half the project cost. Design guidelines were released on 19 December 2026 and applications are taken on the ISM portal.",
+      "eligibility": [
+        "Startup or MSME incorporated and headquartered in India, with substantial operations and staff in India",
+        "Owned and controlled by Indian citizens or OCI cardholders",
+        "The chip, SoC or IP must be designed by the applicant and first launched commercially after 31 August 2026",
+        "IP developed with scheme support must remain in India"
+      ],
+      "benefits": [
+        "Milestone-linked funding of 50% of the approved project cost, capped at ₹15 crore per application",
+        "Can be combined with the separate deployment-linked incentive (9% of net sales) once products ship",
+        "Part of a multi-year national programme with projects supported for up to 6 years"
+      ],
+      "link": "https://ism.gov.in/schemes/semicon2.0/",
+      "note": "ISM's Semicon 2.0 page says applications are invited under Pillars 1–4 and the window stays open for three years from the date the guidelines were issued, so treat it as rolling. Apply via portal.ism.gov.in/submit-application: register, upload a Detailed Project Report, and pay the application fee plus GST. The 50%/₹15 crore figures come from press coverage of the Pillar 1 guidelines (19 Dec 2026); confirm against the official guidelines PDF before applying.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "semicon-2-0-deployment-linked-incentive",
+      "title": "Semicon 2.0 Deployment-Linked Incentive — 9% of Net Sales for 5 Years (up to ₹30 Crore per Application)",
+      "org": "India Semiconductor Mission (ISM), Ministry of Electronics & IT",
+      "type": "Grant",
+      "amount": "9% of net sales for 5 years; up to ₹30 crore per application, ₹120 crore per company",
+      "amountMax": 300000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Electronics",
+        "Deep Tech",
+        "Hardware"
+      ],
+      "equity": "No equity",
+      "summary": "The Design pillar of Semicon 2.0 pays chip-design companies an incentive of 9% of net sales for five years when their Indian-designed semiconductor IP, chips or SoCs are deployed in products. This replaces and expands the deployment-linked part of the earlier DLI scheme.",
+      "eligibility": [
+        "Company incorporated and headquartered in India and owned/controlled by Indian citizens or OCIs",
+        "Must own and have designed the semiconductor IP core, chip or SoC being deployed",
+        "Product must be in commercial deployment (net sales are the basis of the incentive)",
+        "Scheme-supported IP must stay in India"
+      ],
+      "benefits": [
+        "Reimbursement of 9% of net sales of the deployed design for five years",
+        "Cap of ₹30 crore per application and ₹120 crore per company across related entities",
+        "Non-dilutive, sales-linked support that rewards scale-up rather than R&D spend"
+      ],
+      "link": "https://ism.gov.in/schemes/semicon2.0/",
+      "note": "Applications go through the ISM portal (portal.ism.gov.in) and are open for three years from issue of the guidelines (Dec 2026). An application fee plus GST applies, and a Detailed Project Report is required. Rate and caps are from press reports on the Pillar 1 guidelines released 19 Dec 2026; check the official guidelines for the exact definition of net sales and related-entity rules.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dot-tec-testing-certification-reimbursement",
+      "title": "DoT Reimbursement of Telecom Testing & Certification Charges — up to 75% (Max ₹50 Lakh) for Startups and MSEs",
+      "org": "Department of Telecommunications (Telecommunication Engineering Centre), implemented by TCOE India",
+      "type": "Grant",
+      "amount": "75% for startups, 60% micro, 50% small; up to ₹50 lakh per entity",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Telecom",
+        "Electronics",
+        "Hardware",
+        "IoT"
+      ],
+      "equity": "No equity",
+      "summary": "DoT refunds a large share of the lab testing and certification fees that telecom startups and small manufacturers pay to get products certified under MTCTE or TEC voluntary certification. The scheme has a ₹25 crore pool and runs for two years from implementation (applications opened March 2025) or until funds run out.",
+      "eligibility": [
+        "DPIIT-recognised startup, or a Micro/Small enterprise with Udyam registration",
+        "Incorporated in India",
+        "Annual revenue has not crossed ₹5 crore in any year since incorporation; startups must also have raised no more than ₹10 crore in total",
+        "Testing done at TEC/NCCS designated or recognised labs (or NABL labs where no designated lab exists) and certificate issued by TEC under MTCTE or voluntary certification"
+      ],
+      "benefits": [
+        "Reimbursement of 75% of testing and certification charges for startups, 60% for micro and 50% for small enterprises",
+        "Up to ₹50 lakh per beneficiary over the life of the scheme",
+        "Payment released to the applicant within about a week of approval"
+      ],
+      "link": "https://dot.gov.in/sites/default/files/Guidelines%20for%20implementation%20of%20Scheme%20for%20reimbursement%20of%20Testing%20and%20Certification%20Charges%20for%20Start-ups%20and%20Telecom%20MSEs.pdf",
+      "note": "Apply online at tec.gov.in/tcrs. Claims must be filed within 3 months of the product certificate's issue date, and applications received by the 20th of the last month of a quarter are processed that quarter (next cut-off 20 March 2027). The scheme lasts two years from its implementation date or until the ₹25 crore allocation is used up; applications opened 10 March 2025, so it may wind down around March 2027. R&D control tests are not covered. Documents: incorporation certificate, audited accounts, DPIIT/Udyam certificate, lab accreditation, test reports, invoices and fee receipts, revenue/funding undertaking, cancelled cheque, PAN, and a no-double-claim declaration.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "msme-competitive-lean-scheme",
+      "title": "MSME Competitive (LEAN) Scheme — Government Pays 90% of Lean Consultancy Costs",
+      "org": "Ministry of MSME (Office of the Development Commissioner, MSME)",
+      "type": "Grant",
+      "amount": "90% of handholding and consultancy cost (plus extra 5% in some cases)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "Operations"
+      ],
+      "equity": "No equity",
+      "summary": "Udyam-registered MSMEs can take a lean pledge and move through Basic, Intermediate and Advanced levels of lean manufacturing practice, with the Ministry of MSME covering 90% of the cost of the lean consultants who guide them. The aim is to cut waste and lift productivity and quality.",
+      "eligibility": [
+        "Any MSME registered on the Udyam portal",
+        "Common Facility Centres under the SFURTI and MSE-CDP cluster schemes are also eligible",
+        "Must register on the LEAN portal and take the Lean Pledge before starting the levels"
+      ],
+      "benefits": [
+        "Government covers 90% of implementation costs for handholding and consultancy fees",
+        "Extra 5% support for women-, SC- or ST-owned MSMEs, units in the North East and SFURTI cluster units",
+        "Further 5% when an MSME joins through an industry association or OEM and completes all levels",
+        "Structured progression and certification across Basic, Intermediate and Advanced lean levels"
+      ],
+      "link": "https://dcmsme.gov.in/CLCS_TUS_Scheme/Lean_Manufacturing/Scheme_Guidelines.aspx",
+      "note": "Rolling enrolment at lean.msme.gov.in; no closing date shown on the DC-MSME page. The 90% share and extra-5% top-ups come from the scheme's 2023 launch coverage. The detailed fee per level is in the operational guidelines (dated 7 Oct 2022) linked from the DC-MSME page. Contact: Director, DC-MSME (vinamra.mishra@gov.in, 011-23061756).",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "echoing-green-talent-platform-2027-fellowship",
+      "title": "Echoing Green Talent Platform — Route to the US$100,000 Echoing Green Fellowship (First Intake Closes 31 Mar 2027)",
+      "org": "Echoing Green (New York-based non-profit)",
+      "type": "Fellowship",
+      "amount": "US$100,000 stipend over 18 months (Fellowship); Talent Platform membership is free",
+      "amountMax": 8800000,
+      "deadline": "2027-03-31",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Social impact",
+        "Any sector"
+      ],
+      "equity": "No equity",
+      "summary": "Echoing Green now selects its Fellows through a free Talent Platform. Founders answer three short questions to join, and members are later invited to apply for the Fellowship, which gives US$100,000 in seed funding over 18 months plus leadership and wellbeing support.",
+      "eligibility": [
+        "Founder or co-founder of a new social-impact organisation; only one founder per organisation submits",
+        "Open to any nationality in any country, with no education requirement",
+        "Non-profit, for-profit and hybrid models are all accepted, and incorporation is not required",
+        "Must be past the bare-idea stage (serving even a few known people counts), and the model should be new rather than an established one",
+        "Earlier Fellowship rules required applicants to be 18 or older, proficient in English and working full time on the venture"
+      ],
+      "benefits": [
+        "Free one-year Talent Platform membership with curated resources, webinars and partner connections",
+        "Members are invited to apply when the Fellowship opens",
+        "Fellows receive US$100,000 over 18 months, plus leadership development, wellbeing support, convenings and pro-bono experts"
+      ],
+      "link": "https://echoinggreen.org/fellowship/talent-platform/",
+      "note": "First Talent Platform intake window closes 31 March 2027; the page gives no time of day, and later windows are tentatively July and October 2027. Joining the platform does not guarantee an invitation to apply. For-profit Fellows get the money as a recoverable grant, which may have to be repaid if the company passes valuation or profit thresholds. Echoing Green does not sponsor US work permits.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "elemental-impact-rolling-climate-funding",
+      "title": "Elemental Impact — Rolling Catalytic Capital for Climate Startups (Strategy & Project Tracks; up to US$5M via Data Center Initiative)",
+      "org": "Elemental Impact (US 501(c)(3) non-profit climate investor, formerly Elemental Excelerator)",
+      "type": "Equity",
+      "amount": "Set case by case; Data Center Innovation Initiative US$500K–5M per project",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Climate",
+        "Energy",
+        "Industry",
+        "Built environment",
+        "Food & agriculture",
+        "Nature",
+        "Water",
+        "Transportation"
+      ],
+      "equity": "Varies",
+      "summary": "This non-profit climate investor takes applications all year for two tracks. The Strategy Track backs pre-seed and seed companies working on go-to-market, and the Project Track funds first-of-a-kind or early commercial deployments for Series A and later companies. Payments are tied to milestones.",
+      "eligibility": [
+        "For-profit, stand-alone climate company with a new technology or business model",
+        "At least three full-time staff and at least a working prototype",
+        "Strategy Track usually pre-seed or seed; Project Track is for Series A and beyond",
+        "Companies from any country can apply, and relocation is not required"
+      ],
+      "benefits": [
+        "Catalytic capital paid against deployment or commercial milestones",
+        "Coaching and strategic support (Strategy Track runs about 9 months at 2–4 hours a week; projects last 12–18 months)",
+        "The Data Center Innovation Initiative offers US$500K–5M per project to up to 10 startups through 2027"
+      ],
+      "link": "https://elementalimpact.com/apply",
+      "note": "No deadline; applications are reviewed on a rolling basis, but only some applicants hear back for diligence. Instruments include a SAFE, a development SAFE (D-SAFE), convertible notes, direct investment or debt, so expect equity or equity-like terms. Most portfolio projects so far have been US-focused, so Indian applicants should show how the project would be deployed.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "startup-wise-guys-b2b-saas-accelerator-rolling",
+      "title": "Startup Wise Guys B2B Accelerator — Up to €100,000 Convertible Investment (Rolling, Hybrid from Tallinn)",
+      "org": "Startup Wise Guys (Estonia-based accelerator and VC)",
+      "type": "Accelerator",
+      "amount": "Up to €100,000 convertible investment + €250,000 follow-on opportunity",
+      "amountMax": 10300000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "B2B SaaS",
+        "AI & automation",
+        "Cybersecurity",
+        "Sustainability",
+        "Connectivity"
+      ],
+      "equity": "Takes equity",
+      "summary": "This is a hybrid B2B accelerator, about 80% online, with 2–3 weeks on site in Tallinn or another European hub. It invests up to €100,000 through a convertible instrument and offers a possible €250,000 follow-on. Applications are reviewed first come, first served, with no fixed deadline.",
+      "eligibility": [
+        "B2B startups only (B2B2C occasionally accepted; B2C not accepted)",
+        "Working MVP with some early customers, MRR or revenue",
+        "At least two co-founders or team members working full time",
+        "No country restriction, but sessions follow Eastern European Time"
+      ],
+      "benefits": [
+        "Convertible investment of up to €100,000, with a possible €250,000 follow-on",
+        "Access to 350+ mentors, 200+ investors and 600+ alumni founders",
+        "Weekly one-on-ones with a mentor, workshops and Demo Day pitch preparation",
+        "Support after graduation with fundraising"
+      ],
+      "link": "https://startupwiseguys.com/?p=23899",
+      "note": "No closing date; reviewed first come, first served. The headline investment includes a €35,000 programme cost, so the net cash is lower; ask for the investment-deal terms (equity %) before signing. The programme runs about 14 weeks of modules over about 5 months, and teams must budget for 2–3 weeks of travel to Europe.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "south-park-commons-bangalore-membership",
+      "title": "South Park Commons Bangalore — Free Founder Community with Investment from US$100K Upward",
+      "org": "South Park Commons (SPC)",
+      "type": "Equity",
+      "amount": "Membership free; SPC fund writes cheques from US$100K to US$10M+ with flexible terms",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Frontier technology",
+        "AI",
+        "Deep tech",
+        "Any sector"
+      ],
+      "equity": "Varies",
+      "summary": "SPC runs an in-person community for founders and researchers exploring frontier technology, with a space in Bangalore as well as in San Francisco and New York. Membership costs no fee and takes no equity, and the SPC fund can invest from US$100K to US$10M+ in members' companies.",
+      "eligibility": [
+        "Must be based in Bangalore (or SF/NYC) and work from the SPC space at least three days a week",
+        "Mainly for founders and technical experts exploring frontier tech; full-time commitment generally expected",
+        "People with an existing company, and current students, may apply",
+        "Founding teams submit a single interest form; no visa sponsorship"
+      ],
+      "benefits": [
+        "No-fee, no-equity membership in a curated founder and researcher community",
+        "Possible investment from the SPC fund of US$100K to US$10M+ on flexible terms",
+        "A path to SPC's separate Founder Fellowship (US$400K for 7% plus US$600K in the next round) when its cohorts open"
+      ],
+      "link": "https://www.southparkcommons.com/faq",
+      "note": "Interest form at southparkcommons.com/apply. Good fits are invited to interview, and the process takes about 2–4 weeks. Membership does not guarantee investment; SPC takes no investment rights in companies started by members who joined without funding. The Founder Fellowship itself is cohort-based: its last call closed 2 August 2026 and no new cohort was open on 22 Dec 2026.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "retool-for-startups-60k",
+      "title": "Retool for Startups — 100% Off for a Year (up to US$60,000)",
+      "org": "Retool",
+      "type": "Grant",
+      "amount": "Up to US$60,000 (100% off Team/Business plan for 1 year)",
+      "amountMax": 5280000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Software",
+        "Any sector"
+      ],
+      "equity": "No equity",
+      "summary": "Retool gives a coupon that covers its monthly Team or Business plan in full for the first year, worth up to US$60,000, and then 25% off in year two. It suits startups building internal tools, admin panels and AI workflows.",
+      "eligibility": [
+        "Raised under US$10 million in total (bootstrapped, angel, debt, pre-seed, seed or Series A)",
+        "Founded within the last 10 years",
+        "New Retool customer"
+      ],
+      "benefits": [
+        "100% off a monthly Team or Business plan for 12 months (up to US$60K)",
+        "25% off a paid plan in the second year",
+        "Partner deals and startup playbooks"
+      ],
+      "link": "https://retool.com/startups",
+      "note": "Rolling. You must first upgrade to a monthly Team or Business plan, which needs a card on file, and then submit the form. Once approved, the discount applies to the first invoice at the end of the first billing cycle. Annual plans are not covered.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "algolia-startup-program-10k",
+      "title": "Algolia Startup Program — US$10,000 in Search & Discovery Credits",
+      "org": "Algolia",
+      "type": "Grant",
+      "amount": "US$10,000 in credits for 12 months",
+      "amountMax": 880000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Software",
+        "E-commerce",
+        "SaaS",
+        "AI search"
+      ],
+      "equity": "No equity",
+      "summary": "Algolia gives young startups US$10,000 in credits, valid for 12 months, for its hosted search and AI discovery APIs, plus partner perks and training through Algolia Academy.",
+      "eligibility": [
+        "Company less than 7 years old",
+        "Raised less than US$15 million in total",
+        "New Algolia customers only"
+      ],
+      "benefits": [
+        "US$10,000 in Algolia credits valid for 12 months",
+        "Partner SaaS credits (e.g. Datadog, Notion) and early feature access",
+        "Algolia Academy training, support, and a chance to be featured on Algolia's blog"
+      ],
+      "link": "https://www.algolia.com/industries/startups",
+      "note": "Rolling; you apply through the 'Apply for $10k in credits' support form. Algolia changed its startup-programme terms on 7 Sept 2026, so check the current terms before relying on older descriptions. Unused credits lapse after 12 months.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "wb-bangla-swanirbhar-karmasansthan-prakalpa",
+      "title": "West Bengal Bangla Swanirbhar Karmasansthan Prakalpa (BSKP) — Bank Loan up to ₹10 Lakh (₹25 Lakh for Groups) with 20% State Subsidy",
+      "org": "Society for Self-Employment of Unemployed Youth, Government of West Bengal (Employment Bank)",
+      "type": "Debt",
+      "amount": "Loan up to ₹10 lakh (individual) / ₹25 lakh (group); 20% subsidy capped at ₹1 lakh / ₹2.5 lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "West Bengal",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Micro-enterprise"
+      ],
+      "equity": "No equity",
+      "summary": "A continuing West Bengal scheme that backs new non-farm micro-enterprises through bank loans, with the state paying 20% of the project cost as a grant. Individuals ('Atma Maryada') can borrow up to ₹10 lakh and groups of five or more ('Atma Samman') up to ₹25 lakh.",
+      "eligibility": [
+        "Unemployed West Bengal residents aged 18–45 on the date of application, registered with an employment exchange",
+        "Monthly family income of no more than ₹15,000 (applies to every group member's family)",
+        "Groups need at least five members from the same locality, with only one member per family",
+        "Central/state government and PSU employees cannot apply"
+      ],
+      "benefits": [
+        "State subsidy of 20% of project cost — up to ₹1 lakh for individuals and ₹2.5 lakh for groups",
+        "Bank finance up to ₹10 lakh (individual) or ₹25 lakh (group)",
+        "Covers both urban and rural non-agricultural ventures"
+      ],
+      "link": "https://www.employmentbankwb.gov.in/bskp.php",
+      "note": "Subsidy is released only after the applicant has put in the 10% own contribution/margin money. Forms are collected from the Block, municipality/borough self-help group or self-employment office; the official page does not list documents or an online portal. Better suited to micro-enterprises than tech startups.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tn-twees-women-entrepreneur-empowerment-scheme",
+      "title": "Tamil Nadu Women Entrepreneur Empowerment Scheme (TWEES) — 25% Subsidy up to ₹2 Lakh on Projects up to ₹10 Lakh",
+      "org": "Department of MSME, Government of Tamil Nadu (via District Industries Centres)",
+      "type": "Debt",
+      "amount": "Bank loan for projects up to ₹10 lakh; 25% capital subsidy capped at ₹2 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading"
+      ],
+      "equity": "No equity",
+      "summary": "Launched in late 2025 to create one lakh women entrepreneurs over five years, TWEES gives women (and transgender persons) a bank loan for a new enterprise with a 25% state subsidy capped at ₹2 lakh, plus skills training and marketing help.",
+      "eligibility": [
+        "Women or transgender persons domiciled in Tamil Nadu with a family ration card, aged 18–55",
+        "No minimum education or income ceiling; only one person per family",
+        "New enterprises only, in manufacturing, service or trading (direct farming and animal husbandry excluded)",
+        "Priority for SC/ST, transgender persons, persons with disabilities, widows/destitute women and BPL families"
+      ],
+      "benefits": [
+        "25% capital subsidy, up to ₹2 lakh",
+        "Bank loan covering about 95% of a project cost of up to ₹10 lakh (promoter puts in at least 5%)",
+        "Skill-development training and marketing guidance"
+      ],
+      "link": "https://www.msmeonline.tn.gov.in/index.php",
+      "note": "Apply online on the TN MSME portal (Schemes → TWEES) after registering. Typical documents: Aadhaar, ration card, detailed project report, community certificate, vendor quotation with GSTIN, photo, bank passbook copy and an affidavit (plus disability/widow/BPL certificate if relevant). Core figures confirmed on the Nilgiris district notice (P.R. No. 733, 26-11-2025); document list and age band come from a secondary summary — re-check on the portal. No interest subvention.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tn-uyegp-unemployed-youth-employment-generation",
+      "title": "Tamil Nadu UYEGP — Loan up to ₹15 Lakh with 25% Subsidy (max ₹3.75 Lakh) for Young First-Time Entrepreneurs",
+      "org": "Department of MSME, Government of Tamil Nadu (via District Industries Centres)",
+      "type": "Debt",
+      "amount": "Loan up to ₹15 lakh; 25% subsidy capped at ₹3.75 lakh",
+      "amountMax": 1500000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Trading"
+      ],
+      "equity": "No equity",
+      "summary": "Tamil Nadu's Unemployed Youth Employment Generation Programme gives bank loans to young people starting a small manufacturing, service or trading unit, with the state covering 25% of the project cost as a subsidy of up to ₹3.75 lakh.",
+      "eligibility": [
+        "Tamil Nadu residents starting a new enterprise",
+        "Minimum education: Class VIII pass",
+        "Age 18 and above, with a higher upper age limit for special categories (SC/ST/BC/MBC/minority/women/ex-servicemen/differently abled/transgender) — check current limits, which were raised recently",
+        "Must be unemployed / first-time entrepreneurs"
+      ],
+      "benefits": [
+        "State subsidy of 25% of project cost, up to ₹3.75 lakh",
+        "Bank loan of up to ₹15 lakh",
+        "Processed through the District Industries Centre"
+      ],
+      "link": "https://www.msmeonline.tn.gov.in/index.php",
+      "note": "The current loan cap (₹15 lakh) and subsidy cap (₹3.75 lakh) are from the TN MSME portal home page. Age and education rules come from an older district DIC page that still shows smaller caps, so confirm age limits and promoter contribution on the portal before applying. Apply online via msmeonline.tn.gov.in (UYEGP).",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kerala-saranya-women-self-employment",
+      "title": "Kerala Saranya Self-Employment Scheme for Women — ₹50,000 Loan with 50% Subsidy",
+      "org": "National Employment Service (Kerala), Department of Labour & Skills, Government of Kerala — via District Employment Exchanges",
+      "type": "Debt",
+      "amount": "₹50,000 loan, half of it a subsidy",
+      "amountMax": 50000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Micro-enterprise",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "A Kerala employment-exchange scheme that helps widowed, divorced and unmarried women (aged 30+) and other vulnerable women start a small business with a ₹50,000 loan, half of which is written off as a government subsidy.",
+      "eligibility": [
+        "Widows, divorced women, unmarried women aged 30 and above, and similar disadvantaged women",
+        "Registered with a Kerala employment exchange",
+        "Upper age limit 55",
+        "Annual family income of no more than ₹1 lakh"
+      ],
+      "benefits": [
+        "₹50,000 for a self-employment venture",
+        "50% of the amount is a subsidy",
+        "Small monthly repayments (about ₹420)"
+      ],
+      "link": "https://kannur.nic.in/district-employment-exchange/",
+      "note": "Applications go to the District Employment Officer and are placed before a committee chaired by the District Collector. The official page gives no deadline or document list — contact the local employment exchange. A livelihood loan rather than a startup grant.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kerala-multipurpose-service-centres-job-clubs",
+      "title": "Kerala Multipurpose Service Centres / Job Clubs — Loan up to ₹10 Lakh with 25% Subsidy (max ₹2 Lakh)",
+      "org": "National Employment Service (Kerala), Department of Labour & Skills, Government of Kerala — via District Employment Exchanges",
+      "type": "Debt",
+      "amount": "Loan up to ₹10 lakh; 25% subsidy capped at ₹2 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Services",
+        "Manufacturing",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Kerala employment-exchange scheme for young registered job-seekers who team up to start a service centre or small enterprise; projects up to ₹10 lakh get bank finance with a 25% subsidy of up to ₹2 lakh.",
+      "eligibility": [
+        "Literate and registered with a Kerala employment exchange",
+        "Aged 21–40 (5 years' relaxation for SC/ST and persons with disabilities, 3 years for OBC)",
+        "Students are not eligible",
+        "Applications accepted at any time on the prescribed form"
+      ],
+      "benefits": [
+        "Bank loan up to ₹10 lakh",
+        "25% subsidy, up to ₹2 lakh",
+        "District-level committee approval and bank linkage handled through the employment exchange"
+      ],
+      "link": "https://kannur.nic.in/district-employment-exchange/",
+      "note": "Submit to the exchange where you are registered. The District Employment Officer forwards it to a district committee chaired by the District Panchayat President, which then sends it to a bank. The official page does not state the income limit. A livelihood scheme rather than a startup grant.",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kerala-kaivalya-differently-abled-self-employment",
+      "title": "Kerala Kaivalya Self-Employment Scheme for Differently Abled — Up to ₹1 Lakh with 50% Subsidy",
+      "org": "National Employment Service (Kerala), Department of Labour & Skills, Government of Kerala — via District Employment Exchanges",
+      "type": "Debt",
+      "amount": "₹50,000 (up to ₹1 lakh if needed); 50% subsidy",
+      "amountMax": 100000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Micro-enterprise",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "Kerala employment-exchange scheme that funds self-employment ventures by registered unemployed persons with disabilities, giving ₹50,000 (up to ₹1 lakh when the project needs it) with half as a subsidy.",
+      "eligibility": [
+        "Registered unemployed persons with disabilities, with a valid Kerala employment exchange registration",
+        "Prescribed medical certificate of disability",
+        "Literate, aged 21–55, not a student",
+        "Annual family income of no more than ₹2 lakh"
+      ],
+      "benefits": [
+        "₹50,000, which can rise to ₹1 lakh for larger projects",
+        "50% of the amount is a subsidy",
+        "For severe disabilities, a close relative may be allowed to run the venture"
+      ],
+      "link": "https://kannur.nic.in/district-employment-exchange/",
+      "note": "Apply through your District Employment Exchange; the official page gives no detailed application steps or deadlines. Repayment is in small monthly instalments (about ₹420).",
+      "added": "2026-12-22"
+    },
     {
       "id": "nidhi-prayas",
       "title": "NIDHI-PRAYAS",
@@ -1411,43 +2072,6 @@
       ],
       "link": "https://www.southsummit.io/startup-competition/",
       "note": "Applications close 31 Jan 2027; you can save a draft and edit until then. Around 400 startups are pre-selected in February and the 100 finalists are told in the second week of April. Entry and participation are free, but travel and accommodation to Madrid are at your own cost.",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "south-summit-brazil-2027-startup-competition",
-      "title": "South Summit Brazil 2027 — Startup Competition (Porto Alegre)",
-      "org": "South Summit",
-      "type": "Challenge",
-      "amount": "No cash prize; stage pitch, mentoring and investor access",
-      "amountMax": 0,
-      "deadline": "2026-12-14",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "All sectors"
-      ],
-      "equity": "No equity",
-      "summary": "South Summit's Latin American edition selects 50 startups from anywhere in the world to pitch to international investors, corporates and media in Porto Alegre in April 2027. A useful, free entry point for Indian startups eyeing Brazil and the wider LatAm market.",
-      "eligibility": [
-        "Startups from any country — Indian startups can apply",
-        "Any sector and any stage of development",
-        "Finalists must be able to travel to Porto Alegre, Brazil, for the event on 14–16 April 2027",
-        "Selection is by an expert committee that includes potential investors"
-      ],
-      "benefits": [
-        "3-minute stage pitch in front of international investors, corporates and press",
-        "Competition awards for Best Team, Most Scalable, Most Disruptive, Most Sustainable and Global Winner",
-        "Mentoring and training sessions in March 2027 and networking with other finalists and investors",
-        "50% off event tickets and special rates for a marketplace exhibition stand"
-      ],
-      "link": "https://www.southsummit.io/e/brazil/content/startup-competition-2027",
-      "note": "Registration is free and closes 14 Dec 2026. The jury picks 50 finalists in January and announces them in February 2027. There is no cash prize, and travel to Brazil is at your own cost — budget for it before applying.",
       "added": "2026-11-16"
     },
     {
@@ -6884,42 +7508,6 @@
       "link": "https://developer.intel.com/liftoff",
       "note": "No fees and no equity per the official page. Membership is self-paced (no cohorts). Intel does not publish credit amounts, so the value depends on what you are approved for; the public pages also do not show an application deadline.",
       "added": "2026-12-01"
-    },
-    {
-      "id": "entrepreneur-first-bangalore-ai-infra-2027",
-      "title": "Entrepreneur First — Bangalore AI Infra 2027 Programme",
-      "org": "Entrepreneur First (EF)",
-      "type": "Accelerator",
-      "amount": "Equity-free living-cost grant + up to $250K investment",
-      "amountMax": 22000000,
-      "deadline": "2026-12-14",
-      "region": "National",
-      "stages": [
-        "Idea"
-      ],
-      "sectors": [
-        "AI",
-        "AI Infrastructure",
-        "Deep Tech"
-      ],
-      "equity": "Varies",
-      "summary": "A new AI-infrastructure track from EF that brings together individual technical founders in Bangalore from February 2027, with no idea or cofounder needed. It runs 14 weeks in Bangalore, then 3 months in San Francisco, and teams that clear EF's investment committee can get up to $250K.",
-      "eligibility": [
-        "Individuals based in India (EF routes India-based applicants to its Bangalore programmes)",
-        "Early-career people with standout achievements compared with their peers; EF judges ambition and founder ability, not ideas",
-        "No cofounder or startup idea required; you can apply on your own",
-        "Must commit full-time and in person (Bangalore, then San Francisco)",
-        "You can apply to only one EF programme at a time"
-      ],
-      "benefits": [
-        "Talent Investment: an equity-free grant to cover living costs during the programme",
-        "Up to $250,000 equity investment for teams that pass the Investment Committee and move to San Francisco",
-        "Help finding a cofounder within the cohort",
-        "Three months in San Francisco after the Bangalore phase"
-      ],
-      "link": "https://apply.joinef.com/",
-      "note": "14 Dec 2026 is the first of two selection rounds (programme starts February 2027); the closing time is not published. EF's site does not give the grant amount or equity terms for this track. A third-party tracker reports $125K on a post-money SAFE for 8% plus $125K on an uncapped MFN SAFE for the US pathway, so confirm the terms with EF. This is separate from the general EF Bangalore Winter 2027 programme that is already listed. It is India-based, so consider tagging the region as National.",
-      "added": "2026-12-02"
     },
     {
       "id": "auth0-for-startups-free-year",
@@ -15912,6 +16500,79 @@
     }
   ],
   "archive": [
+    {
+      "id": "south-summit-brazil-2027-startup-competition",
+      "title": "South Summit Brazil 2027 — Startup Competition (Porto Alegre)",
+      "org": "South Summit",
+      "type": "Challenge",
+      "amount": "No cash prize; stage pitch, mentoring and investor access",
+      "amountMax": 0,
+      "deadline": "2026-12-14",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "All sectors"
+      ],
+      "equity": "No equity",
+      "summary": "South Summit's Latin American edition selects 50 startups from anywhere in the world to pitch to international investors, corporates and media in Porto Alegre in April 2027. A useful, free entry point for Indian startups eyeing Brazil and the wider LatAm market.",
+      "eligibility": [
+        "Startups from any country — Indian startups can apply",
+        "Any sector and any stage of development",
+        "Finalists must be able to travel to Porto Alegre, Brazil, for the event on 14–16 April 2027",
+        "Selection is by an expert committee that includes potential investors"
+      ],
+      "benefits": [
+        "3-minute stage pitch in front of international investors, corporates and press",
+        "Competition awards for Best Team, Most Scalable, Most Disruptive, Most Sustainable and Global Winner",
+        "Mentoring and training sessions in March 2027 and networking with other finalists and investors",
+        "50% off event tickets and special rates for a marketplace exhibition stand"
+      ],
+      "link": "https://www.southsummit.io/e/brazil/content/startup-competition-2027",
+      "note": "Registration is free and closes 14 Dec 2026. The jury picks 50 finalists in January and announces them in February 2027. There is no cash prize, and travel to Brazil is at your own cost — budget for it before applying.",
+      "added": "2026-11-16"
+    },
+    {
+      "id": "entrepreneur-first-bangalore-ai-infra-2027",
+      "title": "Entrepreneur First — Bangalore AI Infra 2027 Programme",
+      "org": "Entrepreneur First (EF)",
+      "type": "Accelerator",
+      "amount": "Equity-free living-cost grant + up to $250K investment",
+      "amountMax": 22000000,
+      "deadline": "2026-12-14",
+      "region": "National",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "AI",
+        "AI Infrastructure",
+        "Deep Tech"
+      ],
+      "equity": "Varies",
+      "summary": "A new AI-infrastructure track from EF that brings together individual technical founders in Bangalore from February 2027, with no idea or cofounder needed. It runs 14 weeks in Bangalore, then 3 months in San Francisco, and teams that clear EF's investment committee can get up to $250K.",
+      "eligibility": [
+        "Individuals based in India (EF routes India-based applicants to its Bangalore programmes)",
+        "Early-career people with standout achievements compared with their peers; EF judges ambition and founder ability, not ideas",
+        "No cofounder or startup idea required; you can apply on your own",
+        "Must commit full-time and in person (Bangalore, then San Francisco)",
+        "You can apply to only one EF programme at a time"
+      ],
+      "benefits": [
+        "Talent Investment: an equity-free grant to cover living costs during the programme",
+        "Up to $250,000 equity investment for teams that pass the Investment Committee and move to San Francisco",
+        "Help finding a cofounder within the cohort",
+        "Three months in San Francisco after the Bangalore phase"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "14 Dec 2026 is the first of two selection rounds (programme starts February 2027); the closing time is not published. EF's site does not give the grant amount or equity terms for this track. A third-party tracker reports $125K on a post-money SAFE for 8% plus $125K on an uncapped MFN SAFE for the US pathway, so confirm the terms with EF. This is separate from the general EF Bangalore Winter 2027 programme that is already listed. It is India-based, so consider tagging the region as National.",
+      "added": "2026-12-02"
+    },
     {
       "id": "iima-ventures-ai-for-livelihoods-hackathon-2026",
       "title": "AI for Livelihoods Hackathon 2026 (Women's Economic Empowerment)",
