@@ -16567,6 +16567,152 @@
       "link": "https://www.100x.vc/apply",
       "note": "Rolling applications through the online form. This is an investment, not a grant: the note converts into 15% of future equity, so compare that dilution with other offers and read the iSAFE terms with a lawyer.",
       "added": "2026-12-21"
+    },
+    {
+      "id": "yc-spring-2027",
+      "title": "Y Combinator Spring 2027 Batch (X27)",
+      "org": "Y Combinator",
+      "type": "Accelerator",
+      "amount": "$500K standard deal (~₹4.4 crore)",
+      "amountMax": 44000000,
+      "deadline": "2027-02-22",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector agnostic",
+        "AI",
+        "Software",
+        "Hardware"
+      ],
+      "equity": "Takes equity",
+      "summary": "Y Combinator is taking applications for its Spring 2027 batch, which runs in person in San Francisco from March to June 2027. Every accepted company gets YC's standard $500,000 investment plus partner credits and deals.",
+      "eligibility": [
+        "Open to founders from any country, including Indian teams at idea stage or later",
+        "Accepted companies must be (or become) a US, Canada, Cayman or Singapore corporation; Indian companies usually need to set up a parent company abroad, and YC introduces lawyers for this",
+        "Founders should be able to attend the in-person batch in San Francisco from March to June 2027",
+        "Apply online on the YC site; shortlisted teams get a video interview"
+      ],
+      "benefits": [
+        "$125,000 on a post-money SAFE for 7% of the company",
+        "A further $375,000 on an uncapped MFN SAFE",
+        "More than $12M in partner credits and deals",
+        "Pro-rata rights for YC; YC says it charges companies no fees",
+        "Demo Day access to a large investor network"
+      ],
+      "link": "https://ycombinator.com/apply",
+      "note": "Deadline 22 Feb 2027, 8:00 pm Pacific time (about 9:30 am IST on 23 Feb). Applicants who meet the deadline should hear back by 12 March 2027. Late applications are still read but YC promises no response date. Catch: this is an equity deal (7% plus the MFN SAFE), and Indian companies typically have to flip to a foreign parent.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "mizoram-kailawn-2026",
+      "title": "Mizoram Kailawn 2026 Startup Competition",
+      "org": "Mizoram Startup Mission (MSUM), Planning & Programme Implementation Department, Government of Mizoram",
+      "type": "Challenge",
+      "amount": "Up to ₹2 lakh R&D and marketing support for winners",
+      "amountMax": 200000,
+      "deadline": "2026-12-31",
+      "region": "Mizoram",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "Mizoram Startup Mission's annual Kailawn competition is accepting entries until 31 December 2026. Winners become eligible for up to ₹2 lakh from MSUM's R&D and Marketing Support Fund, released against milestones.",
+      "eligibility": [
+        "Aspiring entrepreneurs and early-stage startups building a business in Mizoram",
+        "Apply through the MSUM online application form linked from the Kailawn 2026 event page",
+        "Winners are selected by MSUM; the support amount can be changed by MSUM's Executive Committee",
+        "Check the form for this year's exact criteria before applying"
+      ],
+      "benefits": [
+        "Up to ₹2 lakh for R&D and marketing for Kailawn winners",
+        "Milestone-based release of funds",
+        "Route into other MSUM schemes such as the Rahbi seed grant and the Ignition Fund",
+        "Visibility with Mizoram's startup ecosystem and government"
+      ],
+      "link": "https://startupmizoram.com/event-page/23",
+      "note": "Event page shows the window as 17 Nov to 31 Dec 2026; no closing time is given, so apply before 31 Dec. Winners must submit progress and financial reports. MSUM has not published whether the support is a grant or another instrument for this edition; confirm with mizoramstartupmission@msum.co.in.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "mizoram-startup-ignition-fund",
+      "title": "Mizoram Startup Ignition Fund",
+      "org": "Mizoram Startup Mission (MSUM), Planning & Programme Implementation Department, Government of Mizoram",
+      "type": "Equity",
+      "amount": "Up to ₹25 lakh (equity or debentures)",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Mizoram",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "IT",
+        "Agriculture",
+        "Renewable energy",
+        "Sector agnostic"
+      ],
+      "equity": "Varies",
+      "summary": "The state's accelerator fund invests up to ₹25 lakh in DPIIT-recognised startups operating in Mizoram that already have early traction. Money is given as equity, convertible debentures or non-convertible debentures over a 6-9 month acceleration period.",
+      "eligibility": [
+        "DPIIT-recognised startup",
+        "Registered and operating in Mizoram",
+        "Early-traction stage with high growth potential (IT, agriculture, renewable energy and similar sectors)",
+        "Selection on technology viability, market potential and contribution to Mizoram's development"
+      ],
+      "benefits": [
+        "Investment of up to ₹25 lakh, amount fixed by MSUM's Executive Committee",
+        "Flexible instrument: equity, convertible or non-convertible debentures, priced on valuation",
+        "6-9 month acceleration support with MSUM oversight"
+      ],
+      "link": "https://startupmizoram.com/page/75",
+      "note": "No fixed closing date; MSUM's Executive Committee sets intake windows, so email mizoramstartupmission@msum.co.in (phone +91 6909-180207) before applying. Documents: business plan covering technology, market and financial projections, plus a proposal on how the money will be used. Catch: this is investment, not a grant, and terms are agreed before release.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "iimcip-dst-nidhi-sss-seed-fund",
+      "title": "IIMCIP DST NIDHI Seed Support (NIDHI-SSS)",
+      "org": "IIM Calcutta Innovation Park (IIMCIP), under DST NIDHI Seed Support System",
+      "type": "Equity",
+      "amount": "Up to ₹50 lakh (average about ₹25 lakh)",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "West Bengal",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector agnostic",
+        "Deeptech",
+        "Product"
+      ],
+      "equity": "Takes equity",
+      "summary": "IIM Calcutta Innovation Park invests DST seed money in its resident incubatees through equity, equity-linked instruments or low-interest loans. Product and IP-rich startups get priority.",
+      "eligibility": [
+        "Private limited company registered in India with at least 51% Indian promoter shareholding (not a subsidiary of a foreign company)",
+        "At least two full-time directors and a formal business plan",
+        "Funding request below ₹50 lakh and willingness to share equity",
+        "Must be a resident IIMCIP incubatee for three months before investment"
+      ],
+      "benefits": [
+        "Seed investment averaging about ₹25 lakh, up to ₹50 lakh",
+        "Debt option at about 2-3% interest",
+        "Incubation, mentoring and investor access at IIM Calcutta Innovation Park"
+      ],
+      "link": "https://iimcip.org/iimcip_program/dst-nidhi-sss/",
+      "note": "Rolling; no published call dates or online form. Write to contact@iimcip.org with your business plan. After investment you must share audited annual accounts and monthly progress reports. The IIMCIP page also shows a headline figure of up to ₹1 crore, but its selection terms cap requests at ₹50 lakh.",
+      "added": "2026-12-23"
     }
   ],
   "archive": [
