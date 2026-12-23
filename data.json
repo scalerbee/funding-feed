@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "up-startup-policy-2026-pf-esi-reimbursement",
+      "title": "UP Startup Policy 2026 — Employer PF & ESI Contribution Reimbursed for 3 Years",
+      "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
+      "type": "Grant",
+      "amount": "100% of employer PF/ESI contribution for 3 years",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Uttar Pradesh reimburses the employer's share of Provident Fund and ESI contributions for payroll staff of young StartinUP-registered startups, for three years, to lower the cost of formal hiring.",
+      "eligibility": [
+        "Startup registered on the StartinUP portal (and DPIIT-recognised, UP-incorporated)",
+        "Company has been operating for no more than 3 years on the date of application",
+        "Employees must be on the company's own payroll",
+        "Applies where the employer contribution is below ₹21,000 per employee"
+      ],
+      "benefits": [
+        "Reimbursement of the employer's EPF and ESI contributions",
+        "Available for three years",
+        "Open to startups anywhere in the state"
+      ],
+      "link": "https://startupmission.up.gov.in/pages/state-schemes",
+      "note": "Rolling claim through the StartinUP portal. Keep EPFO/ESIC challans and payroll records as proof. No overall rupee cap is published; the per-employee contribution condition (below ₹21,000) applies. The policy is valid for five years from its July 2026 notification.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "hitachi-energy-innovation-challenge-2027",
+      "title": "Hitachi Energy Innovation Challenge 2027 — Up to US$35,000 per Winner to Build a Transformer-Factory MVP",
+      "org": "Hitachi Energy (Transformers Business Unit)",
+      "type": "Challenge",
+      "amount": "Up to US$35,000 per winner (3 winners) + paid contract",
+      "amountMax": 3080000,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Energy",
+        "Manufacturing",
+        "AI",
+        "Industrial Automation",
+        "Computer Vision"
+      ],
+      "equity": "No equity",
+      "summary": "A free-to-enter global open-innovation call from Hitachi Energy that picks one startup per track to build a six-month minimum viable product for its power-transformer factories, backed by up to US$35,000 and a paid contract. Indian startups can apply because any formally registered startup or scale-up worldwide is eligible.",
+      "eligibility": [
+        "Formally registered startup or scale-up from any country, including India",
+        "Must already have a commercially available solution that fits one of the three tracks",
+        "Team able to join a 10-day collaboration sprint and work with Hitachi Energy sites in Europe, North America or Asia",
+        "Software/AI entries must support secure enterprise or edge deployment and API integration",
+        "One application per track per company"
+      ],
+      "benefits": [
+        "Up to US$35,000 per winner to fund a six-month MVP",
+        "Paid contract to work directly with Hitachi Energy, with a possible pilot or commercial deal if results justify it",
+        "Shortlisted finalists pitch in person at a final in Zürich",
+        "Tracks: Dry by Design (transformers without a drying step), Rapid Inspection (automated inspection of cores and tank parts against drawings/3D models), Insulation & Components Intelligence (AI that captures expert operator know-how)"
+      ],
+      "link": "https://www.hitachienergy.com/news-and-events/events-and-webinars/2027/04/innovation-challenge-2027",
+      "note": "Applications close Sunday 31 January 2027 at 15:00 CET (7:30 PM IST). Entry is free and done through a short online form (company details, a 100-word description and 200-word answers on track fit, development stage and motivation). The page header shows a conflicting year; the event listing's 1 Dec 2026 – 31 Jan 2027 window is the one to rely on. Finalists must travel to Zürich for the final (date not yet published); IP terms are not stated on the page, so read the contract before signing.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "zendesk-for-startups-free-suite",
+      "title": "Zendesk for Startups — Zendesk Suite Free for 6 Months (up to 2 Years via Partners), up to 50 Agents",
+      "org": "Zendesk",
+      "type": "Grant",
+      "amount": "6 months free Zendesk Suite + Sell (up to 50 agents); up to 2 years via partner VCs/accelerators",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "SaaS",
+        "Customer Support",
+        "Any"
+      ],
+      "equity": "No equity",
+      "summary": "A rolling software-credit programme from Zendesk. Funded startups that are new to Zendesk get its customer-service suite and Sell CRM free for six months, or for one to two years if they come through a partner VC or accelerator.",
+      "eligibility": [
+        "Must be a new Zendesk customer: current and past paying customers are excluded",
+        "Must have raised outside funding (angel, pre-seed, seed, Series A or Series B)",
+        "Company must be under 10 years old",
+        "Fewer than 50 employees qualify directly; companies with 50–249 staff need a referral from a partner VC or accelerator",
+        "No country restriction is stated, so Indian startups can apply"
+      ],
+      "benefits": [
+        "A monthly credit for six months covering Zendesk Suite and Sell for up to 50 agents",
+        "Longer free periods of one or two years for startups referred by Zendesk's VC and accelerator partners",
+        "Access to the Startup Digital Hub, founder and CX-leader events, guides and webinars",
+        "Partner discounts, including offers from AWS, Notion and GitHub"
+      ],
+      "link": "https://www.zendesk.com/startups/",
+      "note": "Applications are rolling, with no closing date. Apply while you are on a free trial, not after starting a paid plan, because the credit can only be added during the trial. Zendesk reviews each application, can refuse or withdraw access, and tells you the outcome by email. The credit does not cover add-ons, integrations, Talk minutes, phone numbers or consulting. When the free period ends, the card on file is charged automatically unless you cancel or downgrade in Admin Center.",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "angrau-poshan-agri-startup-seed-grant-cohort-10",
+      "title": "ANGRAU Agribusiness Incubation, 10th Cohort: Seed Grant up to ₹25 Lakh for Agri Startups (Tirupati)",
+      "org": "Agri Innovations & Entrepreneurship Development Cell (Poshan incubator), Acharya N.G. Ranga Agricultural University (ANGRAU), RARS Tirupati, under RKVY-RAFTAAR",
+      "type": "Grant",
+      "amount": "Up to ₹25 lakh grant-in-aid",
+      "amountMax": 2500000,
+      "deadline": "2027-01-03",
+      "region": "Andhra Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agriculture",
+        "Agritech",
+        "Food Processing",
+        "Allied Sectors"
+      ],
+      "equity": "No equity",
+      "summary": "The agribusiness incubator at ANGRAU in Tirupati is taking applications for the 10th cohort of its Startup Agribusiness Incubation Programme. Agri startups that already have a minimum viable product can be put forward for seed-stage grant-in-aid of up to ₹25 lakh under the Centre's RKVY-RAFTAAR scheme.",
+      "eligibility": [
+        "Startups working in agriculture or an allied sector (such as food processing, dairy, fisheries or agri-inputs) in Andhra Pradesh",
+        "A minimum viable product, with the aim of reaching market fit and scaling",
+        "A registered legal entity in India",
+        "Founders can come from any academic background, but the product or service must be agri-related",
+        "Founders must be able to spend time in person at the ANGRAU incubation cell in Tirupati (reported as a minimum two-month stint)"
+      ],
+      "benefits": [
+        "Seed-stage grant-in-aid of up to ₹25 lakh, sanctioned under RKVY-RAFTAAR",
+        "Incubation at ANGRAU's Regional Agricultural Research Station, Tirupati",
+        "Access to the university's agricultural research scientists and mentoring",
+        "Help preparing the business plan that goes to the RKVY-RAFTAAR committee"
+      ],
+      "link": "https://www.angraurabitpt.org/",
+      "note": "Applications close on 3 January 2027 and are made through the Google Form linked from the incubator's site. The time of day is not stated, so apply by 2 January to be safe. Getting into the cohort does not guarantee the grant. After the incubation period, the incubator's RAFTAAR committee reviews each startup and forwards selected proposals to the Ministry of Agriculture for sanction. The grant is normally paid in instalments linked to milestones. Under RKVY-RAFTAAR norms, startups that already received a central or state grant for the same work are usually excluded. The official page does not mention an application fee or equity. Contact: rabirarstpt@angrau.ac.in.",
+      "added": "2026-12-23"
+    },
     {
       "id": "climafii-alliance-india-cohort-3-2027",
       "title": "ClimaFii Alliance India Cohort 3 — US$70,000 Interest-Free Loan for Clean-Energy Enterprises Serving Micro-Entrepreneurs",
@@ -1822,46 +1972,6 @@
       "link": "https://www.nvidia.com/en-in/startups/",
       "note": "Rolling — apply any time through the Inception portal; there are no deadlines or cohorts. A pitch deck is required with the application, and revenue or funding is not required. Benefits are mainly in-kind (no cash grant); keep your company profile updated in the portal to stay eligible.",
       "added": "2026-11-12"
-    },
-    {
-      "id": "amrut-ipps-startup-challenge-2026",
-      "title": "India Pitch-Pilot-Scale Startup Challenge (AMRUT 2.0) – Reopened",
-      "org": "Ministry of Housing and Urban Affairs (MoHUA) with MyGov",
-      "type": "Challenge",
-      "amount": "Up to ₹20 lakh grant per startup",
-      "amountMax": 2000000,
-      "deadline": "2026-12-15",
-      "region": "National",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Water",
-        "Urban Infrastructure",
-        "Climate",
-        "Cleantech",
-        "Smart Cities",
-        "Energy Efficiency"
-      ],
-      "equity": "No equity",
-      "summary": "MoHUA has reopened its AMRUT 2.0 startup challenge, which pays DPIIT-recognised startups up to ₹20 lakh to pilot their technology with an Indian city body and then scale it. Problem areas span urban water supply, sewage and used-water reuse, flooding, air quality, street lighting, municipal energy use and heat resilience.",
-      "eligibility": [
-        "Must be a DPIIT-recognised startup",
-        "Solution must fit one of the 12 listed themes, e.g. fresh-water systems, hydro-informatics, non-revenue water, sewerage, used-water management, urban flooding, water governance, air quality, municipal energy efficiency, smart street lighting or urban heat resilience",
-        "Should be able to run a field pilot with an urban local body (ULB) and show measurable results",
-        "Applications are submitted online through the MyGov Innovate India portal"
-      ],
-      "benefits": [
-        "Grant of up to ₹20 lakh, released in three milestone-linked tranches of ₹5 lakh, ₹7 lakh and ₹8 lakh",
-        "Pilot deployment with a city/ULB, which serves as a government reference customer",
-        "Mentoring, plus MoHUA support to scale through industry and ULB partnerships",
-        "Ministry citation and national visibility for successful startups"
-      ],
-      "link": "https://innovateindia.mygov.in/ipps-startup/",
-      "note": "Submission window reopened 10 Nov 2026 and closes 15 Dec 2026; the portal does not state a closing hour, so submit by the evening of 14 Dec to be safe. Keep your DPIIT certificate, a short pitch describing the problem statement you are solving and a pilot plan with measurable outcomes ready. The catch: the money is not upfront — tranches are released only as pilot milestones are met with the partner city.",
-      "added": "2026-11-13"
     },
     {
       "id": "entrepreneurship-world-cup-2027",
@@ -6139,46 +6249,6 @@
       "link": "https://cie.iiit.ac.in/tide-2-0/",
       "note": "The official page shows a live 'Apply now' form for both tracks but no closing date or cohort timeline. Treat it as a rolling intake and confirm the current window with CIE outreach (cieoutreach@iiit.ac.in) before you prepare a full proposal. Equity and repayment terms are not stated on the page.",
       "added": "2026-11-28"
-    },
-    {
-      "id": "qnx-global-hackathon-2026",
-      "title": "QNX Global Hackathon 2026 ($50,000 in Cash Prizes)",
-      "org": "QNX, a division of BlackBerry Limited (run on Devpost)",
-      "type": "Challenge",
-      "amount": "US$10,000 grand prize; about US$50,000 total",
-      "amountMax": 880000,
-      "deadline": "2026-12-15",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Embedded Systems",
-        "Robotics",
-        "Automotive",
-        "MedTech",
-        "Developer Tools",
-        "Open Source"
-      ],
-      "equity": "No equity",
-      "summary": "A six-week online hackathon in which developers build or port software for the QNX 8.0 real-time operating system, which runs in cars, robots and medical devices. Cash prizes are paid across five technical categories plus bonus awards, and Indian individuals, teams and companies can enter.",
-      "eligibility": [
-        "Individuals aged 18 or over, teams, and registered organisations can enter. Companies enter through an authorised representative.",
-        "India is not on the excluded list. Residents of Brazil, Russia, Crimea, Cuba, Iran and North Korea are excluded.",
-        "Staff of BlackBerry or Devpost, judges, and their families are not eligible.",
-        "The project must be new or significantly updated during the hackathon. It must target QNX SDP 8.0 (QEMU emulator allowed) or be a host tool for QNX development.",
-        "The project must not have been funded or commercially licensed by BlackBerry or Devpost."
-      ],
-      "benefits": [
-        "Grand Prize of US$10,000 (about ₹8.8 lakh), plus a podcast feature and a chat with the QNX CEO",
-        "Five category winners get US$4,000 each, and five runners-up get US$2,000 each",
-        "Two US$3,500 bonus prizes (best codelab or tutorial, best use of QNX-specific technologies) and three US$1,000 honourable mentions",
-        "Free QNX SDP 8.0 licence for participants"
-      ],
-      "link": "https://qnx.devpost.com/",
-      "note": "Submissions close at 2:00 PM US Eastern Time on 15 December 2026, which is 12:30 AM IST on 16 December. Judging runs 15–29 January 2027, with winners around 4 February 2027. Required: a public open-source repository with build instructions, a demo video under three minutes on YouTube, and a written description on Devpost. Your code must be public, so leave out anything proprietary. Prize forms must be returned within 10 business days, and payment follows within 60 days. This is a prize competition, not investment funding.",
-      "added": "2026-11-29"
     },
     {
       "id": "punjab-startup-interest-subsidy",
@@ -16500,6 +16570,86 @@
     }
   ],
   "archive": [
+    {
+      "id": "amrut-ipps-startup-challenge-2026",
+      "title": "India Pitch-Pilot-Scale Startup Challenge (AMRUT 2.0) – Reopened",
+      "org": "Ministry of Housing and Urban Affairs (MoHUA) with MyGov",
+      "type": "Challenge",
+      "amount": "Up to ₹20 lakh grant per startup",
+      "amountMax": 2000000,
+      "deadline": "2026-12-15",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Water",
+        "Urban Infrastructure",
+        "Climate",
+        "Cleantech",
+        "Smart Cities",
+        "Energy Efficiency"
+      ],
+      "equity": "No equity",
+      "summary": "MoHUA has reopened its AMRUT 2.0 startup challenge, which pays DPIIT-recognised startups up to ₹20 lakh to pilot their technology with an Indian city body and then scale it. Problem areas span urban water supply, sewage and used-water reuse, flooding, air quality, street lighting, municipal energy use and heat resilience.",
+      "eligibility": [
+        "Must be a DPIIT-recognised startup",
+        "Solution must fit one of the 12 listed themes, e.g. fresh-water systems, hydro-informatics, non-revenue water, sewerage, used-water management, urban flooding, water governance, air quality, municipal energy efficiency, smart street lighting or urban heat resilience",
+        "Should be able to run a field pilot with an urban local body (ULB) and show measurable results",
+        "Applications are submitted online through the MyGov Innovate India portal"
+      ],
+      "benefits": [
+        "Grant of up to ₹20 lakh, released in three milestone-linked tranches of ₹5 lakh, ₹7 lakh and ₹8 lakh",
+        "Pilot deployment with a city/ULB, which serves as a government reference customer",
+        "Mentoring, plus MoHUA support to scale through industry and ULB partnerships",
+        "Ministry citation and national visibility for successful startups"
+      ],
+      "link": "https://innovateindia.mygov.in/ipps-startup/",
+      "note": "Submission window reopened 10 Nov 2026 and closes 15 Dec 2026; the portal does not state a closing hour, so submit by the evening of 14 Dec to be safe. Keep your DPIIT certificate, a short pitch describing the problem statement you are solving and a pilot plan with measurable outcomes ready. The catch: the money is not upfront — tranches are released only as pilot milestones are met with the partner city.",
+      "added": "2026-11-13"
+    },
+    {
+      "id": "qnx-global-hackathon-2026",
+      "title": "QNX Global Hackathon 2026 ($50,000 in Cash Prizes)",
+      "org": "QNX, a division of BlackBerry Limited (run on Devpost)",
+      "type": "Challenge",
+      "amount": "US$10,000 grand prize; about US$50,000 total",
+      "amountMax": 880000,
+      "deadline": "2026-12-15",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Embedded Systems",
+        "Robotics",
+        "Automotive",
+        "MedTech",
+        "Developer Tools",
+        "Open Source"
+      ],
+      "equity": "No equity",
+      "summary": "A six-week online hackathon in which developers build or port software for the QNX 8.0 real-time operating system, which runs in cars, robots and medical devices. Cash prizes are paid across five technical categories plus bonus awards, and Indian individuals, teams and companies can enter.",
+      "eligibility": [
+        "Individuals aged 18 or over, teams, and registered organisations can enter. Companies enter through an authorised representative.",
+        "India is not on the excluded list. Residents of Brazil, Russia, Crimea, Cuba, Iran and North Korea are excluded.",
+        "Staff of BlackBerry or Devpost, judges, and their families are not eligible.",
+        "The project must be new or significantly updated during the hackathon. It must target QNX SDP 8.0 (QEMU emulator allowed) or be a host tool for QNX development.",
+        "The project must not have been funded or commercially licensed by BlackBerry or Devpost."
+      ],
+      "benefits": [
+        "Grand Prize of US$10,000 (about ₹8.8 lakh), plus a podcast feature and a chat with the QNX CEO",
+        "Five category winners get US$4,000 each, and five runners-up get US$2,000 each",
+        "Two US$3,500 bonus prizes (best codelab or tutorial, best use of QNX-specific technologies) and three US$1,000 honourable mentions",
+        "Free QNX SDP 8.0 licence for participants"
+      ],
+      "link": "https://qnx.devpost.com/",
+      "note": "Submissions close at 2:00 PM US Eastern Time on 15 December 2026, which is 12:30 AM IST on 16 December. Judging runs 15–29 January 2027, with winners around 4 February 2027. Required: a public open-source repository with build instructions, a demo video under three minutes on YouTube, and a written description on Devpost. Your code must be public, so leave out anything proprietary. Prize forms must be returned within 10 business days, and payment follows within 60 days. This is a prize competition, not investment funding.",
+      "added": "2026-11-29"
+    },
     {
       "id": "south-summit-brazil-2027-startup-competition",
       "title": "South Summit Brazil 2027 — Startup Competition (Porto Alegre)",
