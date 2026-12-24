@@ -16971,6 +16971,80 @@
       "link": "https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02",
       "note": "Apply through a short online form linked from the 16VC programme page. 16VC calls the 4 January 2027 closing date provisional, so apply early. The published terms do not say whether money can go to an individual or must go to a registered company, or whether payouts reach every country. Amounts and terms were checked on two independent listings (DevelopmentAid and Opportunities Feed). Confirm the final date on the official 16VC page before applying.",
       "added": "2026-12-24"
+    },
+    {
+      "id": "wit-global-startup-pitch-2027",
+      "title": "Global Startup Pitch 2027 — Free Travel-Tech Pitch Contest with Finals in London",
+      "org": "WiT (Web in Travel) with Phocuswright and PhocusWire, sponsored by American Express Global Business Travel",
+      "type": "Challenge",
+      "amount": "No cash prize — stage slots at global travel conferences and investor exposure",
+      "amountMax": 0,
+      "deadline": "2027-02-28",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Travel",
+        "Tourism",
+        "Hospitality"
+      ],
+      "equity": "No equity",
+      "summary": "A free global pitch competition for travel, tourism and hospitality startups, judged in two tracks (Seedup and Scaleup) across four world regions, with finals held at Phocuswright Europe in London on 24 May 2027. Winners earn a year of stage time at WiT Singapore, WiT LATAM and The Phocuswright Conference.",
+      "eligibility": [
+        "Startups in travel, tourism or hospitality, under 8 years old",
+        "Seedup track: under 3 years old and up to US$5 million raised; Scaleup track: 3 to 8 years old and up to US$10 million raised",
+        "Indian startups enter through the Asia Pacific region",
+        "Previous winners cannot apply, and each business may enter once per cycle"
+      ],
+      "benefits": [
+        "Pitch slot at the London Grand Finals (24 May 2027) in front of investors, partners and buyers",
+        "Winners get a year of stage time at WiT Singapore, WiT LATAM (Buenos Aires) and The Phocuswright Conference in Los Angeles",
+        "Finalists get a free Phocuswright Europe registration",
+        "Editorial coverage on PhocusWire and WiT",
+        "No entry fee and no equity taken"
+      ],
+      "link": "https://www.phocuswire.com/news/startups/global-startup-pitch-2027-kick-off-london",
+      "note": "Entries close 28 February 2027 (time zone not published). Finalists (up to 16 plus wildcards) are named by 31 March 2027. Apply online through the WiT events Global Startup Pitch page linked from the PhocusWire announcement. Catch: there is no cash prize, and travel to London for the finals is at your own cost unless the organisers say otherwise. Deadline, tracks and free entry were confirmed on PhocusWire; regional entry for Indian startups is per a second listing, so confirm on the entry form.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "siic-iit-kanpur-nidhi-eir-fellowship",
+      "title": "NIDHI-EIR Fellowship at SIIC IIT Kanpur — Up to ₹30,000 a Month for 12 Months",
+      "org": "SIIC (Startup Incubation and Innovation Centre), IIT Kanpur — DST NIDHI Entrepreneur-in-Residence programme",
+      "type": "Fellowship",
+      "amount": "₹10,000 – ₹30,000 per month for 12 months (up to ₹3.6 lakh)",
+      "amountMax": 360000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Technology",
+        "DeepTech",
+        "Sector agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "SIIC IIT Kanpur pays a monthly living stipend of up to ₹30,000 for a year to a first-time founder who leaves a job or studies to build a technology startup full time, while incubating at IIT Kanpur. It is meant to cover the risky months before a startup raises its first funding.",
+      "eligibility": [
+        "Indian citizen with at least 4 years of full-time undergraduate or postgraduate education",
+        "First-generation entrepreneur, pursuing one technology business idea full time with no other salary or fellowship",
+        "Must not be a promoter of, or hold more than 10% in, another company",
+        "Must register with SIIC IIT Kanpur for pre-incubation or incubation for the whole fellowship period",
+        "Ideas with real technology risk, long gestation, public research IP or strong social impact are preferred; low-tech ideas or ones under 6 months from market are discouraged"
+      ],
+      "benefits": [
+        "Monthly stipend of ₹10,000 to ₹30,000 for up to 12 months",
+        "Pre-incubation or incubation at SIIC IIT Kanpur, with mentoring and access to IIT Kanpur facilities",
+        "No equity taken and nothing to repay"
+      ],
+      "link": "https://www.iitk.ac.in/invent/NIDHI-EIR.html",
+      "note": "No closing date is published; SIIC takes applications through the year. Download the NIDHI-EIR application form (.docx) from the SIIC page and contact SIIC for the submission route. You need a formal business plan and a pitch presentation with an investment proposal. Catch: the stipend stops as soon as your startup receives its first tranche of outside funding, and it cannot be used as a bridge between jobs or degrees. Confirm the current intake with SIIC before applying.",
+      "added": "2026-12-24"
     }
   ],
   "archive": [
