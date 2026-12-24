@@ -8,7 +8,8 @@ has passed and whose id is not yet in posted.json. Item format:
   "text": "Post text with hashtags and the grant page link",
   "screenshot_url": "official apply page — its screenshot is used as the image (preferred)",
   "image_sources": ["official opportunity page or image URL", "fallback free-licence photo page"],
-  "image_title": "Short alt/title for the image (optional)"
+  "image_title": "Short alt/title for the image (optional)",
+  "comment": "Optional first comment posted right after the post, e.g. the grant page link"
 Each source may be a direct image URL or a web page; for a page, its og:image share image is used.
 The first source that yields a usable image (min side 200px) wins; if none does, it posts text only.
 }
@@ -274,6 +275,27 @@ urn = r.headers.get("x-restli-id", "")
 url = f"https://www.linkedin.com/feed/update/{urn}/"
 print("Posted:", url)
 
-log.append({"id": post["id"], "urn": urn, "url": url, "image": bool(body.get("content")),
-            "posted_at": now.isoformat()})
-json.dump(log, open(LOG_FILE, "w", encoding="utf-8"), indent=1)
+entry = {"id": post["id"], "urn": urn, "url": url, "image": bool(body.get("content")),
+         "posted_at": now.isoformat()}
+log.append(entry)
+json.dump(log, open(LOG_FILE, "w", encoding="utf-8"), indent=1)  # record the post before anything else
+
+if post.get("comment") and urn:
+    # First comment carrying the link (keeps the link out of the post body). A failure here
+    # must not fail the run: the post is already live and logged.
+    from urllib.parse import quote
+    try:
+        import time
+        time.sleep(5)
+        c = rest("POST", f"/rest/socialActions/{quote(urn, safe='')}/comments", version,
+                 json={"actor": OWNER, "object": urn, "message": {"text": post["comment"]}})
+        if c.status_code in (200, 201):
+            print("Comment added.")
+            entry["comment"] = True
+        else:
+            print(f"Comment failed {c.status_code}: {c.text[:300]}")
+            entry["comment"] = False
+    except Exception as e:  # noqa: BLE001
+        print(f"Comment failed: {e}")
+        entry["comment"] = False
+    json.dump(log, open(LOG_FILE, "w", encoding="utf-8"), indent=1)
