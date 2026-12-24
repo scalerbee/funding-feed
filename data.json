@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -16713,6 +16713,264 @@
       "link": "https://iimcip.org/iimcip_program/dst-nidhi-sss/",
       "note": "Rolling; no published call dates or online form. Write to contact@iimcip.org with your business plan. After investment you must share audited annual accounts and monthly progress reports. The IIMCIP page also shows a headline figure of up to ₹1 crore, but its selection terms cap requests at ₹50 lakh.",
       "added": "2026-12-23"
+    },
+    {
+      "id": "aic-ccmb-bfi-biome-fellowship-2027",
+      "title": "BFI BIOME Idea-to-PoC Fellowship at AIC-CCMB, Hyderabad (₹4 Lakh, 6 Months)",
+      "org": "AIC-CCMB (Atal Incubation Centre at CSIR-Centre for Cellular and Molecular Biology), under the BFI BIOME Virtual Network Programme run by Blockchain For Impact",
+      "type": "Fellowship",
+      "amount": "₹4 lakh fellowship grant",
+      "amountMax": 400000,
+      "deadline": "2027-01-15",
+      "region": "National",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Life sciences",
+        "Biotech",
+        "Public health"
+      ],
+      "equity": "Not stated",
+      "summary": "A six-month residential fellowship at AIC-CCMB in Hyderabad that gives young life-science researchers and clinicians ₹4 lakh to turn an early public-health idea into a proof of concept, with lab and prototyping access.",
+      "eligibility": [
+        "Individual applicants holding a PhD, a clinical degree or a postgraduate degree in life sciences or an allied field",
+        "Aimed at innovators under 35 years of age",
+        "Must have an early-stage idea that addresses a public health need",
+        "Must commit full time and work in residence at AIC-CCMB, Hyderabad, for the six months"
+      ],
+      "benefits": [
+        "₹4 lakh fellowship grant over six months",
+        "Prototype development support and laboratory access at AIC-CCMB",
+        "Mentorship and help with fundraising"
+      ],
+      "link": "https://aic.ccmb.res.in/bfibiome/",
+      "note": "Last date 15 January 2027 (no closing time given). Apply through the AIC-CCMB Accubate form linked on the page (aic-ccmb.accubate.app, form 24693). Required documents are not listed. Residency in Hyderabad is mandatory. Contact the programme coordinator at fellowships@aic-ccmb.in or +91 89777 38543.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "aic-ccmb-bfi-biome-kickstarter-2027",
+      "title": "BFI BIOME Kickstarter at AIC-CCMB — Up to ₹10 Lakh Prototype Support for Public-Health Startups",
+      "org": "AIC-CCMB (Atal Incubation Centre at CSIR-Centre for Cellular and Molecular Biology), under the BFI BIOME Virtual Network Programme run by Blockchain For Impact",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2027-01-15",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Life sciences",
+        "Biotech",
+        "Medtech",
+        "Public health"
+      ],
+      "equity": "Not stated",
+      "summary": "AIC-CCMB's Kickstarter track backs DPIIT-recognised early-stage startups building public-health products with up to ₹10 lakh of prototype support over 9–12 months, plus incubation space in Hyderabad.",
+      "eligibility": [
+        "Early-stage startup legally registered in India with valid DPIIT recognition",
+        "Technology at TRL 2 or higher",
+        "Product or technology must address a public health need",
+        "Must comply with applicable legal, statutory and regulatory requirements"
+      ],
+      "benefits": [
+        "Up to ₹10 lakh in prototype support for 9–12 months",
+        "300 sq ft of incubation space at AIC-CCMB, Hyderabad",
+        "Prototype services through AIC-CCMB and partners",
+        "Guidance on validation, technology readiness and commercialisation"
+      ],
+      "link": "https://aic.ccmb.res.in/bfibiome/",
+      "note": "Last date 15 January 2027 (no closing time given). Apply via the AIC-CCMB Accubate form linked on the page (aic-ccmb.accubate.app, form 24692). The page does not say whether AIC-CCMB takes equity or charges fees, so confirm before signing. Contact fellowships@aic-ccmb.in.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "cie-iiith-avishkar-venture-studio",
+      "title": "Avishkar Venture Studio at CIE IIIT Hyderabad — Deep-Tech Cohort with Seed Funding",
+      "org": "Centre for Innovation & Entrepreneurship (CIE), IIIT Hyderabad",
+      "type": "Accelerator",
+      "amount": "Seed fund up to ₹10 lakh (page says up to ₹40 lakh depending on stage)",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deeptech",
+        "AI",
+        "Emerging technology"
+      ],
+      "equity": "Not stated",
+      "summary": "CIE IIIT Hyderabad runs a six-month deep-tech venture studio twice a year. It pairs emerging-tech startups with IIIT-H faculty and labs and offers seed funding that depends on the startup's stage and technical validation.",
+      "eligibility": [
+        "Startup registered in India",
+        "At least one full-time founder",
+        "Product built on emerging technology",
+        "Ideally a basic MVP with some customer validation"
+      ],
+      "benefits": [
+        "Seed funding: up to ₹10 lakh in the headline, up to ₹40 lakh by stage",
+        "Mentoring from IIIT-H professors and resident mentors",
+        "Access to IIIT-H prototyping and research labs",
+        "Cloud credits, networking events and expansion support"
+      ],
+      "link": "https://cie.iiit.ac.in/avishkar/",
+      "note": "Rolling: register through the Google Form linked on the page. Cohorts start twice a year and last six months. Shortlisted startups pitch in person at IIIT-H and hear back in about a week. The page does not say whether the seed money is equity or a grant, or whether there are fees. Write to Incubation@iiit.ac.in before committing.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "aptos-foundation-ecosystem-grants-rolling",
+      "title": "Aptos Foundation Ecosystem Grants — US$5,000 to US$50,000 for Builders on Aptos (Rolling)",
+      "org": "Aptos Foundation",
+      "type": "Grant",
+      "amount": "Typically US$5,000–50,000 (about ₹4.4 lakh–₹44 lakh), paid against milestones",
+      "amountMax": 4400000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Web3",
+        "Blockchain",
+        "Developer tools",
+        "Fintech",
+        "Open source"
+      ],
+      "equity": "No equity",
+      "summary": "The Aptos Foundation funds teams whose apps, infrastructure or developer tools grow the Aptos blockchain network. Grants are released in milestone tranches, and grantees can then unlock audit credits and Google Cloud credits.",
+      "eligibility": [
+        "Small teams, companies, academic groups and nonprofits from any country (no India exclusion stated); persons on the Foundation's restricted list are barred",
+        "Must already show traction — a live product, user adoption, market demand or community growth",
+        "Project should be built natively on Aptos and be open source, or commit to open-sourcing it",
+        "Payments-focused projects belong in the separate Payments track (currently closed)",
+        "Selected teams must pass identity verification and sign a grant agreement"
+      ],
+      "benefits": [
+        "Non-dilutive grant usually between US$5,000 and US$50,000, released in stages as milestones are met",
+        "Security audit credits of up to US$25,000 for teams preparing for or already on mainnet",
+        "Grantees building startups can access up to US$100,000 a year in Google Cloud credits for two years",
+        "Ecosystem visibility and technical support from the Aptos network"
+      ],
+      "link": "https://aptosnetwork.com/grants/ecosystem",
+      "note": "Rolling: applications are reviewed continuously and some applicants get a short call. You submit a roadmap, milestones, a budget and an explanation of how the grant helps you grow. If any part is paid in tokens, they may be locked for 40 days to 12 months after vesting, so the rupee value can swing. The separate Payments Grants track (up to US$150,000) shows 'Applications Closed' as of 24 Dec 2026.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "aleo-network-foundation-grants",
+      "title": "Aleo Grants — Up to US$100,000 for Open-Source Zero-Knowledge Projects",
+      "org": "Aleo Network Foundation",
+      "type": "Grant",
+      "amount": "Up to US$100,000 (about ₹88 lakh), milestone-based",
+      "amountMax": 8800000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Web3",
+        "Blockchain",
+        "Privacy tech",
+        "Fintech",
+        "Gaming",
+        "Digital identity"
+      ],
+      "equity": "No equity",
+      "summary": "The Aleo Network Foundation gives milestone-based grants of up to US$100,000 to teams and solo developers building open-source, privacy-preserving apps on the Aleo zero-knowledge blockchain. Priority areas are payments, identity, gaming and DeFi.",
+      "eligibility": [
+        "Open to individuals, solo developers, teams, nonprofits and companies; no country restriction is published",
+        "The project must be built on Aleo and include open-source components",
+        "Proposals should fit a listed focus area: payments, identity, gaming or DeFi",
+        "You need a project overview, team background and a written grant proposal"
+      ],
+      "benefits": [
+        "Non-dilutive funding of up to US$100,000, paid as milestones are completed",
+        "Initial feedback on your proposal within about a week",
+        "Exposure within the Aleo developer ecosystem"
+      ],
+      "link": "https://aleo.org/grants/",
+      "note": "The official page shows an open 'Apply for Funding' form (hosted on Asana) with no closing date, so treat it as rolling. It does not say whether grants are paid in US dollars or Aleo tokens, and it does not describe KYC rules. Confirm both before you build a budget around the grant.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "fireworks-ai-for-startups-credits",
+      "title": "Fireworks for Startups — Inference & Fine-Tuning Credits for VC-Backed AI Startups",
+      "org": "Fireworks AI",
+      "type": "Grant",
+      "amount": "Usage credits (amount set case by case; valid 1 year)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Generative AI",
+        "SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "Fireworks AI gives eligible venture-backed startups one year of credits on its generative-AI inference platform. Credits cover model inference, fine-tuning, embeddings, speech-to-text, image generation and on-demand GPU deployments, and come with access to its applied-AI engineers.",
+      "eligibility": [
+        "Registered, privately held, for-profit company with a working website; no country restriction is published",
+        "Founded within the last 5 years",
+        "Venture-backed with more than US$500,000 raised",
+        "Must not have raised a Series D or later round"
+      ],
+      "benefits": [
+        "Platform credits valid for 12 months on on-demand usage: inference, fine-tuning, embeddings, speech-to-text, image generation and on-demand GPU deployments",
+        "Access to Fireworks applied-AI engineers and roadmap feedback sessions",
+        "Options for higher rate limits and priority invites to meetups, workshops and hackathons"
+      ],
+      "link": "https://fireworks.ai/solutions/startups",
+      "note": "Rolling application form on the programme page; questions go to startups@fireworks.ai. Fireworks does not publish the credit amount. Credits expire after one year and do not cover reserved GPU capacity, professional services or premium support. After credits run out, normal pay-as-you-go billing applies. Bootstrapped startups and those that have raised less than US$500,000 do not qualify.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "16vc-founder-grants-2027",
+      "title": "16VC Founder Grants 2027 — Equity-Free Micro-Grants of US$1,000 to US$10,000",
+      "org": "16VC (London-based venture firm)",
+      "type": "Grant",
+      "amount": "US$1,000 – US$10,000 (about ₹88,000 – ₹8.8 lakh)",
+      "amountMax": 880000,
+      "deadline": "2027-01-04",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector agnostic",
+        "Technology"
+      ],
+      "equity": "No equity",
+      "summary": "16VC is giving small non-dilutive grants, from US$1,000 up to a US$10,000 ceiling, to early-stage founders worldwide to pay for things like product building and testing. There is no application fee.",
+      "eligibility": [
+        "Early-stage founders, typically of technology startups",
+        "Open worldwide; the form asks for your country of residence",
+        "Individuals and private-sector applicants are listed as eligible"
+      ],
+      "benefits": [
+        "Cash grant between US$1,000 and US$10,000 (US$10,000 is the maximum, not the typical award)",
+        "No equity taken and nothing to repay",
+        "No application fee"
+      ],
+      "link": "https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02",
+      "note": "Apply through a short online form linked from the 16VC programme page. 16VC calls the 4 January 2027 closing date provisional, so apply early. The published terms do not say whether money can go to an individual or must go to a registered company, or whether payouts reach every country. Amounts and terms were checked on two independent listings (DevelopmentAid and Opportunities Feed). Confirm the final date on the official 16VC page before applying.",
+      "added": "2026-12-24"
     }
   ],
   "archive": [
