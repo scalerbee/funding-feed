@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -2059,45 +2059,6 @@
       "added": "2026-11-15"
     },
     {
-      "id": "gsma-innovation-fund-ai-financial-health-2026",
-      "title": "GSMA Innovation Fund for AI-Enabled Financial Health",
-      "org": "GSMA Mobile for Development",
-      "type": "Grant",
-      "amount": "£100,000–£250,000 equity-free grant",
-      "amountMax": 29000000,
-      "deadline": "2026-12-17",
-      "region": "Global",
-      "stages": [
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Fintech",
-        "AI",
-        "Financial Inclusion",
-        "Mobile"
-      ],
-      "equity": "No equity",
-      "summary": "GSMA's new grant round backs for-profit companies in low- and middle-income countries that use AI and mobile technology to improve the financial health of underserved people — for example credit, savings, insurance or money-management tools. Grants of £100K–£250K fund a 15–18 month project to scale a solution that already has users and revenue.",
-      "eligibility": [
-        "For-profit private company with up to 250 employees (governments, NGOs, universities, mobile operators, incubators and UN agencies cannot be lead applicants)",
-        "Registered and operating in the ODA-eligible country where the project will run — the project can cover one or at most two countries (India is on the OECD DAC list)",
-        "Already has active users and commercial revenue in an eligible country, with most income from commercial activity",
-        "Solution uses digital — especially mobile — technology and AI to serve low-income or underserved users",
-        "Must bring matching funds of at least 25% of the grant requested",
-        "Not eligible: research-only work, new hardware development, or already-proven solutions with nothing innovative"
-      ],
-      "benefits": [
-        "Non-dilutive grant of £100,000–£250,000 over 15–18 months",
-        "Up to 10% of the grant can cover eligible direct overheads",
-        "Technical assistance and visibility through GSMA's Mobile for Development network",
-        "Connections to mobile operators and the wider GSMA ecosystem for scaling"
-      ],
-      "link": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
-      "note": "Stage 1 (eligibility check and application form, in English) closes 17 December 2026 at 23:59 UTC — that is 5:29 AM IST on 18 December, so submit on the 17th. Before contracting you need at least one year of audited financial statements, evidence of the 25% match, sound financial systems and a bank account that can receive GBP. The grant pays costs only (no profit margin). Confirm your country on the FAQ page's eligible list before applying.",
-      "added": "2026-11-15"
-    },
-    {
       "id": "t-challenge-2027",
       "title": "T Challenge 2027 — Shaping a World of Connected Intelligence",
       "org": "Deutsche Telekom with T-Mobile US",
@@ -3967,45 +3928,6 @@
       ],
       "link": "https://www.xprize.org/prizes/accelerate-learning",
       "note": "Registration for this track closes 15 February 2027 — a month earlier than the Core Track; XPRIZE lists the dates as preliminary and gives no time of day. A per-track registration fee applies (amount not published on the main page). Teams may enter both tracks but must register separately.",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "mozilla-foundation-fellowship-2027",
-      "title": "Mozilla Foundation Fellowship 2027–28",
-      "org": "Mozilla Foundation",
-      "type": "Fellowship",
-      "amount": "US$100K–125K (stipend + project budget)",
-      "amountMax": 11000000,
-      "deadline": "2026-12-17",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "AI",
-        "Open Source",
-        "Tech Policy",
-        "Civic Tech",
-        "Digital Rights"
-      ],
-      "equity": "No equity",
-      "summary": "A 12-month paid fellowship for technologists, builders and advocates working on a more trustworthy, open technology future. Independent fellows receive a large personal stipend plus a project budget to pursue their own idea, which suits founders building public-interest or open-source tech.",
-      "eligibility": [
-        "Anyone can apply directly — the call is open internationally, with no nomination needed",
-        "Work must align with one of Mozilla's published focus areas, or be submitted as a 'Wildcard' idea",
-        "Track I fellows are embedded with a host civil-society organisation; Track II fellows pursue their own independent project",
-        "Applicants must be available for a 12-month fellowship starting 1 June 2027"
-      ],
-      "benefits": [
-        "Track II (Independent): US$100,000 stipend plus US$25,000 project budget (US$125,000 total)",
-        "Track I (Embedded): US$75,000 stipend plus US$25,000 project budget (US$100,000 total)",
-        "One Independent slot reserved for creative advocacy work",
-        "Access to Mozilla's global fellows community and visibility for the project"
-      ],
-      "link": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-      "note": "Two-stage process: the Letter of Intent is due 17 December 2026 at 11:59 PM Pacific (UTC-8), i.e. about 1:29 PM IST on 18 December. Only a small shortlist is invited to submit a full application, due 12 March 2027 at 11:59 PM Pacific. This is a fellowship for an individual's work, not company investment — read the full RFP and FAQ for any restrictions on running a for-profit venture alongside it.",
       "added": "2026-11-25"
     },
     {
@@ -17045,6 +16967,343 @@
       "link": "https://www.iitk.ac.in/invent/NIDHI-EIR.html",
       "note": "No closing date is published; SIIC takes applications through the year. Download the NIDHI-EIR application form (.docx) from the SIIC page and contact SIIC for the submission route. You need a formal business plan and a pitch presentation with an investment proposal. Catch: the stipend stops as soon as your startup receives its first tranche of outside funding, and it cannot be used as a bridge between jobs or degrees. Confirm the current intake with SIIC before applying.",
       "added": "2026-12-24"
+    },
+    {
+      "id": "mumbai-climate-week-innovation-challenge-2027",
+      "title": "MCW Innovation Challenge 2027 — Social Alpha Grant & Seed Pathway for Climate Startups (Mumbai Climate Week)",
+      "org": "Mumbai Climate Week (Project Mumbai Civic Transformation Foundation), run with Social Alpha as innovation partner and NSE",
+      "type": "Challenge",
+      "amount": "Pathway to ₹25 L–₹2.5 Cr grants / ₹50 L–₹3 Cr seed (Social Alpha)",
+      "amountMax": 30000000,
+      "deadline": "2027-01-17",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Climate Tech",
+        "Clean Energy",
+        "Circular Economy",
+        "Food Systems",
+        "Urban Resilience"
+      ],
+      "equity": "Varies",
+      "summary": "A climate innovation contest tied to Mumbai Climate Week 2027 that hunts for DPIIT-recognised startups with pilot-ready or scaling solutions in four themes; ten finalists showcase at MCW and five are named winners. Finalists and winners can be considered for Social Alpha's non-dilutive grants or seed cheques after diligence.",
+      "eligibility": [
+        "Must be a startup registered in India and meeting the DPIIT startup definition",
+        "Solution must sit in Urban Resilience, Circular Economy, Energy Transition or Food Systems",
+        "Must already be at pilot or scale-up stage (not idea stage) with a credible path to impact in India",
+        "Individuals, non-profits and academic or research bodies cannot apply; foreign solutions may participate in other ways but cannot receive funding"
+      ],
+      "benefits": [
+        "Top 10 get free exhibition space at Mumbai Climate Week (23–26 Feb 2027) and pitch to an expert jury on 25 Feb",
+        "Five winners get curated exposure to public markets via NSE, including invitations to IPO listing ceremonies",
+        "Eligibility for Social Alpha support: grants of ₹25 lakh–₹2.5 crore and/or seed capital of ₹50 lakh–₹3 crore, subject to due diligence"
+      ],
+      "link": "https://www.mumbaiclimateweek.com/mcw-innovation-challenge/",
+      "note": "Opened 17 Dec 2026; applications close 17 Jan 2027 (no closing time given — submit by the previous evening IST to be safe). Virtual jury shortlists the top 10 on 15–17 Feb 2027; finals at MCW on 25 Feb 2027. No application fee is mentioned. Catches: there is no guaranteed cash prize — the Social Alpha money is only an eligibility pathway after diligence, and the seed option would involve equity; travel to Mumbai for the finals is not stated as covered.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "itnt-hub-women-iaccelerate-2027",
+      "title": "iTNT Hub Women iAccelerate — 12-Week Deep-Tech Accelerator for Women-Led Startups (Chennai)",
+      "org": "iTNT Hub (Tamil Nadu Technology Hub), Government of Tamil Nadu, at Anna University",
+      "type": "Accelerator",
+      "amount": "Non-cash: mentoring, investor demo day, co-working",
+      "amountMax": 0,
+      "deadline": "2027-01-07",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI",
+        "Robotics",
+        "Climate Tech",
+        "Healthcare",
+        "Space Tech",
+        "Cybersecurity"
+      ],
+      "equity": "No equity",
+      "summary": "A women-focused cohort of iTNT Hub's iAccelerate programme that takes deep-tech startups at TRL 4+ through about 12 weeks of mentoring, workshops and investor preparation, ending with a Demo Day. The hub has run five earlier iAccelerate cohorts supporting 137 startups.",
+      "eligibility": [
+        "Registered Pvt Ltd, LLP or registered partnership working in one of iTNT Hub's deep-tech focus sectors",
+        "Technology at TRL 4 or higher (working prototype or pilot-ready product)",
+        "A woman founder/co-founder must be CEO, MD or hold equivalent decision-making authority and sit on the board (or be a designated partner in an LLP)",
+        "Women must own at least 26% on a fully diluted basis (51%+ preferred; 26–50% judged case by case)"
+      ],
+      "benefits": [
+        "Fortnightly one-to-one mentor sessions plus expert workshops on IP, regulation and legal matters",
+        "Curated investor introductions and a Demo Day pitch",
+        "Help mapping non-dilutive schemes (including women-specific ones) and structuring PoC/pilot agreements",
+        "Package of nine investor-ready documents and co-working seats at iTNT Hub"
+      ],
+      "link": "https://itnthub.tn.gov.in/Women-iAccelerate/index.html",
+      "note": "Announced 15 Dec 2026; closes 7 Jan 2027 at 23:59 IST. Indicative dates: shortlist 27 Jan 2027, cohort starts 27 Feb 2027; two people per startup attend. Catches: no cash grant, and there are fees for non-iTNT-portfolio startups — Model 1 costs ₹15,000 (non-refundable) plus a 2% success fee with up to 4 free co-working seats for 3 months; Model 2 costs ₹15,000 (refunded on graduation) plus a 5% success fee with co-working at ₹5,000/seat/month. Success fees apply to investment and commercial orders raised; portfolio startups pay only the 2% success fee. No state-residency rule is stated, but the programme is run from Chennai.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "mit-climate-energy-prize-2027",
+      "title": "MIT Climate & Energy Prize 2027 — US$100,000+ for Student-Led Climate Startups (Singapore Semi-Final for Asia)",
+      "org": "MIT Climate & Energy Prize (MIT CEP), student-run competition at MIT",
+      "type": "Challenge",
+      "amount": "US$100,000+ total prize pool",
+      "amountMax": 8800000,
+      "deadline": "2027-01-04",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Climate Tech",
+        "Energy",
+        "Clean Energy"
+      ],
+      "equity": "No equity",
+      "summary": "A long-running global business competition for university-student founders building climate and energy ventures; teams progress through virtual rounds to regional semi-finals in Boston, Munich or Singapore and a grand final in Boston. Indian student teams can apply, with Singapore as the nearest semi-final venue.",
+      "eligibility": [
+        "Team of at least two; at least half the founders must be enrolled college/university students or postdocs (enrolled since Fall 2026 or earlier)",
+        "Students must hold at least 50% of equity and voting rights; must be a new venture, not a project inside an existing business",
+        "Must have raised under US$100,000 in dilutive capital (SAFEs, notes, preferred stock) before the deadline — research grants don't count",
+        "No country restriction, but leadership in sanctioned countries is barred; a legal entity (US or abroad) is needed to receive awards, not to apply"
+      ],
+      "benefits": [
+        "Share of a US$100,000+ pool of Grand Prize and other cash awards (amounts set by organisers based on fundraising)",
+        "Mentoring and judge feedback through quarter-finals (1–5 Feb 2027) and semi-finals",
+        "Regional semi-finals: Boston 18–19 Feb, Munich 4–5 Mar, Singapore 11–12 Mar 2027; finalists pitch in Boston on 15–16 Apr 2027"
+      ],
+      "link": "https://cep.mit.edu/",
+      "note": "Regular deadline 4 Jan 2027 (early-bird round closed 11 Dec 2026); exact cut-off time not published — treat it as US Eastern time. Catches: semi-finals and the grand final are in person and travel funding is not mentioned; no NDAs are offered and applications are processed with AI tools; non-US entities may incur fees when receiving prize money; capital raised above US$0 must be disclosed (above US$50k needs a CPA-style letter).",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "entrepreneur-first-bangalore-summer-2027",
+      "title": "Entrepreneur First — Bangalore Summer 2027 Programme (₹3.6 Lakh Stipend + up to US$250K)",
+      "org": "Entrepreneur First (EF)",
+      "type": "Accelerator",
+      "amount": "₹3.6 lakh stipend + up to US$250,000 investment",
+      "amountMax": 22000000,
+      "deadline": "2027-01-11",
+      "region": "National",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Technology",
+        "AI",
+        "Deep Tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "EF's May 2027 Bangalore intake backs individuals before they have a co-founder or idea: participants get a stipend to form a team in Bangalore over 12 weeks, and teams EF funds then move to San Francisco for a 12-week launch phase. This is a separate cohort from EF's Winter 2027 and AI Infra 2027 Bangalore tracks.",
+      "eligibility": [
+        "Individuals apply on their own — no company, idea or co-founder required (mention an existing co-founder if you have one)",
+        "Must be able to join in person at EF's Bangalore office from May 2027; people can relocate from anywhere",
+        "EF does not provide visas (it may help with applications); stipend is subject to KYC and, where relevant, a valid visa",
+        "Suited to exceptional technical or commercial profiles aiming to build venture-scale companies"
+      ],
+      "benefits": [
+        "₹3,60,000 'Talent Investment' on joining (10% TDS deducted); no equity for it and nothing owed if no company is formed",
+        "US$125,000 for 8% via post-money SAFE (CCPS if incorporated in India) if the Investment Committee backs your team at the end of FORM",
+        "Optional extra US$125,000 uncapped MFN SAFE (EF with Transpose Platform) for teams that relocate to San Francisco",
+        "12-week FORM phase in Bangalore, then 12-week LAUNCH in San Francisco with office space and relocation support"
+      ],
+      "link": "https://apply.joinef.com/",
+      "note": "EF's application portal lists 11 Jan 2027 as the apply-by date for the Summer 2027 Bangalore cohort, which starts May 2027; EF reviews on a rolling basis, so earlier applications fare better. Catches: the investment takes 8% equity; the second US$125k requires moving to SF and incorporating as a Delaware C-corp; stipend is taxed at source; full-time, in-person commitment. Sister tracks already listed: Winter 2027 (closes 4 Jan) and AI Infra 2027.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "capitaland-sustainability-x-challenge-5",
+      "title": "CapitaLand Sustainability X Challenge (CSXC) 5th Edition — Funded Pilots at CapitaLand Properties",
+      "org": "CapitaLand Investment (challenge platform run by Padang & Co)",
+      "type": "Challenge",
+      "amount": "Pilot costs funded for top 5",
+      "amountMax": 0,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Climate Tech",
+        "Clean Energy",
+        "Water",
+        "Circular Economy",
+        "Construction Tech",
+        "Built Environment",
+        "Health & Safety"
+      ],
+      "equity": "No equity",
+      "summary": "A global open-innovation challenge from Singapore-based real-estate group CapitaLand seeking proven green-building and decarbonisation solutions across seven problem statements; the top five get funded pilots at CapitaLand properties, which include assets in India via CapitaLand India Trust.",
+      "eligibility": [
+        "Startups and SMEs (applicants 18+); multinational corporations are excluded",
+        "Solution must be at Technology Readiness Level 8 or higher with proof of implementation",
+        "Must address one of seven statements: low-carbon transition, water, waste/circular economy, low-carbon materials, climate-resilient/net-zero design, low-carbon construction sites, or health, safety & wellness in buildings",
+        "No country restriction stated; entries in English, one per challenge statement"
+      ],
+      "benefits": [
+        "Top 5 get pilot deployments at selected CapitaLand properties, with funding meant to cover piloting costs (equipment, software, materials, production, limited manpower)",
+        "At least four virtual mentoring sessions (Jun–Jul 2027) with CapitaLand mentors",
+        "In-person Demo Day pitch to an international panel in August 2027",
+        "Founders keep their equity and background IP"
+      ],
+      "link": "https://www.capitaland.com/en/our-impact/sustainability/csxc.html",
+      "note": "Open since 28 Oct 2026; closes Sunday 31 Jan 2027 at 11:59 pm Singapore time (GMT+8) = 9:29 pm IST. Shortlisting Feb–Apr 2027 (pitch video and deck required), Top 5 chosen in May. The official site does not publish a per-winner S$ figure (some aggregators quote up to S$675,000 across finalists — unverified). Catches: pilot funding excludes founder salaries, travel and business-development costs, and manpower cannot exceed 20% of funding; Demo Day travel isn't covered; IP created during the pilot is negotiated separately and no NDA protection is implied.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "odisha-msme-quality-certification-reimbursement",
+      "title": "Odisha MSME Development Policy 2022 — 100% Quality Certification Reimbursement (up to ₹5 Lakh)",
+      "org": "MSME Department, Government of Odisha",
+      "type": "Grant",
+      "amount": "100% of certification charges, up to ₹5 lakh (covers 3 years)",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Odisha",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food Processing",
+        "Engineering",
+        "Services"
+      ],
+      "equity": "No equity",
+      "summary": "Odisha refunds the full cost of national or international quality certification for MSMEs, including startup manufacturers. This covers the first certification and two renewals, up to ₹5 lakh in total.",
+      "eligibility": [
+        "New MSME, or existing MSME doing expansion, modernisation or diversification, located in Odisha",
+        "Investment in plant and machinery up to ₹50 crore",
+        "Udyam-registered enterprise that has actually received the certification",
+        "Certification from a recognised certifying body (e.g. ISO, BIS and similar standards)"
+      ],
+      "benefits": [
+        "100% reimbursement of certification charges",
+        "Covers the first certification plus renewals for two more years (3 years total)",
+        "Overall cap of ₹5 lakh per enterprise",
+        "For ZED certification, the state adds 80% of the cost left after the central subsidy"
+      ],
+      "link": "https://investodisha.gov.in/MSME-Development-Policy-2022",
+      "note": "You claim the money after certification, through the District Industries Centre or the MSME Department's online incentive portal. You will need the Udyam certificate, the certificate itself, paid invoices and proof of payment. The incentive is meant for units that produce or trade goods and services, so a pure software startup with no certifiable product may struggle to qualify. The policy dates from 2022 and was set for five years, so it should run into 2027, but check the claim deadline in the operational guidelines before you spend money.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "odisha-msme-term-loan-interest-subsidy",
+      "title": "Odisha MSME Development Policy 2022 — 50% Term-Loan Interest Subsidy for 5 Years (up to ₹1 Crore)",
+      "org": "MSME Department, Government of Odisha",
+      "type": "Debt",
+      "amount": "50% of term-loan interest for 5 years, up to ₹1 crore",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Odisha",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Food Processing",
+        "Engineering",
+        "Agri-processing"
+      ],
+      "equity": "No equity",
+      "summary": "New MSMEs in Odisha, including manufacturing startups, get half the interest on their bank or financial-institution term loans refunded for five years from the start of production. The total refund is capped at ₹1 crore.",
+      "eligibility": [
+        "New micro, small or medium enterprise set up in Odisha",
+        "Investment in plant and machinery up to ₹50 crore",
+        "Term loan taken from a public financial institution or scheduled bank",
+        "Commercial production must have started, since the 5 years count from that date"
+      ],
+      "benefits": [
+        "50% of term-loan interest reimbursed each year for 5 years",
+        "Cap of ₹1 crore per enterprise",
+        "Can be combined with the policy's other incentives, such as the 25–30% fixed capital subsidy (30% up to ₹2.5 crore for units majority-owned by women, SC, ST or PwD promoters)"
+      ],
+      "link": "https://investodisha.gov.in/MSME-Development-Policy-2022",
+      "note": "This is a reimbursement, so you pay the bank first and claim the refund later, usually once a year, through the DIC or MSME incentive portal. Keep your bank's interest certificate, the loan sanction letter, the Udyam certificate and proof that production started. Only term loans qualify, not working capital. Penal interest and late-payment charges are normally excluded, so keep the loan regular. The policy dates from 2022 with a five-year run, so units starting production before it ends should qualify. Check the cut-off date with the DIC.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "odisha-msme-trademark-reimbursement",
+      "title": "Odisha MSME Development Policy 2022 — 100% Trademark Cost Reimbursement (up to ₹3 Lakh)",
+      "org": "MSME Department, Government of Odisha",
+      "type": "Grant",
+      "amount": "100% of trademark costs, up to ₹3 lakh",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Odisha",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Consumer Brands",
+        "Manufacturing",
+        "Food Processing",
+        "Handloom & Handicrafts"
+      ],
+      "equity": "No equity",
+      "summary": "Odisha refunds the full cost of registering a trademark for eligible MSMEs, up to ₹3 lakh. This helps brand-led startups protect their names and logos without paying out of pocket.",
+      "eligibility": [
+        "New MSME, or existing MSME doing expansion, modernisation or diversification, located in Odisha",
+        "Investment in plant and machinery up to ₹50 crore",
+        "Udyam registration",
+        "The trademark must be registered in the enterprise's name"
+      ],
+      "benefits": [
+        "100% reimbursement of trademark registration costs",
+        "Cap of ₹3 lakh per enterprise",
+        "Separate from the policy's quality certification and technology purchase reimbursements (technology purchase: 50%, up to ₹20 lakh)"
+      ],
+      "link": "https://investodisha.gov.in/MSME-Development-Policy-2022",
+      "note": "File the claim after the trademark is registered, with the registration certificate, fee receipts and attorney invoices, through the DIC or MSME incentive portal. Patent registration subsidy is covered by separate operational guidelines that we could not verify, so it is not included here. DPIIT-recognised startups registered in Odisha can also look at Startup Odisha's own benefits (monthly allowance, product and marketing assistance). The policy dates from 2022 with a five-year run. Confirm the claim deadline with the DIC.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "amrut-bhau-incubation-fellowship-coep",
+      "title": "AMRUT-BHAU Incubation Programme — ₹25,000/Month Fellowship for 12 Months (COEP Pune)",
+      "org": "Bhau Institute of Innovation, Entrepreneurship & Leadership, COEP Technological University, Pune, with AMRUT (Academy of Maharashtra Research, Upliftment and Training)",
+      "type": "Fellowship",
+      "amount": "₹25,000 per month for 12 months (max ₹3 lakh)",
+      "amountMax": 300000,
+      "deadline": null,
+      "region": "Maharashtra",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Technology",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "COEP's Bhau Institute runs a year-long incubation track, backed by Maharashtra's AMRUT body, that pays first-time founders a monthly living fellowship while they turn a tech idea into a scalable venture. The call is marked open with no closing date, and payouts are tied to monthly milestones.",
+      "eligibility": [
+        "Maharashtra domicile; aimed at the open category, especially economically weaker sections served by AMRUT",
+        "Aged 45 or younger on the application date",
+        "Holds a degree from a programme of at least three years",
+        "Has a technology idea that can become a scalable business within roughly a year",
+        "Must work on the startup full time with no other income, and attend programme events when asked"
+      ],
+      "benefits": [
+        "Fellowship of ₹25,000 a month for up to 12 months (capped at ₹3 lakh)",
+        "Office space at the Bhau Institute, COEP campus, Pune",
+        "Mentoring from experienced founders, from idea validation through business planning",
+        "Guidance on government grants and links to investor and funding networks"
+      ],
+      "link": "https://bhau.org/amrut-bhau-incubation-program/",
+      "note": "Apply through the 'Apply Now' link on the Bhau page, which routes to the AMRUT (mahaamrut.org.in) portal; a sample form and pitch-deck template can be downloaded there. Instalments depend on milestones and monthly progress reports. No fee or equity is mentioned. Queries: manager.bhau@coeptech.ac.in or info@mahaamrut.org.in. Page last updated July 2026 and still says the call is open, with no closing date. Sister tracks for other communities (SARTHI-BHAU, MahaJyoti-BHAU) run separately and the MahaJyoti round closed in July 2026.",
+      "added": "2026-12-25"
     }
   ],
   "archive": [
@@ -18852,6 +19111,84 @@
       "link": "https://www.undp.org/index%2Ephp/node/613176",
       "note": "UNDP's announcement of 5 Nov 2026 gives 13 Dec 2026 as the deadline. A secondary listing says it closes at 11:59 PM US Eastern on 13 Dec, which is 10:29 AM IST on 14 Dec, so Indian applicants should finish by the evening of 13 Dec IST. The problems are about European cities, not Indian ones. The pilot money depends on a separate agreement with the city. Apply through IEEE HT's GenAI for Good page (ieeeht.org/get-involved/funding-opportunities/genai-for-good/).",
       "added": "2026-12-01"
+    },
+    {
+      "id": "gsma-innovation-fund-ai-financial-health-2026",
+      "title": "GSMA Innovation Fund for AI-Enabled Financial Health",
+      "org": "GSMA Mobile for Development",
+      "type": "Grant",
+      "amount": "£100,000–£250,000 equity-free grant",
+      "amountMax": 29000000,
+      "deadline": "2026-12-17",
+      "region": "Global",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Fintech",
+        "AI",
+        "Financial Inclusion",
+        "Mobile"
+      ],
+      "equity": "No equity",
+      "summary": "GSMA's new grant round backs for-profit companies in low- and middle-income countries that use AI and mobile technology to improve the financial health of underserved people — for example credit, savings, insurance or money-management tools. Grants of £100K–£250K fund a 15–18 month project to scale a solution that already has users and revenue.",
+      "eligibility": [
+        "For-profit private company with up to 250 employees (governments, NGOs, universities, mobile operators, incubators and UN agencies cannot be lead applicants)",
+        "Registered and operating in the ODA-eligible country where the project will run — the project can cover one or at most two countries (India is on the OECD DAC list)",
+        "Already has active users and commercial revenue in an eligible country, with most income from commercial activity",
+        "Solution uses digital — especially mobile — technology and AI to serve low-income or underserved users",
+        "Must bring matching funds of at least 25% of the grant requested",
+        "Not eligible: research-only work, new hardware development, or already-proven solutions with nothing innovative"
+      ],
+      "benefits": [
+        "Non-dilutive grant of £100,000–£250,000 over 15–18 months",
+        "Up to 10% of the grant can cover eligible direct overheads",
+        "Technical assistance and visibility through GSMA's Mobile for Development network",
+        "Connections to mobile operators and the wider GSMA ecosystem for scaling"
+      ],
+      "link": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
+      "note": "Stage 1 (eligibility check and application form, in English) closes 17 December 2026 at 23:59 UTC — that is 5:29 AM IST on 18 December, so submit on the 17th. Before contracting you need at least one year of audited financial statements, evidence of the 25% match, sound financial systems and a bank account that can receive GBP. The grant pays costs only (no profit margin). Confirm your country on the FAQ page's eligible list before applying.",
+      "added": "2026-11-15"
+    },
+    {
+      "id": "mozilla-foundation-fellowship-2027",
+      "title": "Mozilla Foundation Fellowship 2027–28",
+      "org": "Mozilla Foundation",
+      "type": "Fellowship",
+      "amount": "US$100K–125K (stipend + project budget)",
+      "amountMax": 11000000,
+      "deadline": "2026-12-17",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "Open Source",
+        "Tech Policy",
+        "Civic Tech",
+        "Digital Rights"
+      ],
+      "equity": "No equity",
+      "summary": "A 12-month paid fellowship for technologists, builders and advocates working on a more trustworthy, open technology future. Independent fellows receive a large personal stipend plus a project budget to pursue their own idea, which suits founders building public-interest or open-source tech.",
+      "eligibility": [
+        "Anyone can apply directly — the call is open internationally, with no nomination needed",
+        "Work must align with one of Mozilla's published focus areas, or be submitted as a 'Wildcard' idea",
+        "Track I fellows are embedded with a host civil-society organisation; Track II fellows pursue their own independent project",
+        "Applicants must be available for a 12-month fellowship starting 1 June 2027"
+      ],
+      "benefits": [
+        "Track II (Independent): US$100,000 stipend plus US$25,000 project budget (US$125,000 total)",
+        "Track I (Embedded): US$75,000 stipend plus US$25,000 project budget (US$100,000 total)",
+        "One Independent slot reserved for creative advocacy work",
+        "Access to Mozilla's global fellows community and visibility for the project"
+      ],
+      "link": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "note": "Two-stage process: the Letter of Intent is due 17 December 2026 at 11:59 PM Pacific (UTC-8), i.e. about 1:29 PM IST on 18 December. Only a small shortlist is invited to submit a full application, due 12 March 2027 at 11:59 PM Pacific. This is a fellowship for an individual's work, not company investment — read the full RFP and FAQ for any restrictions on running a for-profit venture alongside it.",
+      "added": "2026-11-25"
     }
   ]
 }
