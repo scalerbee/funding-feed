@@ -17304,6 +17304,218 @@
       "link": "https://bhau.org/amrut-bhau-incubation-program/",
       "note": "Apply through the 'Apply Now' link on the Bhau page, which routes to the AMRUT (mahaamrut.org.in) portal; a sample form and pitch-deck template can be downloaded there. Instalments depend on milestones and monthly progress reports. No fee or equity is mentioned. Queries: manager.bhau@coeptech.ac.in or info@mahaamrut.org.in. Page last updated July 2026 and still says the call is open, with no closing date. Sister tracks for other communities (SARTHI-BHAU, MahaJyoti-BHAU) run separately and the MahaJyoti round closed in July 2026.",
       "added": "2026-12-25"
+    },
+    {
+      "id": "indian-angel-network-rolling-pitch",
+      "title": "Indian Angel Network — Rolling Angel Funding up to US$1 Million",
+      "org": "Indian Angel Network (IAN)",
+      "type": "Equity",
+      "amount": "Up to US$1 million (typical US$400K–600K)",
+      "amountMax": 88000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "One of India's oldest angel groups takes startup applications year-round and invests up to US$1 million per company, usually US$400K–600K. Shortlisted founders pitch to members at network meetings held every 4–8 weeks.",
+      "eligibility": [
+        "Start-up or early-stage company with clear potential to scale",
+        "Must be able to present objectives, value proposition, funding need and team in a short 5–7 slide summary",
+        "Enter either through the online submission to the IAN Secretariat or through a recommendation by a network member",
+        "Sector is open; members usually back areas where they have domain expertise"
+      ],
+      "benefits": [
+        "Angel investment of up to US$1 million, averaging about US$400K–600K",
+        "Help from the Secretariat to sharpen the pitch summary before it goes to members",
+        "A member sponsor who leads the deal once investors show interest",
+        "Access to IAN members' networks and expertise after investment"
+      ],
+      "link": "https://www.indianangelnetwork.com/faqs",
+      "note": "No closing date: apply any time online. Steps: 5–7 slide summary → 10-minute elevator pitch to the vetting team → 30-minute presentation plus 15 minutes of Q&A at a members' meeting → members decide and find a sponsor. Meetings run every 4–8 weeks. The FAQ does not mention any fee to startups, but confirm before signing anything. This is equity, so expect valuation talks and due diligence.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "the-chennai-angels-early-revenue-funding",
+      "title": "The Chennai Angels — Angel Funding ₹50 Lakh to ₹3 Crore (Rolling)",
+      "org": "The Chennai Angels (TCA)",
+      "type": "Equity",
+      "amount": "Typically ₹50 lakh–₹3 crore",
+      "amountMax": 30000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "Chennai-based angel network that reviews applications all year and usually invests ₹50 lakh to ₹3 crore in early-revenue startups, syndicating bigger rounds with other investor groups.",
+      "eligibility": [
+        "Early-revenue startup with some market traction",
+        "Scalable idea, ideally with proprietary technology and barriers to entry",
+        "Experienced management team that is open to mentoring",
+        "Reasonable valuation expectations and a clear exit path"
+      ],
+      "benefits": [
+        "Angel investment usually between ₹50 lakh and ₹3 crore, sometimes more via syndication",
+        "Feedback from sector experts during screening",
+        "Quarterly review calls and mentoring from investor members after funding"
+      ],
+      "link": "https://thechennaiangels.com/funding/",
+      "note": "Rolling: apply online through the 'Apply for funding' link and upload your deck in TCA's required format. Process: sector-expert review → pitch to experts → pitch to full group → due diligence → term sheet; usually 4–6 months. Catch: if TCA invests, it charges a 2.5% deal facilitation fee on total funds raised, and due-diligence costs are billed at actuals. TCA does not sign NDAs.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "tie-ahmedabad-angels-monthly-pitch",
+      "title": "TiE Ahmedabad Angels — Monthly Pitch Cycle for Seed to Series A",
+      "org": "TiE Ahmedabad Angels (TiE Ahmedabad chapter)",
+      "type": "Equity",
+      "amount": "Varies deal to deal",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "TiE's Ahmedabad angel group screens startups every month and invites shortlisted founders to an online pitch to its investor members. It backs seed to Series A companies from anywhere in India, with or without revenue.",
+      "eligibility": [
+        "Startups from anywhere in India (not limited to Gujarat)",
+        "Seed to Series A stage; pre-revenue startups can apply if growth potential is high",
+        "Strong founding team",
+        "Any sector"
+      ],
+      "benefits": [
+        "Angel investment from TiE Ahmedabad members (amount set per deal)",
+        "Monthly online pitch slot for shortlisted startups",
+        "Due diligence and investor feedback from the core committee",
+        "Can reapply after significant progress if not selected"
+      ],
+      "link": "https://ahmedabad.tie.org/programs/tie-ahmedabad-angels/",
+      "note": "Monthly cycle: applications received by the 15th are reviewed and you hear by the 5th of the next month whether you are shortlisted. Send the deck, financials, founder profiles, incorporation details and product demo (page mentions a Google Form and also angels@ahmedabad.tie.org — confirm which to use). Catch: success fee of up to 3%, charged only if you raise money through the platform. Selection does not guarantee investment.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "hyderabad-angels-rolling-applications",
+      "title": "Hyderabad Angels — Rolling Applications for Angel Investment",
+      "org": "Hyderabad Angels",
+      "type": "Equity",
+      "amount": "Not stated (set per deal)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Takes equity",
+      "summary": "Hyderabad's angel network accepts pitch decks and business plans through its founder portal at any time and promises a review within 10 business days. Shortlisted startups go through diligence and then present to the full investor network.",
+      "eligibility": [
+        "Startup with a pitch deck and business plan ready to upload",
+        "Must fit the network's investment mandate and thesis (checked at screening)",
+        "Willing to go through technical, financial and legal due diligence",
+        "Founders available for a discovery call with an investment associate"
+      ],
+      "benefits": [
+        "Angel investment from network members, with a term sheet on selection",
+        "Review of every submission within 10 business days",
+        "Showcase to the angel network for shortlisted startups",
+        "Mentorship and onboarding after funding"
+      ],
+      "link": "https://hyderabadangels.in/?p=945",
+      "note": "Rolling: sign up as an entrepreneur on the Hyderabad Angels investor portal and upload deck plus business plan. Steps: 30-minute discovery call → investment-committee due diligence → member showcase → term sheet and disbursement. The page gives no ticket size, sector list or fee terms, so ask about any facilitation fee before signing. Contact info@hyderabadangels.in, 040 4048 4444.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "food-planet-prize-rolling-nominations",
+      "title": "Food Planet Prize — US$1.5 Million Award, Year-Round Nominations",
+      "org": "Curt Bergfors Foundation (Food Planet Prize), Sweden",
+      "type": "Challenge",
+      "amount": "US$1.5 million winner; US$150,000 per finalist",
+      "amountMax": 132000000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "FoodTech",
+        "AgriTech",
+        "Climate",
+        "Sustainability"
+      ],
+      "equity": "No equity",
+      "summary": "One of the world's largest environmental prizes rewards initiatives that cut the environmental footprint of how food is produced and eaten. Startups and companies can nominate themselves at any time through a three-minute form.",
+      "eligibility": [
+        "Project must sit within the food system and reduce its environmental impact",
+        "For-profit companies (including startups) and non-profits are both eligible",
+        "Self-nomination is allowed and treated the same as nomination by others",
+        "Open worldwide, including India"
+      ],
+      "benefits": [
+        "US$1.5 million to the winner",
+        "US$150,000 to each finalist",
+        "Global visibility; nominees can be considered across more than one prize year"
+      ],
+      "link": "https://foodplanetprize.org/prize/",
+      "note": "Nomination form is open year-round and asks only for the organisation name and website at first; vetting follows. Selection takes just over 12 months, so to compete for the next year's prize nominate before May. Amounts quoted are for the 2026 prize; the foundation can change themes each year.",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "dtu-iif-incubation-delhi",
+      "title": "DTU-IIF Incubation — Up to 3 Years of Support at Delhi Technological University",
+      "org": "DTU Innovation & Incubation Foundation (DTU-IIF), Delhi Technological University",
+      "type": "Accelerator",
+      "amount": "Incubation support up to 3 years (not a cash grant)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Delhi",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Robotics",
+        "Sector-agnostic"
+      ],
+      "equity": "Not stated",
+      "summary": "DTU's incubator in Delhi is taking incubation applications, offering mentors, workspace and support for up to three years. Incubated startups get a route into the grant schemes DTU-IIF runs as a host, such as NIDHI and MSME Innovative calls, when those open.",
+      "eligibility": [
+        "Early-stage technology startups and innovators",
+        "Apply through DTU-IIF's online incubation form",
+        "Selection by DTU-IIF's screening process"
+      ],
+      "benefits": [
+        "Workspace and incubation support for up to 3 years",
+        "Mentor network",
+        "Access to DTU-IIF-hosted grant calls (NIDHI Ignition up to ₹10 lakh, NIDHI iTBI women-led seed up to ₹10 lakh, MSME Innovative up to ₹15 lakh) when rounds open",
+        "Link to the robotics and deep-tech Co-Innovation Centre run with IHFC, IIT Delhi"
+      ],
+      "link": "https://dtuiif.co.in/startup-india-seed-fund/",
+      "note": "Incubation applications are open on the DTU-IIF Accubate form (dtuiif.accubate.app). This listing is for incubation only: the Startup India Seed Fund at DTU-IIF closed on 31 May 2026, and the last NIDHI iTBI grant round has closed, so no cash grant is open right now. Fees and any equity terms are not stated; ask dtu.iif@gmail.com before joining.",
+      "added": "2026-12-25"
     }
   ],
   "archive": [
