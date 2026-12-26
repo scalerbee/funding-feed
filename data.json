@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -1352,45 +1352,6 @@
       "added": "2026-11-02"
     },
     {
-      "id": "sushi-tech-challenge-2027",
-      "title": "SusHi Tech Challenge 2027 (Tokyo pitch contest)",
-      "org": "Tokyo Metropolitan Government",
-      "type": "Challenge",
-      "amount": "JPY 10M grand prize (~₹58L)",
-      "amountMax": 5800000,
-      "deadline": "2026-12-18",
-      "region": "Global",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Smart cities",
-        "Deep tech",
-        "AI",
-        "Climate",
-        "Healthcare"
-      ],
-      "equity": "No equity",
-      "summary": "The global startup pitch competition at SusHi Tech Tokyo 2027, Asia's large innovation conference run by the Tokyo government, with a JPY 10 million grand prize. It looks for startups whose technology helps build sustainable, resilient cities.",
-      "eligibility": [
-        "Startups with a new technology or business model and real growth potential",
-        "Must already have a product or service in the market",
-        "Business should fit the theme of sustainable cities through technology (e.g. physical AI, quantum, resilience, longevity, drug discovery)",
-        "Must be able to pitch in person in Tokyo on both event days and staff a booth for all three days (20–22 May 2027)"
-      ],
-      "benefits": [
-        "JPY 10 million for the grand prize winner",
-        "Semifinalists get the JPY 300,000 booth fee waived and a networking session",
-        "Planned special awards from corporate partners",
-        "Exposure to investors, corporates and the Tokyo government"
-      ],
-      "link": "https://sushi-tech-tokyo.agorize.com/en/challenges/sushi-tech-challenge-2027",
-      "note": "Closes 5:00 pm JST on 18 Dec 2026 (1:30 pm IST). Travel to Tokyo is at your own cost; the page mentions no travel support. Read the official application guidelines for any further conditions.",
-      "added": "2026-11-03"
-    },
-    {
       "id": "azim-premji-social-startups-2027",
       "title": "Social Startups Programme (Cohort 1)",
       "org": "Azim Premji Foundation",
@@ -1812,44 +1773,6 @@
       ],
       "link": "https://initiatives.weforum.org/technology-pioneers/criteria",
       "note": "Applications close 31 Jan 2027 at midnight Pacific Time (about 1:30 pm IST on 1 Feb). No fee at any stage. Review runs Feb–Apr 2027 and the cohort is announced in June 2027. This is recognition and network access, not funding — travel to events is usually at your own cost.",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "allianz-movenow-challenge-2026",
-      "title": "Allianz x Social Shifters MoveNow Social Innovation Challenge 2026",
-      "org": "Allianz with Social Shifters",
-      "type": "Challenge",
-      "amount": "US$5,000–10,000 grants ($90K pool)",
-      "amountMax": 880000,
-      "deadline": "2026-12-18",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Social Impact",
-        "Fintech",
-        "Health",
-        "Climate"
-      ],
-      "equity": "No equity",
-      "summary": "A worldwide challenge for founders aged 18–30 tackling social or environmental problems in underserved communities; three themes each award one US$10,000 grant and four US$5,000 grants, plus an Allianz business mentor for finalists.",
-      "eligibility": [
-        "Founders aged 18–30, based anywhere in the world (Indians eligible)",
-        "Youth-led startup, venture or project addressing a clearly defined social or environmental problem",
-        "Solution designed for and with underserved communities",
-        "Must fit one theme: financial confidence in the digital economy, closing the health gap, or community-led climate resilience"
-      ],
-      "benefits": [
-        "Grants of US$10,000 (one per theme) or US$5,000 (four per theme), equity-free",
-        "Mentoring from an Allianz business expert for finalists",
-        "Exposure through the Social Shifters global network"
-      ],
-      "link": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/",
-      "note": "Deadline 18 Dec 2026 (no closing time published — submit by 17 Dec IST to be safe). Age is checked strictly; the lead applicant must be 18–30. Theme 1 targets tools that help entrepreneurs and SMEs manage money online; theme 2 focuses on women and marginalised groups in health; theme 3 on vulnerable rural and urban climate adaptation.",
       "added": "2026-11-09"
     },
     {
@@ -8530,44 +8453,6 @@
       "added": "2026-12-04"
     },
     {
-      "id": "global-citizen-cisco-youth-leadership-award-2027",
-      "title": "Global Citizen Prize 2027: Cisco Youth Leadership Award",
-      "org": "Global Citizen with Cisco",
-      "type": "Challenge",
-      "amount": "US$250,000 per winner (US$225,000 cash + up to US$25,000 Cisco products)",
-      "amountMax": 22000000,
-      "deadline": "2026-12-18",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Social Impact",
-        "Technology",
-        "Poverty Alleviation"
-      ],
-      "equity": "No equity",
-      "summary": "A global prize for young leaders aged 18 to 35 who use technology to tackle extreme poverty. Three winners each receive US$250,000 for their organisation: US$225,000 in cash plus up to US$25,000 in Cisco products.",
-      "eligibility": [
-        "Applicants must be 18 to 35 years old as of 31 December 2026",
-        "Open worldwide, India included, except where barred by law or by US sanctions",
-        "The applicant must run or work for an existing organisation, and the prize money goes to that organisation",
-        "Anyone who has already received prize or direct grant funding from Cisco or the Cisco Foundation cannot apply, and neither can staff of the organisers or their families",
-        "Judging looks at impact, vision, catalytic potential, global citizenship and technological innovation"
-      ],
-      "benefits": [
-        "US$225,000 in cash for the winner's organisation, which can be spent with no time limit",
-        "Cisco product award worth up to US$25,000, chosen from three packages within 12 months",
-        "Global visibility through the Global Citizen Prize, with up to five finalists and three winners"
-      ],
-      "link": "https://globalcitizen.org/en/terms/cyla-27",
-      "note": "Entries close at 5:00 PM EST on 18 December 2026 (about 3:30 AM IST on 19 December). Entries opened on 11 November 2026. Finalists will be told around 8 February 2027 and winners chosen around 3 March 2027. Finalists must send quarterly updates on how they use the prize and take part in media work for three years. Any part of the US$25,000 product award that goes unused is lost and is not paid out in cash. Winners need a valid passport in case travel is required.",
-      "added": "2026-12-05"
-    },
-    {
       "id": "cie-iiith-nidhi-prayas-prototype-grant",
       "title": "NIDHI-PRAYAS Prototyping Grant at CIE IIIT Hyderabad",
       "org": "Centre for Innovation & Entrepreneurship (CIE), IIIT Hyderabad — DST NIDHI-PRAYAS Centre",
@@ -11520,42 +11405,6 @@
       "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Chhattisgarh_State_Report.pdf",
       "note": "Reimbursement is claimed after expenses with attorney/office fee receipts. Figures are from the IDP 2024-30 startup package recorded in the DPIIT 2026 ranking report; the 2025-30 startup policy and May 2026 rules route all startup incentives through a State-Level Startup Promotion Committee, so check whether the claim stage (filing vs grant) and rate have changed.",
       "added": "2026-12-12"
-    },
-    {
-      "id": "unity-fellowship-2027",
-      "title": "Unity Fellowship 2027 — US$50,000 Grants for Indie Game Teams",
-      "org": "Unity Technologies",
-      "type": "Grant",
-      "amount": "US$50,000 per team (10 teams)",
-      "amountMax": 4400000,
-      "deadline": "2026-12-18",
-      "region": "Global",
-      "stages": [
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "Gaming",
-        "Media & Entertainment"
-      ],
-      "equity": "No equity",
-      "summary": "Unity is giving ten independent studios a one-off US$50,000 grant each to finish and ship a commercial game built in Unity. There is no recoup, revenue share or IP claim, and the money comes with a year of launch support from Unity.",
-      "eligibility": [
-        "Independent team (not majority-owned or controlled by a publisher or platform holder) building a commercial game in the Unity engine",
-        "Must have a playable build or demo; game should be roughly a year from launch in March 2027 and release commercially before 1 March 2028",
-        "Applicants 18+; Indian teams eligible (excluded: sanctioned territories, and Brazil, Italy and Quebec this cycle)",
-        "No company-registration or team-size requirement stated; projects that got Unity funding in the previous 12 months are ineligible",
-        "One application per project, in English (non-English game videos need English subtitles)"
-      ],
-      "benefits": [
-        "US$50,000 single payment in USD by wire after the grant agreement is signed",
-        "No recoupment, no revenue share, no IP claim and no milestone gates",
-        "Dedicated Unity programme partner, access to Unity experts and office hours",
-        "Showcase slots at Unity events plus pre-launch marketing and PR help, and publisher introductions"
-      ],
-      "link": "https://unity.com/fellowship",
-      "note": "Closes 18 Dec 2026, 5:00 PM US Eastern (3:30 AM IST on 19 Dec). Apply via Unity's grant platform with a gameplay video, playable build, development roadmap and a plan for using the funds. Results by end of Feb 2027; programme starts March 2027. Catches: recipients bear tax and bank fees, must show a Made with Unity logo, grant Unity a promotional licence over non-confidential materials, and may have to repay if they abandon the project or breach terms. Teams with a publisher may still apply but must disclose it.",
-      "added": "2026-12-13"
     },
     {
       "id": "siddaganga-tbi-nidhi-itbi-ignition-grant-cohort-2",
@@ -17516,6 +17365,222 @@
       "link": "https://dtuiif.co.in/startup-india-seed-fund/",
       "note": "Incubation applications are open on the DTU-IIF Accubate form (dtuiif.accubate.app). This listing is for incubation only: the Startup India Seed Fund at DTU-IIF closed on 31 May 2026, and the last NIDHI iTBI grant round has closed, so no cash grant is open right now. Fees and any equity terms are not stated; ask dtu.iif@gmail.com before joining.",
       "added": "2026-12-25"
+    },
+    {
+      "id": "aws-amplify-your-ideas-2027",
+      "title": "AWS Amplify Your Ideas Competition — US$15,000 Cash + US$5,000 Credits per Category Champion",
+      "org": "Amazon Web Services (AWS Builder Center)",
+      "type": "Challenge",
+      "amount": "US$15,000 cash + US$5,000 AWS credits (champions); US$5,000 + US$5,000 credits (runners-up)",
+      "amountMax": 1320000,
+      "deadline": "2027-01-15",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Software",
+        "AI",
+        "Web apps",
+        "Cloud"
+      ],
+      "equity": "No equity",
+      "summary": "An online build contest from AWS: ship a working web app on AWS Amplify (using the Amplify skill in the AWS Agent Toolkit) and compete in one of five categories for a US$100,000 cash pool plus US$50,000 in AWS credits. A low-cost way for an early product team to win non-dilutive cash and AWS visibility.",
+      "eligibility": [
+        "Entrants must be at least 18 and hold a profile on builder.aws.com",
+        "Open internationally, but the official Rules tab lists excluded countries — check that India and every teammate's country is allowed before you build",
+        "Amazon/AWS employees and their families cannot enter",
+        "The app must be original, previously unpublished work built with the Amplify skill and deployed on AWS Amplify's free tier"
+      ],
+      "benefits": [
+        "Five category champions: US$15,000 cash plus US$5,000 AWS credits each",
+        "Five runners-up: US$5,000 cash plus US$5,000 AWS credits each",
+        "Spot in an AWS-run online showcase and a possible feature in a re:Invent 2027 demo video",
+        "Builder Center winner certificate and swag bundle"
+      ],
+      "link": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=rules",
+      "note": "Submissions close 15 Jan 2027, 11:59 PM PST (about 1:29 PM IST on 16 Jan). Submission needs: proof the Amplify skill was used, a live public URL kept up through judging, a GitHub repo with README, a demo video under 3 minutes, a 500+ word build write-up (including running costs) and one category tag. No entry fee. Winners expected around the week of 22 Feb 2027, subject to eligibility checks.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "wri-ross-center-prize-for-cities-2027",
+      "title": "WRI Ross Center Prize for Cities 2027 — US$250,000 Grand Prize for Proven Urban Projects",
+      "org": "WRI Ross Center for Sustainable Cities, World Resources Institute",
+      "type": "Challenge",
+      "amount": "US$250,000 grand prize; US$25,000 each for 4 finalists",
+      "amountMax": 22000000,
+      "deadline": "2027-01-13",
+      "region": "Global",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Urban development",
+        "Mobility",
+        "Climate",
+        "Public spaces",
+        "Social impact"
+      ],
+      "equity": "No equity",
+      "summary": "A global prize for urban projects that are already delivering measurable improvements to city life — safer streets, greener neighbourhoods, more inclusive or resilient services — and whose lessons other cities can reuse. Indian ventures running city-scale programmes (alone or with a municipal or NGO partner) can enter.",
+      "eligibility": [
+        "Submissions accepted from businesses, NGOs, community groups, local governments and partnerships between them",
+        "The project must already be operating with demonstrable on-the-ground results — ideas or pilots without evidence won't fit",
+        "Project should make cities more sustainable, inclusive or resilient and offer transferable lessons for other cities",
+        "Open worldwide; national governments are not among the listed applicant types"
+      ],
+      "benefits": [
+        "US$250,000 for the single grand-prize winner",
+        "US$25,000 each for four further finalists",
+        "International visibility through WRI's urban network and prize communications"
+      ],
+      "link": "https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects",
+      "note": "Closes 13 Jan 2027 at 11:59 PM US Eastern (about 10:29 AM IST on 14 Jan). Apply via prizeforcities.org. The prize rewards a project with a track record, not an early-stage startup idea; partnerships with a city body strengthen a bid. Full submission rules are on prizeforcities.org (not independently re-read for this listing).",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "himachal-himsup-startup-seed-fund",
+      "title": "Himachal Startup Seed Fund (HIMSUP Yojana) — up to ₹50 Lakh at Commercialisation Stage",
+      "org": "Department of Industries, Government of Himachal Pradesh (CM Startup/Innovation Projects/New Industries Scheme, via notified incubation centres)",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Agri & Horticulture",
+        "Food Processing",
+        "Tourism",
+        "IT/ITeS",
+        "Biotech",
+        "Cleantech"
+      ],
+      "equity": "Not stated",
+      "summary": "Under Himachal's CM Startup scheme, innovators whose idea has reached the commercialisation stage can seek seed money of up to ₹50 lakh under the HIMSUP Yojana on the recommendation of their incubation centre. It is the follow-on step after the scheme's ₹25,000/month sustenance allowance.",
+      "eligibility": [
+        "Individual or group with an innovative idea or concept accepted into a Himachal Pradesh incubation centre notified under the CM Startup/Innovation Projects scheme",
+        "Idea must be ready for commercialisation; support is requested only on the incubation centre's recommendation",
+        "Application must first clear the Department of Industries' scrutiny committee and the host incubator's approval committee",
+        "Focus areas include technology innovation, rural infrastructure, cleantech, agri/horticulture, food processing, retail, tourism, IT/ITeS/hardware and biotech"
+      ],
+      "benefits": [
+        "Seed funding of up to ₹50 lakh for commercialising the product or service",
+        "Builds on 12 months of ₹25,000/month sustenance allowance and free mentoring and lab access at the incubator",
+        "Post-commercialisation, eligibility for other state incentives (5% interest subvention, patent cost support, DPR subsidy) through the same single-window portal"
+      ],
+      "link": "https://emerginghimachal.hp.gov.in/startup/about/incentive-procedure/",
+      "note": "Rolling. Apply online on the Startup Himachal / Emerging Himachal single-window portal and keep the tracking number; you are routed to an incubation centre, and the seed/marketing request comes later on its recommendation. The official page does not say whether the money is a grant, loan or equity, how it is released, or what share is reserved per year, so confirm the terms with the Directorate of Industries (Shimla) or your incubator before planning around it. Being in a notified HP incubator is effectively mandatory.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "himachal-startup-quality-certification-reimbursement",
+      "title": "Himachal Startup Quality Certification Reimbursement — 50%, up to ₹5 Lakh",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Grant",
+      "amount": "50% of cost, up to ₹5 lakh per enterprise",
+      "amountMax": 500000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Manufacturing",
+        "Food Processing"
+      ],
+      "equity": "No equity",
+      "summary": "Himachal reimburses half of what a startup or enterprise spends on in-house testing facilities and quality certification, capped at ₹5 lakh per enterprise. DPIIT's 2026 States' Startup Ranking report lists it among the state's startup incentives.",
+      "eligibility": [
+        "Startup or enterprise operating in Himachal Pradesh and registered on the Startup Himachal / single-window portal",
+        "Must have actually incurred the testing-equipment or certification cost (for example ISO, BIS or other quality certifications)",
+        "Claimed at the post-commercialisation stage through the common incentive form",
+        "Cannot claim the same cost under another central or state scheme"
+      ],
+      "benefits": [
+        "Reimbursement of 50% of in-house testing and certification costs",
+        "Up to ₹5 lakh per enterprise"
+      ],
+      "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Himachal_Pradesh_State_Report.pdf",
+      "note": "You get the money back after you have paid, not upfront. Startups claim it at the post-commercialisation stage through the common online form on emerginghimachal.hp.gov.in, alongside interest subvention and plot allotment. It comes from Himachal's industrial incentive framework, which also covers startups, so the exact list of eligible certifications and the claim window are set in the Department of Industries' rules; check them with the District Industries Centre before you spend. Verified through DPIIT's SRF 2026 Himachal report, a government source; the state portal page does not spell out this item.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "himachal-startup-sme-listing-reimbursement",
+      "title": "Himachal SME Exchange Listing Support — 50% of Listing Costs, up to ₹10 Lakh",
+      "org": "Department of Industries, Government of Himachal Pradesh",
+      "type": "Grant",
+      "amount": "50% of costs, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Himachal Pradesh",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Himachal-based startups and MSMEs that raise money on the NSE SME platform can get half of their listing and fundraising costs reimbursed, up to ₹10 lakh.",
+      "eligibility": [
+        "Enterprise or startup operating in Himachal Pradesh",
+        "Must have raised funds through an SME exchange platform (NSE SME, per DPIIT's report)",
+        "Claim filed after listing, with proof of the expenses",
+        "Must be registered on the state single-window / Startup Himachal portal"
+      ],
+      "benefits": [
+        "Reimbursement of 50% of SME-platform fundraising and listing expenses",
+        "Capped at ₹10 lakh"
+      ],
+      "link": "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Himachal_Pradesh_State_Report.pdf",
+      "note": "Only relevant to late-stage startups planning an SME IPO. You are reimbursed after listing, so the costs (merchant banker, exchange fees and so on) must be paid first. Listed by DPIIT's SRF 2026 Himachal report among the state's startup incentives; it sits in the state's industrial incentive framework, so confirm which costs qualify and the claim deadline with the Directorate of Industries before you list.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "amd-global-physical-ai-safety-challenge",
+      "title": "AMD Global Physical AI Behavioral Safety Challenge — US$10,000 Prize Pool for Robot-Safety AI Models",
+      "org": "AMD with Zindi",
+      "type": "Challenge",
+      "amount": "US$5,000 / $3,000 / $2,000 for top 3 (US$10,000 pool)",
+      "amountMax": 440000,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "AI",
+        "Robotics",
+        "Deep tech"
+      ],
+      "equity": "No equity",
+      "summary": "An online AI competition run by AMD on the Zindi platform: build models that predict whether a robot is about to cause a safety incident 1–3 seconds ahead using simulated depth-camera data, then have your code tested in a closed-loop simulation. Cash goes to the top three; a good fit for robotics and physical-AI founders who want a benchmark result and AMD visibility.",
+      "eligibility": [
+        "Open worldwide to anyone 18 or older (the rules note that some geographic restrictions may apply)",
+        "Must register on Zindi and join the AMD AI Developer Program",
+        "Must pass the ROCm Certified Associate certification before the Phase 1 submission deadline to qualify for Phase 2 and prizes",
+        "Solutions must use AMD hardware or software (for example ROCm) and declare it at submission"
+      ],
+      "benefits": [
+        "1st place US$5,000, 2nd US$3,000, 3rd US$2,000",
+        "Option to apply for US$100 of AMD Developer Cloud credits",
+        "Winners announced at AMD Advancing AI Day on 30 March 2027"
+      ],
+      "link": "https://amd.com/en/blogs/2026/introducing-the-amd-global-physical-ai-behavioral-safety-challen.html",
+      "note": "Phase 1 submissions close 31 Jan 2027; Phase 2 (simulation evaluation) runs 14 Feb–14 Mar 2027. No entry fee. The catch: the mandatory ROCm certification must be done before the Phase 1 deadline, so start it early. Register via the Zindi competition page linked from AMD's announcement.",
+      "added": "2026-12-26"
     }
   ],
   "archive": [
@@ -19401,6 +19466,157 @@
       "link": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
       "note": "Two-stage process: the Letter of Intent is due 17 December 2026 at 11:59 PM Pacific (UTC-8), i.e. about 1:29 PM IST on 18 December. Only a small shortlist is invited to submit a full application, due 12 March 2027 at 11:59 PM Pacific. This is a fellowship for an individual's work, not company investment — read the full RFP and FAQ for any restrictions on running a for-profit venture alongside it.",
       "added": "2026-11-25"
+    },
+    {
+      "id": "sushi-tech-challenge-2027",
+      "title": "SusHi Tech Challenge 2027 (Tokyo pitch contest)",
+      "org": "Tokyo Metropolitan Government",
+      "type": "Challenge",
+      "amount": "JPY 10M grand prize (~₹58L)",
+      "amountMax": 5800000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Smart cities",
+        "Deep tech",
+        "AI",
+        "Climate",
+        "Healthcare"
+      ],
+      "equity": "No equity",
+      "summary": "The global startup pitch competition at SusHi Tech Tokyo 2027, Asia's large innovation conference run by the Tokyo government, with a JPY 10 million grand prize. It looks for startups whose technology helps build sustainable, resilient cities.",
+      "eligibility": [
+        "Startups with a new technology or business model and real growth potential",
+        "Must already have a product or service in the market",
+        "Business should fit the theme of sustainable cities through technology (e.g. physical AI, quantum, resilience, longevity, drug discovery)",
+        "Must be able to pitch in person in Tokyo on both event days and staff a booth for all three days (20–22 May 2027)"
+      ],
+      "benefits": [
+        "JPY 10 million for the grand prize winner",
+        "Semifinalists get the JPY 300,000 booth fee waived and a networking session",
+        "Planned special awards from corporate partners",
+        "Exposure to investors, corporates and the Tokyo government"
+      ],
+      "link": "https://sushi-tech-tokyo.agorize.com/en/challenges/sushi-tech-challenge-2027",
+      "note": "Closes 5:00 pm JST on 18 Dec 2026 (1:30 pm IST). Travel to Tokyo is at your own cost; the page mentions no travel support. Read the official application guidelines for any further conditions.",
+      "added": "2026-11-03"
+    },
+    {
+      "id": "allianz-movenow-challenge-2026",
+      "title": "Allianz x Social Shifters MoveNow Social Innovation Challenge 2026",
+      "org": "Allianz with Social Shifters",
+      "type": "Challenge",
+      "amount": "US$5,000–10,000 grants ($90K pool)",
+      "amountMax": 880000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Fintech",
+        "Health",
+        "Climate"
+      ],
+      "equity": "No equity",
+      "summary": "A worldwide challenge for founders aged 18–30 tackling social or environmental problems in underserved communities; three themes each award one US$10,000 grant and four US$5,000 grants, plus an Allianz business mentor for finalists.",
+      "eligibility": [
+        "Founders aged 18–30, based anywhere in the world (Indians eligible)",
+        "Youth-led startup, venture or project addressing a clearly defined social or environmental problem",
+        "Solution designed for and with underserved communities",
+        "Must fit one theme: financial confidence in the digital economy, closing the health gap, or community-led climate resilience"
+      ],
+      "benefits": [
+        "Grants of US$10,000 (one per theme) or US$5,000 (four per theme), equity-free",
+        "Mentoring from an Allianz business expert for finalists",
+        "Exposure through the Social Shifters global network"
+      ],
+      "link": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/",
+      "note": "Deadline 18 Dec 2026 (no closing time published — submit by 17 Dec IST to be safe). Age is checked strictly; the lead applicant must be 18–30. Theme 1 targets tools that help entrepreneurs and SMEs manage money online; theme 2 focuses on women and marginalised groups in health; theme 3 on vulnerable rural and urban climate adaptation.",
+      "added": "2026-11-09"
+    },
+    {
+      "id": "global-citizen-cisco-youth-leadership-award-2027",
+      "title": "Global Citizen Prize 2027: Cisco Youth Leadership Award",
+      "org": "Global Citizen with Cisco",
+      "type": "Challenge",
+      "amount": "US$250,000 per winner (US$225,000 cash + up to US$25,000 Cisco products)",
+      "amountMax": 22000000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Social Impact",
+        "Technology",
+        "Poverty Alleviation"
+      ],
+      "equity": "No equity",
+      "summary": "A global prize for young leaders aged 18 to 35 who use technology to tackle extreme poverty. Three winners each receive US$250,000 for their organisation: US$225,000 in cash plus up to US$25,000 in Cisco products.",
+      "eligibility": [
+        "Applicants must be 18 to 35 years old as of 31 December 2026",
+        "Open worldwide, India included, except where barred by law or by US sanctions",
+        "The applicant must run or work for an existing organisation, and the prize money goes to that organisation",
+        "Anyone who has already received prize or direct grant funding from Cisco or the Cisco Foundation cannot apply, and neither can staff of the organisers or their families",
+        "Judging looks at impact, vision, catalytic potential, global citizenship and technological innovation"
+      ],
+      "benefits": [
+        "US$225,000 in cash for the winner's organisation, which can be spent with no time limit",
+        "Cisco product award worth up to US$25,000, chosen from three packages within 12 months",
+        "Global visibility through the Global Citizen Prize, with up to five finalists and three winners"
+      ],
+      "link": "https://globalcitizen.org/en/terms/cyla-27",
+      "note": "Entries close at 5:00 PM EST on 18 December 2026 (about 3:30 AM IST on 19 December). Entries opened on 11 November 2026. Finalists will be told around 8 February 2027 and winners chosen around 3 March 2027. Finalists must send quarterly updates on how they use the prize and take part in media work for three years. Any part of the US$25,000 product award that goes unused is lost and is not paid out in cash. Winners need a valid passport in case travel is required.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "unity-fellowship-2027",
+      "title": "Unity Fellowship 2027 — US$50,000 Grants for Indie Game Teams",
+      "org": "Unity Technologies",
+      "type": "Grant",
+      "amount": "US$50,000 per team (10 teams)",
+      "amountMax": 4400000,
+      "deadline": "2026-12-18",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Gaming",
+        "Media & Entertainment"
+      ],
+      "equity": "No equity",
+      "summary": "Unity is giving ten independent studios a one-off US$50,000 grant each to finish and ship a commercial game built in Unity. There is no recoup, revenue share or IP claim, and the money comes with a year of launch support from Unity.",
+      "eligibility": [
+        "Independent team (not majority-owned or controlled by a publisher or platform holder) building a commercial game in the Unity engine",
+        "Must have a playable build or demo; game should be roughly a year from launch in March 2027 and release commercially before 1 March 2028",
+        "Applicants 18+; Indian teams eligible (excluded: sanctioned territories, and Brazil, Italy and Quebec this cycle)",
+        "No company-registration or team-size requirement stated; projects that got Unity funding in the previous 12 months are ineligible",
+        "One application per project, in English (non-English game videos need English subtitles)"
+      ],
+      "benefits": [
+        "US$50,000 single payment in USD by wire after the grant agreement is signed",
+        "No recoupment, no revenue share, no IP claim and no milestone gates",
+        "Dedicated Unity programme partner, access to Unity experts and office hours",
+        "Showcase slots at Unity events plus pre-launch marketing and PR help, and publisher introductions"
+      ],
+      "link": "https://unity.com/fellowship",
+      "note": "Closes 18 Dec 2026, 5:00 PM US Eastern (3:30 AM IST on 19 Dec). Apply via Unity's grant platform with a gameplay video, playable build, development roadmap and a plan for using the funds. Results by end of Feb 2027; programme starts March 2027. Catches: recipients bear tax and bank fees, must show a Made with Unity logo, grant Unity a promotional licence over non-confidential materials, and may have to repay if they abandon the project or breach terms. Teams with a publisher may still apply but must disclose it.",
+      "added": "2026-12-13"
     }
   ]
 }
