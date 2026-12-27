@@ -17700,6 +17700,125 @@
       "link": "https://startups.cisco.com/c/programs.html",
       "note": "Two cohorts a year; Cisco publishes no fixed deadline and takes pitches through the 'Pitch now' form, which feeds the next cohort. Grant amounts are not stated, so treat this mainly as a customer/partner-access programme. It is not for idea-stage teams; selection depends heavily on fit with Cisco's product areas.",
       "added": "2026-12-27"
+    },
+    {
+      "id": "jk-seed-capital-fund-scheme-jkedi",
+      "title": "J&K Seed Capital Fund Scheme (JKEDI) – 35% Seed Capital up to ₹10 Lakh plus Bank Loan for First-Generation Entrepreneurs",
+      "org": "Jammu & Kashmir Entrepreneurship Development Institute (JKEDI), Govt of J&K, financed through J&K Bank",
+      "type": "Debt",
+      "amount": "Seed capital of 35% of project cost (₹4–10 lakh cap by qualification) plus a bank loan for the other 65%",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Jammu & Kashmir",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Horticulture",
+        "Food processing",
+        "Handicrafts",
+        "Poultry & dairy",
+        "Services",
+        "Tourism",
+        "Retail & trading",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "JKEDI trains and sponsors unemployed young people in J&K to start their own unit; the scheme covers 35% of the project cost as seed capital (₹4 lakh for undergraduates up to ₹10 lakh for technically qualified founders), and J&K Bank lends the remaining 65% with a moratorium of up to two years. It is one of the funding routes the UT lists for startups on its StartupJK platform.",
+      "eligibility": [
+        "Resident of Jammu & Kashmir aged 18–40 (up to 42 for persons with 40%+ disability), unemployed, with at least Class 12 education",
+        "First-generation entrepreneur who completes JKEDI's training and is registered with the District Employment & Counselling Centre",
+        "Individuals or small groups of up to 3 (5 in exceptional cases); companies, societies and NGOs are not eligible",
+        "Must not have taken another central or state subsidy for the same unit"
+      ],
+      "benefits": [
+        "Seed capital of 35% of project cost: up to ₹4 lakh (undergraduates), ₹5 lakh (graduates), ₹6.5 lakh (postgraduates) or ₹10 lakh (technically qualified)",
+        "J&K Bank term loan/cash credit for 65% of project cost, normally with no promoter margin",
+        "Up to 2 years' moratorium and 5–8 years' repayment; no collateral for loans up to ₹10 lakh",
+        "Entrepreneurship training and project-report support from JKEDI"
+      ],
+      "link": "https://jkb.bank.in/seed-capital-fund-scheme-sher-e-kashmir-employment-and-welfare-programme-youth-skewpy",
+      "note": "No closing date: apply through JKEDI (district offices or the JKEDI campus), which trains, screens and sponsors the case to the bank. Keep the project report, J&K domicile proof, education certificates, employment-exchange registration and quotations ready. Catch: this is mainly a bank-loan scheme for local self-employment units rather than a tech-startup grant; interest is about MCLR + 0.5%, loans above ₹10 lakh need guarantors or a mortgage, and pure software/e-commerce plans should check fit with JKEDI first.",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "raeng-lif-advance-2027",
+      "title": "Royal Academy of Engineering LIF Advance 2027 – Fully Funded 7-Month Scale-up Programme with UK Residential (Climate, Nature, Energy & Food)",
+      "org": "Royal Academy of Engineering (UK), Leaders in Innovation Fellowships (LIF)",
+      "type": "Fellowship",
+      "amount": "Fully funded programme (training, mentoring, UK trip covered); no cash grant",
+      "amountMax": 0,
+      "deadline": "2027-01-12",
+      "region": "Global",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Climate tech",
+        "Clean energy",
+        "Agritech",
+        "Food tech",
+        "Nature & biodiversity"
+      ],
+      "equity": "No equity",
+      "summary": "LIF Advance is the Royal Academy of Engineering's seven-month programme for founders in India and 15 other countries who already have a customer-validated engineering innovation. The 2027 cohort focuses on climate, nature, energy and food, and ends with a UK residential where fellows pitch to investors, with flights, hotel and meals paid by the Academy.",
+      "eligibility": [
+        "Founder based in an eligible country – India is on the list",
+        "Original innovator who owns a majority of the company, with an established business around the innovation",
+        "Market traction such as pilots, licensing or sales (Commercial Readiness Level 6 or above)",
+        "Innovation must fit the climate, nature, energy and food theme; defence, security and fossil-fuel uses are excluded",
+        "Fluent English and able to travel to the UK"
+      ],
+      "benefits": [
+        "Free seven-month training programme with modules, 1-to-1 expert sessions and masterclasses",
+        "In-person UK residential with investor pitching; economy flights, UK travel, hotel and meals covered",
+        "Endorsement route for the UK Global Talent visa",
+        "Lifelong access to the LIF alumni network; no fee, equity or IP taken"
+      ],
+      "link": "https://raeng.org.uk/programmes-and-prizes/programmes/international-programmes/lif/lif-programmes/advance/",
+      "note": "Apply on the Academy's grants portal (grants.raeng.org.uk) by 10:00 am GMT (3:30 pm IST) on 12 January 2027; an optional online drop-in runs 6 January, 12:00–12:45 GMT. Application must be in English with evidence of traction. Catch: no cash grant, and fellows pay their own visa and travel insurance; the Academy expects interest in UK partners or a UK presence.",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "villgro-social-enterprise-incubation",
+      "title": "Villgro Incubation – Seed Funding (Grant, Debt or Equity) and Hands-on Support for Indian Social Enterprises",
+      "org": "Villgro Innovations Foundation, Chennai",
+      "type": "Accelerator",
+      "amount": "Seed funding as grant, debt or equity (amount set case by case)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agriculture",
+        "Healthcare",
+        "Climate",
+        "Livelihoods",
+        "Social impact"
+      ],
+      "equity": "Varies",
+      "summary": "Villgro, one of India's oldest social-enterprise incubators, takes in early-stage impact ventures serving low-income users and backs them with seed money (grant, loan, equity or a mix) plus a 100-day plan, mentoring and market links. Its incubation form stays open with no fixed deadline.",
+      "eligibility": [
+        "Indian social enterprise working on agriculture, health, climate or livelihoods for low-income or rural users",
+        "Early stage with a product or service to test and grow; must clear Villgro's assessment and diagnostic panel",
+        "Willing to sign an incubation agreement with growth milestones and a compliance gap check"
+      ],
+      "benefits": [
+        "Seed funding as equity, debt, grant or a blend, depending on the venture",
+        "Diagnostic panel with industry experts, a 100-day plan with monthly targets and weekly check-ins",
+        "Help with structuring, compliance, impact measurement and gender-inclusive business practice",
+        "Go-to-market links with FPOs, NGOs and SHGs, plus help raising commercial capital and building credit history"
+      ],
+      "link": "https://villgro.org/incubation/",
+      "note": "Rolling: fill the online incubation form on Villgro's site; there is no published closing date. Keep a short pitch, traction data and impact metrics ready. Catch: Villgro does not publish the funding amount or the equity/debt terms, so ask before signing; selection is a multi-step assessment and fit with its focus sectors matters.",
+      "added": "2026-12-27"
     }
   ],
   "archive": [
