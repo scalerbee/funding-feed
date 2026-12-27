@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -17581,6 +17581,125 @@
       "link": "https://amd.com/en/blogs/2026/introducing-the-amd-global-physical-ai-behavioral-safety-challen.html",
       "note": "Phase 1 submissions close 31 Jan 2027; Phase 2 (simulation evaluation) runs 14 Feb–14 Mar 2027. No entry fee. The catch: the mandatory ROCm certification must be done before the Phase 1 deadline, so start it early. Register via the Zindi competition page linked from AMD's announcement.",
       "added": "2026-12-26"
+    },
+    {
+      "id": "msme-innovative-design-project-assistance",
+      "title": "MSME Innovative (Design) — Government Pays up to 75% of Design Projects Costing up to ₹40 Lakh",
+      "org": "Office of the Development Commissioner (MSME), Ministry of MSME",
+      "type": "Grant",
+      "amount": "75% (micro) or 60% (small/medium) of a design project up to ₹40 lakh; student projects 75% up to ₹1.5 lakh",
+      "amountMax": 3000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Product design",
+        "Hardware",
+        "Consumer products"
+      ],
+      "equity": "No equity",
+      "summary": "The design component of the Ministry of MSME's Innovative scheme co-funds professional product or packaging design work for manufacturing MSMEs, with the Centre covering three-quarters of the cost for micro units and 60% for larger SMEs on projects worth up to ₹40 lakh. A separate track reimburses final-year design students who solve a real problem for an MSME.",
+      "eligibility": [
+        "Must be a registered micro, small or medium enterprise with a valid Udyam (or older UAM) registration",
+        "The scheme is meant for manufacturing MSMEs; service-only businesses are not covered",
+        "Guidance on myScheme prefers units that have been operating for about a year and are profitable",
+        "Proposals are routed through an approved Implementing Agency (IISc, IITs, NITs and similar design institutions)"
+      ],
+      "benefits": [
+        "Central share of 75% of project cost for micro enterprises and 60% for small and medium enterprises, on design projects up to ₹40 lakh",
+        "Access to design expertise at institutes such as IISc, IITs and NITs acting as implementing agencies",
+        "Student-project track: 75% of costs reimbursed (up to ₹1.5 lakh per the DC-MSME guidelines page) for final-year projects done for an MSME"
+      ],
+      "link": "https://dcmsme.gov.in/CLCS_TUS_Scheme/Design_Scheme/Scheme_Guidelines.aspx",
+      "note": "No fixed deadline — proposals are taken through the MSME Innovative portal (innovative.msme.gov.in) after logging in with your Udyam number and the mobile linked to it. Keep your Udyam certificate ready. The student-project cap shown on the DC-MSME page (₹1.5 lakh) comes from the 2019-20 guidelines; check the latest MSME Innovative guidelines with your implementing agency, as figures may have been revised. The enterprise pays the remaining 25–40% share.",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "walmart-vriddhi-msme-supplier-development",
+      "title": "Walmart Vriddhi — Free Training, Mentoring & Flipkart/Walmart Marketplace Onboarding for Indian MSMEs",
+      "org": "Walmart with Ideas to Impact Foundation (i2i) and Flipkart",
+      "type": "Accelerator",
+      "amount": "Free programme (non-cash: training, mentoring, marketplace and export onboarding)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "MSME",
+        "E-commerce",
+        "Exports",
+        "Food",
+        "Apparel",
+        "Handicrafts",
+        "Consumer products"
+      ],
+      "equity": "No equity",
+      "summary": "Walmart's free supplier-development programme for Indian small businesses teaches finance, marketing, workforce and sustainability basics and then helps participants start selling on Flipkart and, for exporters, on Walmart Marketplace in the US. Walmart has set a target of bringing in 1 lakh more MSMEs by 2028, so enrolment stays open.",
+      "eligibility": [
+        "Open to micro, small and medium enterprises operating in India, including artisans moving into online selling",
+        "Best suited to product businesses (food, consumables, health & wellness, apparel, home goods, general merchandise) that want domestic e-commerce or export customers",
+        "Register on the WalmartVriddhi.org portal; sellers aiming at the US market register via its Marketplace page",
+        "No published turnover limit or fee"
+      ],
+      "benefits": [
+        "Free digital training modules on finance, marketing, people management and environmental sustainability, plus Walmart Supplier Academy e-learning",
+        "One-to-one mentoring and support from on-the-ground teams",
+        "Help getting onboarded onto Flipkart Marketplace and, for exporters, Walmart Marketplace (Walmart.com)",
+        "Introductions into Walmart and Flipkart supply chains as part of Walmart's goal of sourcing US$10 billion a year in exports from India by 2027"
+      ],
+      "link": "https://corporate.walmart.com/suppliers/supplier-development",
+      "note": "Rolling enrolment through walmartvriddhi.org (linked from Walmart's supplier-development page). This is not a cash grant: value comes from training and marketplace access. Being in the programme does not guarantee Walmart purchase orders. Some states (e.g. Haryana) run it under an MoU with the state government, so state-specific batches may also exist.",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "cisco-launchpad-india-accelerator",
+      "title": "Cisco LaunchPad — 6-Month Equity-Free Accelerator with Grants & Cisco Campus Workspace for Indian B2B Tech Startups",
+      "org": "Cisco (Cisco LaunchPad, India)",
+      "type": "Accelerator",
+      "amount": "Small grant at cohort start plus a performance-linked grant at the end (amounts not published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Networking",
+        "Cybersecurity",
+        "IoT",
+        "Collaboration",
+        "Video",
+        "Cloud",
+        "Analytics",
+        "Deep tech"
+      ],
+      "equity": "No equity",
+      "summary": "Cisco's India accelerator picks 6–8 mid-to-late-stage B2B tech startups per cohort for a six-month programme with mentoring, Cisco technology access, customer and partner introductions and desk space on Cisco's campus. Cisco pays a nominal grant up front and a further grant tied to performance, and takes no stake.",
+      "eligibility": [
+        "Technology or tech-enabled startups selling B2B or B2B2C, at mid-to-late stage",
+        "Must work in Cisco focus areas: networking, collaboration, security, IoT, video, or enabling tech such as analytics and cloud",
+        "Open to startups from anywhere in India",
+        "Shortlisted applicants must pitch face to face to Cisco leadership"
+      ],
+      "benefits": [
+        "Nominal grant at the start of the cohort and a performance-based grant at graduation, with no equity taken",
+        "Mentoring from Cisco and outside experts, plus investor introductions",
+        "Access to Cisco technologies, customers and channel partners",
+        "Co-working space on the Cisco campus and entry to an alumni network with go-to-market, hiring and global event support"
+      ],
+      "link": "https://startups.cisco.com/c/programs.html",
+      "note": "Two cohorts a year; Cisco publishes no fixed deadline and takes pitches through the 'Pitch now' form, which feeds the next cohort. Grant amounts are not stated, so treat this mainly as a customer/partner-access programme. It is not for idea-stage teams; selection depends heavily on fit with Cisco's product areas.",
+      "added": "2026-12-27"
     }
   ],
   "archive": [
