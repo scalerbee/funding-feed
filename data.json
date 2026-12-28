@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -1939,47 +1939,6 @@
       "link": "https://entrepreneurshipworldcup.com/",
       "note": "Registration has been extended to 31 May 2027; there is no entry fee. After registration come venture refinement, global selection and a virtual bootcamp before the top 100 are named. Finalists must attend in person in Riyadh (Nov 2027), must submit supporting documents within five business days when asked, and pay their own local taxes and bank charges on prize money. Organisers may move you to a different track if your traction does not match the one you picked.",
       "added": "2026-11-13"
-    },
-    {
-      "id": "inc42-devx-reframe-proptech-2027",
-      "title": "RE:FRAME PropTech Accelerator — Cohort 01",
-      "org": "Inc42 with DevX",
-      "type": "Accelerator",
-      "amount": "Pitch for a ₹15 Cr investment pool + 7 coworking seats",
-      "amountMax": 150000000,
-      "deadline": "2026-12-20",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "PropTech",
-        "Real Estate",
-        "Construction Tech",
-        "SaaS"
-      ],
-      "equity": "Varies",
-      "summary": "A four-week accelerator for Indian PropTech startups run by media house Inc42 and listed workspace operator DevX: three weeks online, then a residential bootcamp and Demo Day in Delhi NCR in March 2027. Only 10 startups get in, and the shortlisted few pitch for a shared ₹15 crore investment pool.",
-      "eligibility": [
-        "Startup registered and headquartered in India, incorporated on or after 1 January 2020",
-        "Working product with early customers — annual revenue roughly ₹1 Cr to ₹8 Cr",
-        "Bootstrapped, seed or pre-Series A funding stage",
-        "Solution anywhere in the real-estate value chain (construction, leasing, property management, financing, facilities, etc.)",
-        "Founders able to attend every virtual session and the full Delhi NCR bootcamp",
-        "Startups missing one criterion may still apply and are judged on traction, problem, market, team and scalability"
-      ],
-      "benefits": [
-        "Mentor-led curriculum on enterprise sales and GTM, unit economics, product/AI and fundraising readiness",
-        "Demo Day pitch to investors for a share of a ₹15 Cr investment pool (subject to due diligence and agreed terms)",
-        "7 DevX coworking seats for each shortlisted startup, with additional seats at 10% off",
-        "Introductions to enterprise buyers in real estate, plus visibility across Inc42 and DevX channels",
-        "No programme fee and no equity taken just for participating"
-      ],
-      "link": "https://inc42.com/reframe/",
-      "note": "Applications close 20 December 2026; selections in January 2027, online phase in February and the Delhi NCR bootcamp plus Demo Day in March 2027. Founders pay their own travel and stay for the bootcamp. Any investment from the pool is a separate deal on mutually agreed terms (so it may involve equity) and you can decline it without losing your place.",
-      "added": "2026-11-15"
     },
     {
       "id": "t-challenge-2027",
@@ -8681,42 +8640,6 @@
       "added": "2026-12-06"
     },
     {
-      "id": "startuptn-gi-startup-innovation-challenge-2026",
-      "title": "GI Startup Innovation Challenge 2026",
-      "org": "StartupTN (Tamil Nadu Startup and Innovation Mission) with the Tamil Nadu State Council for Science and Technology (TNSCST)",
-      "type": "Challenge",
-      "amount": "Paid pilot opportunity + mentorship (no cash prize stated)",
-      "amountMax": 0,
-      "deadline": "2026-12-20",
-      "region": "Tamil Nadu",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Supply Chain",
-        "Packaging",
-        "Agritech",
-        "Anti-counterfeiting"
-      ],
-      "equity": "No equity",
-      "summary": "Tamil Nadu is looking for startups, MSMEs and researchers with technology that protects and preserves the state's Geographical Indication (GI) products. Winners get to pilot their solution in the Tamil Nadu GI ecosystem and receive mentoring.",
-      "eligibility": [
-        "Open to startups, MSMEs and researchers (separate categories on the challenge page)",
-        "Solution must address one of three problem statements: tamper-proof, unclonable tags or labels to prove GI authenticity; low-cost portable controlled-atmosphere or post-harvest storage that keeps GI produce's colour, aroma and flavour; or smart or sustainable thermal packaging that tracks quality in transit",
-        "Each applicant chooses a single problem statement"
-      ],
-      "benefits": [
-        "Opportunity to pilot the solution in real conditions with Tamil Nadu GI producers",
-        "Mentoring for the selected innovations",
-        "Exposure to StartupTN and TNSCST networks"
-      ],
-      "link": "https://hackathons.startuptn.in/",
-      "note": "Last date is 20 December 2026; no closing time is given, so submit earlier that day. Applications go through the Google Form linked on the challenge page. No cash prize or grant is mentioned, so the main reward is the pilot. Queries: support@startuptn.in or 155343.",
-      "added": "2026-12-06"
-    },
-    {
       "id": "up-startup-special-category-grant-top-up",
       "title": "UP Startup Policy 2026 — 50% Extra on Prototype & Seed Grants for Women, Divyang, EWS, Transgender & Purvanchal/Bundelkhand Founders",
       "org": "UP Startup Mission / Department of IT & Electronics, Government of Uttar Pradesh",
@@ -13394,44 +13317,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "founders-inc-frontier-1-2027",
-      "title": "Founders, Inc. Frontier I: 9-Week San Francisco Programme (up to US$200K)",
-      "org": "Founders, Inc.",
-      "type": "Accelerator",
-      "amount": "Up to US$200,000 investment + credits",
-      "amountMax": 17600000,
-      "deadline": "2026-12-20",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "Deep tech",
-        "Hardware",
-        "AI",
-        "Robotics"
-      ],
-      "equity": "Not stated",
-      "summary": "A nine-week, in-person programme in San Francisco for 25 technical teams building frontier technology such as robotics, new hardware and foundation models, with up to US$200,000 invested per team.",
-      "eligibility": [
-        "Technical founders building frontier technology",
-        "Very early, niche or unusually ambitious ideas are welcome",
-        "Able to work from the San Francisco campus from 21 January to 2 April 2027",
-        "Indian founders need to arrange their own right to enter and work in the US for that period"
-      ],
-      "benefits": [
-        "Up to US$200,000 in funding per team",
-        "More than US$2 million in partner credits and perks",
-        "Campus workspace and hardware labs",
-        "Demo Day in front of investors"
-      ],
-      "link": "https://f.inc/",
-      "note": "Applications close 20 December 2026; decisions come on 15 January and the programme starts on 21 January 2027. The site does not state the equity terms. This is an investment, not a grant, so ask for the stake and instrument before accepting. The gap between decision and start is under a week, which is very tight if you do not already hold a suitable US visa.",
-      "added": "2026-12-16"
-    },
-    {
       "id": "div-fund-global-innovation-grants-rolling",
       "title": "DIV Fund Innovation Grants: Pilot to Scale (up to US$4 million)",
       "org": "DIV Fund (Development Innovation Ventures)",
@@ -13922,44 +13807,6 @@
       "added": "2026-12-17"
     },
     {
-      "id": "iit-madras-coers-road-safety-hackathon-2027",
-      "title": "Road Safety Hackathon 2027: ₹6 Lakh Prize Pool",
-      "org": "Centre of Excellence for Road Safety (CoERS), IIT Madras",
-      "type": "Challenge",
-      "amount": "₹6 Lakh prize pool; ₹1 Lakh first prize in each of 3 themes",
-      "amountMax": 100000,
-      "deadline": "2026-12-20",
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "Road safety",
-        "Mobility",
-        "Emergency care",
-        "AI",
-        "Hardware"
-      ],
-      "equity": "Not stated",
-      "summary": "A free hackathon from IIT Madras for working ideas that cut road deaths. The three themes are safer speeds on rural roads and highways, protecting two-wheeler riders and pedestrians, and faster emergency care after a crash. Each theme has ₹2 Lakh in prizes.",
-      "eligibility": [
-        "Open to students, startups, companies, working professionals and researchers",
-        "Teams of 1 to 4 people, and each person can join only one team",
-        "Entry must include a proof of concept in software or hardware, not just an idea",
-        "Work must be original, with datasets, models and libraries credited"
-      ],
-      "benefits": [
-        "₹1 Lakh first, ₹60,000 second and ₹40,000 third prize in each theme",
-        "Winners honoured at the PanIIT Odisha Summit in Bhubaneswar on 9 January 2027",
-        "No registration or participation fee"
-      ],
-      "link": "https://coers.iitm.ac.in/road-safety-hackathon-2027/",
-      "note": "Submissions close 20 December 2026; no closing time is stated, so submit early. You need the idea form, a project repository with a README, a pitch deck (ideally 10 slides or fewer) and a demo video of up to 2 minutes. Shortlist on 28 December 2026, with online presentations in the first week of January. The number of winners may change with the entries received. Who owns the intellectual property is not stated. Questions: events@rbg.iitm.ac.in.",
-      "added": "2026-12-17"
-    },
-    {
       "id": "startupbootcamp-india-sprint2frontier-2027",
       "title": "SBC Sprint2Frontier 2027: Deep-Tech and Defence Accelerator, Ahmedabad",
       "org": "Startupbootcamp India",
@@ -14031,46 +13878,6 @@
       ],
       "link": "https://icreate.org.in/program_listing/lighter-than-air-challenge/",
       "note": "The page says applications close on 17 January 2027, but its FAQ still describes the dates as awaiting confirmation, so check before you plan around it; no closing time is stated. The ₹2 crore is a pool you can pitch for, not a guaranteed award, and equity terms are not published. Prepare a team profile and chosen theme, a summary of the supporting research, proof of the working prototype (photos, video or test data) and a route to market. The programme is residential at iCreate near Ahmedabad.",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "uidai-aadhaar-vc-idathon-2-2026",
-      "title": "UIDAI Aadhaar VC ID'athon 2.0: ₹19 Lakh in Prizes",
-      "org": "Unique Identification Authority of India (UIDAI)",
-      "type": "Challenge",
-      "amount": "₹5 Lakh top prize; ₹19 Lakh in total",
-      "amountMax": 500000,
-      "deadline": "2026-12-20",
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "Digital identity",
-        "GovTech",
-        "FinTech",
-        "AI",
-        "Cybersecurity"
-      ],
-      "equity": "Not stated",
-      "summary": "UIDAI's second innovation contest for new uses of Aadhaar Verifiable Credentials, the digitally signed proofs a person can share from the Aadhaar wallet. Nine teams share ₹19 Lakh, and use of agentic AI is encouraged.",
-      "eligibility": [
-        "Company incorporated under the Companies Act 2013, or an organisation regulated by RBI, SEBI, IRDAI or a similar body",
-        "Teams of 2 to 4 members",
-        "Students can take part only through an eligible registered startup"
-      ],
-      "benefits": [
-        "₹5 Lakh for the winning team",
-        "₹3 Lakh each for three first runners-up",
-        "₹1 Lakh each for five second runners-up",
-        "UIDAI mentoring and a test environment for shortlisted teams"
-      ],
-      "link": "https://sandbox.uidai.gov.in/ideathonPage",
-      "note": "Applications close on 20 December 2026 according to event listings; the government's press release does not print a date, so confirm the date and closing time on the UIDAI sandbox portal today. Shortlisted teams are told by 24 December, build a prototype until 20 January 2027 and present on 28 January 2027. They prepare a demo video and a 6 to 8 slide presentation. The press release invites startups, enterprises and innovators based in India, while the detailed rules reported elsewhere ask for a registered company or regulated body.",
       "added": "2026-12-17"
     },
     {
@@ -17819,6 +17626,78 @@
       "link": "https://villgro.org/incubation/",
       "note": "Rolling: fill the online incubation form on Villgro's site; there is no published closing date. Keep a short pitch, traction data and impact metrics ready. Catch: Villgro does not publish the funding amount or the equity/debt terms, so ask before signing; selection is a multi-step assessment and fit with its focus sectors matters.",
       "added": "2026-12-27"
+    },
+    {
+      "id": "xprize-interspecies-communication",
+      "title": "XPRIZE Interspecies Communication — US$10 Million Competition for Two-Way Communication with Wild Animals",
+      "org": "XPRIZE Foundation (title sponsor: Palmer Luckey)",
+      "type": "Challenge",
+      "amount": "US$10 million total prize purse",
+      "amountMax": 880000000,
+      "deadline": "2027-03-31",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "AI / Machine Learning",
+        "Bioacoustics",
+        "Conservation & Biodiversity",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "A multi-year global prize that rewards teams able to demonstrate verified, real-time, two-way exchange of meaningful information with wild animals in their natural habitat. Team registration launched on 10 December 2026 and stays open until 31 March 2027.",
+      "eligibility": [
+        "Open to teams worldwide that register through XPRIZE's Prize Operations Platform (POP) by 31 March 2027; Indian research groups and startups are not excluded",
+        "Teams must clear XPRIZE's ethics gateways before being approved to compete; approved teams are announced around June 2027",
+        "Animal participation must be voluntary and any ethics breach leads to disqualification",
+        "Competition technology may not be used for military purposes or to exploit animals",
+        "Mixed teams are encouraged: scientists, engineers, animal-behaviour experts, technologists and Indigenous knowledge holders"
+      ],
+      "benefits": [
+        "Share of a US$10 million purse, with winners announced in early 2030",
+        "Up to 10 finalist teams advance to the two-way exchange phase (Feb 2029 – Jan 2030)",
+        "Teams keep ownership of the IP they develop",
+        "Global visibility through XPRIZE and an independent judging panel and ethics board"
+      ],
+      "link": "https://www.xprize.org/competitions/interspecies-communication",
+      "note": "Registration closes 31 March 2027 (XPRIZE does not state a time zone; register a few days early). Comments on the draft rules close in late January 2027, so read the Official Rules PDF on the competition page before committing. The official pages do not mention a registration fee, but one aggregator lists a US$50 fee, so check on POP. This is a long commitment: an observation phase runs June 2027 – December 2028 before finals, and awards come only in 2030.",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tripura-startup-event-participation-reimbursement",
+      "title": "Tripura Start-Up Policy 2024 – Trade Fair & Event Participation Reimbursement (up to ₹1 Lakh per Event)",
+      "org": "Directorate of Information Technology, Government of Tripura (Startup Tripura)",
+      "type": "Grant",
+      "amount": "50% of travel & goods transport, up to ₹1 lakh per event (2 events/year)",
+      "amountMax": 200000,
+      "deadline": null,
+      "region": "Tripura",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Tripura reimburses half of what a recognised startup spends on travel and shipping goods to state or national fairs and exhibitions, capped at ₹1 lakh per event for up to two events a year. It is a separate line from the policy's ₹5 lakh marketing assistance.",
+      "eligibility": [
+        "Startup must hold a Tripura Start-Up recognition certificate issued through startup.tripura.gov.in (policy applies to entities recognised on or after 1 April 2024)",
+        "Covers travel for one representative plus transport of goods/products to the event",
+        "Limited to two state- or national-level fairs/exhibitions per year",
+        "National and international events need prior approval from the Director, IT, Government of Tripura"
+      ],
+      "benefits": [
+        "50% reimbursement of travel cost for one person",
+        "50% reimbursement of goods/product transport cost",
+        "Up to ₹1 lakh per event; maximum two events a year (about ₹2 lakh/year)"
+      ],
+      "link": "https://startup.tripura.gov.in",
+      "note": "This is a reimbursement: pay first, then claim with bills and proof of participation. Register free and get recognised on the Tripura Start-Up portal first (registration processing is about 45 days), and seek the Director, IT's prior approval before committing to a national/international event. The Tripura Startup Policy 2024 stays in force until replaced, so claims are rolling.",
+      "added": "2026-12-28"
     }
   ],
   "archive": [
@@ -19855,6 +19734,199 @@
       "link": "https://unity.com/fellowship",
       "note": "Closes 18 Dec 2026, 5:00 PM US Eastern (3:30 AM IST on 19 Dec). Apply via Unity's grant platform with a gameplay video, playable build, development roadmap and a plan for using the funds. Results by end of Feb 2027; programme starts March 2027. Catches: recipients bear tax and bank fees, must show a Made with Unity logo, grant Unity a promotional licence over non-confidential materials, and may have to repay if they abandon the project or breach terms. Teams with a publisher may still apply but must disclose it.",
       "added": "2026-12-13"
+    },
+    {
+      "id": "inc42-devx-reframe-proptech-2027",
+      "title": "RE:FRAME PropTech Accelerator — Cohort 01",
+      "org": "Inc42 with DevX",
+      "type": "Accelerator",
+      "amount": "Pitch for a ₹15 Cr investment pool + 7 coworking seats",
+      "amountMax": 150000000,
+      "deadline": "2026-12-20",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "PropTech",
+        "Real Estate",
+        "Construction Tech",
+        "SaaS"
+      ],
+      "equity": "Varies",
+      "summary": "A four-week accelerator for Indian PropTech startups run by media house Inc42 and listed workspace operator DevX: three weeks online, then a residential bootcamp and Demo Day in Delhi NCR in March 2027. Only 10 startups get in, and the shortlisted few pitch for a shared ₹15 crore investment pool.",
+      "eligibility": [
+        "Startup registered and headquartered in India, incorporated on or after 1 January 2020",
+        "Working product with early customers — annual revenue roughly ₹1 Cr to ₹8 Cr",
+        "Bootstrapped, seed or pre-Series A funding stage",
+        "Solution anywhere in the real-estate value chain (construction, leasing, property management, financing, facilities, etc.)",
+        "Founders able to attend every virtual session and the full Delhi NCR bootcamp",
+        "Startups missing one criterion may still apply and are judged on traction, problem, market, team and scalability"
+      ],
+      "benefits": [
+        "Mentor-led curriculum on enterprise sales and GTM, unit economics, product/AI and fundraising readiness",
+        "Demo Day pitch to investors for a share of a ₹15 Cr investment pool (subject to due diligence and agreed terms)",
+        "7 DevX coworking seats for each shortlisted startup, with additional seats at 10% off",
+        "Introductions to enterprise buyers in real estate, plus visibility across Inc42 and DevX channels",
+        "No programme fee and no equity taken just for participating"
+      ],
+      "link": "https://inc42.com/reframe/",
+      "note": "Applications close 20 December 2026; selections in January 2027, online phase in February and the Delhi NCR bootcamp plus Demo Day in March 2027. Founders pay their own travel and stay for the bootcamp. Any investment from the pool is a separate deal on mutually agreed terms (so it may involve equity) and you can decline it without losing your place.",
+      "added": "2026-11-15"
+    },
+    {
+      "id": "startuptn-gi-startup-innovation-challenge-2026",
+      "title": "GI Startup Innovation Challenge 2026",
+      "org": "StartupTN (Tamil Nadu Startup and Innovation Mission) with the Tamil Nadu State Council for Science and Technology (TNSCST)",
+      "type": "Challenge",
+      "amount": "Paid pilot opportunity + mentorship (no cash prize stated)",
+      "amountMax": 0,
+      "deadline": "2026-12-20",
+      "region": "Tamil Nadu",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Supply Chain",
+        "Packaging",
+        "Agritech",
+        "Anti-counterfeiting"
+      ],
+      "equity": "No equity",
+      "summary": "Tamil Nadu is looking for startups, MSMEs and researchers with technology that protects and preserves the state's Geographical Indication (GI) products. Winners get to pilot their solution in the Tamil Nadu GI ecosystem and receive mentoring.",
+      "eligibility": [
+        "Open to startups, MSMEs and researchers (separate categories on the challenge page)",
+        "Solution must address one of three problem statements: tamper-proof, unclonable tags or labels to prove GI authenticity; low-cost portable controlled-atmosphere or post-harvest storage that keeps GI produce's colour, aroma and flavour; or smart or sustainable thermal packaging that tracks quality in transit",
+        "Each applicant chooses a single problem statement"
+      ],
+      "benefits": [
+        "Opportunity to pilot the solution in real conditions with Tamil Nadu GI producers",
+        "Mentoring for the selected innovations",
+        "Exposure to StartupTN and TNSCST networks"
+      ],
+      "link": "https://hackathons.startuptn.in/",
+      "note": "Last date is 20 December 2026; no closing time is given, so submit earlier that day. Applications go through the Google Form linked on the challenge page. No cash prize or grant is mentioned, so the main reward is the pilot. Queries: support@startuptn.in or 155343.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "founders-inc-frontier-1-2027",
+      "title": "Founders, Inc. Frontier I: 9-Week San Francisco Programme (up to US$200K)",
+      "org": "Founders, Inc.",
+      "type": "Accelerator",
+      "amount": "Up to US$200,000 investment + credits",
+      "amountMax": 17600000,
+      "deadline": "2026-12-20",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Hardware",
+        "AI",
+        "Robotics"
+      ],
+      "equity": "Not stated",
+      "summary": "A nine-week, in-person programme in San Francisco for 25 technical teams building frontier technology such as robotics, new hardware and foundation models, with up to US$200,000 invested per team.",
+      "eligibility": [
+        "Technical founders building frontier technology",
+        "Very early, niche or unusually ambitious ideas are welcome",
+        "Able to work from the San Francisco campus from 21 January to 2 April 2027",
+        "Indian founders need to arrange their own right to enter and work in the US for that period"
+      ],
+      "benefits": [
+        "Up to US$200,000 in funding per team",
+        "More than US$2 million in partner credits and perks",
+        "Campus workspace and hardware labs",
+        "Demo Day in front of investors"
+      ],
+      "link": "https://f.inc/",
+      "note": "Applications close 20 December 2026; decisions come on 15 January and the programme starts on 21 January 2027. The site does not state the equity terms. This is an investment, not a grant, so ask for the stake and instrument before accepting. The gap between decision and start is under a week, which is very tight if you do not already hold a suitable US visa.",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "iit-madras-coers-road-safety-hackathon-2027",
+      "title": "Road Safety Hackathon 2027: ₹6 Lakh Prize Pool",
+      "org": "Centre of Excellence for Road Safety (CoERS), IIT Madras",
+      "type": "Challenge",
+      "amount": "₹6 Lakh prize pool; ₹1 Lakh first prize in each of 3 themes",
+      "amountMax": 100000,
+      "deadline": "2026-12-20",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Road safety",
+        "Mobility",
+        "Emergency care",
+        "AI",
+        "Hardware"
+      ],
+      "equity": "Not stated",
+      "summary": "A free hackathon from IIT Madras for working ideas that cut road deaths. The three themes are safer speeds on rural roads and highways, protecting two-wheeler riders and pedestrians, and faster emergency care after a crash. Each theme has ₹2 Lakh in prizes.",
+      "eligibility": [
+        "Open to students, startups, companies, working professionals and researchers",
+        "Teams of 1 to 4 people, and each person can join only one team",
+        "Entry must include a proof of concept in software or hardware, not just an idea",
+        "Work must be original, with datasets, models and libraries credited"
+      ],
+      "benefits": [
+        "₹1 Lakh first, ₹60,000 second and ₹40,000 third prize in each theme",
+        "Winners honoured at the PanIIT Odisha Summit in Bhubaneswar on 9 January 2027",
+        "No registration or participation fee"
+      ],
+      "link": "https://coers.iitm.ac.in/road-safety-hackathon-2027/",
+      "note": "Submissions close 20 December 2026; no closing time is stated, so submit early. You need the idea form, a project repository with a README, a pitch deck (ideally 10 slides or fewer) and a demo video of up to 2 minutes. Shortlist on 28 December 2026, with online presentations in the first week of January. The number of winners may change with the entries received. Who owns the intellectual property is not stated. Questions: events@rbg.iitm.ac.in.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "uidai-aadhaar-vc-idathon-2-2026",
+      "title": "UIDAI Aadhaar VC ID'athon 2.0: ₹19 Lakh in Prizes",
+      "org": "Unique Identification Authority of India (UIDAI)",
+      "type": "Challenge",
+      "amount": "₹5 Lakh top prize; ₹19 Lakh in total",
+      "amountMax": 500000,
+      "deadline": "2026-12-20",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Digital identity",
+        "GovTech",
+        "FinTech",
+        "AI",
+        "Cybersecurity"
+      ],
+      "equity": "Not stated",
+      "summary": "UIDAI's second innovation contest for new uses of Aadhaar Verifiable Credentials, the digitally signed proofs a person can share from the Aadhaar wallet. Nine teams share ₹19 Lakh, and use of agentic AI is encouraged.",
+      "eligibility": [
+        "Company incorporated under the Companies Act 2013, or an organisation regulated by RBI, SEBI, IRDAI or a similar body",
+        "Teams of 2 to 4 members",
+        "Students can take part only through an eligible registered startup"
+      ],
+      "benefits": [
+        "₹5 Lakh for the winning team",
+        "₹3 Lakh each for three first runners-up",
+        "₹1 Lakh each for five second runners-up",
+        "UIDAI mentoring and a test environment for shortlisted teams"
+      ],
+      "link": "https://sandbox.uidai.gov.in/ideathonPage",
+      "note": "Applications close on 20 December 2026 according to event listings; the government's press release does not print a date, so confirm the date and closing time on the UIDAI sandbox portal today. Shortlisted teams are told by 24 December, build a prototype until 20 January 2027 and present on 28 January 2027. They prepare a demo video and a 6 to 8 slide presentation. The press release invites startups, enterprises and innovators based in India, while the detailed rules reported elsewhere ask for a registered company or regulated body.",
+      "added": "2026-12-17"
     }
   ]
 }
