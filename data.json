@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -2353,83 +2353,6 @@
       "link": "https://grants.startupmission.in/bcdd",
       "note": "Rolling — the official KSUM grants portal shows the call as open with no closing date. Apply online on grants.startupmission.in; shortlisted founders pitch to an expert committee and incomplete forms are rejected. Company incorporation (Pvt Ltd, LLP or OPC) and a KSUM Unique ID are mandatory before any money is released. You cannot outsource the whole product build or a major milestone. Read the BCDD guidelines PDF on the portal for the exact Productisation cap and the document list before applying.",
       "added": "2026-11-23"
-    },
-    {
-      "id": "elevate-nxt-2026-27",
-      "title": "ELEVATE NxT 2026–27 (DeepTech)",
-      "org": "Startup Karnataka, Dept. of Electronics, IT, BT & S&T, Government of Karnataka",
-      "type": "Grant",
-      "amount": "Up to ₹1 crore grant-in-aid",
-      "amountMax": 10000000,
-      "deadline": "2026-12-21",
-      "region": "Karnataka",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "DeepTech",
-        "AI",
-        "Robotics",
-        "Biotech",
-        "Semiconductors",
-        "Space",
-        "Advanced Manufacturing"
-      ],
-      "equity": "No equity",
-      "summary": "Karnataka's deep-tech track of its ELEVATE grant programme gives milestone-linked grants of up to ₹1 crore to technology startups between TRL 3 and TRL 8. Startups from anywhere in India can apply, but winners must shift their registered office to Karnataka.",
-      "eligibility": [
-        "Private limited company, registered partnership, LLP or cooperative society; not a subsidiary, spin-off or internal division",
-        "Incorporated within the last 20 years, with turnover below ₹300 crore in every financial year",
-        "At least two founding or core team members",
-        "Must not have received an ELEVATE grant in the previous three years",
-        "Genuine deep-tech product at Technology Readiness Level 3–8, with a short write-up justifying the deep-tech claim",
-        "Non-Karnataka entities that win must move their registered office to Karnataka within four months of results"
-      ],
-      "benefits": [
-        "Equity-free grant-in-aid of up to ₹1 crore, paid in milestone tranches",
-        "Incubation and mentoring linkages through Karnataka's government-backed startup network"
-      ],
-      "link": "https://elevate.startupkarnataka.in/",
-      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Apply only on the ELEVATE portal; you may also apply to ELEVATE Minorities if eligible. Helpline: startupcell@karnataka.gov.in / 080-22231007.",
-      "added": "2026-10-30"
-    },
-    {
-      "id": "elevate-minorities-2026",
-      "title": "ELEVATE Minorities 2026",
-      "org": "Startup Karnataka, Government of Karnataka",
-      "type": "Grant",
-      "amount": "Up to ₹50 lakh one-time grant",
-      "amountMax": 5000000,
-      "deadline": "2026-12-21",
-      "region": "Karnataka",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Sector agnostic"
-      ],
-      "equity": "No equity",
-      "summary": "A dedicated ELEVATE call that awards one-time grants of up to ₹50 lakh to Karnataka startups majority-owned by founders from notified minority communities. Selected startups also get subsidised incubation and mentoring.",
-      "eligibility": [
-        "Incorporated in Karnataka as a private limited company, OPC, registered partnership, LLP or cooperative society",
-        "No more than 10 years old, with turnover under ₹200 crore",
-        "At least one director/partner from a minority community (Muslim, Christian, Buddhist, Jain, Sikh or Parsi), with minority members holding at least 51% equity throughout the project",
-        "That director/partner needs a valid digital minority certificate with an RD number from the Karnataka Revenue Department",
-        "No ELEVATE grant in the previous three years"
-      ],
-      "benefits": [
-        "Non-repayable, equity-free grant of up to ₹50 lakh released against milestones",
-        "Subsidised incubation and mentoring through Karnataka government-backed incubators"
-      ],
-      "link": "https://elevate.startupkarnataka.in/",
-      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Selection includes an in-person pitch where the majority-holding minority director/partner must attend. Keep a CA-certified shareholding pattern and the digital RD-numbered certificate ready.",
-      "added": "2026-10-30"
     },
     {
       "id": "maharashtra-msins-ipr-support-scheme",
@@ -17698,6 +17621,242 @@
       "link": "https://startup.tripura.gov.in",
       "note": "This is a reimbursement: pay first, then claim with bills and proof of participation. Register free and get recognised on the Tripura Start-Up portal first (registration processing is about 45 days), and seek the Director, IT's prior approval before committing to a national/international event. The Tripura Startup Policy 2024 stays in force until replaced, so claims are rolling.",
       "added": "2026-12-28"
+    },
+    {
+      "id": "claas-startup-challenge-2027-ai-engineering",
+      "title": "CLAAS Startup Challenge 2027 — Paid Proof of Concept for AI-in-Engineering Startups",
+      "org": "CLAAS (German agricultural machinery maker)",
+      "type": "Challenge",
+      "amount": "Co-funded paid proof of concept (amount not disclosed)",
+      "amountMax": 0,
+      "deadline": "2027-01-15",
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Engineering Software",
+        "Manufacturing",
+        "AgriTech"
+      ],
+      "equity": "No equity",
+      "summary": "CLAAS wants AI tools that speed up how it designs, codes and tests farm machinery, and the winning startup gets a CLAAS co-funded, paid proof of concept with its engineering teams from April to July 2027. A successful pilot can turn into a follow-on commercial project.",
+      "eligibility": [
+        "Open worldwide to deep-tech startups, B2B AI companies and university or research spin-offs, so Indian startups can apply",
+        "Solution must apply AI to one of four engineering areas: requirements engineering; engineering design (CAD, compliance checks, drawings); software engineering (code generation, legacy modernisation); or test and validation",
+        "You need early proof that the technology works, such as a prototype, benchmark results or a pilot",
+        "No existing customers in agriculture or agri-machinery are required"
+      ],
+      "benefits": [
+        "Paid proof of concept with CLAAS engineering teams, co-funded by CLAAS, from April to July 2027",
+        "Possible follow-up project proposal if the proof of concept succeeds",
+        "Online pitch to CLAAS experts for the top 10 (provisionally 22 February 2027)",
+        "Final pitch for the top 5 at the CLAAS Greenhouse in Harsewinkel, Germany (provisionally 6 April 2027)",
+        "CLAAS describes the model as non-equity"
+      ],
+      "link": "https://www.claas.com/en-ie/about-claas/partners/start-ups/startup-challenge",
+      "note": "Apply through the online form on the CLAAS page by 15 January 2027. The page gives no closing time, so submit on 14 January IST to be safe. CLAAS has not published how much the proof of concept is worth. The startup should expect to share part of the cost because the work is co-funded. Finalists are invited to an in-person final in Germany. Travel is implied but the page does not say who pays for it. Shortlisted teams sign an NDA after the online pitch. Dates after the deadline are marked provisional.",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "free-electrons-2027-energy-utility-accelerator",
+      "title": "Free Electrons 2027 — Global Utility Accelerator for Energy Startups (Paid Pilots with 7 Utilities)",
+      "org": "Free Electrons (utility consortium: CLP, EDP, E.ON, ESB, Hydro-Québec, Origin Energy, PPC)",
+      "type": "Accelerator",
+      "amount": "Paid pilot opportunities with utilities plus travel costs for in-person modules (no fixed grant)",
+      "amountMax": 0,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Energy",
+        "CleanTech",
+        "Climate Tech",
+        "Energy Storage",
+        "Grid Digitalisation",
+        "E-mobility"
+      ],
+      "equity": "Not stated",
+      "summary": "Free Electrons is a year-long open innovation programme in which seven large power utilities across four continents scope and fund pilots with energy startups. Selected startups go through four in-person modules, in Athens, Shenzhen, Dublin and Sydney, during 2027.",
+      "eligibility": [
+        "Energy startups from any country, including India",
+        "Mature, market-ready or pilot-ready technology, for example grid digitalisation, renewables integration, storage, flexibility, electrification or climate resilience",
+        "Utilities usually favour startups that have already raised funding and have a working prototype",
+        "Two team members must attend every in-person module. Startups that miss a module may lose their place",
+        "Startups that applied in earlier editions may apply again"
+      ],
+      "benefits": [
+        "About a year of work with utility partners to scope and run pilots in live operating environments",
+        "Four in-person modules: pitch event in Athens (April 2027), bootcamp in Shenzhen (June 2027), master module in Dublin (September 2027) and finale in Sydney (November 2027)",
+        "Flights reimbursed up to a cap, plus accommodation and meals, for two people per startup",
+        "Access to the utilities' corporate venture teams and to outside investors"
+      ],
+      "link": "https://freeelectrons.org/2027-program/",
+      "note": "Applications opened 16 October 2026 and close 31 January 2027 (apply via the F6S form linked from the programme site; no closing time published, so submit a day early). This is not a grant and nothing is paid upfront: value comes from paid pilots and possible investment by the utilities' venture arms. Equity terms are not published. Two team members must attend all four in-person modules (Athens, Shenzhen, Dublin, Sydney); flights are reimbursed only up to an unstated cap.",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pdeu-iic-nidhi-ssp-seed-support",
+      "title": "PDEU Innovation & Incubation Centre — DST NIDHI Seed Support of up to ₹1 Crore for Incubated Startups (Gandhinagar)",
+      "org": "PDEU Innovation & Incubation Centre (PDEU IIC), Pandit Deendayal Energy University, Gandhinagar — DST NIDHI-SSP host incubator",
+      "type": "Grant",
+      "amount": "Up to ₹1 crore (typical ticket about ₹25 lakh)",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deeptech",
+        "Energy",
+        "Sector-agnostic technology"
+      ],
+      "equity": "Not stated",
+      "summary": "PDEU's incubator in Gandhinagar channels the Department of Science & Technology's NIDHI Seed Support Program money to the startups it incubates, covering proof of concept, prototyping, product trials, market entry and early commercialisation. The usual cheque is around ₹25 lakh. A seed support management committee can approve up to ₹1 crore.",
+      "eligibility": [
+        "Company registered in India; DPIIT recognition (or a pending application) is preferred",
+        "Must have been associated with PDEU IIC as a resident or virtual incubatee for at least 3 months before applying",
+        "Should have a clear USP that has been validated with customers",
+        "Indian promoters must hold at least 51% of the shares; Indian subsidiaries of MNCs or foreign companies are not eligible",
+        "Startups that have not yet received Central or State Government funding get preference"
+      ],
+      "benefits": [
+        "Seed funding sized by the Seed Support Management Committee, averaging about ₹25 lakh and capped at ₹1 crore",
+        "Prototyping support and access to more than 20,000 sq ft of incubation space on the PDEU campus",
+        "Mentoring from the incubator network"
+      ],
+      "link": "https://iic.pdeu.ac.in/goi_funding/nidhi-seed-support-program-ssp/",
+      "note": "This is a standing programme with no published closing date, but it is only open to PDEU IIC incubatees: outside startups first have to join the incubator (resident or virtual) and complete 3 months there. The official page does not say whether the money comes as a grant, debt or equity-linked instrument, and it does not list application steps or documents. Under DST NIDHI-SSP rules the incubator decides the instrument case by case, so ask PDEU IIC about terms before you commit.",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "adeetie-msme-energy-efficiency-interest-subvention",
+      "title": "ADEETIE — 5% Interest Subvention on Energy-Efficiency Loans (₹10 Lakh to ₹15 Crore) for MSMEs in 60 Industrial Clusters",
+      "org": "Bureau of Energy Efficiency (BEE), Ministry of Power, Government of India",
+      "type": "Debt",
+      "amount": "5% (micro/small) or 3% (medium) interest subvention on loans of ₹10 lakh–₹15 crore, plus free energy audit & DPR",
+      "amountMax": 150000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Energy Efficiency",
+        "Textiles",
+        "Food Processing",
+        "Pharma",
+        "Chemicals",
+        "Leather",
+        "Fisheries"
+      ],
+      "equity": "No equity",
+      "summary": "A ₹1,000 crore Ministry of Power scheme that cuts the interest cost of bank loans MSMEs take to install energy-efficient machinery and processes, and pays for the investment-grade energy audit and project report that justify the upgrade. It covers units in 60 energy-intensive clusters across 14 sectors during its first phase.",
+      "eligibility": [
+        "Micro, small or medium enterprise registered on the Udyam portal",
+        "Unit must be located in one of the 60 industrial clusters notified for phase one (100 more clusters are planned for phase two)",
+        "Unit must operate in a covered sector: brass, bricks, ceramics, chemicals, fisheries, food processing, forging, foundry, glass & refractory, leather, paper, pharma, steel re-rolling or textiles",
+        "Project must use energy-efficient technology and show at least 10% energy savings once implemented",
+        "Eligible project loans range from ₹10 lakh to ₹15 crore"
+      ],
+      "benefits": [
+        "Interest subvention of 5% a year for micro and small enterprises and 3% for medium enterprises on the energy-efficiency loan",
+        "Investment Grade Energy Audit (IGEA) supported by BEE (₹50 crore earmarked for audits)",
+        "Help preparing the Detailed Project Report (DPR) needed for the bank loan",
+        "Post-installation monitoring and verification plus technical handholding from BEE"
+      ],
+      "link": "https://adeetie.beeindia.gov.in/expression-of-interest-for-msmes-under-adeetie-scheme",
+      "note": "No closing date is published: the scheme runs for FY 2025-26 to FY 2027-28 (to 31 March 2028) and BEE takes Expressions of Interest on an ongoing basis. To apply, download the EoI form from the ADEETIE site and email it to BEE's facilitation centre (facilitation-centre@beeindia.gov.in). The cluster list is not printed on the EoI page — confirm your cluster is covered before planning around the subsidy. Subvention depends on actually securing the bank loan and demonstrating the 10% energy saving. Launched 15 July 2025.",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sidbi-4e-energy-efficiency-loan-msme",
+      "title": "SIDBI 4E Financing — Energy-Efficiency Loans of ₹10 Lakh to ₹5 Crore for Existing MSMEs (up to 100% Financing)",
+      "org": "Small Industries Development Bank of India (SIDBI)",
+      "type": "Debt",
+      "amount": "₹10 lakh to ₹5 crore at roughly 6.4%–7.5%",
+      "amountMax": 50000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services",
+        "Energy Efficiency",
+        "Clean Energy"
+      ],
+      "equity": "No equity",
+      "summary": "SIDBI's revolving-fund loan for MSMEs that want to cut energy bills by replacing machinery, adding efficient equipment or installing captive rooftop solar. It finances the equipment, installation, civil works and commissioning, with a fast-track route that skips the energy audit when most of the spend is on efficient machines.",
+      "eligibility": [
+        "Existing MSME in manufacturing or services; any legal form (proprietorship, partnership, LLP, company, society, trust etc.)",
+        "Detailed-appraisal route (Mode A): at least 1 year of operations, no default with any bank or FI, and a detailed energy audit by a BEE-certified auditor",
+        "Quick route (Mode B): at least 3 years in existence with cash profits in each of the last two audited years",
+        "Must comply with SIDBI's Environment & Social Management Framework (ESMF)"
+      ],
+      "benefits": [
+        "Loans from ₹10 lakh up to ₹5 crore at concessional rates listed by BEE at about 6.4%–7.5%",
+        "Up to 100% project financing in Mode A (with promoter contribution); Mode B offers 90%, or 100% against a 20% fixed-deposit collateral",
+        "No energy audit needed in Mode B if energy-efficient machines make up at least 60% of project cost",
+        "Rooftop solar for captive use allowed (feasibility report and DISCOM permission required); co-borrowers permitted",
+        "Digital processing with an immediate in-principle offer and low processing fees"
+      ],
+      "link": "https://development.sidbi.in/en/green-loan",
+      "note": "Open year-round; no closing date. Apply through SIDBI's online loan application portal (onlineloanappl.sidbi.in) or a SIDBI branch. The ₹5 crore cap and 6.4%–7.5% rate range come from SIDBI's listing on BEE's ADEETIE financier page; SIDBI's own page does not print the rate, which depends on your credit rating — confirm with SIDBI. Units in ADEETIE clusters may be able to stack the ADEETIE interest subvention on an eligible energy-efficiency loan; check with BEE/SIDBI. Not meant for brand-new units without an operating history.",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sidbi-green-finance-scheme-msme",
+      "title": "SIDBI Green Finance Scheme — Loans up to ₹20 Crore for MSME Green Projects (₹50 Crore for ESCOs/Aggregators), 10-Year Tenor",
+      "org": "Small Industries Development Bank of India (SIDBI)",
+      "type": "Debt",
+      "amount": "Up to ₹20 crore (MSMEs) / ₹50 crore (service providers), about 7.6%–9.4%",
+      "amountMax": 200000000,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Clean Energy",
+        "Climate",
+        "Energy Efficiency",
+        "Manufacturing",
+        "Infrastructure"
+      ],
+      "equity": "No equity",
+      "summary": "A concessional SIDBI term loan for green and clean-energy investments by MSMEs and by the energy-service companies, EPC contractors and vendors that serve them. It can fund the full project cost for smaller projects and is repayable over up to ten years.",
+      "eligibility": [
+        "MSMEs investing in eligible green projects",
+        "Renewable-energy/energy-service companies (RESCOs, ESCOs), EPC companies and equipment vendors",
+        "MSMEs executing eligible projects for government bodies under BOT, BOOT, BOOM or PPP models",
+        "Other service providers or aggregators with an established link to MSMEs"
+      ],
+      "benefits": [
+        "Loans up to ₹20 crore for MSMEs and up to ₹50 crore for service providers/aggregators",
+        "Concessional, rating-linked interest (listed by BEE at about 7.6%–9.4%)",
+        "Up to 100% financing; projects up to ₹5 crore can get 100% against cash collateral in a SIDBI fixed deposit",
+        "Repayment period of up to 10 years"
+      ],
+      "link": "https://development.sidbi.in/en/green-loan",
+      "note": "Rolling SIDBI product with no closing date; apply via SIDBI's online loan portal (onlineloanappl.sidbi.in) or a branch. The rate band comes from SIDBI's listing on BEE's ADEETIE financier page — SIDBI's own page says the rate is concessional and rating-based but gives no figure. Collateral beyond the FD option for small projects, and promoter-contribution requirements, are not published, so confirm with SIDBI before relying on 100% financing.",
+      "added": "2026-12-29"
     }
   ],
   "archive": [
@@ -19927,6 +20086,83 @@
       "link": "https://sandbox.uidai.gov.in/ideathonPage",
       "note": "Applications close on 20 December 2026 according to event listings; the government's press release does not print a date, so confirm the date and closing time on the UIDAI sandbox portal today. Shortlisted teams are told by 24 December, build a prototype until 20 January 2027 and present on 28 January 2027. They prepare a demo video and a 6 to 8 slide presentation. The press release invites startups, enterprises and innovators based in India, while the detailed rules reported elsewhere ask for a registered company or regulated body.",
       "added": "2026-12-17"
+    },
+    {
+      "id": "elevate-nxt-2026-27",
+      "title": "ELEVATE NxT 2026–27 (DeepTech)",
+      "org": "Startup Karnataka, Dept. of Electronics, IT, BT & S&T, Government of Karnataka",
+      "type": "Grant",
+      "amount": "Up to ₹1 crore grant-in-aid",
+      "amountMax": 10000000,
+      "deadline": "2026-12-21",
+      "region": "Karnataka",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "DeepTech",
+        "AI",
+        "Robotics",
+        "Biotech",
+        "Semiconductors",
+        "Space",
+        "Advanced Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "Karnataka's deep-tech track of its ELEVATE grant programme gives milestone-linked grants of up to ₹1 crore to technology startups between TRL 3 and TRL 8. Startups from anywhere in India can apply, but winners must shift their registered office to Karnataka.",
+      "eligibility": [
+        "Private limited company, registered partnership, LLP or cooperative society; not a subsidiary, spin-off or internal division",
+        "Incorporated within the last 20 years, with turnover below ₹300 crore in every financial year",
+        "At least two founding or core team members",
+        "Must not have received an ELEVATE grant in the previous three years",
+        "Genuine deep-tech product at Technology Readiness Level 3–8, with a short write-up justifying the deep-tech claim",
+        "Non-Karnataka entities that win must move their registered office to Karnataka within four months of results"
+      ],
+      "benefits": [
+        "Equity-free grant-in-aid of up to ₹1 crore, paid in milestone tranches",
+        "Incubation and mentoring linkages through Karnataka's government-backed startup network"
+      ],
+      "link": "https://elevate.startupkarnataka.in/",
+      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Apply only on the ELEVATE portal; you may also apply to ELEVATE Minorities if eligible. Helpline: startupcell@karnataka.gov.in / 080-22231007.",
+      "added": "2026-10-30"
+    },
+    {
+      "id": "elevate-minorities-2026",
+      "title": "ELEVATE Minorities 2026",
+      "org": "Startup Karnataka, Government of Karnataka",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh one-time grant",
+      "amountMax": 5000000,
+      "deadline": "2026-12-21",
+      "region": "Karnataka",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A dedicated ELEVATE call that awards one-time grants of up to ₹50 lakh to Karnataka startups majority-owned by founders from notified minority communities. Selected startups also get subsidised incubation and mentoring.",
+      "eligibility": [
+        "Incorporated in Karnataka as a private limited company, OPC, registered partnership, LLP or cooperative society",
+        "No more than 10 years old, with turnover under ₹200 crore",
+        "At least one director/partner from a minority community (Muslim, Christian, Buddhist, Jain, Sikh or Parsi), with minority members holding at least 51% equity throughout the project",
+        "That director/partner needs a valid digital minority certificate with an RD number from the Karnataka Revenue Department",
+        "No ELEVATE grant in the previous three years"
+      ],
+      "benefits": [
+        "Non-repayable, equity-free grant of up to ₹50 lakh released against milestones",
+        "Subsidised incubation and mentoring through Karnataka government-backed incubators"
+      ],
+      "link": "https://elevate.startupkarnataka.in/",
+      "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Selection includes an in-person pitch where the majority-holding minority director/partner must attend. Keep a CA-certified shareholding pattern and the digital RD-numbered certificate ready.",
+      "added": "2026-10-30"
     }
   ]
 }
