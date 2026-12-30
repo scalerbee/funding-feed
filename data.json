@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -7674,43 +7674,6 @@
       "added": "2026-12-02"
     },
     {
-      "id": "atlassian-codegeist-2026",
-      "title": "Atlassian Codegeist 2026 Hackathon (US$120,000 Prize Pool)",
-      "org": "Atlassian",
-      "type": "Challenge",
-      "amount": "US$120,000 total prize pool + US$1,500 bonus awards",
-      "amountMax": 0,
-      "deadline": "2026-12-22",
-      "region": "Global",
-      "stages": [
-        "Idea",
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "AI",
-        "SaaS",
-        "Developer Tools"
-      ],
-      "equity": "No equity",
-      "summary": "Atlassian's annual online hackathon for apps built on its Forge platform and Rovo AI agents, with entries judged in tracks for software teams, business teams and specialised industries. Indian developer teams and early SaaS startups can use it to win cash and get an app in front of Atlassian's marketplace customers.",
-      "eligibility": [
-        "Open to solo builders and teams; no company registration needed",
-        "Participants need a free Atlassian Cloud developer site to build and demo the app",
-        "The app must be built for Atlassian products (Jira, Confluence, etc.) using Forge and/or Rovo",
-        "Country and age rules are set in the Devpost official rules; check that India is not excluded before entering"
-      ],
-      "benefits": [
-        "Share of a US$120,000 cash prize pool across three tracks",
-        "US$1,500 bonus awards for Best Rovo Agent, Best MCP App, Best Teamwork Graph Integration and Best Marketplace Published App",
-        "Exposure to Atlassian's developer and Marketplace ecosystem, useful for building a paid Marketplace app business",
-        "Keep your code and product; it's a prize, not an investment"
-      ],
-      "link": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
-      "note": "Submissions close 22 December 2026 at 12:00 PM Pacific Time (1:30 AM IST on 23 December). Entries are submitted on Devpost (codegeist.devpost.com), where the full rules, per-prize breakdown and country eligibility are published. Read them before you build, because Devpost hackathons often exclude some countries.",
-      "added": "2026-12-03"
-    },
-    {
       "id": "cognizant-open-agentic-web-challenge-2027",
       "title": "Cognizant Open Agentic Web Challenge",
       "org": "Cognizant AI Lab (with MIT Media Lab NANDA and Mozilla as supporting organisations)",
@@ -8523,44 +8486,6 @@
       "link": "https://www.msmetamilnadu.tn.gov.in/aabcs.php",
       "note": "This is a standing scheme with no closing date. Apply online at www.msmeonline.tn.gov.in with a project report and supporting documents. District Industries Centres help connect applicants with banks. Without bank credit the subsidy is paid at the end, not upfront. This is an MSME capital subsidy, not a startup grant: it is paid against assets such as plant and machinery. Subsistence farming does not qualify.",
       "added": "2026-12-05"
-    },
-    {
-      "id": "indiaai-ncg-catch-2-cancer-ai-2026",
-      "title": "IndiaAI–NCG Cancer AI & Technology Challenge (CATCH 2.0)",
-      "org": "IndiaAI Mission (MeitY) with the National Cancer Grid (NCG)",
-      "type": "Grant",
-      "amount": "Up to ₹50 lakh pilot grant per team (₹12 Cr pool); up to ₹1 Cr scale-up grant",
-      "amountMax": 5000000,
-      "deadline": "2026-12-22",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "HealthTech",
-        "AI",
-        "Oncology"
-      ],
-      "equity": "No equity",
-      "summary": "The second round of the government's cancer-care AI grant programme funds validated AI tools that will be piloted in hospitals of the National Cancer Grid network. Up to 10 teams get milestone-linked pilot money, and the best performers can move on to a larger national roll-out grant.",
-      "eligibility": [
-        "Open to startups, healthtech companies, academic institutions, hospitals and non-profits",
-        "Each application must pair a technology lead with a clinical lead (NCG-affiliated or otherwise validated)",
-        "Solution must be at Technology Readiness Level 5 or higher, meaning tested in a simulated real-world setting",
-        "Proposal must include a clear plan for implementation and clinical validation",
-        "Tracks include screening, diagnostics, treatment decision support, patient engagement, research enablement, hospital operations and cancer data curation"
-      ],
-      "benefits": [
-        "Pilot grant of up to ₹50 lakh per selected team, released in two milestone-based instalments of up to ₹25 lakh each",
-        "Up to 7 successful pilots can be considered for IndiaAI scale-up grants of up to ₹1 crore for national deployment",
-        "Access to NCG clinical validation sites and help with ethics approvals",
-        "Mentoring and national visibility through IndiaAI and NCG"
-      ],
-      "link": "https://aikosh.indiaai.gov.in/home/competitions/active",
-      "note": "Proposals close 22 December 2026 at 11:59 PM IST (as shown on the IndiaAI AIKosh competitions page). Up to 10 proposals will be chosen. The instalment split and number of scale-up grants come from the December 2026 launch coverage; read the CATCH 2.0 submission guidelines on AIKosh for IP terms and required documents before applying. Applications without a clinical partner will not qualify.",
-      "added": "2026-12-06"
     },
     {
       "id": "up-startup-special-category-grant-top-up",
@@ -10702,45 +10627,6 @@
       ],
       "link": "https://pladisglobal.com/our-impact/pladis-accelerator-programme",
       "note": "Applications close on 15 January 2027; no time zone is published. Shortlisting runs until 12 February, final selection is on 1 March 2027, and the programme runs from 8 March to 4 June 2027. This is not a grant: there is no stipend, cash or travel allowance, and pilots or investment are not guaranteed. No equity is taken for taking part. Contact: acceleration@pladisglobal.com. Details were confirmed from trade-press coverage of the launch; check the pladis page before applying.",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "karnataka-government-first-call-2-g2c-g2b-pilots",
-      "title": "Karnataka Government First — Call 2: G2C & G2B Solutions Track (Pilot Work Orders up to ₹25 Lakh)",
-      "org": "Department of Electronics, IT, BT and S&T, Government of Karnataka, implemented by Karnataka Innovation & Technology Society (KITS)",
-      "type": "Challenge",
-      "amount": "Paid pilot work order up to ₹25 lakh",
-      "amountMax": 2500000,
-      "deadline": "2026-12-22",
-      "region": "Karnataka",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "GovTech",
-        "Public Services",
-        "Urban Governance",
-        "Food & Civil Supplies",
-        "Home Affairs"
-      ],
-      "equity": "No equity",
-      "summary": "The second Government First call (opened 8 December 2026) has a track of eight problem statements set by Karnataka departments such as Home, Urban Development, Food and Civil Supplies and the Greater Bengaluru Authority. Startups whose solutions are picked get a paid work order of up to ₹25 lakh to pilot with the department.",
-      "eligibility": [
-        "Startup registered in Karnataka and registered with KITS",
-        "Under 10 years old (up to 20 years for deep-tech) with turnover not above ₹200 crore (₹300 crore for deep-tech) in any year",
-        "Private limited, OPC, LLP or registered partnership firm",
-        "Solution at Technology Readiness Level 7 or higher, i.e. already proven in a real operating environment",
-        "Proposal must answer one of the eight G2C/G2B problem statements in this call"
-      ],
-      "benefits": [
-        "Work order of up to ₹25 lakh, subject to committee approval",
-        "25% paid when the work order is issued, 75% after the department certifies completion",
-        "Live pilot with a state department and a path to becoming a government solution partner"
-      ],
-      "link": "https://eitbt.karnataka.gov.in/startup/public",
-      "note": "Applications close 5 pm on 22 December 2026. This is a separate track from the urban sustainability problem statements in the same call (listed separately as the Karnataka Urban Solutions Challenge). Eligibility points above follow the Government First rules used in the first call; confirm them against the Call 2 notice. Read the problem statements on the Startup Karnataka portal and register with KITS before applying. This is payment for a pilot, not a grant: 75% arrives only after the completion certificate. A first call in September–October 2026 picked eight startups, and later calls are expected roughly every quarter.",
       "added": "2026-12-11"
     },
     {
@@ -17930,6 +17816,294 @@
       "link": "https://www.tripura.gov.in/sites/default/files/Start_Up_policy_Final.pdf",
       "note": "No closing date: the policy stays in force until replaced. File claims online on the SWAAGAT portal to the General Manager of your district DIC. First claim needs the Incentive Eligibility Certificate, GST registration certificate and a CA certificate on plant and machinery investment; every claim needs GSTR-3B returns, e-payment receipts and the electronic cash ledger. Catch: the TIIPIS rules are written for manufacturing units, so service or software startups should confirm with the Directorate of IT whether they qualify before counting on this. The exact reimbursement percentage by unit category is in the TIIPIS 2022 guidelines.",
       "added": "2026-12-29"
+    },
+    {
+      "id": "ksum-technology-transfer-commercialisation-support",
+      "title": "KSUM Technology Transfer & Commercialisation Support (TTCSS) — 90% of Tech Licence Fee, up to ₹10 Lakh",
+      "org": "Kerala Startup Mission (KSUM), Government of Kerala",
+      "type": "Grant",
+      "amount": "90% of licence fee, up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Deep-tech",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "KSUM pays back most of the fee a Kerala startup spends to license technology from an Indian government research institution, so it can turn lab IP into a commercial product. A separate track is marked for startups where a woman co-founder holds the majority stake.",
+      "eligibility": [
+        "DPIIT-recognised startup registered in Kerala, with a KSUM Unique ID",
+        "Technology or licence must come from a government research institution in India, with the fee already paid to that institution",
+        "For the women-entrepreneur track: a woman co-founder must hold a majority stake",
+        "Startup must sign an agreement with KSUM before the money is released"
+      ],
+      "benefits": [
+        "Reimbursement of 90% of the technology/licence fee paid to the research institution",
+        "Up to ₹10 lakh per startup",
+        "No equity taken"
+      ],
+      "link": "https://sites.google.com/startupmission.in/ksumkochi/funding/technology-transfer-support-women",
+      "note": "Rolling scheme, applied for through the KSUM portal; no closing date is published. Catches: the product must be commercialised within 2 years or KSUM's contribution has to be repaid, and KSUM takes a 2% royalty on sales of the product, capped at the amount it gave. Keep the licence agreement and fee receipts from the research institution. Contact KSUM, Technopark, Thiruvananthapuram (0471-2700270).",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ksum-revolving-fund-sc-startups",
+      "title": "KSUM Revolving Fund for SC Startups — Interest-Free Loan up to ₹10 Lakh",
+      "org": "Kerala Startup Mission (KSUM), Government of Kerala",
+      "type": "Debt",
+      "amount": "Up to ₹10 lakh, interest-free",
+      "amountMax": 1000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "An interest-free soft loan from KSUM for innovative startups majority-owned by Scheduled Caste founders that are at MVP or early-revenue stage, with a 12-month repayment holiday.",
+      "eligibility": [
+        "Company registered in Kerala, with DPIIT recognition and a KSUM Unique ID",
+        "At least 51% of shares held by SC founders/directors",
+        "Incubated at KSUM's Startup Dreams facility in Thiruvananthapuram",
+        "Innovative, commercially viable product or technology, usually at MVP or early-revenue stage",
+        "Not available if the directors already run another startup company"
+      ],
+      "benefits": [
+        "Soft loan of up to ₹10 lakh with no interest",
+        "12-month moratorium before repayment starts",
+        "Repaid in 24 EMIs (loans up to ₹5 lakh) or 36 EMIs (above ₹5 lakh)"
+      ],
+      "link": "https://sites.google.com/startupmission.in/ksumkochi/funding/revolving-fund-sc-catag",
+      "note": "Rolling; no closing date or online form is published on the page — contact KSUM, Technopark, Thiruvananthapuram (0471-2700270) to apply. KSUM labels the page as a draft, so confirm current terms before applying. This is a loan, not a grant, and requires incubation at Startup Dreams, Trivandrum.",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "kerala-entrepreneur-support-scheme-ess",
+      "title": "Kerala Entrepreneur Support Scheme (ESS) — 15–25% Capital Subsidy up to ₹40 Lakh for Manufacturing MSMEs",
+      "org": "Department of Industries & Commerce, Government of Kerala (via District Industries Centres, KFC and KSIDC)",
+      "type": "Grant",
+      "amount": "15–45% of fixed capital investment, up to ₹40 lakh",
+      "amountMax": 4000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "Kerala's main capital subsidy for new manufacturing units: the state pays back a share of what you invest in land, building, machinery and other fixed assets, with higher rates for young, women, SC/ST and Non-Resident Keralite founders.",
+      "eligibility": [
+        "Micro, small or medium manufacturing enterprise set up in Kerala, registered as an independent legal entity",
+        "Must have filed the Entrepreneur Memorandum (Part I or II) / Udyam with the District Industries Centre",
+        "Higher rate applies if all promoters are aged 18–45, or at least 50% of promoters are women or SC/ST, or the founder is a Non-Resident Keralite",
+        "Excluded: service enterprises, units on the negative list (e.g. breweries, saw mills, granite crushers, power-intensive units), PSUs and KVIC/KVIB-financed units"
+      ],
+      "benefits": [
+        "15% of fixed capital investment (max ₹30 lakh) for general category",
+        "25% (max ₹40 lakh) for young, women, SC/ST and NRK entrepreneurs",
+        "Extra 10% (max ₹10 lakh each) for priority sectors, units in Idukki, Wayanad, Kasaragod or Pathanamthitta, and units using technology from approved research institutions — overall cap ₹40 lakh",
+        "Startup-stage support can be claimed once a term loan is sanctioned, before production begins"
+      ],
+      "link": "https://www.myscheme.gov.in/schemes/ess",
+      "note": "Rolling; apply online on the ESS portal (ess.kerala.gov.in) and produce originals before the recommending authority (DIC General Manager, KFC or KSIDC, depending on who financed you). Paid in stages. Catch: the unit must keep operating and file balance sheets, licence and electricity bills every year by 31 December of the following FY, or the subsidy can be recovered under the Revenue Recovery Act. Manufacturing only — software/service startups are not eligible.",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "telangana-msme-2024-t-idea-capital-subsidy",
+      "title": "Telangana MSME Policy 2024 (T-IDEA) — 25% Capital Subsidy up to ₹30 Lakh, Extra 20% for Women",
+      "org": "Industries & Commerce Department, Government of Telangana (via District Industries Centres / TG-iPASS)",
+      "type": "Grant",
+      "amount": "25% of fixed capital investment, up to ₹30 lakh (+20% up to ₹20 lakh for women)",
+      "amountMax": 5000000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "Under its 2024 MSME Policy, Telangana raised the T-IDEA capital investment subsidy for new micro and small enterprises to 25% of fixed capital investment, with an additional 20% on top for women-owned units.",
+      "eligibility": [
+        "New micro or small enterprise set up in Telangana",
+        "Proposal and claim filed through the TG-iPASS portal and processed by the District Industries Centre (micro: district committee; small: state committee)",
+        "Women top-up applies to enterprises owned by women entrepreneurs",
+        "SC/ST-owned manufacturing units are covered by the separate, larger T-PRIDE subsidy instead"
+      ],
+      "benefits": [
+        "Capital investment subsidy of 25% of fixed capital investment, capped at ₹30 lakh (up from 15%/₹20 lakh)",
+        "Women-owned units get an extra 20%, capped at an extra ₹20 lakh",
+        "Policy also offers SGST reimbursement, power-cost reimbursement, stamp-duty refund and interest subsidy (claimed separately)"
+      ],
+      "link": "https://ipass.telangana.gov.in/",
+      "note": "Rolling; claims go through TG-iPASS after commercial production starts. Rates are from G.O.Ms.No.16 (Industries & Commerce, 18-09-2024); the policy runs to 31 March 2029. Operational guidelines decide which service activities qualify — check with your District Industries Centre before investing. amountMax shows the combined women cap (₹30L + ₹20L).",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "telangana-msme-2024-t-pride-sc-st-capital-subsidy",
+      "title": "Telangana T-PRIDE (MSME Policy 2024) — 50% Capital Subsidy up to ₹1 Crore for SC/ST Entrepreneurs",
+      "org": "Industries & Commerce Department, Government of Telangana (via District Industries Centres / TG-iPASS)",
+      "type": "Grant",
+      "amount": "50% of fixed capital investment, up to ₹1 crore",
+      "amountMax": 10000000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "Telangana's T-PRIDE scheme for Scheduled Caste and Scheduled Tribe founders was enlarged in the 2024 MSME Policy: new SC/ST-owned micro and small manufacturing units can get half their fixed capital investment back, up to ₹1 crore.",
+      "eligibility": [
+        "Micro or small manufacturing unit set up in Telangana",
+        "Owned by SC or ST entrepreneurs",
+        "New enterprise, applying through TG-iPASS and the District Industries Centre",
+        "Women SC/ST entrepreneurs may claim an additional top-up (check the guidelines)"
+      ],
+      "benefits": [
+        "Capital investment subsidy of 50% of fixed capital investment, capped at ₹1 crore (up from 35%/₹75 lakh)",
+        "Additional women top-up of 20% up to ₹20 lakh noted in the policy order",
+        "Policy summaries also list a land-purchase rebate of up to 50% (max ₹50 lakh), 100% patent-registration support up to ₹3 lakh, and 15% of MSME-park plots reserved for SC/ST owners"
+      ],
+      "link": "https://ipass.telangana.gov.in/",
+      "note": "Rolling; apply through TG-iPASS after starting commercial production. Rates are from G.O.Ms.No.16 dated 18-09-2024; policy valid to 31 March 2029. The order applies the 50% rate to manufacturing units — service businesses should confirm eligibility with the DIC. Land rebate and patent figures come from the ICAI policy summary; confirm in the operational guidelines.",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "andhra-pradesh-medp-4-capital-subsidy",
+      "title": "AP MSME & Entrepreneur Development Policy 4.0 — Capital Subsidy up to 45% for Women, SC/ST, BC & Minority Founders",
+      "org": "Industries & Commerce Department, Government of Andhra Pradesh (Directorate of Industries / APMSMEDC)",
+      "type": "Grant",
+      "amount": "25–45% of fixed capital investment; micro up to ₹45 lakh, small up to ₹4.5 crore",
+      "amountMax": 45000000,
+      "deadline": null,
+      "region": "Andhra Pradesh",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Services"
+      ],
+      "equity": "No equity",
+      "summary": "Andhra Pradesh's 2024–29 MSME policy refunds a quarter of a new micro or small enterprise's fixed capital investment, rising to 45% when the unit is wholly owned by women, SC, ST, BC, minority, specially-abled or transgender entrepreneurs from the state.",
+      "eligibility": [
+        "New micro or small enterprise (manufacturing or services) in Andhra Pradesh",
+        "Special-category rate needs the enterprise to be wholly owned by women, BC, SC, ST, minority, specially-abled or transgender entrepreneurs domiciled in AP",
+        "Register on the AP Single Desk portal and apply on the Industrial Incentives portal with a Common Application Form plus the incentive form (DSC needed)",
+        "Total incentives capped at 75% of fixed capital investment; capital subsidy and technology-upgradation subsidy cannot both be claimed"
+      ],
+      "benefits": [
+        "General: 25% of FCI — micro up to ₹25 lakh (2 instalments), small up to ₹1.5 crore (3 instalments)",
+        "Special category: 45% of FCI — micro up to ₹45 lakh, small up to ₹4.5 crore",
+        "SC/ST transport-service units: 45%, micro up to ₹45 lakh, small up to ₹75 lakh",
+        "Policy also offers net SGST, power-cost, skill-upgradation and quality-certification reimbursements"
+      ],
+      "link": "https://apmsmeone.ap.gov.in/Data/ExistingPolicy/AP%20MSME%20&%20EDP%20(4.0)%20-%202024-29.pdf",
+      "note": "Rolling for units that start commercial operation during 2024–29 (G.O.Ms.No.69, 26-10-2024; special-category rates set by amendment G.O.Ms.No.22, 17-02-2025). Paid in annual instalments after start of operations / first invoice. Separate from the APIS startup grants already listed — a startup may need to check which scheme gives more, as double-dipping rules apply.",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "t-hub-google-for-startups-hub-hyderabad",
+      "title": "Google for Startups Hub at T-Hub, Hyderabad — Free Desk & Google Engineer Office Hours for AI Startups",
+      "org": "T-Hub (Government of Telangana) with Google for Startups",
+      "type": "Accelerator",
+      "amount": "Free flexi desk + mentoring (no cash)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Deep-tech"
+      ],
+      "equity": "No equity",
+      "summary": "A rolling, no-fee programme at T-Hub where AI-first startups get a free co-working desk for six months plus office hours and debugging sessions with Google engineers, Gemini API sprints and leadership masterclasses.",
+      "eligibility": [
+        "Founder or co-founder of an AI-first or AI-native startup registered in India",
+        "Working product or a clear product direction",
+        "Able to engage actively with the Hub in person — Hyderabad-based founders are preferred",
+        "Passes are for founders only, not employees, developers or interns"
+      ],
+      "benefits": [
+        "One flexi desk at T-Hub free of cost for a 6-month pass",
+        "Office hours and technical debugging days with Google engineers; Gemini API sprints",
+        "Access to T-Hub sector programmes and market-access opportunities",
+        "Route to apply for cloud credits via T-Hub's partner desk (credits not included automatically)"
+      ],
+      "link": "https://www.t-hub.co/google-for-startups-hub",
+      "note": "Rolling: apply through the interest form on the page; applications are reviewed quarterly, with no fixed cohorts or deadline. No cash funding and no equity taken. Useful mainly for founders who can work out of Hyderabad.",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "yotta-rudra-shakti-cloud-credits",
+      "title": "Yotta Rudra Programme — Up to US$100,000 in Shakti Cloud GPU Credits for AI Startups",
+      "org": "Yotta Data Services (Shakti Cloud), Navi Mumbai",
+      "type": "Accelerator",
+      "amount": "US$10K–100K cloud credits (by stage)",
+      "amountMax": 8800000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Data Science",
+        "Cloud",
+        "High-Performance Computing"
+      ],
+      "equity": "No equity",
+      "summary": "Yotta, which runs the Indian GPU cloud Shakti Cloud on NVIDIA H100 clusters, gives AI, data-science and HPC startups free compute credits in four stages (Launch, Ignite, Fuel, Thrive), from US$10,000 for very young companies up to US$100,000 for scale-ups. It also adds mentoring, workshops and go-to-market help.",
+      "eligibility": [
+        "Startup building AI/ML, data-science or high-performance-computing products, with a plan to scale on Yotta's GPU and cloud stack",
+        "Bootstrapped, or funded up to and including Series A (pre-seed, angel, seed and debt rounds all count)",
+        "Has a working company website, and both the company and the applicant have LinkedIn profiles",
+        "Has not already received Yotta credits of the same or higher value under another programme",
+        "Stage is set by age and traction: Launch (under 1 year, under US$50K revenue/funding), Ignite (under 3 years), Fuel (under 5 years), Thrive (under 10 years, under US$2.5M revenue or over US$1M funding)"
+      ],
+      "benefits": [
+        "Launch stage: US$10,000 credits valid 6 months; Ignite: US$25,000 for 6 months; Fuel: US$50,000 for 9 months; Thrive: US$100,000 for 12 months",
+        "Move up a stage as you grow and get the next stage's balance credits, capped at US$100,000 in total",
+        "Access to Shakti Cloud GPU infrastructure built on NVIDIA H100s",
+        "25% discount on Yotta services after the credits run out",
+        "Workshops, mentorship, go-to-market support and, at Fuel/Thrive, a listing on Yotta's ISV Marketplace once business use cases are validated"
+      ],
+      "link": "https://yotta.com/rudra/program-structure.html",
+      "note": "Rolling — apply with the 'Apply Now' button on the Rudra page; no closing date is published. Unused credits lapse at the end of each stage's validity window, so time your application to when you actually need GPUs. Members of NVIDIA Inception/Connect have a separate credit route (US$10K, then 15K, then 25K, with the 25K tier reviewed). Yotta says it can change credit offers or close credit accounts. The site does not say whether non-Indian companies can apply.",
+      "added": "2026-12-30"
     }
   ],
   "archive": [
@@ -20236,6 +20410,120 @@
       "link": "https://elevate.startupkarnataka.in/",
       "note": "Extended: the official portal now shows the last date as 21 December 2026, 5:00 PM IST (earlier 14 December). Selection includes an in-person pitch where the majority-holding minority director/partner must attend. Keep a CA-certified shareholding pattern and the digital RD-numbered certificate ready.",
       "added": "2026-10-30"
+    },
+    {
+      "id": "atlassian-codegeist-2026",
+      "title": "Atlassian Codegeist 2026 Hackathon (US$120,000 Prize Pool)",
+      "org": "Atlassian",
+      "type": "Challenge",
+      "amount": "US$120,000 total prize pool + US$1,500 bonus awards",
+      "amountMax": 0,
+      "deadline": "2026-12-22",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AI",
+        "SaaS",
+        "Developer Tools"
+      ],
+      "equity": "No equity",
+      "summary": "Atlassian's annual online hackathon for apps built on its Forge platform and Rovo AI agents, with entries judged in tracks for software teams, business teams and specialised industries. Indian developer teams and early SaaS startups can use it to win cash and get an app in front of Atlassian's marketplace customers.",
+      "eligibility": [
+        "Open to solo builders and teams; no company registration needed",
+        "Participants need a free Atlassian Cloud developer site to build and demo the app",
+        "The app must be built for Atlassian products (Jira, Confluence, etc.) using Forge and/or Rovo",
+        "Country and age rules are set in the Devpost official rules; check that India is not excluded before entering"
+      ],
+      "benefits": [
+        "Share of a US$120,000 cash prize pool across three tracks",
+        "US$1,500 bonus awards for Best Rovo Agent, Best MCP App, Best Teamwork Graph Integration and Best Marketplace Published App",
+        "Exposure to Atlassian's developer and Marketplace ecosystem, useful for building a paid Marketplace app business",
+        "Keep your code and product; it's a prize, not an investment"
+      ],
+      "link": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+      "note": "Submissions close 22 December 2026 at 12:00 PM Pacific Time (1:30 AM IST on 23 December). Entries are submitted on Devpost (codegeist.devpost.com), where the full rules, per-prize breakdown and country eligibility are published. Read them before you build, because Devpost hackathons often exclude some countries.",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "indiaai-ncg-catch-2-cancer-ai-2026",
+      "title": "IndiaAI–NCG Cancer AI & Technology Challenge (CATCH 2.0)",
+      "org": "IndiaAI Mission (MeitY) with the National Cancer Grid (NCG)",
+      "type": "Grant",
+      "amount": "Up to ₹50 lakh pilot grant per team (₹12 Cr pool); up to ₹1 Cr scale-up grant",
+      "amountMax": 5000000,
+      "deadline": "2026-12-22",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "HealthTech",
+        "AI",
+        "Oncology"
+      ],
+      "equity": "No equity",
+      "summary": "The second round of the government's cancer-care AI grant programme funds validated AI tools that will be piloted in hospitals of the National Cancer Grid network. Up to 10 teams get milestone-linked pilot money, and the best performers can move on to a larger national roll-out grant.",
+      "eligibility": [
+        "Open to startups, healthtech companies, academic institutions, hospitals and non-profits",
+        "Each application must pair a technology lead with a clinical lead (NCG-affiliated or otherwise validated)",
+        "Solution must be at Technology Readiness Level 5 or higher, meaning tested in a simulated real-world setting",
+        "Proposal must include a clear plan for implementation and clinical validation",
+        "Tracks include screening, diagnostics, treatment decision support, patient engagement, research enablement, hospital operations and cancer data curation"
+      ],
+      "benefits": [
+        "Pilot grant of up to ₹50 lakh per selected team, released in two milestone-based instalments of up to ₹25 lakh each",
+        "Up to 7 successful pilots can be considered for IndiaAI scale-up grants of up to ₹1 crore for national deployment",
+        "Access to NCG clinical validation sites and help with ethics approvals",
+        "Mentoring and national visibility through IndiaAI and NCG"
+      ],
+      "link": "https://aikosh.indiaai.gov.in/home/competitions/active",
+      "note": "Proposals close 22 December 2026 at 11:59 PM IST (as shown on the IndiaAI AIKosh competitions page). Up to 10 proposals will be chosen. The instalment split and number of scale-up grants come from the December 2026 launch coverage; read the CATCH 2.0 submission guidelines on AIKosh for IP terms and required documents before applying. Applications without a clinical partner will not qualify.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "karnataka-government-first-call-2-g2c-g2b-pilots",
+      "title": "Karnataka Government First — Call 2: G2C & G2B Solutions Track (Pilot Work Orders up to ₹25 Lakh)",
+      "org": "Department of Electronics, IT, BT and S&T, Government of Karnataka, implemented by Karnataka Innovation & Technology Society (KITS)",
+      "type": "Challenge",
+      "amount": "Paid pilot work order up to ₹25 lakh",
+      "amountMax": 2500000,
+      "deadline": "2026-12-22",
+      "region": "Karnataka",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "GovTech",
+        "Public Services",
+        "Urban Governance",
+        "Food & Civil Supplies",
+        "Home Affairs"
+      ],
+      "equity": "No equity",
+      "summary": "The second Government First call (opened 8 December 2026) has a track of eight problem statements set by Karnataka departments such as Home, Urban Development, Food and Civil Supplies and the Greater Bengaluru Authority. Startups whose solutions are picked get a paid work order of up to ₹25 lakh to pilot with the department.",
+      "eligibility": [
+        "Startup registered in Karnataka and registered with KITS",
+        "Under 10 years old (up to 20 years for deep-tech) with turnover not above ₹200 crore (₹300 crore for deep-tech) in any year",
+        "Private limited, OPC, LLP or registered partnership firm",
+        "Solution at Technology Readiness Level 7 or higher, i.e. already proven in a real operating environment",
+        "Proposal must answer one of the eight G2C/G2B problem statements in this call"
+      ],
+      "benefits": [
+        "Work order of up to ₹25 lakh, subject to committee approval",
+        "25% paid when the work order is issued, 75% after the department certifies completion",
+        "Live pilot with a state department and a path to becoming a government solution partner"
+      ],
+      "link": "https://eitbt.karnataka.gov.in/startup/public",
+      "note": "Applications close 5 pm on 22 December 2026. This is a separate track from the urban sustainability problem statements in the same call (listed separately as the Karnataka Urban Solutions Challenge). Eligibility points above follow the Government First rules used in the first call; confirm them against the Call 2 notice. Read the problem statements on the Startup Karnataka portal and register with KITS before applying. This is payment for a pilot, not a grant: 75% arrives only after the completion certificate. A first call in September–October 2026 picked eight startups, and later calls are expected roughly every quarter.",
+      "added": "2026-12-11"
     }
   ]
 }
