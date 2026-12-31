@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -10563,7 +10563,7 @@
       "type": "Challenge",
       "amount": "US$10,000 prize",
       "amountMax": 880000,
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-15",
       "region": "Global",
       "stages": [
         "MVP",
@@ -10591,7 +10591,7 @@
         "International visibility through a UN agency award"
       ],
       "link": "https://www.fao.org/fao-awards/innovation/apply-now/en",
-      "note": "Nominations close on 31 December 2026; the page gives no time zone, so submit well before then. You need the nomination form with an executive summary, a detailed nomination covering sections i–xi (SDG contribution, life-cycle costs, planned use of the prize money, and evidence from non-FAO sources), an endorsement from an FAO Representative or Director, and acceptance of the terms. The endorsement is the main hurdle, so contact the FAO India office early. Only one winner is chosen from a shortlist of three. There is no fee.",
+      "note": "Nominations close on 31 December 2026; the page gives no time zone, so submit well before then. You need the nomination form with an executive summary, a detailed nomination covering sections i–xi (SDG contribution, life-cycle costs, planned use of the prize money, and evidence from non-FAO sources), an endorsement from an FAO Representative or Director, and acceptance of the terms. The endorsement is the main hurdle, so contact the FAO India office early. Only one winner is chosen from a shortlist of three. There is no fee. Update 31 Dec 2026: FAO has extended the nomination deadline to 15 January 2027, 11:59 pm CET.",
       "added": "2026-12-11"
     },
     {
@@ -15210,38 +15210,6 @@
       "added": "2026-12-21"
     },
     {
-      "id": "kiic-coimbatore-nidhi-itbi-ignition-grant-2-december-2026",
-      "title": "KIIC Coimbatore DST NIDHI-iTBI Ignition Grant 2.0 — up to ₹10 Lakh for Prototypes",
-      "org": "Karpagam Innovation & Incubation Council (KIIC), Coimbatore, supported by DST-NIDHI",
-      "type": "Grant",
-      "amount": "Up to ₹10 lakh",
-      "amountMax": 1000000,
-      "deadline": "2026-12-23",
-      "region": "National",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Basic sciences",
-        "Social innovation"
-      ],
-      "equity": "Not stated",
-      "summary": "Prototype funding from Karpagam's incubator in Coimbatore for health and basic science ideas. Students, faculty, working professionals and young startups can apply.",
-      "eligibility": [
-        "Individuals, students, faculty members and working professionals",
-        "Startups less than two years from incorporation",
-        "Idea in health or basic sciences that can become a prototype"
-      ],
-      "benefits": [
-        "Up to ₹10 lakh to build a prototype"
-      ],
-      "link": "https://kiic.in/",
-      "note": "Date not confirmed by KIIC: the 23 December 2026 closing date comes from a listing site. KIIC's own page describes the grant but shows only the June 2025 post, so contact KIIC before you apply. No closing time is given. The form reportedly asks for the idea in KIIC's PPT template and details of earlier incubation or government funding.",
-      "added": "2026-12-21"
-    },
-    {
       "id": "iiti-drishti-disha-4-healthtech-startups-2026",
       "title": "DISHA 4.0 at IIT Indore — Support for Digital Healthcare Startups",
       "org": "IITI DRISHTI CPS Foundation, IIT Indore",
@@ -18104,6 +18072,251 @@
       "link": "https://yotta.com/rudra/program-structure.html",
       "note": "Rolling — apply with the 'Apply Now' button on the Rudra page; no closing date is published. Unused credits lapse at the end of each stage's validity window, so time your application to when you actually need GPUs. Members of NVIDIA Inception/Connect have a separate credit route (US$10K, then 15K, then 25K, with the 25K tier reviewed). Yotta says it can change credit offers or close credit accounts. The site does not say whether non-Indian companies can apply.",
       "added": "2026-12-30"
+    },
+    {
+      "id": "iisc-iqti-inqubate-quantum-startup-support",
+      "title": "InQubate at IISc Bengaluru — Equity-Free Grants, Pre-Incubation & Incubation for Quantum-Tech Startups (Rolling)",
+      "org": "IISc Quantum Technology Initiative (IQTI) / Quantum Research Park (QuRP), Indian Institute of Science, Bengaluru, with the Foundation for Science Innovation and Development (FSID)",
+      "type": "Grant",
+      "amount": "Equity-free grants, seed and equipment support (amount set per proposal)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Quantum Computing",
+        "Quantum Communication",
+        "Quantum Sensing",
+        "Quantum Materials",
+        "Deep Tech"
+      ],
+      "equity": "No equity",
+      "summary": "IISc's quantum-technology startup platform takes applications on a rolling basis through three tracks: pre-incubation for researchers with only an idea, full incubation for deep-science startups, and direct support for existing quantum startups. Support can include equity-free grants for recurring and capital costs, seed funding, and equipment housed at IISc.",
+      "eligibility": [
+        "Ideas or startups in one of the four quantum verticals (computing, communication, sensing/metrology, materials/devices) or closely related enabling technologies",
+        "Scheme A (pre-incubation): individuals or teams with an idea who want to build a proof of concept, without first registering a company",
+        "Scheme B (incubation): deep-science startups that want to work from IISc's labs and workspace",
+        "Scheme C (startup support): quantum startups already registered in India seeking grants, facilities and faculty support"
+      ],
+      "benefits": [
+        "Equity-free grants that can cover recurring and non-recurring project costs",
+        "Seed funding and equipment grants, with the equipment kept at IISc",
+        "Pre-incubation of up to 6 months to reach a proof of concept",
+        "Incubation of up to 36 months with workspace, lab access and mentoring from IISc faculty",
+        "Access to IISc's quantum research groups and the wider FSID deep-tech network"
+      ],
+      "link": "https://iqti.iisc.ac.in/inqubate/",
+      "note": "Rolling: each scheme has its own live online form linked from the InQubate page (pick A, B or C based on your stage). IISc does not publish a fixed grant amount; support is decided per proposal. Incubation and equipment are physically at IISc Bengaluru, so expect to work on campus for lab-based tracks. Queries: office.iqti@iisc.ac.in or qurp@fsid-iisc.in, phone 080 2293 3806.",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "nit-trichy-cedi-incubation-seed-fund",
+      "title": "CEDI NIT Tiruchirappalli Incubation Programme — Seed Fund up to ₹25 Lakh for Tech Startups (Tiruchirappalli)",
+      "org": "Centre for Entrepreneurship Development and Incubation (CEDI), National Institute of Technology Tiruchirappalli",
+      "type": "Accelerator",
+      "amount": "Seed fund up to ₹25 Lakh",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "Tamil Nadu",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "AgriTech",
+        "CleanTech",
+        "HealthTech",
+        "SaaS",
+        "AI/ML",
+        "Deep Tech",
+        "EdTech",
+        "Electronics (ESDM)",
+        "Aerospace & Defence",
+        "FinTech",
+        "IoT",
+        "Robotics",
+        "Social Innovation"
+      ],
+      "equity": "Not stated",
+      "summary": "NIT Trichy's incubator has an open call for its 2025-26 incubation programme, taking in early-stage technology ventures and offering access to its seed fund of up to ₹25 lakh along with office space, lab access and mentoring. CEDI also hosts MeitY TIDE and GENESIS schemes, which incubatees can be routed to when those calls open.",
+      "eligibility": [
+        "NIT Trichy students, faculty and alumni",
+        "Early-stage founders from outside the institute with a technology-based business idea",
+        "Ventures in sectors such as AgriTech, CleanTech, HealthTech, AI/ML, electronics, aerospace/defence, FinTech, IoT, robotics or social innovation",
+        "Willingness to work from or engage regularly with CEDI on the NIT Trichy campus"
+      ],
+      "benefits": [
+        "Access to CEDI's seed fund of up to ₹25 lakh for technology ventures",
+        "Furnished incubation space with office equipment, computers and phones",
+        "Access to NIT Trichy faculty, students and laboratories",
+        "Quarterly progress reviews, networking sessions and help with market access and fundraising",
+        "Pathway to MeitY TIDE and GENESIS support hosted by CEDI"
+      ],
+      "link": "https://www.nitt.edu/rc/cedi",
+      "note": "No closing date is published for the 2025-26 incubation call; register via the QR code on CEDI's call notice or contact CEDI at cedi@nitt.edu (phone 90038 81593 / 80159 69486). The ₹25 lakh figure is a ceiling, not a guarantee, and CEDI does not publish its equity, rent or fee terms, so ask before signing. The separate GENESIS calls listed on the same page closed in late 2025.",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "aic-bimtech-incubation-startinup-host",
+      "title": "AIC-BIMTECH Incubation — Zero-Equity Pre-Incubation plus StartInUP Grants up to ₹7.5 Lakh via Host Incubator (Greater Noida)",
+      "org": "Atal Incubation Centre – Birla Institute of Management Technology (AIC-BIMTECH), Greater Noida (AIM, NITI Aayog-supported)",
+      "type": "Accelerator",
+      "amount": "Up to ₹7.5 lakh seed + ₹5 lakh prototype + ₹17,500/month allowance (StartInUP, via AIC-BIMTECH)",
+      "amountMax": 750000,
+      "deadline": null,
+      "region": "Uttar Pradesh",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "Varies",
+      "summary": "AIC-BIMTECH, the Atal Incubation Centre at BIMTECH in Greater Noida, is taking cohort applications on a rolling basis across its programmes. These are Khoj, a free-equity pre-incubation track; Prarambh, an 8-week incubation sprint; and Gurukul, for scaling startups with revenue. Startups it incubates can name it as their host on the Uttar Pradesh StartInUP portal, which opens access to state sustenance, prototype and seed grants.",
+      "eligibility": [
+        "Khoj accepts aspiring founders, researchers and innovators who have only an early concept",
+        "Prarambh expects a validated MVP or completion of Khoj; Gurukul is for post-revenue startups",
+        "For incubation and funding, the incubator generally looks for a prototype or more advanced product, a Private Limited company (or one being formed) and DPIIT recognition (or eligibility for it)",
+        "StartInUP grants are a Government of Uttar Pradesh scheme, so the venture must meet the state's StartInUP eligibility, and AIC-BIMTECH must be chosen as host incubator on the portal",
+        "Sector-agnostic"
+      ],
+      "benefits": [
+        "Khoj: weekly expert sessions, access to 16+ mentors, and template incorporation documents and a legal glossary, with no equity taken",
+        "Prarambh: mentoring, help with company and DPIIT registration, product development support, subsidised co-working and maker-lab testing, and pricing and go-to-market guidance",
+        "Gurukul: corporate pilot introductions, sales support, one-on-one CXO and VC advisory, and investor introductions",
+        "Via StartInUP as host: sustenance of up to ₹17,500 a month for a year, a milestone-linked prototype grant of up to ₹5 lakh, seed capital of up to ₹7.5 lakh, and patent reimbursement (up to ₹2 lakh for Indian filings, ₹10 lakh for international)",
+        "Women, divyang and transgender founders, and ventures from Purvanchal or Bundelkhand, receive a higher sustenance allowance and priority for seed grants"
+      ],
+      "link": "https://aicbimtech.com/program",
+      "note": "Rolling intake with no closing date. The official site says cohort applications are open and that applicants hear back within 48 hours. The programme pages do not state fees or equity terms for Prarambh and Gurukul, so confirm with team@aicbimtech.com before joining. StartInUP money comes from the UP government, not the incubator: register at startinup.up.gov.in, choose AIC-BIMTECH as host, and expect screening before anything is paid out. The site's MeitY GENESIS track shows the current cohort as closed (waitlist only). Its SISFS mention is out of date because the Startup India Seed Fund Scheme is closed to new applicants. The incubator is at Knowledge Park II, Greater Noida.",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "runpod-startup-program-gpu-credits",
+      "title": "Runpod Startup Program — US$1,000 to US$5,000 Free GPU Credits for AI Startups (Plus Bonus Credits on Larger Commits)",
+      "org": "Runpod (GPU cloud provider)",
+      "type": "Grant",
+      "amount": "US$1K–US$5K free GPU credits; up to US$25K bonus credits with a prepaid commit",
+      "amountMax": 440000,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Deep Tech",
+        "SaaS"
+      ],
+      "equity": "No equity",
+      "summary": "Runpod gives AI teams free GPU compute through a tiered startup programme: a self-serve Starter tier for companies that have raised under US$1M, a larger Venture tier for portfolio companies of verified VCs, and a Growth Track that adds bonus credits when bigger startups prepay. Credits work across Runpod's Pods, Serverless, Clusters and Storage.",
+      "eligibility": [
+        "A real company with a business email on its own domain, a live website and a LinkedIn presence",
+        "An actual GPU-heavy AI/ML workload such as production inference, training, fine-tuning or compute-intensive R&D, ready to onboard now",
+        "Starter tier: total funding raised below US$1M",
+        "Venture tier: funding below US$5M and backed by one of Runpod's verified VC partners (the page names a16z, Neo and South Park Commons)",
+        "Growth Track: companies that have raised more than US$5M (smaller companies reviewed case by case); existing Runpod customers can apply only to this track",
+        "One offer per company"
+      ],
+      "benefits": [
+        "Starter: US$1,000 in GPU credits, issued by email as a redeemable code",
+        "Venture: US$5,000 in GPU credits",
+        "Growth Track: US$10,000 extra credits on a US$25,000 commit, or US$25,000 extra on a US$50,000 commit; larger commits handled by sales",
+        "Credits usable on on-demand Pods, Serverless endpoints, Clusters and Storage",
+        "No equity taken; Venture-tier companies can later move to Growth Track and keep their credits"
+      ],
+      "link": "https://runpod.io/startup-credits",
+      "note": "Rolling programme with no closing date; every application is reviewed by a person and acceptance is not guaranteed. Apply on the online form with a company email — no Runpod account is needed to apply. Funding figures may be verified. Credits expire 12 months after issue. Growth Track bonuses require paying the commit amount upfront. If rejected you can still use Runpod on pay-as-you-go pricing.",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "sarvam-ai-startup-program-api-credits",
+      "title": "Sarvam AI Startup Program — Free API Credits for Indian-Language Speech, Translation & LLM Products",
+      "org": "Sarvam AI (Bengaluru)",
+      "type": "Grant",
+      "amount": "API credits sized to use case (amount not published), plus priority engineering support",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "AI/ML",
+        "Indic Language Tech",
+        "SaaS",
+        "Voice AI"
+      ],
+      "equity": "No equity",
+      "summary": "Bengaluru-based Sarvam AI hands startups free credits on its Indian-language AI stack — speech-to-text, text-to-speech, translation, chat completion and document intelligence — together with direct access to its engineers. It suits founders building voice agents, vernacular apps or document workflows for Indian users.",
+      "eligibility": [
+        "Startups with a product in development, beta or production (a demo link is requested)",
+        "Any funding status can apply — bootstrapped, pre-seed, seed, Series A or later, or still raising",
+        "Must be building a product that will use Sarvam APIs and be able to estimate expected usage for the first two years",
+        "Existing Sarvam API users may also apply for extra credits and priority support"
+      ],
+      "benefits": [
+        "Free API credits on Sarvam's speech, translation, LLM and document-intelligence APIs, sized to your use case, stage and expected scale",
+        "Access to the full Sarvam platform, models and APIs",
+        "Priority support with direct access to Sarvam's engineering team",
+        "Launch visibility, including a co-branded feature in Sarvam's Startup Digest"
+      ],
+      "link": "https://www.sarvam.ai/startup-program",
+      "note": "Rolling programme; no deadline or review timeline is published. The online form has three short steps and asks for founder details, product stage, funding, a demo link, the APIs you need and projected year-1 and year-2 usage. Catches: you must show a 'Powered by Sarvam' credit in your product; credits are valid only for the programme term (Sarvam's page cites 3–6 months for validity and 6–12 months for the allocation) and unused credits do not roll over; afterwards standard API pricing applies.",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "monaco-ocean-protection-challenge-2027",
+      "title": "Monaco Ocean Protection Challenge 2027 — Prizes & Acceleration for Ocean Startups and Student Teams (Global)",
+      "org": "Monaco Oceano (Monaco Ocean Protection Challenge), with the International University of Monaco and partners",
+      "type": "Challenge",
+      "amount": "Cash prizes + acceleration/mentoring (2026 edition: €4,000–€7,000 cash plus programmes worth up to €12,000)",
+      "amountMax": 665000,
+      "deadline": "2027-01-31",
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Ocean & Blue Economy",
+        "Climate",
+        "Marine Conservation",
+        "Sustainability"
+      ],
+      "equity": "No equity",
+      "summary": "An international competition for ventures and student business concepts that protect the ocean, ending in a Grand Final in Monaco on 10 June 2027. Indian startups and student teams can enter the Start-ups or Students track.",
+      "eligibility": [
+        "Start-ups track: company founded after June 2022",
+        "Students track: undergraduate/graduate students or recent graduates in business, engineering, science, design, art or communications",
+        "Project must address ocean protection or sustainable use of marine resources",
+        "Open internationally (no country restriction stated)"
+      ],
+      "benefits": [
+        "Cash prizes for winners (2026 awards ranged around €4,000–€7,000)",
+        "Mentorship and acceleration programmes (2026: worth up to €12,000)",
+        "Pitch at the Grand Final in Monaco on 10 June 2027",
+        "Visibility with ocean investors and Monaco institutions"
+      ],
+      "link": "https://www.oceano.org/en/monaco-ocean-protection-challenge",
+      "note": "The official page says 2027 registration is open and gives the closing date as 31 January, but prints the year as 2026; one listing gives 1 February 2027. Treat 31 January 2027 as the safe last date and confirm on the application portal (portal.monaco-opc.com). 2027 prize amounts are not yet published, so figures shown are from the 2026 edition. Finalists pitch in Monaco on 10 June 2027 — check whether travel is covered.",
+      "added": "2026-12-31"
     }
   ],
   "archive": [
@@ -20524,6 +20737,38 @@
       "link": "https://eitbt.karnataka.gov.in/startup/public",
       "note": "Applications close 5 pm on 22 December 2026. This is a separate track from the urban sustainability problem statements in the same call (listed separately as the Karnataka Urban Solutions Challenge). Eligibility points above follow the Government First rules used in the first call; confirm them against the Call 2 notice. Read the problem statements on the Startup Karnataka portal and register with KITS before applying. This is payment for a pilot, not a grant: 75% arrives only after the completion certificate. A first call in September–October 2026 picked eight startups, and later calls are expected roughly every quarter.",
       "added": "2026-12-11"
+    },
+    {
+      "id": "kiic-coimbatore-nidhi-itbi-ignition-grant-2-december-2026",
+      "title": "KIIC Coimbatore DST NIDHI-iTBI Ignition Grant 2.0 — up to ₹10 Lakh for Prototypes",
+      "org": "Karpagam Innovation & Incubation Council (KIIC), Coimbatore, supported by DST-NIDHI",
+      "type": "Grant",
+      "amount": "Up to ₹10 lakh",
+      "amountMax": 1000000,
+      "deadline": "2026-12-23",
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Basic sciences",
+        "Social innovation"
+      ],
+      "equity": "Not stated",
+      "summary": "Prototype funding from Karpagam's incubator in Coimbatore for health and basic science ideas. Students, faculty, working professionals and young startups can apply.",
+      "eligibility": [
+        "Individuals, students, faculty members and working professionals",
+        "Startups less than two years from incorporation",
+        "Idea in health or basic sciences that can become a prototype"
+      ],
+      "benefits": [
+        "Up to ₹10 lakh to build a prototype"
+      ],
+      "link": "https://kiic.in/",
+      "note": "Date not confirmed by KIIC: the 23 December 2026 closing date comes from a listing site. KIIC's own page describes the grant but shows only the June 2025 post, so contact KIIC before you apply. No closing time is given. The form reportedly asks for the idea in KIIC's PPT template and details of earlier incubation or government funding.",
+      "added": "2026-12-21"
     }
   ]
 }
