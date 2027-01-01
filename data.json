@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -9720,46 +9720,6 @@
       "added": "2026-12-08"
     },
     {
-      "id": "karnataka-urban-solutions-challenge-2026",
-      "title": "Karnataka Urban Solutions Challenge 2026 (Bengaluru Sustainability Summit)",
-      "org": "Department of Electronics, IT, BT (IT/BT & e-Governance), Government of Karnataka, with Brigade REAP — under the Government First initiative",
-      "type": "Challenge",
-      "amount": "Up to ₹25 lakh grant per selected startup",
-      "amountMax": 2500000,
-      "deadline": "2026-12-24",
-      "region": "Karnataka",
-      "stages": [
-        "MVP",
-        "Revenue",
-        "Growth"
-      ],
-      "sectors": [
-        "UrbanTech",
-        "Climate",
-        "Mobility",
-        "Water & Waste",
-        "Built Environment",
-        "Air Quality"
-      ],
-      "equity": "No equity",
-      "summary": "Karnataka is picking up to 18 startups — three in each of six urban problem areas — to receive grants of up to ₹25 lakh and test their solutions with city agencies. Shortlisted teams pitch to a jury at the Bengaluru Sustainability Summit on 13 January 2027.",
-      "eligibility": [
-        "Startups operating in Karnataka with a technology-led solution to an urban problem",
-        "Solution must fit one of six tracks: urban connectivity; air quality and environmental resilience; water, waste and circularity; housing and the built environment; future of Karnataka's cities; clean mobility",
-        "Product should be ready for a real-world pilot with a government department or city body",
-        "Selected startups may also be considered for the state's Government First pilot programme, subject to its own eligibility rules"
-      ],
-      "benefits": [
-        "Grant of up to ₹25 lakh for each selected startup (about ₹4.5 crore committed across 18 startups)",
-        "Chance to test the solution in a regulatory sandbox with state and city agencies",
-        "Pitch slot and recognition at the Bengaluru Sustainability Summit 2027",
-        "Route to adoption by other municipal corporations in Karnataka and introductions to investors and industry partners"
-      ],
-      "link": "https://startup.karnataka.gov.in/",
-      "note": "Applications run 7–24 December 2026; the final shortlist is expected around 5 January 2027 and the jury round on 12 January 2027, ahead of the summit on 13 January. Announced by the state IT/BT minister on 1 December 2026. The application form link was not published in the coverage we found — check the Startup Karnataka portal or Brigade REAP for the form, and confirm the exact closing time before relying on the last day.",
-      "added": "2026-12-08"
-    },
-    {
       "id": "karnataka-startup-quality-certification-reimbursement",
       "title": "Karnataka Startup Quality Certification Reimbursement (50%, up to ₹6 Lakh)",
       "org": "Startup Karnataka / Karnataka Innovation & Technology Society (KITS), Dept. of Electronics, IT, BT and S&T, Government of Karnataka",
@@ -13312,78 +13272,6 @@
       "link": "https://primemeghalaya.com/cm-elevate",
       "note": "No closing date is published; applications go through the MeghalayaOne portal (meghalayaone.gov.in). The state was still sanctioning projects in October 2026, but it had received over 30,000 applications and approved about 4,500, so expect a wait. The official page gives only the overall 35-75% range. Confirm the exact rate, the cap and whether your sector is taking applications at your nearest PRIME hub before spending. Keep Aadhaar, residence proof, bank details and land papers ready.",
       "added": "2026-12-16"
-    },
-    {
-      "id": "bits-pilani-keystone-deeptech-cohort-2027",
-      "title": "Keystone Deeptech Cohort at BITS Pilani Startup Hub, Bengaluru",
-      "org": "BITS Pilani Startup Hub, Bengaluru",
-      "type": "Accelerator",
-      "amount": "No cash funding stated; build and lab support",
-      "amountMax": 0,
-      "deadline": "2026-12-24",
-      "region": "National",
-      "stages": [
-        "Prototype",
-        "MVP"
-      ],
-      "sectors": [
-        "Deep tech",
-        "Defence",
-        "Medtech",
-        "Quantum",
-        "Space",
-        "Biotech"
-      ],
-      "equity": "Not stated",
-      "summary": "A six-month programme in Bengaluru for up to five deeptech startups that already have a working prototype. The aim is to reach a product that a contract manufacturer will build, with a pilot batch made during the programme.",
-      "eligibility": [
-        "At least one founder is a BITS Pilani alumnus or alumna with a meaningful equity stake",
-        "At least one founder works on the startup full-time",
-        "Past the idea stage, with a prototype that has been measured and recently improved",
-        "Can name a customer or procurement route and a path through regulation"
-      ],
-      "benefits": [
-        "Expert mentors and hiring support",
-        "Quality checks plus access to regulatory and test labs, including TÜV",
-        "Preferential contract-manufacturing rates and introductions to manufacturers such as Kaynes",
-        "Help with raising capital and going to market"
-      ],
-      "link": "https://bitsblrhub.bits-pilani.ac.in/keystone",
-      "note": "Submit by 24 December 2026; no closing time is given, so do not wait for the last evening. You need a twelve-section written application, a deck, a 90-second video of the prototype working and a test report if you have one. Interviews and a panel follow, results are due in mid-January 2027 and the cohort starts in late January. Founders must be in Bengaluru for gate reviews and workshops. The programme takes no IP. The page states no grant, fee or equity terms, so ask connect.blr@bits-pilani.ac.in before accepting.",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "bits-pilani-vitalize-health-cohort-2027",
-      "title": "Vitalize Health Startup Cohort at BITS Pilani Startup Hub, Bengaluru",
-      "org": "BITS Pilani Startup Hub, Bengaluru",
-      "type": "Accelerator",
-      "amount": "No cash funding stated; coaching and introductions",
-      "amountMax": 0,
-      "deadline": "2026-12-24",
-      "region": "National",
-      "stages": [
-        "MVP"
-      ],
-      "sectors": [
-        "Healthcare"
-      ],
-      "equity": "Not stated",
-      "summary": "A three-month, in-person cohort in Bengaluru for health startups with a BITS Pilani graduate among the founders. It is for teams with an early product or a live pilot, not for ideas on paper.",
-      "eligibility": [
-        "At least one founder is a BITS Pilani alumnus or alumna with meaningful equity",
-        "Early product or active pilot already in place; idea-stage teams are not accepted",
-        "Solves a clear healthcare problem for a defined group of people",
-        "Founders can commit to all three months"
-      ],
-      "benefits": [
-        "A cohort coach plus a one-to-one coach",
-        "Access to an expert and founder network",
-        "Introductions to partners, pilots and investors, with no guarantee of investment",
-        "Possible workspace, interns and cloud credits"
-      ],
-      "link": "https://bitsblrhub.bits-pilani.ac.in/vitalize",
-      "note": "Submit by 24 December 2026; no closing time is given. A pitch deck or startup overview is required (PDF up to 15 MB, or a link); an evidence document and a video of up to 90 seconds are optional. Interviews are in early January 2027, results in mid-January and the cohort starts in late January. Founders should be ready to take part in person in Bengaluru. IP stays with the startup. No funding, fee or equity terms are published; any terms will come in the offer, so read it closely.",
-      "added": "2026-12-17"
     },
     {
       "id": "icar-ivri-samriddhi-agri-startup-cohort-9",
@@ -18483,6 +18371,184 @@
       "link": "https://www.ccamp.res.in/seed-funding-nidhi-prayas",
       "note": "C-CAMP's page lists online application with no closing date; selection is by application review and interview, and selected applicants are told by email. Confirm with C-CAMP that intake is active before preparing a full proposal. Keep ready: technical background of the team, a commercialisation roadmap and any NOC needed. The grant is support you can receive only once under NIDHI-PRAYAS.",
       "added": "2026-12-31"
+    },
+    {
+      "id": "ksum-rd-grant-hardware-startups",
+      "title": "KSUM R&D Grant — Up to ₹30 Lakh for Hardware & Deep-Tech Startups (Kerala)",
+      "org": "Kerala Startup Mission (KSUM), Government of Kerala — Research & Innovation Network Kerala (RINK)",
+      "type": "Grant",
+      "amount": "Up to ₹30 lakh",
+      "amountMax": 3000000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deep Tech",
+        "Electronics",
+        "Manufacturing"
+      ],
+      "equity": "No equity",
+      "summary": "A KSUM innovation grant for Kerala hardware startups that already have a working prototype and need heavy R&D to reach a finished product. The money mostly goes to hardware development; it can't be used for salaries.",
+      "eligibility": [
+        "Hardware or deep-tech startup with a strong R&D component",
+        "Must already have a working prototype",
+        "Must be a member of at least one KSUM-approved incubator in Kerala",
+        "Startups that hold patents or are already scaling get preference"
+      ],
+      "benefits": [
+        "Non-repayable grant of up to ₹30 lakh, paid in tranches",
+        "At least 50% of the grant must go to hardware; marketing is capped at 20%; manpower/hiring is not allowed",
+        "Recommendations are made at KSUM's quarterly review meetings"
+      ],
+      "link": "https://rink.startupmission.in/RandD/",
+      "note": "Rolling. KSUM runs innovation-grant calls about once a quarter, and applications go through its innovation-grant portal (grants.startupmission.in) once a call is announced. First tranche needs founder address proof, the company bank passbook and ₹200 stamp paper in the company's name; the second tranche needs an audited utilisation certificate and a progress report. Neither official page gives a dated current call, so check the next quarterly window. Queries: rink@startupmission.in.",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "ksum-women-transgender-productization-grant",
+      "title": "KSUM Women/Transgender Productization Grant — Up to ₹12 Lakh for Women- or Transgender-Led Startups (Kerala)",
+      "org": "Kerala Startup Mission (KSUM), Government of Kerala",
+      "type": "Grant",
+      "amount": "Up to ₹12 lakh (on top of the regular Productization Grant)",
+      "amountMax": 1200000,
+      "deadline": null,
+      "region": "Kerala",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Sector-agnostic"
+      ],
+      "equity": "No equity",
+      "summary": "A separate KSUM innovation-grant track for startups led by women or transgender founders that are turning a minimum viable product into a market-ready product. KSUM describes it as extra money on top of the standard ₹7 lakh Productization Grant.",
+      "eligibility": [
+        "Startup led by a woman or transgender founder",
+        "Has a minimum viable product and is converting it into a final product",
+        "Registered startup in Kerala, applying through KSUM's innovation-grant process",
+        "Early traction or early revenue is expected at the productization stage"
+      ],
+      "benefits": [
+        "Non-repayable grant of up to ₹12 lakh for productization",
+        "Additional to the regular Productization Grant (up to ₹7 lakh)",
+        "Milestone-based tranches, with progress reviewed at KSUM review meetings"
+      ],
+      "link": "https://sites.google.com/startupmission.in/innovationgrant/home",
+      "note": "Rolling, through KSUM's quarterly innovation-grant calls on grants.startupmission.in; the official page shows no closing date. The ₹12 lakh cap comes from KSUM's own innovation-grant site, but some third-party listings say ₹5 lakh, so confirm the current cap with KSUM before applying. Tranche documents are the same as other KSUM grants: founder ID/address proof, company bank details and stamp-paper agreement, then a utilisation certificate for later tranches.",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "afbic-iit-kharagpur-agri-startup-incubation-programme",
+      "title": "AFBIC IIT Kharagpur Agri-Startup Incubation Programme: Seed Grant up to ₹25 Lakh (West Bengal)",
+      "org": "Agri-Food Business Incubation Centre (AFBIC), IIT Kharagpur, under RKVY with NIAM",
+      "type": "Grant",
+      "amount": "Up to ₹25 lakh (85% of evaluated business plan)",
+      "amountMax": 2500000,
+      "deadline": null,
+      "region": "West Bengal",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Agritech",
+        "Food processing",
+        "Agriculture & allied"
+      ],
+      "equity": "Not stated",
+      "summary": "AFBIC is IIT Kharagpur's RKVY-backed agri-food incubator, separate from ABIF. Its seed-stage incubation track gives grants of up to ₹25 lakh, capped at 85% of the business-plan value the committee approves. Selected teams also get about a month of training.",
+      "eligibility": [
+        "An innovative technology, service or process that raises efficiency, productivity or income in agriculture or an allied sector",
+        "Must submit an initial business plan with a detailed financial plan",
+        "Registered startups must declare any grant already received for the same idea or product",
+        "Must not be incubated now, or have been incubated before, at another RKVY agri-business incubator (KP/R-ABI)"
+      ],
+      "benefits": [
+        "Grant-in-aid of up to ₹25 lakh, or 85% of the evaluated business plan if that is lower, on the Startup Incubation Committee's recommendation",
+        "About one month of training plus incubation, mentoring and lab access at IIT Kharagpur"
+      ],
+      "link": "https://afbic.iitkgp.ac.in/Afbic/aip",
+      "note": "The official page has an 'Apply Now' Google Form and an F6S form but gives no closing date, so it is listed as rolling. An aggregator says Cohort 4.0 closes on 31 January 2027, but no official page confirms that date, so apply early. The official page does not say whether applicants must be based in West Bengal (the aggregator says they must); ask iitkgpafbic@gmail.com. The Apply button on the homepage is broken, so use the programme page.",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "stbi-savli-birac-seed-fund",
+      "title": "BIRAC SEED Fund at Savli Technology & Business Incubator: Equity up to ₹30 Lakh (Vadodara, Gujarat)",
+      "org": "Savli Technology & Business Incubator (STBI), Government of Gujarat, hosting BIRAC's SEED Fund",
+      "type": "Equity",
+      "amount": "Up to ₹30 lakh",
+      "amountMax": 3000000,
+      "deadline": null,
+      "region": "Gujarat",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Biotech",
+        "Life sciences",
+        "Deep tech"
+      ],
+      "equity": "Takes equity",
+      "summary": "The Gujarat government's biotech incubator at Savli hosts BIRAC's SEED Fund. Through it, STBI incubatees can get up to ₹30 lakh of equity support to bridge the gap between founder money and angel or VC rounds. Valuation is usually set by an independent report.",
+      "eligibility": [
+        "Indian company registered under the Companies Act 2013, at least 51% owned by Indian citizens (OCI and PIO holders do not count)",
+        "No more than 5 years since incorporation, with turnover never above ₹25 crore in any financial year",
+        "Building a new technology- or IP-led product, process or service",
+        "Must be an STBI incubatee when the money is released"
+      ],
+      "benefits": [
+        "Equity support of up to ₹30 lakh from the BIRAC SEED Fund",
+        "Incubation at Savli with lab space, shared instruments and mentoring"
+      ],
+      "link": "https://stbi.gujarat.gov.in/Index.aspx?MenuId=25",
+      "note": "The official page has an online 'Apply now' form and no closing date. It was last updated on 31 December 2024, so confirm the fund still has money before applying (incub-stbi-vdr@gujarat.gov.in or mnstbi@gujarat.gov.in). You must incubate at STBI, which charges fees. This is a separate host from the existing Venture Center BIRAC SEED listing.",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "ethereum-foundation-esp-wishlist-rfp-grants",
+      "title": "Ethereum Foundation Ecosystem Support Program (ESP) — Milestone Grants for Open-Source Ethereum Builders (Wishlist & RFP Tracks, Rolling)",
+      "org": "Ethereum Foundation — Ecosystem Support Program (ESP)",
+      "type": "Grant",
+      "amount": "Varies by scope (some RFPs carry budget guidance); paid in ETH",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "Global",
+      "stages": [
+        "Idea",
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Web3 / Blockchain",
+        "Developer Tools",
+        "Open Source",
+        "Cryptography",
+        "Infrastructure"
+      ],
+      "equity": "No equity",
+      "summary": "The Ethereum Foundation's grant programme funds open-source work aimed at Ethereum builders. You propose against a published Wishlist item (a broad ecosystem gap) or an RFP (a narrower, time-bound deliverable). Grants are paid in ETH against milestones, and companies from any country, including Indian startups, can apply as long as the funded work is open source.",
+      "eligibility": [
+        "The work must be open source and publicly accessible",
+        "The project should serve builders and developers rather than end users",
+        "Individuals, teams and for-profit companies may apply; grant-funded output must stay open",
+        "Every application has to target a specific current Wishlist or RFP item, with one application per item",
+        "Recipients must pass identity verification and sign a formal grant letter"
+      ],
+      "benefits": [
+        "Non-dilutive funding sized to the proposal's scope and complexity",
+        "Payment in ETH by default, released in milestone tranches (exceptions considered if legal constraints block ETH)",
+        "Decision usually within 3–6 weeks of submission",
+        "Visibility and links within the Ethereum developer ecosystem"
+      ],
+      "link": "https://esp.ethereum.foundation/applicants",
+      "note": "Browse the live Wishlist and RFP items on the ESP site, then submit a separate application for each item, covering your approach, timeline and deliverables. You will get a confirmation email. There is no fixed closing date, but individual RFPs are time-bound and can be withdrawn. ESP no longer takes open-ended proposals that don't match a listed item, so check that one fits first. Indian recipients should plan for tax and FEMA treatment of crypto-denominated grants.",
+      "added": "2027-01-01"
     }
   ],
   "archive": [
@@ -20935,6 +21001,118 @@
       "link": "https://kiic.in/",
       "note": "Date not confirmed by KIIC: the 23 December 2026 closing date comes from a listing site. KIIC's own page describes the grant but shows only the June 2025 post, so contact KIIC before you apply. No closing time is given. The form reportedly asks for the idea in KIIC's PPT template and details of earlier incubation or government funding.",
       "added": "2026-12-21"
+    },
+    {
+      "id": "karnataka-urban-solutions-challenge-2026",
+      "title": "Karnataka Urban Solutions Challenge 2026 (Bengaluru Sustainability Summit)",
+      "org": "Department of Electronics, IT, BT (IT/BT & e-Governance), Government of Karnataka, with Brigade REAP — under the Government First initiative",
+      "type": "Challenge",
+      "amount": "Up to ₹25 lakh grant per selected startup",
+      "amountMax": 2500000,
+      "deadline": "2026-12-24",
+      "region": "Karnataka",
+      "stages": [
+        "MVP",
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "UrbanTech",
+        "Climate",
+        "Mobility",
+        "Water & Waste",
+        "Built Environment",
+        "Air Quality"
+      ],
+      "equity": "No equity",
+      "summary": "Karnataka is picking up to 18 startups — three in each of six urban problem areas — to receive grants of up to ₹25 lakh and test their solutions with city agencies. Shortlisted teams pitch to a jury at the Bengaluru Sustainability Summit on 13 January 2027.",
+      "eligibility": [
+        "Startups operating in Karnataka with a technology-led solution to an urban problem",
+        "Solution must fit one of six tracks: urban connectivity; air quality and environmental resilience; water, waste and circularity; housing and the built environment; future of Karnataka's cities; clean mobility",
+        "Product should be ready for a real-world pilot with a government department or city body",
+        "Selected startups may also be considered for the state's Government First pilot programme, subject to its own eligibility rules"
+      ],
+      "benefits": [
+        "Grant of up to ₹25 lakh for each selected startup (about ₹4.5 crore committed across 18 startups)",
+        "Chance to test the solution in a regulatory sandbox with state and city agencies",
+        "Pitch slot and recognition at the Bengaluru Sustainability Summit 2027",
+        "Route to adoption by other municipal corporations in Karnataka and introductions to investors and industry partners"
+      ],
+      "link": "https://startup.karnataka.gov.in/",
+      "note": "Applications run 7–24 December 2026; the final shortlist is expected around 5 January 2027 and the jury round on 12 January 2027, ahead of the summit on 13 January. Announced by the state IT/BT minister on 1 December 2026. The application form link was not published in the coverage we found — check the Startup Karnataka portal or Brigade REAP for the form, and confirm the exact closing time before relying on the last day.",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "bits-pilani-keystone-deeptech-cohort-2027",
+      "title": "Keystone Deeptech Cohort at BITS Pilani Startup Hub, Bengaluru",
+      "org": "BITS Pilani Startup Hub, Bengaluru",
+      "type": "Accelerator",
+      "amount": "No cash funding stated; build and lab support",
+      "amountMax": 0,
+      "deadline": "2026-12-24",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Defence",
+        "Medtech",
+        "Quantum",
+        "Space",
+        "Biotech"
+      ],
+      "equity": "Not stated",
+      "summary": "A six-month programme in Bengaluru for up to five deeptech startups that already have a working prototype. The aim is to reach a product that a contract manufacturer will build, with a pilot batch made during the programme.",
+      "eligibility": [
+        "At least one founder is a BITS Pilani alumnus or alumna with a meaningful equity stake",
+        "At least one founder works on the startup full-time",
+        "Past the idea stage, with a prototype that has been measured and recently improved",
+        "Can name a customer or procurement route and a path through regulation"
+      ],
+      "benefits": [
+        "Expert mentors and hiring support",
+        "Quality checks plus access to regulatory and test labs, including TÜV",
+        "Preferential contract-manufacturing rates and introductions to manufacturers such as Kaynes",
+        "Help with raising capital and going to market"
+      ],
+      "link": "https://bitsblrhub.bits-pilani.ac.in/keystone",
+      "note": "Submit by 24 December 2026; no closing time is given, so do not wait for the last evening. You need a twelve-section written application, a deck, a 90-second video of the prototype working and a test report if you have one. Interviews and a panel follow, results are due in mid-January 2027 and the cohort starts in late January. Founders must be in Bengaluru for gate reviews and workshops. The programme takes no IP. The page states no grant, fee or equity terms, so ask connect.blr@bits-pilani.ac.in before accepting.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "bits-pilani-vitalize-health-cohort-2027",
+      "title": "Vitalize Health Startup Cohort at BITS Pilani Startup Hub, Bengaluru",
+      "org": "BITS Pilani Startup Hub, Bengaluru",
+      "type": "Accelerator",
+      "amount": "No cash funding stated; coaching and introductions",
+      "amountMax": 0,
+      "deadline": "2026-12-24",
+      "region": "National",
+      "stages": [
+        "MVP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "equity": "Not stated",
+      "summary": "A three-month, in-person cohort in Bengaluru for health startups with a BITS Pilani graduate among the founders. It is for teams with an early product or a live pilot, not for ideas on paper.",
+      "eligibility": [
+        "At least one founder is a BITS Pilani alumnus or alumna with meaningful equity",
+        "Early product or active pilot already in place; idea-stage teams are not accepted",
+        "Solves a clear healthcare problem for a defined group of people",
+        "Founders can commit to all three months"
+      ],
+      "benefits": [
+        "A cohort coach plus a one-to-one coach",
+        "Access to an expert and founder network",
+        "Introductions to partners, pilots and investors, with no guarantee of investment",
+        "Possible workspace, interns and cloud credits"
+      ],
+      "link": "https://bitsblrhub.bits-pilani.ac.in/vitalize",
+      "note": "Submit by 24 December 2026; no closing time is given. A pitch deck or startup overview is required (PDF up to 15 MB, or a link); an evidence document and a video of up to 90 seconds are optional. Interviews are in early January 2027, results in mid-January and the cohort starts in late January. Founders should be ready to take part in person in Bengaluru. IP stays with the startup. No funding, fee or equity terms are published; any terms will come in the offer, so read it closely.",
+      "added": "2026-12-17"
     }
   ]
 }
