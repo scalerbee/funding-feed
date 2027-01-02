@@ -18666,6 +18666,81 @@
       "link": "https://itic.iith.ac.in/meity-tide.html",
       "note": "Apply through the pre-incubation form on the iTIC site. The official page gives no closing date, and much of iTIC's site needs JavaScript, so confirm the intake is open before applying. The page doesn't state equity or fee terms, so check the MeitY scheme policy PDF linked there. This is separate from CIE IIIT Hyderabad's TIDE 2.0 call.",
       "added": "2027-01-02"
+    },
+    {
+      "id": "chitkara-ciif-meity-tide-2-grant",
+      "title": "MeitY TIDE 2.0 Grant at Chitkara Innovation Incubator (CIIF) — up to ₹7 Lakh for ICT Prototypes",
+      "org": "Chitkara Innovation Incubator Foundation (CIIF), Chitkara University, Punjab — host incubator under MeitY's TIDE 2.0 scheme",
+      "type": "Grant",
+      "amount": "Up to ₹7 lakh",
+      "amountMax": 700000,
+      "deadline": null,
+      "region": "Punjab",
+      "stages": [
+        "Prototype",
+        "MVP"
+      ],
+      "sectors": [
+        "IoT",
+        "AI",
+        "Blockchain",
+        "Robotics",
+        "Deep Tech",
+        "Healthcare",
+        "Education",
+        "Agriculture"
+      ],
+      "equity": "Not stated",
+      "summary": "Chitkara's incubator near Rajpura, Punjab, is taking applications for MeitY TIDE 2.0 grants of up to ₹7 lakh to turn an ICT product built on IoT, AI, blockchain or robotics into a working prototype or MVP over 12 months. The call is listed as open with no closing date; plain software or app development is not funded.",
+      "eligibility": [
+        "Private limited company or LLP registered in India, incorporated within the last 10 years",
+        "Founders are Indian citizens and Indian citizens hold at least 50% of the shares",
+        "Turnover has not crossed ₹25 lakh in any financial year since incorporation",
+        "Technology-based product using emerging tech such as IoT, AI, blockchain or robotics in an area of social relevance; pure software/app development is excluded",
+        "DPIIT recognition is preferred but not mandatory"
+      ],
+      "benefits": [
+        "Grant of up to ₹7 lakh for prototype or MVP development",
+        "12-month programme, extendable to 18 months in special cases",
+        "Incubation, mentoring and facilities at Chitkara University's CIIF"
+      ],
+      "link": "https://chitkara.edu.in/ciif/tide-grant.php",
+      "note": "Rolling: CIIF's page says the TIDE 2.0 call is open now and gives no last date; apply through the 'Apply Now' form on that page. A no-objection certificate on IP is needed if a founder is employed elsewhere. No document checklist or equity terms are published, so confirm any conditions with ciif@chitkara.edu.in before signing. CIIF also hosts a separate TIDE EiR track for idea-stage founders.",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "st-gallen-global-ideas-competition-2027",
+      "title": "St. Gallen Global Ideas Competition 2027 — CHF 20,000 Prize Pool + Funded Trip to Switzerland",
+      "org": "St. Gallen Symposium / International Students' Committee (ISC), Switzerland",
+      "type": "Challenge",
+      "amount": "Share of CHF 20,000 (about ₹20 lakh) + paid trip",
+      "amountMax": 0,
+      "deadline": "2027-02-01",
+      "region": "Global",
+      "stages": [
+        "Idea"
+      ],
+      "sectors": [
+        "Sector-agnostic",
+        "Social Impact",
+        "Policy"
+      ],
+      "equity": "No equity",
+      "summary": "The St. Gallen Symposium's Global Ideas Competition (the old Global Essay Competition) asks master's and PhD students worldwide to answer 'What could we solve, if we could agree?' with a 1,000-word solution brief and a 3-minute video. Three winners share CHF 20,000 and the top 100 get a fully paid trip to the 56th Symposium in April 2027.",
+      "eligibility": [
+        "Enrolled in a master's or higher programme at a research university (one that offers at least one PhD) as of 1 February 2027, any field",
+        "Born in 1997 or later",
+        "Individual entries only; no teams",
+        "Bachelor's students are generally excluded unless the university confirms an exception in writing"
+      ],
+      "benefits": [
+        "Three awardees share a CHF 20,000 prize fund",
+        "Top 100 become 'Leaders of Tomorrow' and attend the 56th St. Gallen Symposium (28–29 April 2027) with travel, board and lodging covered",
+        "Best entrants present on the main stage"
+      ],
+      "link": "https://symposium.org/initiatives/global-essay-competition/",
+      "note": "Deadline 1 February 2027, 11:59 pm in the UTC-12 time zone (about 5:29 pm IST on 2 February). Submit a Solution Brief of up to 1,000 words in English on the official template (summary, evidence, proposal, implementation path), a video of up to 3 minutes (720p or better), a passport or government ID (not a driving licence), proof of enrolment and a 200–300 word abstract. Entries are judged anonymously, so keep your name out of file names and metadata. Any AI or other help must be declared or the entry is disqualified. This is a student ideas contest, not startup funding.",
+      "added": "2027-01-02"
     }
   ],
   "archive": [
