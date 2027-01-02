@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "up-startup-policy-2026-pf-esi-reimbursement",
@@ -11099,41 +11099,6 @@
       "added": "2026-12-12"
     },
     {
-      "id": "siddaganga-tbi-nidhi-itbi-ignition-grant-cohort-2",
-      "title": "DST NIDHI-iTBI Ignition Grant (2nd Cohort) — Siddaganga TBI, Tumkur",
-      "org": "Siddaganga Incubation Foundation, SIT Tumkur (under DST NIDHI-iTBI)",
-      "type": "Grant",
-      "amount": "Up to ₹5 lakh",
-      "amountMax": 500000,
-      "deadline": "2026-12-25",
-      "region": "Karnataka",
-      "stages": [
-        "Idea",
-        "Prototype"
-      ],
-      "sectors": [
-        "Hardware",
-        "Deep Tech",
-        "Science & Technology"
-      ],
-      "equity": "Not stated",
-      "summary": "Siddaganga's DST-backed inclusive TBI is taking a second batch of hardware and science-based innovators from smaller Karnataka towns, giving up to ₹5 lakh to turn an idea into a working physical prototype over 12–14 months.",
-      "eligibility": [
-        "Individual innovators: Indian citizens aged 18+ with valid proof of nationality",
-        "Startups: incorporated in India, at most 2 years old, ≥51% Indian ownership, annual turnover not above ₹25 lakh",
-        "Applicants from Tier-2/Tier-3 regions of Karnataka",
-        "Technology- or science-based physical product with a credible commercialisation route; pure software, e-commerce and service ideas are excluded"
-      ],
-      "benefits": [
-        "Seed/ignition grant of up to ₹5 lakh for prototype development",
-        "12–14 month supported project period at the incubator",
-        "Incubation, mentoring and lab/infrastructure access at SIT Tumkur"
-      ],
-      "link": "https://www.siddagangatbi.com/dst_nidhi_itbi.php",
-      "note": "Last date 25 Dec 2026 (no closing time published — submit by the evening of 24 Dec to be safe). Apply via the form on the incubator's NIDHI-iTBI page. Keep ready: ID/nationality proof, incorporation certificate and cap table if a startup, and a short prototype plan. Equity or incubation-fee terms are not published — confirm before signing. Details cross-checked on two listings (fundsforngos and startupgrantsindia); the official page could not be loaded during verification.",
-      "added": "2026-12-13"
-    },
-    {
       "id": "entrepreneur-first-bangalore-winter-2027",
       "title": "Entrepreneur First — Bangalore Winter 2027 Programme (final application round)",
       "org": "Entrepreneur First (EF)",
@@ -14496,46 +14461,6 @@
       "added": "2026-12-17"
     },
     {
-      "id": "stpi-finglobe-open-challenge-3",
-      "title": "FinGlobe Open Challenge Program 3.0 — FinTech Incubation at GIFT City",
-      "org": "FinGlobe Centre of Entrepreneurship, STPI (GIFT City), with Gujarat DST",
-      "type": "Challenge",
-      "amount": "Seed support (amount not published) + incubation",
-      "amountMax": 0,
-      "deadline": "2026-12-25",
-      "region": "National",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "FinTech",
-        "BFSI",
-        "RegTech",
-        "Payments",
-        "Lending",
-        "DeepTech"
-      ],
-      "equity": "Takes equity",
-      "summary": "STPI's fintech centre at GIFT City is selecting Indian startups for its third open challenge, offering incubation, sandbox and API access, mentoring and milestone-linked seed support. Two categories: core financial technology (banking, payments, lending, trading, remittance) and customised fintech applications in areas such as RegTech, EduTech, MediTech and other emerging tech.",
-      "eligibility": [
-        "Registered in India as a private limited company, registered partnership firm or LLP",
-        "Building a tech product, service, prototype or proof of concept in financial services or allied domains",
-        "Must fit one of the two challenge categories (core FinTech, or customised FinTech/emerging-tech solutions)",
-        "Selected startups must agree to give STPI incubation equity (1–3%)"
-      ],
-      "benefits": [
-        "Seed funding tied to milestones and committee approval (amount not stated publicly)",
-        "Incubation space at the GIFT City centre, subject to availability and STPI norms",
-        "Access to banking sandbox, payment gateway and API partners",
-        "Mentoring, investor introductions and networking through STPI's ecosystem"
-      ],
-      "link": "https://finglobe.stpi.in",
-      "note": "Closes 25 Dec 2026 (date from two listings; the official site shows the OCP 3.0 'Apply Now' link via the Sayuj portal but no date — confirm before applying). STPI takes up to 3% equity based on valuation, funding raised and revenue. Physical space is charged per STPI norms. Queries: finglobe@stpi.in.",
-      "added": "2026-12-18"
-    },
-    {
       "id": "commonwealth-youth-awards-2027",
       "title": "Commonwealth Youth Awards 2027 — Up to £8,000 for Young Changemakers (15–29)",
       "org": "Commonwealth Secretariat",
@@ -15095,78 +15020,6 @@
       ],
       "link": "https://www.deel.com/the-pitch-by-deel/",
       "note": "The early-bird waitlist runs from 16 December 2026 to 3 January 2027, and applications open on 4 January. The New Delhi event date and closing date are not published yet. Entries are reviewed in the order received, so apply early. The money is an investment, not a grant: the terms describe a SAFE with a 20% discount to the next priced round, or a local equivalent, and investment papers must be signed within four months of the regional event. Those terms do not name the edition, so re-read them before applying. The global final is on 3 May.",
-      "added": "2026-12-21"
-    },
-    {
-      "id": "iiti-drishti-disha-4-healthtech-startups-2026",
-      "title": "DISHA 4.0 at IIT Indore — Support for Digital Healthcare Startups",
-      "org": "IITI DRISHTI CPS Foundation, IIT Indore",
-      "type": "Grant",
-      "amount": "Amount not stated for this round",
-      "amountMax": 0,
-      "deadline": "2026-12-25",
-      "region": "National",
-      "stages": [
-        "Prototype",
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Healthtech",
-        "Digital health",
-        "Medtech"
-      ],
-      "equity": "Not stated",
-      "summary": "IIT Indore's technology hub supports digital healthcare startups that already have a proven concept, with funding, pilot support and mentoring. A separate track covers faculty members planning a spin-off.",
-      "eligibility": [
-        "Private limited company incorporated in India with DPIIT recognition",
-        "Technology readiness level 3 or above, in digital healthcare or a related area",
-        "At least 51% of shares held by Indian citizens; PIO and OCI holders do not count",
-        "Commercialisation plan, and able to work with the hub's CHARAK-DT platform"
-      ],
-      "benefits": [
-        "Funding support (amount not published for this round)",
-        "Help with patents and product pilots",
-        "Mentoring"
-      ],
-      "link": "https://drishticps.org/",
-      "note": "Date not confirmed by the organiser: 25 December 2026 comes from a listing site, and the official site could not be read, so check there first. No closing time is given. The earlier DISHA 2.0 guidelines offered up to ₹25 lakh, ₹50 lakh or ₹2 crore by stage in return for 1–5% equity; ask whether similar terms apply now.",
-      "added": "2026-12-21"
-    },
-    {
-      "id": "aic-seed-iiser-pune-aim-seed-fund-2026",
-      "title": "AIC-SEED IISER Pune AIM Seed Fund 2026 — up to ₹12.5 Lakh",
-      "org": "AIC-SEED (AIC IISER Pune Seed Foundation)",
-      "type": "Equity",
-      "amount": "Up to ₹12.5 lakh",
-      "amountMax": 1250000,
-      "deadline": "2026-12-25",
-      "region": "National",
-      "stages": [
-        "MVP",
-        "Revenue"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Medtech",
-        "Biotech",
-        "Pharma",
-        "Deep tech",
-        "Quantum"
-      ],
-      "equity": "Takes equity",
-      "summary": "Reported seed investment of up to ₹12.5 lakh for science-led startups through IISER Pune's incubator. Applicants are asked to show that a private investor is also willing to invest.",
-      "eligibility": [
-        "Registered company with a CIN and DPIIT number",
-        "Working in healthcare, medtech, biotech, pharma, deep tech or quantum",
-        "Letter of intent or term sheet from a private investor for FY 2026-27"
-      ],
-      "benefits": [
-        "Seed investment of up to ₹12.5 lakh",
-        "Incubation, mentoring and investor introductions"
-      ],
-      "link": "https://seedforstartup.in/calls-opportunities/",
-      "note": "Confirm this call with AIC-SEED before preparing anything. It comes from a listing site; AIC-SEED's own calls page, checked on 21 December 2026, does not show it and describes seed funding as 'coming soon'. The listing also gives two dates, 25 December in the announcement and 30 December on the form, so treat 25 December as the last day. Keep your CIN, DPIIT number, pitch deck and investor letter ready.",
       "added": "2026-12-21"
     },
     {
@@ -18700,6 +18553,119 @@
       "link": "https://www.myscheme.gov.in/schemes/ipsfaci",
       "note": "Rolling until the operative period ends on 19 May 2027. Apply online on the UT single-window portal (swp.dddgov.in; the helpdesk also names investdd.in): register, verify email and mobile, go to Departments & Services > District Industries Centre DD & DNH > 'Investment Promotion Scheme: 2022 to 2027' and fill the Common Application Form. Helpdesk: DIC 0260-2260871 / 0260-2260310, dic-dd@nic.in. Documents are as for other IPS claims (registrations, Udyam, premises proof, electricity bill, undertaking) plus proof of training/experience and the bank loan sanction. Catch: the subsidy is linked to a bank loan, so self-funded units do not qualify.",
       "added": "2027-01-01"
+    },
+    {
+      "id": "nsic-raw-material-assistance-msme",
+      "title": "NSIC Raw Material Assistance — Up to 180 Days of Raw-Material Credit for MSMEs Against a Bank Guarantee",
+      "org": "National Small Industries Corporation (NSIC), Ministry of MSME",
+      "type": "Debt",
+      "amount": "Limit sanctioned per unit after appraisal (no fixed cap published)",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Revenue",
+        "Growth"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "MSME",
+        "General"
+      ],
+      "equity": "No equity",
+      "summary": "NSIC, the Ministry of MSME's public-sector arm, pays for raw materials on behalf of micro, small and medium enterprises and lets them settle the bill within 180 days, with the facility backed by a bank guarantee. From July 2025, interest runs at about 8.75% to 10.25% a year depending on the unit's SME performance rating.",
+      "eligibility": [
+        "Registered micro, small or medium enterprise (Udyam-registered MSME)",
+        "Must furnish a bank guarantee from an NSIC-approved bank as security",
+        "Units holding a valid SME 1 or SME 2 rating get concessional rates, but only if they repay NSIC on time",
+        "Unit is appraised and inspected by NSIC before a limit is sanctioned"
+      ],
+      "benefits": [
+        "Working-capital credit for raw-material purchases, repayable within 180 days",
+        "Interest of about 8.75%–9.75% a year for rated units and 9.75%–10.25% for others (rates for assistance taken on or after 1 July 2025)",
+        "Processing fee of 1% a year on new sanctions; renewals 0.5% for micro units",
+        "Lets small units buy in bulk and negotiate better supplier terms"
+      ],
+      "link": "https://nsic.co.in/Schemes/RawMaterialAgainstBG",
+      "note": "Rolling; apply year-round on the RMA form at the nearest NSIC branch office. NSIC appraises and inspects the unit, then signs an agreement before it pays out. Catch: you need a bank guarantee, so the bank still has to back you. Any amount unpaid after 180 days draws a penalty of 1.25% a quarter, and the unit loses its concessional rate. The documents checklist is a separate download on the page.",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "sidbi-prayaas-informal-micro-enterprise-loans",
+      "title": "SIDBI PRAYAAS — Affordable, Collateral-Free Livelihood Loans for Informal Micro-Entrepreneurs (via Partner Lenders)",
+      "org": "Small Industries Development Bank of India (SIDBI)",
+      "type": "Debt",
+      "amount": "Small livelihood loans; amount and tenor set by the partner lender",
+      "amountMax": 0,
+      "deadline": null,
+      "region": "National",
+      "stages": [
+        "Idea",
+        "Revenue"
+      ],
+      "sectors": [
+        "Micro-enterprise",
+        "Livelihoods",
+        "Women entrepreneurs",
+        "General"
+      ],
+      "equity": "No equity",
+      "summary": "PRAYAAS is SIDBI's nationwide programme that gives low-cost formal credit to informal micro-entrepreneurs, such as street vendors, home-based units and SHG members. Loans go out through partner MFIs, NBFCs, business correspondents and fintechs, and SIDBI pays the CGTMSE guarantee fee so borrowers don't need collateral.",
+      "eligibility": [
+        "Informal micro-entrepreneur or micro-enterprise running a livelihood or income-generating activity",
+        "Must go through an authorised SIDBI partner institution (MFI, NBFC, business correspondent, SHPI or fintech) in your area",
+        "Needs identity proof, business details and a bank account; partners may ask for transaction records",
+        "Women SHG members can use the Individual Enterprise Scheme variant through CMRCs and cluster-level federations"
+      ],
+      "benefits": [
+        "Interest below typical informal moneylender rates",
+        "Collateral-free: SIDBI pays the CGTMSE guarantee fee on eligible loans",
+        "Builds a formal credit history for first-time borrowers",
+        "Available across India via a PRAYAAS app/portal and partner network"
+      ],
+      "link": "https://www.sidbi.in/en/prayaas",
+      "note": "Rolling. SIDBI's pages give no loan ceiling, rate or tenor; each partner lender sets these, so ask the partner. SIDBI reports that over 85% of borrowers are women. Best for very small or informal businesses, not venture-style startups.",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "itic-iith-meity-tide-2-eir-prototype-grant",
+      "title": "MeitY TIDE 2.0 at iTIC, IIT Hyderabad — ₹4 Lakh EIR Stipend or ₹7 Lakh Prototype Grant (Sangareddy, Telangana)",
+      "org": "iTIC Incubator, IIT Hyderabad — host incubator under MeitY's TIDE 2.0 scheme",
+      "type": "Grant",
+      "amount": "EIR stipend up to ₹4 lakh; prototype grant up to ₹7 lakh",
+      "amountMax": 700000,
+      "deadline": null,
+      "region": "Telangana",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "HealthTech",
+        "EdTech",
+        "AgriTech",
+        "FinTech",
+        "Mobility & Infrastructure",
+        "CleanTech",
+        "Clean Energy",
+        "ICT"
+      ],
+      "equity": "Not stated",
+      "summary": "IIT Hyderabad's deep-tech incubator runs two MeitY TIDE 2.0 tracks. Founders at the idea or proof-of-concept stage can get an entrepreneur-in-residence stipend of up to ₹4 lakh. Teams that already have a proof of concept or prototype can get a grant of up to ₹7 lakh. Both tracks include a year of pre-incubation support.",
+      "eligibility": [
+        "Applicants must be Indian citizens",
+        "EIR track: you need an idea or proof of concept, and at least one co-founder must commit to the venture full-time",
+        "Grant track: you need a working proof of concept or prototype",
+        "Preference goes to ICT-based solutions to social problems in health, education, agriculture, financial inclusion, transport and infrastructure, environment, or clean energy"
+      ],
+      "benefits": [
+        "EIR stipend of up to ₹4 lakh, or a prototype grant of up to ₹7 lakh",
+        "12 months of pre-incubation at iTIC on the IIT Hyderabad campus",
+        "Access to IIT Hyderabad's deep-tech mentors and facilities"
+      ],
+      "link": "https://itic.iith.ac.in/meity-tide.html",
+      "note": "Apply through the pre-incubation form on the iTIC site. The official page gives no closing date, and much of iTIC's site needs JavaScript, so confirm the intake is open before applying. The page doesn't state equity or fee terms, so check the MeitY scheme policy PDF linked there. This is separate from CIE IIIT Hyderabad's TIDE 2.0 call.",
+      "added": "2027-01-02"
     }
   ],
   "archive": [
@@ -21232,6 +21198,153 @@
       "link": "https://bitsblrhub.bits-pilani.ac.in/vitalize",
       "note": "Submit by 24 December 2026; no closing time is given. A pitch deck or startup overview is required (PDF up to 15 MB, or a link); an evidence document and a video of up to 90 seconds are optional. Interviews are in early January 2027, results in mid-January and the cohort starts in late January. Founders should be ready to take part in person in Bengaluru. IP stays with the startup. No funding, fee or equity terms are published; any terms will come in the offer, so read it closely.",
       "added": "2026-12-17"
+    },
+    {
+      "id": "siddaganga-tbi-nidhi-itbi-ignition-grant-cohort-2",
+      "title": "DST NIDHI-iTBI Ignition Grant (2nd Cohort) — Siddaganga TBI, Tumkur",
+      "org": "Siddaganga Incubation Foundation, SIT Tumkur (under DST NIDHI-iTBI)",
+      "type": "Grant",
+      "amount": "Up to ₹5 lakh",
+      "amountMax": 500000,
+      "deadline": "2026-12-25",
+      "region": "Karnataka",
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "sectors": [
+        "Hardware",
+        "Deep Tech",
+        "Science & Technology"
+      ],
+      "equity": "Not stated",
+      "summary": "Siddaganga's DST-backed inclusive TBI is taking a second batch of hardware and science-based innovators from smaller Karnataka towns, giving up to ₹5 lakh to turn an idea into a working physical prototype over 12–14 months.",
+      "eligibility": [
+        "Individual innovators: Indian citizens aged 18+ with valid proof of nationality",
+        "Startups: incorporated in India, at most 2 years old, ≥51% Indian ownership, annual turnover not above ₹25 lakh",
+        "Applicants from Tier-2/Tier-3 regions of Karnataka",
+        "Technology- or science-based physical product with a credible commercialisation route; pure software, e-commerce and service ideas are excluded"
+      ],
+      "benefits": [
+        "Seed/ignition grant of up to ₹5 lakh for prototype development",
+        "12–14 month supported project period at the incubator",
+        "Incubation, mentoring and lab/infrastructure access at SIT Tumkur"
+      ],
+      "link": "https://www.siddagangatbi.com/dst_nidhi_itbi.php",
+      "note": "Last date 25 Dec 2026 (no closing time published — submit by the evening of 24 Dec to be safe). Apply via the form on the incubator's NIDHI-iTBI page. Keep ready: ID/nationality proof, incorporation certificate and cap table if a startup, and a short prototype plan. Equity or incubation-fee terms are not published — confirm before signing. Details cross-checked on two listings (fundsforngos and startupgrantsindia); the official page could not be loaded during verification.",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "stpi-finglobe-open-challenge-3",
+      "title": "FinGlobe Open Challenge Program 3.0 — FinTech Incubation at GIFT City",
+      "org": "FinGlobe Centre of Entrepreneurship, STPI (GIFT City), with Gujarat DST",
+      "type": "Challenge",
+      "amount": "Seed support (amount not published) + incubation",
+      "amountMax": 0,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "FinTech",
+        "BFSI",
+        "RegTech",
+        "Payments",
+        "Lending",
+        "DeepTech"
+      ],
+      "equity": "Takes equity",
+      "summary": "STPI's fintech centre at GIFT City is selecting Indian startups for its third open challenge, offering incubation, sandbox and API access, mentoring and milestone-linked seed support. Two categories: core financial technology (banking, payments, lending, trading, remittance) and customised fintech applications in areas such as RegTech, EduTech, MediTech and other emerging tech.",
+      "eligibility": [
+        "Registered in India as a private limited company, registered partnership firm or LLP",
+        "Building a tech product, service, prototype or proof of concept in financial services or allied domains",
+        "Must fit one of the two challenge categories (core FinTech, or customised FinTech/emerging-tech solutions)",
+        "Selected startups must agree to give STPI incubation equity (1–3%)"
+      ],
+      "benefits": [
+        "Seed funding tied to milestones and committee approval (amount not stated publicly)",
+        "Incubation space at the GIFT City centre, subject to availability and STPI norms",
+        "Access to banking sandbox, payment gateway and API partners",
+        "Mentoring, investor introductions and networking through STPI's ecosystem"
+      ],
+      "link": "https://finglobe.stpi.in",
+      "note": "Closes 25 Dec 2026 (date from two listings; the official site shows the OCP 3.0 'Apply Now' link via the Sayuj portal but no date — confirm before applying). STPI takes up to 3% equity based on valuation, funding raised and revenue. Physical space is charged per STPI norms. Queries: finglobe@stpi.in.",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "iiti-drishti-disha-4-healthtech-startups-2026",
+      "title": "DISHA 4.0 at IIT Indore — Support for Digital Healthcare Startups",
+      "org": "IITI DRISHTI CPS Foundation, IIT Indore",
+      "type": "Grant",
+      "amount": "Amount not stated for this round",
+      "amountMax": 0,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "Prototype",
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Healthtech",
+        "Digital health",
+        "Medtech"
+      ],
+      "equity": "Not stated",
+      "summary": "IIT Indore's technology hub supports digital healthcare startups that already have a proven concept, with funding, pilot support and mentoring. A separate track covers faculty members planning a spin-off.",
+      "eligibility": [
+        "Private limited company incorporated in India with DPIIT recognition",
+        "Technology readiness level 3 or above, in digital healthcare or a related area",
+        "At least 51% of shares held by Indian citizens; PIO and OCI holders do not count",
+        "Commercialisation plan, and able to work with the hub's CHARAK-DT platform"
+      ],
+      "benefits": [
+        "Funding support (amount not published for this round)",
+        "Help with patents and product pilots",
+        "Mentoring"
+      ],
+      "link": "https://drishticps.org/",
+      "note": "Date not confirmed by the organiser: 25 December 2026 comes from a listing site, and the official site could not be read, so check there first. No closing time is given. The earlier DISHA 2.0 guidelines offered up to ₹25 lakh, ₹50 lakh or ₹2 crore by stage in return for 1–5% equity; ask whether similar terms apply now.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "aic-seed-iiser-pune-aim-seed-fund-2026",
+      "title": "AIC-SEED IISER Pune AIM Seed Fund 2026 — up to ₹12.5 Lakh",
+      "org": "AIC-SEED (AIC IISER Pune Seed Foundation)",
+      "type": "Equity",
+      "amount": "Up to ₹12.5 lakh",
+      "amountMax": 1250000,
+      "deadline": "2026-12-25",
+      "region": "National",
+      "stages": [
+        "MVP",
+        "Revenue"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Medtech",
+        "Biotech",
+        "Pharma",
+        "Deep tech",
+        "Quantum"
+      ],
+      "equity": "Takes equity",
+      "summary": "Reported seed investment of up to ₹12.5 lakh for science-led startups through IISER Pune's incubator. Applicants are asked to show that a private investor is also willing to invest.",
+      "eligibility": [
+        "Registered company with a CIN and DPIIT number",
+        "Working in healthcare, medtech, biotech, pharma, deep tech or quantum",
+        "Letter of intent or term sheet from a private investor for FY 2026-27"
+      ],
+      "benefits": [
+        "Seed investment of up to ₹12.5 lakh",
+        "Incubation, mentoring and investor introductions"
+      ],
+      "link": "https://seedforstartup.in/calls-opportunities/",
+      "note": "Confirm this call with AIC-SEED before preparing anything. It comes from a listing site; AIC-SEED's own calls page, checked on 21 December 2026, does not show it and describes seed funding as 'coming soon'. The listing also gives two dates, 25 December in the announcement and 30 December on the form, so treat 25 December as the last day. Keep your CIN, DPIIT number, pitch deck and investor letter ready.",
+      "added": "2026-12-21"
     }
   ]
 }

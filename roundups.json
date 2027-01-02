@@ -1,23 +1,20 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "roundups": [
   {
    "slug": "new-this-week",
    "kind": "time",
    "title": "New startup funding opportunities this week",
-   "intro": "Grants, challenges and accelerators added to The Fund Guy in the last 7 days. 49 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 36 accept applications on a rolling basis; 39 take no equity; the largest is XPRIZE Interspecies Communication — US$10 Million Competition for Two-Way Communication with Wild Animals at up to ₹88 crore.",
-   "count": 49,
+   "intro": "Grants, challenges and accelerators added to The Fund Guy in the last 7 days. 46 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 36 accept applications on a rolling basis; 36 take no equity; the largest is XPRIZE Interspecies Communication — US$10 Million Competition for Two-Way Communication with Wild Animals at up to ₹88 crore.",
+   "count": 46,
    "ids": [
     "women-on-wings-call-for-applications-2027",
     "raeng-lif-advance-2027",
-    "wri-ross-center-prize-for-cities-2027",
-    "aws-amplify-your-ideas-2027",
     "claas-startup-challenge-2027-ai-engineering",
     "stpi-emtek-coe-call-for-proposal-10",
     "lloyds-lab-accelerator-cohort-18",
     "birac-big",
     "monaco-ocean-protection-challenge-2027",
-    "amd-global-physical-ai-safety-challenge",
     "free-electrons-2027-energy-utility-accelerator",
     "xprize-interspecies-communication",
     "agriculture-infrastructure-fund-interest-subvention",
@@ -28,7 +25,6 @@
     "pdeu-iic-nidhi-ssp-seed-support",
     "telangana-msme-2024-t-pride-sc-st-capital-subsidy",
     "yotta-rudra-shakti-cloud-credits",
-    "himachal-himsup-startup-seed-fund",
     "telangana-msme-2024-t-idea-capital-subsidy",
     "kerala-entrepreneur-support-scheme-ess",
     "msme-innovative-design-project-assistance",
@@ -37,13 +33,12 @@
     "nit-trichy-cedi-incubation-seed-fund",
     "afbic-iit-kharagpur-agri-startup-incubation-programme",
     "ksum-women-transgender-productization-grant",
-    "himachal-startup-sme-listing-reimbursement",
     "jk-seed-capital-fund-scheme-jkedi",
     "ksum-technology-transfer-commercialisation-support",
     "ksum-revolving-fund-sc-startups",
     "ccamp-nidhi-prayas-prototype-grant",
     "aic-bimtech-incubation-startinup-host",
-    "himachal-startup-quality-certification-reimbursement",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "dnhdd-ips-sme-exchange-listing-assistance",
     "dnhdd-ips-cottage-industries-assistance",
     "runpod-startup-program-gpu-credits",
@@ -56,15 +51,17 @@
     "t-hub-google-for-startups-hub-hyderabad",
     "iisc-iqti-inqubate-quantum-startup-support",
     "sarvam-ai-startup-program-api-credits",
-    "ethereum-foundation-esp-wishlist-rfp-grants"
+    "ethereum-foundation-esp-wishlist-rfp-grants",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "closing-soon",
    "kind": "time",
    "title": "Startup grants and challenges closing in the next 14 days",
-   "intro": "Apply soon: these calls close within two weeks. 28 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 19 take no equity; the largest is Entrepreneur First — Bangalore Winter 2027 Programme (final application round) at up to ₹2.2 crore.",
-   "count": 28,
+   "intro": "Apply soon: these calls close within two weeks. 31 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 21 take no equity; the largest is Entrepreneur First — Bangalore Winter 2027 Programme (final application round) at up to ₹2.2 crore.",
+   "count": 31,
    "ids": [
     "nsrcel-launchpad-31-iim-bangalore",
     "nlnet-open-source-grants-january-2027",
@@ -93,15 +90,18 @@
     "fao-award-for-innovation-2027",
     "aic-ccmb-bfi-biome-fellowship-2027",
     "pladis-accelerator-programme-2027",
-    "claas-startup-challenge-2027-ai-engineering"
+    "claas-startup-challenge-2027-ai-engineering",
+    "icar-ivri-samriddhi-agri-startup-cohort-9",
+    "stpi-emtek-coe-call-for-proposal-10",
+    "icar-ivri-navodaya-agripreneurship-cohort-9"
    ]
   },
   {
    "slug": "rolling",
    "kind": "time",
    "title": "Startup grants and schemes open all year (rolling)",
-   "intro": "No fixed last date: these schemes take applications throughout the year. 423 open opportunities right now: 423 accept applications on a rolling basis; 315 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 423,
+   "intro": "No fixed last date: these schemes take applications throughout the year. 426 open opportunities right now: 426 accept applications on a rolling basis; 317 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 426,
    "ids": [
     "prip-call-2-pharma-medtech",
     "mcgs-msme-equipment-loan-guarantee",
@@ -344,6 +344,7 @@
     "andhra-pradesh-startup-event-accelerator-support",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "goa-startup-lease-rental-operating-cost-reimbursement",
     "sikkim-startup-policy-2025-patent-reimbursement",
     "karnataka-startup-quality-certification-reimbursement",
@@ -525,15 +526,17 @@
     "t-hub-google-for-startups-hub-hyderabad",
     "iisc-iqti-inqubate-quantum-startup-support",
     "sarvam-ai-startup-program-api-credits",
-    "ethereum-foundation-esp-wishlist-rfp-grants"
+    "ethereum-foundation-esp-wishlist-rfp-grants",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "no-equity",
    "kind": "money",
    "title": "Non-dilutive startup funding (no equity taken)",
-   "intro": "Grants, prizes and schemes that do not take a stake in your company. 367 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 315 accept applications on a rolling basis; 367 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 367,
+   "intro": "Grants, prizes and schemes that do not take a stake in your company. 369 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 317 accept applications on a rolling basis; 369 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 369,
    "ids": [
     "prip-call-2-pharma-medtech",
     "mcgs-msme-equipment-loan-guarantee",
@@ -901,7 +904,9 @@
     "t-hub-google-for-startups-hub-hyderabad",
     "iisc-iqti-inqubate-quantum-startup-support",
     "sarvam-ai-startup-program-api-credits",
-    "ethereum-foundation-esp-wishlist-rfp-grants"
+    "ethereum-foundation-esp-wishlist-rfp-grants",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
@@ -1018,8 +1023,8 @@
    "slug": "under-10-lakh",
    "kind": "money",
    "title": "Small startup grants up to ₹10 lakh",
-   "intro": "Smaller, faster grants for validating an idea or building a prototype. 175 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 159 accept applications on a rolling basis; 154 take no equity; the largest is BFI BIOME Kickstarter at AIC-CCMB — Up to ₹10 Lakh Prototype Support for Public-Health Startups at up to ₹10 lakh.",
-   "count": 175,
+   "intro": "Smaller, faster grants for validating an idea or building a prototype. 176 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 160 accept applications on a rolling basis; 154 take no equity; the largest is BFI BIOME Kickstarter at AIC-CCMB — Up to ₹10 Lakh Prototype Support for Public-Health Startups at up to ₹10 lakh.",
+   "count": 176,
    "ids": [
     "aic-ccmb-bfi-biome-kickstarter-2027",
     "stpi-emtek-coe-call-for-proposal-10",
@@ -1083,6 +1088,7 @@
     "andhra-pradesh-startup-event-accelerator-support",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "monaco-ocean-protection-challenge-2027",
     "goa-startup-lease-rental-operating-cost-reimbursement",
     "sikkim-startup-policy-2025-patent-reimbursement",
@@ -1202,8 +1208,8 @@
    "slug": "women-founders",
    "kind": "who",
    "title": "Startup grants and programmes for women founders",
-   "intro": "Calls that are reserved for, or give priority to, women-led startups. 76 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 69 accept applications on a rolling basis; 69 take no equity; the largest is Venture Capital Fund for Scheduled Castes (VCF-SC) — Concessional Growth Capital from ₹10 Lakh to ₹15 Crore at up to ₹15 crore.",
-   "count": 76,
+   "intro": "Calls that are reserved for, or give priority to, women-led startups. 77 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 70 accept applications on a rolling basis; 70 take no equity; the largest is Venture Capital Fund for Scheduled Castes (VCF-SC) — Concessional Growth Capital from ₹10 Lakh to ₹15 Crore at up to ₹15 crore.",
+   "count": 77,
    "ids": [
     "women-on-wings-call-for-applications-2027",
     "itnt-hub-women-iaccelerate-2027",
@@ -1280,7 +1286,8 @@
     "miller-center-accelerator-june-2027",
     "chhattisgarh-startup-interest-subsidy",
     "chhattisgarh-startup-employment-subsidy",
-    "rajasthan-msme-2024-additional-interest-subsidy"
+    "rajasthan-msme-2024-additional-interest-subsidy",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
@@ -1334,8 +1341,8 @@
    "slug": "type-grant",
    "kind": "type",
    "title": "Startup grants open now",
-   "intro": "Startup grants currently accepting applications. 296 open opportunities right now: the next deadline is 3 January 2027 (NLnet Open-Source Technology Grants (January 2027 round)); 277 accept applications on a rolling basis; 260 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 296,
+   "intro": "Startup grants currently accepting applications. 297 open opportunities right now: the next deadline is 3 January 2027 (NLnet Open-Source Technology Grants (January 2027 round)); 278 accept applications on a rolling basis; 260 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 297,
    "ids": [
     "nlnet-open-source-grants-january-2027",
     "angrau-poshan-agri-startup-seed-grant-cohort-10",
@@ -1496,6 +1503,7 @@
     "andhra-pradesh-startup-event-accelerator-support",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "goa-startup-lease-rental-operating-cost-reimbursement",
     "sikkim-startup-policy-2025-patent-reimbursement",
     "karnataka-startup-quality-certification-reimbursement",
@@ -1823,8 +1831,8 @@
    "slug": "type-debt",
    "kind": "type",
    "title": "Loans and debt schemes for startups open now",
-   "intro": "Loans and debt schemes for startups currently accepting applications. 52 open opportunities right now: the next deadline is 15 January 2027 (ClimaFii Alliance India Cohort 3 — US$70,000 Interest-Free Loan for Clean-Energy Enterprises Serving Micro-Entrepreneurs); 50 accept applications on a rolling basis; 46 take no equity; the largest is Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME) — Equipment Loans up to ₹100 Crore at up to ₹100 crore.",
-   "count": 52,
+   "intro": "Loans and debt schemes for startups currently accepting applications. 54 open opportunities right now: the next deadline is 15 January 2027 (ClimaFii Alliance India Cohort 3 — US$70,000 Interest-Free Loan for Clean-Energy Enterprises Serving Micro-Entrepreneurs); 52 accept applications on a rolling basis; 48 take no equity; the largest is Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME) — Equipment Loans up to ₹100 Crore at up to ₹100 crore.",
+   "count": 54,
    "ids": [
     "climafii-alliance-india-cohort-3-2027",
     "agriculture-infrastructure-fund-interest-subvention",
@@ -1877,15 +1885,17 @@
     "tdb-funding",
     "bihar-startup-matching-loan-success-fee",
     "nedfi-loan-existing-new-business",
-    "rajasthan-msme-2024-additional-interest-subsidy"
+    "rajasthan-msme-2024-additional-interest-subsidy",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "stage-idea",
    "kind": "stage",
    "title": "Funding for idea stage startups",
-   "intro": "Open calls that fit idea stage startups. 164 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 132 accept applications on a rolling basis; 112 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 164,
+   "intro": "Open calls that fit idea stage startups. 166 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 134 accept applications on a rolling basis; 113 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 166,
    "ids": [
     "nsrcel-launchpad-31-iim-bangalore",
     "nlnet-open-source-grants-january-2027",
@@ -1993,6 +2003,7 @@
     "aic-bimtech-incubation-startinup-host",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "goa-startup-coworking-incubator-seat-subsidy",
     "jharkhand-startup-sustenance-allowance",
     "punjab-startup-seed-grant",
@@ -2050,15 +2061,16 @@
     "solana-foundation-grants-rolling",
     "dtu-iif-incubation-delhi",
     "iisc-iqti-inqubate-quantum-startup-support",
-    "ethereum-foundation-esp-wishlist-rfp-grants"
+    "ethereum-foundation-esp-wishlist-rfp-grants",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "stage-prototype",
    "kind": "stage",
    "title": "Funding for prototype stage startups",
-   "intro": "Open calls that fit prototype stage startups. 291 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 241 accept applications on a rolling basis; 204 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 291,
+   "intro": "Open calls that fit prototype stage startups. 292 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 242 accept applications on a rolling basis; 204 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 292,
    "ids": [
     "nsrcel-launchpad-31-iim-bangalore",
     "nlnet-open-source-grants-january-2027",
@@ -2251,6 +2263,7 @@
     "cie-iiith-cv-labs-prototype-grant",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "sikkim-startup-policy-2025-patent-reimbursement",
     "goa-startup-coworking-incubator-seat-subsidy",
     "chhattisgarh-startup-rent-subsidy",
@@ -2745,8 +2758,8 @@
    "slug": "stage-revenue",
    "kind": "stage",
    "title": "Funding for early-revenue startups",
-   "intro": "Open calls that fit early-revenue startups. 357 open opportunities right now: the next deadline is 3 January 2027 (ANGRAU Agribusiness Incubation, 10th Cohort: Seed Grant up to ₹25 Lakh for Agri Startups (Tirupati)); 309 accept applications on a rolling basis; 272 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 357,
+   "intro": "Open calls that fit early-revenue startups. 359 open opportunities right now: the next deadline is 3 January 2027 (ANGRAU Agribusiness Incubation, 10th Cohort: Seed Grant up to ₹25 Lakh for Agri Startups (Tirupati)); 311 accept applications on a rolling basis; 274 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 359,
    "ids": [
     "angrau-poshan-agri-startup-seed-grant-cohort-10",
     "hello-tomorrow-challenge-2027",
@@ -3104,15 +3117,17 @@
     "villgro-social-enterprise-incubation",
     "tripura-startup-gst-reimbursement",
     "t-hub-google-for-startups-hub-hyderabad",
-    "sarvam-ai-startup-program-api-credits"
+    "sarvam-ai-startup-program-api-credits",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "stage-growth",
    "kind": "stage",
    "title": "Funding for growth-stage startups",
-   "intro": "Open calls that fit growth-stage startups. 240 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 210 accept applications on a rolling basis; 200 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 240,
+   "intro": "Open calls that fit growth-stage startups. 241 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 211 accept applications on a rolling basis; 201 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 241,
    "ids": [
     "hello-tomorrow-challenge-2027",
     "women-on-wings-call-for-applications-2027",
@@ -3353,15 +3368,16 @@
     "cisco-launchpad-india-accelerator",
     "tripura-startup-gst-reimbursement",
     "t-hub-google-for-startups-hub-hyderabad",
-    "sarvam-ai-startup-program-api-credits"
+    "sarvam-ai-startup-program-api-credits",
+    "nsic-raw-material-assistance-msme"
    ]
   },
   {
    "slug": "government",
    "kind": "scope",
    "title": "Government startup schemes and grants in India",
-   "intro": "Central ministries, government agencies and state startup missions. 300 open opportunities right now: the next deadline is 4 January 2027 (ELEVATE Unnati 2026 — Grant up to ₹50 Lakh for SC/ST-Led Karnataka Startups); 290 accept applications on a rolling basis; 249 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 300,
+   "intro": "Central ministries, government agencies and state startup missions. 302 open opportunities right now: the next deadline is 4 January 2027 (ELEVATE Unnati 2026 — Grant up to ₹50 Lakh for SC/ST-Led Karnataka Startups); 292 accept applications on a rolling basis; 250 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 302,
    "ids": [
     "elevate-unnati-2026",
     "itnt-hub-women-iaccelerate-2027",
@@ -3535,6 +3551,7 @@
     "andhra-pradesh-startup-event-accelerator-support",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "goa-startup-lease-rental-operating-cost-reimbursement",
     "sikkim-startup-policy-2025-patent-reimbursement",
     "karnataka-startup-quality-certification-reimbursement",
@@ -3662,15 +3679,16 @@
     "rajasthan-msme-2024-additional-interest-subsidy",
     "tripura-startup-gst-reimbursement",
     "t-hub-google-for-startups-hub-hyderabad",
-    "iisc-iqti-inqubate-quantum-startup-support"
+    "iisc-iqti-inqubate-quantum-startup-support",
+    "nsic-raw-material-assistance-msme"
    ]
   },
   {
    "slug": "india-national",
    "kind": "scope",
    "title": "Pan-India startup funding opportunities",
-   "intro": "Open to startups from any Indian state. 119 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 99 accept applications on a rolling basis; 66 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 119,
+   "intro": "Open to startups from any Indian state. 121 open opportunities right now: the next deadline is 2 January 2027 (NSRCEL Launchpad 31 — Free Pre-Incubation at IIM Bangalore (Top 2 Get up to ₹5 Lakh)); 101 accept applications on a rolling basis; 68 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 121,
    "ids": [
     "nsrcel-launchpad-31-iim-bangalore",
     "entrepreneur-first-bangalore-winter-2027",
@@ -3790,7 +3808,9 @@
     "cisco-launchpad-india-accelerator",
     "villgro-social-enterprise-incubation",
     "iisc-iqti-inqubate-quantum-startup-support",
-    "sarvam-ai-startup-program-api-credits"
+    "sarvam-ai-startup-program-api-credits",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
@@ -4406,8 +4426,8 @@
    "slug": "state-telangana",
    "kind": "state",
    "title": "Startup grants and schemes in Telangana",
-   "intro": "Funding for startups based in Telangana. 12 open opportunities right now: 12 accept applications on a rolling basis; 8 take no equity; the largest is Telangana T-PRIDE (MSME Policy 2024) — 50% Capital Subsidy up to ₹1 Crore for SC/ST Entrepreneurs at up to ₹1 crore.",
-   "count": 12,
+   "intro": "Funding for startups based in Telangana. 13 open opportunities right now: 13 accept applications on a rolling basis; 8 take no equity; the largest is Telangana T-PRIDE (MSME Policy 2024) — 50% Capital Subsidy up to ₹1 Crore for SC/ST Entrepreneurs at up to ₹1 crore.",
+   "count": 13,
    "ids": [
     "telangana-msme-2024-t-pride-sc-st-capital-subsidy",
     "telangana-msme-2024-t-idea-capital-subsidy",
@@ -4416,6 +4436,7 @@
     "cie-iiith-nidhi-prayas-prototype-grant",
     "telangana-startup-performance-growth-grant",
     "cie-iiith-meity-tide-2-eir-and-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "telangana-startup-international-marketing-reimbursement",
     "telangana-startup-sgst-reimbursement",
     "telangana-startup-recruitment-assistance",
@@ -4669,8 +4690,8 @@
    "slug": "sector-climate",
    "kind": "sector",
    "title": "Startup funding for climate, energy and sustainability",
-   "intro": "Open calls for climate, energy and sustainability startups. 66 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 40 accept applications on a rolling basis; 40 take no equity; the largest is Zero Shot Fund at up to ₹35.2 crore.",
-   "count": 66,
+   "intro": "Open calls for climate, energy and sustainability startups. 67 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 41 accept applications on a rolling basis; 40 take no equity; the largest is Zero Shot Fund at up to ₹35.2 crore.",
+   "count": 67,
    "ids": [
     "hello-tomorrow-challenge-2027",
     "mit-climate-energy-prize-2027",
@@ -4726,6 +4747,7 @@
     "nidhi-prayas-tides-iit-roorkee",
     "psg-step-nidhi-prayas-prototype-grant",
     "ladakh-startup-policy-prototype-poc-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "ladakh-startup-policy-seed-funding",
     "tides-iit-roorkee-tide-2-eir",
     "elemental-impact-rolling-climate-funding",
@@ -4744,8 +4766,8 @@
    "slug": "sector-health",
    "kind": "sector",
    "title": "Startup funding for healthtech, medtech and biotech",
-   "intro": "Open calls for healthtech, medtech and biotech startups. 62 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 46 accept applications on a rolling basis; 33 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
-   "count": 62,
+   "intro": "Open calls for healthtech, medtech and biotech startups. 63 open opportunities right now: the next deadline is 4 January 2027 (Hello Tomorrow Global Challenge 2026–27); 47 accept applications on a rolling basis; 33 take no equity; the largest is PRIP Scheme – Second Call (Pharma & MedTech R&D) at up to ₹100 crore.",
+   "count": 63,
    "ids": [
     "hello-tomorrow-challenge-2027",
     "itnt-hub-women-iaccelerate-2027",
@@ -4800,6 +4822,7 @@
     "ccamp-nidhi-prayas-prototype-grant",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "karnataka-startup-quality-certification-reimbursement",
     "ihub-hci-iit-mandi-cps-prayas-grant",
     "ladakh-startup-policy-seed-funding",
@@ -4815,8 +4838,8 @@
    "slug": "sector-agri",
    "kind": "sector",
    "title": "Startup funding for agritech and food",
-   "intro": "Open calls for agritech and food startups. 82 open opportunities right now: the next deadline is 3 January 2027 (ANGRAU Agribusiness Incubation, 10th Cohort: Seed Grant up to ₹25 Lakh for Agri Startups (Tirupati)); 64 accept applications on a rolling basis; 57 take no equity; the largest is Agriculture Infrastructure Fund (AIF) — 3% Interest Subvention on Loans up to ₹2 Crore at up to ₹50 crore.",
-   "count": 82,
+   "intro": "Open calls for agritech and food startups. 83 open opportunities right now: the next deadline is 3 January 2027 (ANGRAU Agribusiness Incubation, 10th Cohort: Seed Grant up to ₹25 Lakh for Agri Startups (Tirupati)); 65 accept applications on a rolling basis; 57 take no equity; the largest is Agriculture Infrastructure Fund (AIF) — 3% Interest Subvention on Loans up to ₹2 Crore at up to ₹50 crore.",
+   "count": 83,
    "ids": [
     "angrau-poshan-agri-startup-seed-grant-cohort-10",
     "women-on-wings-call-for-applications-2027",
@@ -4881,6 +4904,7 @@
     "t-hub-flashpoint-kheyti-agritech-venture-studio",
     "jk-jkregp-rural-employment-subsidy",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "ladakh-startup-policy-seed-funding",
     "arunachal-startup-quality-certification-subsidy",
     "odisha-msme-quality-certification-reimbursement",
@@ -4906,8 +4930,8 @@
    "slug": "sector-fintech",
    "kind": "sector",
    "title": "Startup funding for fintech",
-   "intro": "Open calls for fintech startups. 21 open opportunities right now: the next deadline is 17 January 2027 (Lloyd's Lab Accelerator Cohort 18 — 10-Week Insurance Innovation Programme in London (Global)); 15 accept applications on a rolling basis; 10 take no equity; the largest is Surge by Peak XV — Seed Investment of US$500K to US$5M (Rolling) at up to ₹44 crore.",
-   "count": 21,
+   "intro": "Open calls for fintech startups. 22 open opportunities right now: the next deadline is 17 January 2027 (Lloyd's Lab Accelerator Cohort 18 — 10-Week Insurance Innovation Programme in London (Global)); 16 accept applications on a rolling basis; 10 take no equity; the largest is Surge by Peak XV — Seed Investment of US$500K to US$5M (Rolling) at up to ₹44 crore.",
+   "count": 22,
    "ids": [
     "lloyds-lab-accelerator-cohort-18",
     "alliance-dao-all20-crypto-accelerator",
@@ -4926,6 +4950,7 @@
     "mp-startup-product-development-marketing-assistance",
     "nsrcel-impact-orbit-agetech-capgemini",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "tides-iit-roorkee-tide-2-eir",
     "mastercard-start-path",
     "uk-global-entrepreneur-programme",
@@ -4936,8 +4961,8 @@
    "slug": "sector-social-impact",
    "kind": "sector",
    "title": "Startup funding for social impact",
-   "intro": "Open calls for social impact startups. 31 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 19 accept applications on a rolling basis; 22 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
-   "count": 31,
+   "intro": "Open calls for social impact startups. 32 open opportunities right now: the next deadline is 6 January 2027 (Women on Wings Call for Applications 2027 — 3 Years of Free Business Consultancy for Agri Enterprises Employing Rural Women); 20 accept applications on a rolling basis; 23 take no equity; the largest is XPRIZE Accelerate Learning — Core Track (India region) at up to ₹44 crore.",
+   "count": 32,
    "ids": [
     "women-on-wings-call-for-applications-2027",
     "wri-ross-center-prize-for-cities-2027",
@@ -4969,15 +4994,16 @@
     "emergent-ventures-india",
     "bihar-startup-women-sc-st-pwd-additional-support",
     "miller-center-accelerator-june-2027",
-    "villgro-social-enterprise-incubation"
+    "villgro-social-enterprise-incubation",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
    "slug": "sector-mobility",
    "kind": "sector",
    "title": "Startup funding for mobility and EV",
-   "intro": "Open calls for mobility and EV startups. 27 open opportunities right now: the next deadline is 13 January 2027 (WRI Ross Center Prize for Cities 2027 — US$250,000 Grand Prize for Proven Urban Projects); 18 accept applications on a rolling basis; 12 take no equity; the largest is WRI Ross Center Prize for Cities 2027 — US$250,000 Grand Prize for Proven Urban Projects at up to ₹2.2 crore.",
-   "count": 27,
+   "intro": "Open calls for mobility and EV startups. 28 open opportunities right now: the next deadline is 13 January 2027 (WRI Ross Center Prize for Cities 2027 — US$250,000 Grand Prize for Proven Urban Projects); 19 accept applications on a rolling basis; 12 take no equity; the largest is WRI Ross Center Prize for Cities 2027 — US$250,000 Grand Prize for Proven Urban Projects at up to ₹2.2 crore.",
+   "count": 28,
    "ids": [
     "wri-ross-center-prize-for-cities-2027",
     "climafii-alliance-india-cohort-3-2027",
@@ -4999,6 +5025,7 @@
     "tihan-iith-startup-proposals-autonomous-navigation",
     "cie-iiith-meity-tide-2-eir-and-grant",
     "psg-step-meity-tide-2-eir-grant",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "tides-iit-roorkee-tide-2-eir",
     "tihan-iith-eir-fellowship",
     "elemental-impact-rolling-climate-funding",
@@ -5039,9 +5066,9 @@
    "week": "2026-W53",
    "from": "2026-12-28",
    "to": "2027-01-03",
-   "title": "37 new startup funding opportunities: week of 28 December 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 28 December 2026 and 3 January 2027. 37 of 37 are still open.",
-   "count": 37,
+   "title": "40 new startup funding opportunities: week of 28 December 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 28 December 2026 and 3 January 2027. 40 of 40 are still open.",
+   "count": 40,
    "ids": [
     "women-on-wings-call-for-applications-2027",
     "claas-startup-challenge-2027-ai-engineering",
@@ -5070,6 +5097,7 @@
     "ksum-revolving-fund-sc-startups",
     "ccamp-nidhi-prayas-prototype-grant",
     "aic-bimtech-incubation-startinup-host",
+    "itic-iith-meity-tide-2-eir-prototype-grant",
     "dnhdd-ips-sme-exchange-listing-assistance",
     "dnhdd-ips-cottage-industries-assistance",
     "runpod-startup-program-gpu-credits",
@@ -5079,7 +5107,9 @@
     "t-hub-google-for-startups-hub-hyderabad",
     "iisc-iqti-inqubate-quantum-startup-support",
     "sarvam-ai-startup-program-api-credits",
-    "ethereum-foundation-esp-wishlist-rfp-grants"
+    "ethereum-foundation-esp-wishlist-rfp-grants",
+    "nsic-raw-material-assistance-msme",
+    "sidbi-prayaas-informal-micro-enterprise-loans"
    ]
   },
   {
@@ -5087,12 +5117,10 @@
    "week": "2026-W52",
    "from": "2026-12-21",
    "to": "2026-12-27",
-   "title": "93 new startup funding opportunities: week of 21 December 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 21 December 2026 and 27 December 2026. 89 of 93 are still open.",
-   "count": 93,
+   "title": "91 new startup funding opportunities: week of 21 December 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 21 December 2026 and 27 December 2026. 89 of 91 are still open.",
+   "count": 91,
    "ids": [
-    "aic-seed-iiser-pune-aim-seed-fund-2026",
-    "iiti-drishti-disha-4-healthtech-startups-2026",
     "siic-iit-kanpur-5g-6g-coe-cohort-2",
     "mizoram-kailawn-2026",
     "nlnet-open-source-grants-january-2027",
@@ -5191,11 +5219,10 @@
    "week": "2026-W51",
    "from": "2026-12-14",
    "to": "2026-12-20",
-   "title": "91 new startup funding opportunities: week of 14 December 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 14 December 2026 and 20 December 2026. 86 of 91 are still open.",
-   "count": 91,
+   "title": "90 new startup funding opportunities: week of 14 December 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 14 December 2026 and 20 December 2026. 86 of 90 are still open.",
+   "count": 90,
    "ids": [
-    "stpi-finglobe-open-challenge-3",
     "earthon-greenovation-safe-food-challenge-2026",
     "venturise-2027-karnataka-global-startup-challenge",
     "startupbootcamp-india-sprint2frontier-2027",
@@ -5293,11 +5320,10 @@
    "week": "2026-W50",
    "from": "2026-12-07",
    "to": "2026-12-13",
-   "title": "57 new startup funding opportunities: week of 7 December 2026",
-   "intro": "Startup funding opportunities added to The Fund Guy between 7 December 2026 and 13 December 2026. 56 of 57 are still open.",
-   "count": 57,
+   "title": "56 new startup funding opportunities: week of 7 December 2026",
+   "intro": "Startup funding opportunities added to The Fund Guy between 7 December 2026 and 13 December 2026. 56 of 56 are still open.",
+   "count": 56,
    "ids": [
-    "siddaganga-tbi-nidhi-itbi-ignition-grant-cohort-2",
     "elevate-unnati-2026",
     "entrepreneur-first-london-spring-2027",
     "apna-campus-tank-season-2-2026",
